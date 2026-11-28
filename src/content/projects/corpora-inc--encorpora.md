@@ -6,16 +6,16 @@ readmeQualityOk: true
 url: "https://github.com/corpora-inc/encorpora"
 language: "TypeScript"
 languages: ["TypeScript"]
-languagePcts: [79]
+languagePcts: [78]
 stars: 5
 forks: 3
-openIssues: 191
-closedIssues: 457
+openIssues: 194
+closedIssues: 460
 watchers: 2
 contributors: 6
 recentReleases: 0
 createdAt: "2024-11-10T17:05:23Z"
-lastCommitAt: "2026-11-27T16:28:33Z"
+lastCommitAt: "2026-11-28T11:08:27Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 94

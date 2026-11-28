@@ -9,7 +9,7 @@ language: "Rust"
 languages: ["Rust", "TypeScript"]
 languagePcts: [70, 29]
 topics: ["ai-agents", "code-intelligence", "developer-tools", "github-actions", "llm", "mcp", "mcp-server", "microservices", "rust", "static-analysis"]
-stars: 7
+stars: 6
 forks: 1
 openIssues: 1628
 closedIssues: 888
@@ -22,7 +22,7 @@ lastReleaseAt: "2025-06-12T12:56:41Z"
 status: "thriving"
 tags: ["solo_builder"]
 healthScore: 86
-undervaluedScore: 72
+undervaluedScore: 73
 maintainers: ["daveymoores"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/959763391/dac13534-76f2-4ea8-a118-9b822f967248"
 postedAt: "2026-11-08T10:50:02.108Z"

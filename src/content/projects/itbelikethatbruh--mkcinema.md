@@ -7,7 +7,7 @@ url: "https://github.com/itbelikethatbruh/MKCinema"
 homepage: "https://mkcinema.app"
 language: "HTML"
 languages: ["HTML", "JavaScript"]
-languagePcts: [51, 34]
+languagePcts: [50, 35]
 topics: ["android-tv", "pwa", "streaming", "anime", "family", "fire-tv", "free", "home-cinema", "iptv", "live-tv"]
 stars: 72
 forks: 5
@@ -17,13 +17,13 @@ watchers: 0
 contributors: 2
 recentReleases: 10
 createdAt: "2026-10-26T02:25:02Z"
-lastCommitAt: "2026-11-27T13:27:46Z"
+lastCommitAt: "2026-11-28T09:49:50Z"
 lastReleaseAt: "2026-11-08T03:00:10Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "funded", "release_machine"]
 healthScore: 100
 undervaluedScore: 43
-maintainers: ["itbelikethatbruh", "dependabot[bot]"]
+maintainers: ["itbelikethatbruh", "claude"]
 openGraphImageUrl: "https://opengraph.githubassets.com/997a68c8ab7f1df06d023715e44c96a6ec4ef7ff06fffb8b00cd9c9de9fff203/itbelikethatbruh/MKCinema"
 fundingLinks: ["KO_FI:https://ko-fi.com/mkcinema"]
 promoted: true

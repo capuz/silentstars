@@ -25,7 +25,6 @@ healthScore: 69
 undervaluedScore: 54
 maintainers: ["aichance"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1407239185/7c26804c-e6c4-47c2-91de-30cd1fff18c4"
-promoted: true
 postedAt: "2026-10-29T21:31:28.009Z"
 ---
 

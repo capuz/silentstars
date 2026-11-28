@@ -7,7 +7,7 @@ url: "https://github.com/soobujmiah/ternux"
 homepage: "https://soobujmiah.github.io/ternux/"
 language: "Shell"
 languages: ["Shell", "Python"]
-languagePcts: [54, 31]
+languagePcts: [55, 31]
 topics: ["adreno", "android", "debian", "gpu-acceleration", "no-root", "proot", "termux", "turnip", "vulkan", "xfce4"]
 stars: 8
 forks: 2
@@ -17,7 +17,7 @@ watchers: 0
 contributors: 4
 recentReleases: 5
 createdAt: "2026-08-13T01:02:33Z"
-lastCommitAt: "2026-11-27T15:52:37Z"
+lastCommitAt: "2026-11-28T06:10:23Z"
 lastReleaseAt: "2026-11-06T22:21:45Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]

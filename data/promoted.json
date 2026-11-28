@@ -1,25 +1,5 @@
 [
   {
-    "repo": "artabramov/hidden",
-    "until": "2026-11-28"
-  },
-  {
-    "repo": "MeshLive/meshlive-android",
-    "until": "2026-11-28"
-  },
-  {
-    "repo": "oneydef/EarA-linux",
-    "until": "2026-11-28"
-  },
-  {
-    "repo": "MaxJafar/monolith",
-    "until": "2026-11-28"
-  },
-  {
-    "repo": "aichance/business-ai-recipes",
-    "until": "2026-11-28"
-  },
-  {
     "repo": "seifip/kilobat-cli",
     "until": "2026-11-29"
   },

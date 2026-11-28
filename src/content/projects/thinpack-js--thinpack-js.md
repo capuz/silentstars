@@ -6,26 +6,27 @@ readmeQualityOk: true
 url: "https://github.com/thinpack-js/thinpack.js"
 language: "JavaScript"
 languages: ["JavaScript", "Rust"]
-languagePcts: [72, 28]
+languagePcts: [71, 28]
 topics: ["bundler", "executable", "nodejs", "quickjs", "rust", "single-file", "v8"]
 stars: 6
 forks: 1
-openIssues: 10
+openIssues: 11
 closedIssues: 97
 watchers: 1
 contributors: 2
 recentReleases: 3
 createdAt: "2026-11-17T07:28:20Z"
-lastCommitAt: "2026-11-27T16:03:30Z"
+lastCommitAt: "2026-11-28T01:33:35Z"
 lastReleaseAt: "2026-11-26T13:44:25Z"
 status: "newborn"
-tags: ["solo_builder", "hidden_gem"]
+tags: ["solo_builder", "hidden_gem", "under_pressure"]
 healthScore: 98
 undervaluedScore: 62
 maintainers: ["0x5457", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/001343ec02f26368fb13397fb95f3efd8541ab72b1ff3c7b2bf88638ca7377ba/thinpack-js/thinpack.js"
 discussionCount: 0
 promoted: true
+postedAt: "2026-11-27T16:38:49.629Z"
 ---
 
 ## Quick start

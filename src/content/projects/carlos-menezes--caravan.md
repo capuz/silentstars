@@ -20,7 +20,7 @@ lastReleaseAt: "2026-08-28T00:45:47Z"
 status: "at_risk"
 tags: ["solo_builder"]
 healthScore: 58
-undervaluedScore: 27
+undervaluedScore: 25
 maintainers: ["carlos-menezes"]
 openGraphImageUrl: "https://opengraph.githubassets.com/c14f1eef8ef1dbda3b73ae01c47c25c5b365211b80cc4317c99f44e66470ae40/carlos-menezes/caravan"
 discussionCount: 2

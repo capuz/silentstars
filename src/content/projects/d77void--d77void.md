@@ -16,10 +16,10 @@ watchers: 1
 contributors: 2
 recentReleases: 0
 createdAt: "2025-05-26T18:19:53Z"
-lastCommitAt: "2026-11-27T16:07:10Z"
+lastCommitAt: "2026-11-27T17:10:14Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 98
+healthScore: 96
 undervaluedScore: 75
 maintainers: ["dani-77", "claude"]
 openGraphImageUrl: "https://opengraph.githubassets.com/3037da730e59e15eed7d20626a4b548f71274f7882d7d7dc8b0fed32dce33510/d77void/d77void"

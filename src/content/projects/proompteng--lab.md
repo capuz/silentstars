@@ -6,16 +6,16 @@ readmeQualityOk: true
 url: "https://github.com/proompteng/lab"
 language: "TypeScript"
 languages: ["TypeScript", "Python"]
-languagePcts: [55, 35]
+languagePcts: [57, 34]
 stars: 7
 forks: 1
-openIssues: 2
-closedIssues: 458
+openIssues: 0
+closedIssues: 460
 watchers: 1
 contributors: 4
 recentReleases: 0
 createdAt: "2024-03-23T00:07:38Z"
-lastCommitAt: "2026-11-27T12:15:41Z"
+lastCommitAt: "2026-11-28T12:12:08Z"
 lastReleaseAt: "2024-08-25T04:14:58Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]

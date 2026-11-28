@@ -24,7 +24,7 @@ tags: ["funded"]
 healthScore: 94
 undervaluedScore: 43
 maintainers: ["pranavp10", "twinkalp10", "alfarhans"]
-openGraphImageUrl: "https://opengraph.githubassets.com/381e688d0c27d7b4f40c3cd422adf618eb6d4e815cd4aa8cb4ab3de1616feebf/reloop-labs/reloop"
+openGraphImageUrl: "https://opengraph.githubassets.com/189047c282992d2632ab0ca6573f2bc1546f7a2cdbc31c52f6fcf81633287fc5/reloop-labs/reloop"
 fundingLinks: ["BUY_ME_A_COFFEE:https://buymeacoffee.com/reloop"]
 discussionCount: 0
 postedAt: "2026-07-21T06:19:24.167Z"

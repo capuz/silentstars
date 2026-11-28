@@ -11,8 +11,8 @@ languagePcts: [91]
 topics: ["async-iterators", "javascript", "observables", "reactive-programming", "streamix", "typescript", "rxjs-alternative"]
 stars: 4
 forks: 0
-openIssues: 68
-closedIssues: 119
+openIssues: 63
+closedIssues: 124
 watchers: 0
 contributors: 2
 recentReleases: 1

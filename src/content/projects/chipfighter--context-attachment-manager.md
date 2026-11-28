@@ -8,9 +8,9 @@ language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [90]
 topics: ["codex", "codex-plugin", "context-management", "developer-tools", "mcp", "claude-code", "claude-code-plugin", "image-generation", "ai-agents", "multimodal"]
-stars: 832
+stars: 833
 forks: 84
-openIssues: 0
+openIssues: 1
 closedIssues: 14
 watchers: 1
 contributors: 8
@@ -20,7 +20,7 @@ lastCommitAt: "2026-11-27T11:22:23Z"
 lastReleaseAt: "2026-10-21T13:07:33Z"
 status: "thriving"
 tags: ["solo_builder", "release_machine"]
-healthScore: 99
+healthScore: 98
 undervaluedScore: 26
 maintainers: ["chipfighter", "TeapoyY", "IbukiFuko"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1384702527/6eb1460c-2d64-4c28-a917-848d562824d6"

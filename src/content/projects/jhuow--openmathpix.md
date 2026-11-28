@@ -16,12 +16,12 @@ watchers: 18
 contributors: 1
 recentReleases: 5
 createdAt: "2026-03-23T12:59:26Z"
-lastCommitAt: "2026-11-27T08:02:20Z"
+lastCommitAt: "2026-11-27T18:31:02Z"
 lastReleaseAt: "2026-11-14T13:43:37Z"
 status: "thriving"
 tags: ["solo_builder", "release_machine"]
 healthScore: 81
-undervaluedScore: 25
+undervaluedScore: 26
 maintainers: ["JhuoW"]
 openGraphImageUrl: "https://opengraph.githubassets.com/cab9f1e2d3be9ebceda6ec91c5cb6dc02c2a3fab65e32e581e0be16d317c436d/JhuoW/OpenMathpix"
 promoted: true

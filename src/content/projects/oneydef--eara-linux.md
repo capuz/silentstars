@@ -27,7 +27,6 @@ maintainers: ["oneydef", "mendumohanpramodh-debug", "alevas"]
 openGraphImageUrl: "https://opengraph.githubassets.com/3f808de773249cdf3a8a0989fa9c25b72a877ca49b12bc0c890a80d934f84096/oneydef/EarA-linux"
 fundingLinks: ["BUY_ME_A_COFFEE:https://buymeacoffee.com/r18fon7sj9"]
 discussionCount: 5
-promoted: true
 postedAt: "2026-10-29T12:34:03.259Z"
 ---
 
