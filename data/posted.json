@@ -3058,5 +3058,16 @@
       }
     },
     "communityPick": true
+  },
+  {
+    "repo": "MI-Lost-Favor-Team/MI-Lost-Favor",
+    "slug": "mi-lost-favor-team--mi-lost-favor",
+    "postedAt": "2026-11-28T12:22:33.458Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n3eoxmeuy22o",
+        "postedAt": "2026-11-28T12:22:33.458Z"
+      }
+    }
   }
 ]
