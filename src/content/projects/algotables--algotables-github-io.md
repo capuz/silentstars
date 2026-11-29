@@ -5,25 +5,25 @@ description: "ALGO Tables Repository"
 readmeQualityOk: true
 url: "https://github.com/algotables/algotables.github.io"
 homepage: "https://algotables.github.io"
-language: "HTML"
-languages: ["HTML", "CSS", "JavaScript"]
-languagePcts: [47, 33, 21]
+language: "JavaScript"
+languages: ["JavaScript"]
+languagePcts: [97]
 topics: ["algorand", "blockchain", "defi"]
 stars: 8
 forks: 1
-openIssues: 1
-closedIssues: 1
+openIssues: 0
+closedIssues: 2
 watchers: 1
 contributors: 3
 recentReleases: 0
 createdAt: "2022-05-20T22:00:21Z"
-lastCommitAt: "2026-11-28T12:11:12Z"
+lastCommitAt: "2026-11-29T07:20:03Z"
 status: "thriving"
-tags: ["solo_builder"]
-healthScore: 90
-undervaluedScore: 72
+tags: []
+healthScore: 100
+undervaluedScore: 80
 maintainers: ["algotables", "claude"]
-openGraphImageUrl: "https://opengraph.githubassets.com/4caffffde3cabcf21b344939eb63e749adeaabb1c0e3eb03e4bb0b772a760773/algotables/algotables.github.io"
+openGraphImageUrl: "https://opengraph.githubassets.com/fda4d2da41b012876ea62211e79acd25ae71db68eaae96eca3a0b4a637cd6fc1/algotables/algotables.github.io"
 postedAt: "2026-09-02T08:09:50.581Z"
 ---
 

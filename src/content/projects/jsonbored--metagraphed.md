@@ -12,12 +12,12 @@ topics: ["bittensor", "bittensor-subnets", "endpoint-monitoring", "metagraph", "
 stars: 11
 forks: 89
 openIssues: 150
-closedIssues: 4632
+closedIssues: 4639
 watchers: 0
 contributors: 82
 recentReleases: 0
 createdAt: "2026-06-06T00:29:04Z"
-lastCommitAt: "2026-11-28T09:13:58Z"
+lastCommitAt: "2026-11-29T12:04:22Z"
 lastReleaseAt: "2026-06-16T01:40:07Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "funded", "fork_magnet"]

@@ -12,7 +12,7 @@ topics: ["ai-agents-framework", "bse", "crewai", "financial-intelligence", "fint
 stars: 6
 forks: 3
 openIssues: 0
-closedIssues: 31
+closedIssues: 30
 watchers: 0
 contributors: 2
 recentReleases: 0
@@ -21,7 +21,7 @@ lastCommitAt: "2026-11-03T10:57:55Z"
 status: "quiet"
 tags: ["solo_builder", "funded"]
 healthScore: 74
-undervaluedScore: 85
+undervaluedScore: 86
 maintainers: ["SankarGaneshb"]
 openGraphImageUrl: "https://opengraph.githubassets.com/69bf301816599ca31c06ef41dc7135a7f9c2d84931ae967f60a64ddeaf20aef4/SankarGaneshb/Market-Rover"
 fundingLinks: ["GITHUB:https://github.com/SankarGaneshb"]

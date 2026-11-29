@@ -9,8 +9,8 @@ language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [85]
 topics: ["mailchimp-alternative", "resend-alternative", "self-hosted", "sendgrid-alternative", "smtp", "transactional-email", "bun", "developer-tools", "docker", "email-api"]
-stars: 209
-forks: 36
+stars: 212
+forks: 37
 openIssues: 7
 closedIssues: 38
 watchers: 1
@@ -21,10 +21,10 @@ lastCommitAt: "2026-11-24T19:03:35Z"
 lastReleaseAt: "2026-08-15T08:14:00Z"
 status: "thriving"
 tags: ["funded"]
-healthScore: 94
+healthScore: 93
 undervaluedScore: 43
 maintainers: ["pranavp10", "twinkalp10", "alfarhans"]
-openGraphImageUrl: "https://opengraph.githubassets.com/189047c282992d2632ab0ca6573f2bc1546f7a2cdbc31c52f6fcf81633287fc5/reloop-labs/reloop"
+openGraphImageUrl: "https://opengraph.githubassets.com/44cdd109e5868dc721afdd7e86e87f8521bfc3d0659eec1cb3b485c2b7d59cb8/reloop-labs/reloop"
 fundingLinks: ["BUY_ME_A_COFFEE:https://buymeacoffee.com/reloop"]
 discussionCount: 0
 postedAt: "2026-07-21T06:19:24.167Z"

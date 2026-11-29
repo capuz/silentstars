@@ -20,7 +20,7 @@ createdAt: "2025-08-26T06:47:08Z"
 lastCommitAt: "2026-11-27T11:56:54Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 89
+healthScore: 88
 undervaluedScore: 90
 maintainers: ["NikKurkov", "0xJoba"]
 openGraphImageUrl: "https://opengraph.githubassets.com/7b9d8fa5bdad386d5fb6a037493ae1078940aa0106ceda14e07edbe33b6993dd/NikKurkov/sitewatcher"

@@ -6,23 +6,23 @@ readmeQualityOk: true
 url: "https://github.com/Aquaticats/Monochromatic"
 language: "HTML"
 languages: ["HTML", "TypeScript", "Rust"]
-languagePcts: [45, 26, 26]
+languagePcts: [45, 27, 26]
 topics: ["ai-agents", "claude-code", "developer-tools", "linter", "mcp", "mise", "monorepo", "oxlint", "pnpm", "wayland"]
 stars: 7
-forks: 6
-openIssues: 5104
-closedIssues: 1511
+forks: 5
+openIssues: 5121
+closedIssues: 1555
 watchers: 1
 contributors: 5
 recentReleases: 0
 createdAt: "2023-10-26T09:53:10Z"
-lastCommitAt: "2026-11-28T12:14:34Z"
+lastCommitAt: "2026-11-29T12:27:39Z"
 lastReleaseAt: "2026-05-17T22:06:10Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "fork_magnet"]
 healthScore: 85
-undervaluedScore: 77
-maintainers: ["Aquaticat", "github-actions[bot]"]
+undervaluedScore: 75
+maintainers: ["Aquaticat"]
 openGraphImageUrl: "https://opengraph.githubassets.com/3065ce6ee5c7a1c7052bcaa19619c3cb4cfe3da1ed5b43e5fd48ed2f3b4dc87d/Aquaticats/Monochromatic"
 discussionCount: 0
 postedAt: "2026-11-05T11:34:14.162Z"

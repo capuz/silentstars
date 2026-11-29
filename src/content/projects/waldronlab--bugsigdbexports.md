@@ -10,17 +10,17 @@ languagePcts: [79, 21]
 topics: ["r01ca230551"]
 stars: 5
 forks: 4
-openIssues: 7
+openIssues: 9
 closedIssues: 32
 watchers: 1
 contributors: 6
 recentReleases: 0
 createdAt: "2021-07-20T16:35:07Z"
-lastCommitAt: "2026-11-28T12:02:57Z"
+lastCommitAt: "2026-11-29T12:03:17Z"
 lastReleaseAt: "2022-01-05T03:21:41Z"
 status: "thriving"
 tags: ["solo_builder", "legacy_hero"]
-healthScore: 96
+healthScore: 95
 undervaluedScore: 89
 maintainers: ["actions-user"]
 openGraphImageUrl: "https://opengraph.githubassets.com/4f57f09cda15cffcf611c9ef6dd6f24563f0bfc6d83f54e0307f7bfcfd2b02ce/waldronlab/BugSigDBExports"

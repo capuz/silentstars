@@ -10,7 +10,7 @@ languages: ["Python"]
 languagePcts: [100]
 topics: ["android", "data-science", "developer-tools", "flet", "gpu-computing", "jupyter-notebook", "machine-learning", "mobile-coding", "python", "tpu"]
 stars: 7
-forks: 1
+forks: 2
 openIssues: 0
 closedIssues: 2
 watchers: 2
@@ -21,8 +21,8 @@ lastCommitAt: "2026-11-10T18:43:38Z"
 lastReleaseAt: "2026-11-10T17:05:53Z"
 status: "quiet"
 tags: []
-healthScore: 88
-undervaluedScore: 54
+healthScore: 87
+undervaluedScore: 56
 maintainers: ["Nwokike", "GrCOTE7"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1282471700/377e67c7-8435-4bac-90c2-355168fa5a2a"
 promoted: true

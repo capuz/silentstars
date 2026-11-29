@@ -16,7 +16,7 @@ watchers: 2
 contributors: 10
 recentReleases: 1
 createdAt: "2025-05-10T13:44:11Z"
-lastCommitAt: "2026-11-28T12:13:10Z"
+lastCommitAt: "2026-11-29T12:05:47Z"
 lastReleaseAt: "2026-11-06T16:21:45Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "fork_magnet"]
@@ -24,6 +24,7 @@ healthScore: 100
 undervaluedScore: 89
 maintainers: ["Kisuny", "saeta-hmm"]
 openGraphImageUrl: "https://opengraph.githubassets.com/0d47f44dd8da8babba656cb5744bcb7503a0f5006287e9ad2ea5a15d98abe407/MI-Lost-Favor-Team/MI-Lost-Favor"
+postedAt: "2026-11-28T12:22:33.458Z"
 ---
 
 MI:Lost Favor is a progression-focused modpack built around ages as the main, though not the only, progression gate, letting you fully experience every step on the path to the end without missing the less ambitious mods along the way.

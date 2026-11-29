@@ -11,18 +11,18 @@ languagePcts: [98]
 topics: ["agent-governance", "ai-agents", "cli", "developer-tools", "multi-agent", "nodejs", "validation", "workflow", "agent-handoffs", "coding-agents"]
 stars: 6
 forks: 0
-openIssues: 15
+openIssues: 18
 closedIssues: 18
 watchers: 0
 contributors: 3
 recentReleases: 5
 createdAt: "2026-09-30T06:35:51Z"
-lastCommitAt: "2026-11-24T06:29:20Z"
+lastCommitAt: "2026-11-29T00:46:56Z"
 lastReleaseAt: "2026-11-04T03:51:45Z"
-status: "newborn"
+status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "funded", "release_machine"]
-healthScore: 88
-undervaluedScore: 59
+healthScore: 89
+undervaluedScore: 58
 maintainers: ["suirindo", "claude"]
 openGraphImageUrl: "https://opengraph.githubassets.com/7938992b12863dd6c3b063f5fb3cf272c96c1469977451095f53cfe89975c7c8/suirindo/agent-role-contracts"
 fundingLinks: ["GITHUB:https://github.com/netsujo-inc"]

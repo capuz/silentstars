@@ -10,7 +10,7 @@ languages: ["Markdown"]
 languagePcts: [81]
 topics: ["aeo", "ai-seo", "ai-visibility", "chatgpt-seo", "claude-code-plugin", "claude-plugin", "claude-seo", "geo", "llms-txt", "perplexity-seo"]
 stars: 80
-forks: 6
+forks: 7
 openIssues: 0
 closedIssues: 4
 watchers: 1

@@ -11,13 +11,13 @@ languagePcts: [99]
 topics: ["database", "database-migrations", "database-schema", "database-tools", "mariadb", "migration-tool", "mysql", "sqlite", "clickhouse", "schema-migration"]
 stars: 21
 forks: 3
-openIssues: 123
-closedIssues: 1666
+openIssues: 108
+closedIssues: 1709
 watchers: 0
 contributors: 4
 recentReleases: 6
 createdAt: "2025-06-01T23:22:06Z"
-lastCommitAt: "2026-11-28T10:34:15Z"
+lastCommitAt: "2026-11-29T11:55:25Z"
 lastReleaseAt: "2026-09-22T21:57:50Z"
 status: "thriving"
 tags: ["hidden_gem", "release_machine"]

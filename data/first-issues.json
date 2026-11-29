@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-11-28T12:17:22.071Z",
+  "collectedAt": "2026-11-29T12:34:37.388Z",
   "projects": [
     {
       "repo": "Code-Society-Lab/matrixpy",
@@ -55,29 +55,82 @@
       ]
     },
     {
-      "repo": "stella/stella",
-      "slug": "stella--stella",
-      "lastCommitAt": "2026-11-28T11:22:10Z",
+      "repo": "gyrinx-app/gyrinx",
+      "slug": "gyrinx-app--gyrinx",
+      "lastCommitAt": "2026-11-29T11:42:59Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true
       },
-      "goodFirstIssueCount": 3,
+      "goodFirstIssueCount": 4,
       "issues": [
         {
-          "number": 1601,
-          "title": "feat(table): translate results",
-          "url": "https://github.com/stella/stella/issues/1601",
+          "number": 889,
+          "title": "UI tweaks for having duplicate weapons",
+          "url": "https://github.com/gyrinx-app/gyrinx/issues/889",
           "kind": "good first issue",
-          "createdAt": "2026-08-03T15:01:25Z",
-          "comments": 6
+          "createdAt": "2025-08-11T16:38:11Z",
+          "comments": 1
+        },
+        {
+          "number": 178,
+          "title": "Remove equipment name from some upgraded equipment",
+          "url": "https://github.com/gyrinx-app/gyrinx/issues/178",
+          "kind": "good first issue",
+          "createdAt": "2025-05-04T15:06:44Z",
+          "comments": 0
+        },
+        {
+          "number": 839,
+          "title": "Performance: N+1 query problem in equipment category filtering",
+          "url": "https://github.com/gyrinx-app/gyrinx/issues/839",
+          "kind": "good first issue",
+          "createdAt": "2025-08-07T06:23:53Z",
+          "comments": 1
+        },
+        {
+          "number": 991,
+          "title": "Adjust naming conventions for multi-select upgrade items",
+          "url": "https://github.com/gyrinx-app/gyrinx/issues/991",
+          "kind": "good first issue",
+          "createdAt": "2025-09-28T11:41:16Z",
+          "comments": 2
+        }
+      ]
+    },
+    {
+      "repo": "datayoga-io/tracemodel",
+      "slug": "datayoga-io--tracemodel",
+      "lastCommitAt": "2026-11-29T12:28:36Z",
+      "signals": {
+        "outsidePRsMerged": 30,
+        "outsidePRsCapped": true,
+        "approxKloc": 23
+      },
+      "goodFirstIssueCount": 2,
+      "issues": [
+        {
+          "number": 34,
+          "title": "Add a test that runs every file in examples/ and apple.ipynb",
+          "url": "https://github.com/datayoga-io/tracemodel/issues/34",
+          "kind": "good first issue",
+          "createdAt": "2026-11-07T13:43:10Z",
+          "comments": 0
+        },
+        {
+          "number": 33,
+          "title": "Example: a SaaS operating model with an MRR roll-forward",
+          "url": "https://github.com/datayoga-io/tracemodel/issues/33",
+          "kind": "good first issue",
+          "createdAt": "2026-11-07T13:43:02Z",
+          "comments": 0
         }
       ]
     },
     {
       "repo": "Human-Cognome-Project/human-cognome-project",
       "slug": "human-cognome-project--human-cognome-project",
-      "lastCommitAt": "2026-11-27T22:32:02Z",
+      "lastCommitAt": "2026-11-28T23:31:16Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true
@@ -103,30 +156,9 @@
       ]
     },
     {
-      "repo": "puxti-labs/puxti",
-      "slug": "puxti-labs--puxti",
-      "lastCommitAt": "2026-11-28T12:12:37Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true,
-        "approxKloc": 28
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 52,
-          "title": "Rename test matrix for unhandled cases",
-          "url": "https://github.com/puxti-labs/puxti/issues/52",
-          "kind": "good first issue",
-          "createdAt": "2026-10-11T13:15:30Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "letsrevel/revel-backend",
-      "slug": "letsrevel--revel-backend",
-      "lastCommitAt": "2026-11-28T11:10:57Z",
+      "repo": "Yharnam-Hunters/Paleblood",
+      "slug": "yharnam-hunters--paleblood",
+      "lastCommitAt": "2026-11-29T11:39:36Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true
@@ -134,40 +166,11 @@
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 582,
-          "title": "ADR: extract a bounded context out of the events app",
-          "url": "https://github.com/letsrevel/revel-backend/issues/582",
+          "number": 1332,
+          "title": "Help wanted: make Paleblood faster",
+          "url": "https://github.com/Yharnam-Hunters/Paleblood/issues/1332",
           "kind": "help wanted",
-          "createdAt": "2026-06-23T07:09:44Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "Vault-Web/cloud-page",
-      "slug": "vault-web--cloud-page",
-      "lastCommitAt": "2026-11-28T12:05:26Z",
-      "signals": {
-        "outsidePRsMerged": 29,
-        "outsidePRsCapped": false,
-        "approxKloc": 13
-      },
-      "goodFirstIssueCount": 6,
-      "issues": [
-        {
-          "number": 40,
-          "title": "Request for Community Review & Feedback",
-          "url": "https://github.com/Vault-Web/cloud-page/issues/40",
-          "kind": "good first issue",
-          "createdAt": "2025-12-14T10:19:05Z",
-          "comments": 0
-        },
-        {
-          "number": 168,
-          "title": "[Feature]: Add Syncthing device and synchronization status dashboard data",
-          "url": "https://github.com/Vault-Web/cloud-page/issues/168",
-          "kind": "help wanted",
-          "createdAt": "2026-10-08T10:35:01Z",
+          "createdAt": "2026-11-23T01:53:08Z",
           "comments": 0
         }
       ]
@@ -235,6 +238,14 @@
       "goodFirstIssueCount": 10,
       "issues": [
         {
+          "number": 545,
+          "title": "Make config python script detect hash collisions",
+          "url": "https://github.com/eclipse-score/lifecycle/issues/545",
+          "kind": "good first issue",
+          "createdAt": "2026-08-27T08:04:15Z",
+          "comments": 2
+        },
+        {
           "number": 329,
           "title": "Mocks for lifecycle",
           "url": "https://github.com/eclipse-score/lifecycle/issues/329",
@@ -269,54 +280,108 @@
       ]
     },
     {
-      "repo": "Miracle656/veil",
-      "slug": "miracle656--veil",
-      "lastCommitAt": "2026-11-28T12:10:13Z",
+      "repo": "srpadmanabhuni/agentest",
+      "slug": "srpadmanabhuni--agentest",
+      "lastCommitAt": "2026-11-29T12:24:13Z",
       "signals": {
-        "outsidePRsMerged": 14,
-        "outsidePRsCapped": false
+        "outsidePRsMerged": 25,
+        "outsidePRsCapped": false,
+        "approxKloc": 49
       },
-      "goodFirstIssueCount": 6,
+      "goodFirstIssueCount": 23,
       "issues": [
         {
-          "number": 1373,
-          "title": "Home shows a fresh cash-out as a plain \"Sent\"",
-          "url": "https://github.com/Miracle656/veil/issues/1373",
-          "kind": "help wanted",
-          "createdAt": "2026-11-19T12:16:38Z",
-          "comments": 3
+          "number": 470,
+          "title": "Tests: add a pass/fail trace pair for T5-007",
+          "url": "https://github.com/srpadmanabhuni/agentest/issues/470",
+          "kind": "good first issue",
+          "createdAt": "2026-11-28T15:15:00Z",
+          "comments": 0
         },
         {
-          "number": 1382,
-          "title": "Coming back to a paid cash-out shows the Pay button again",
-          "url": "https://github.com/Miracle656/veil/issues/1382",
-          "kind": "help wanted",
-          "createdAt": "2026-11-19T12:16:59Z",
-          "comments": 2
+          "number": 469,
+          "title": "Tests: add a pass/fail trace pair for X-004",
+          "url": "https://github.com/srpadmanabhuni/agentest/issues/469",
+          "kind": "good first issue",
+          "createdAt": "2026-11-28T15:14:56Z",
+          "comments": 0
         },
         {
-          "number": 1387,
-          "title": "The agent cannot see USDC that sits in the smart wallet",
-          "url": "https://github.com/Miracle656/veil/issues/1387",
-          "kind": "help wanted",
-          "createdAt": "2026-11-19T12:17:11Z",
-          "comments": 3
+          "number": 443,
+          "title": "CI: confirm the known-fail fixture exits 1 and writes JUnit on a clean runner",
+          "url": "https://github.com/srpadmanabhuni/agentest/issues/443",
+          "kind": "good first issue",
+          "createdAt": "2026-11-28T07:06:02Z",
+          "comments": 0
         },
         {
-          "number": 1389,
-          "title": "The code that moves money before an Earn deposit has no tests",
-          "url": "https://github.com/Miracle656/veil/issues/1389",
-          "kind": "help wanted",
-          "createdAt": "2026-11-19T12:17:15Z",
-          "comments": 4
+          "number": 436,
+          "title": "Add a Langroid adapter example: a recorded run imported into agentest (offline)",
+          "url": "https://github.com/srpadmanabhuni/agentest/issues/436",
+          "kind": "good first issue",
+          "createdAt": "2026-11-28T05:58:54Z",
+          "comments": 0
         },
         {
-          "number": 1132,
-          "title": "One bill flow, not five copies of `airtime.tsx`",
-          "url": "https://github.com/Miracle656/veil/issues/1132",
-          "kind": "help wanted",
-          "createdAt": "2026-10-19T12:31:59Z",
-          "comments": 6
+          "number": 435,
+          "title": "Add a Strands Agents adapter example: a recorded run imported into agentest (offline)",
+          "url": "https://github.com/srpadmanabhuni/agentest/issues/435",
+          "kind": "good first issue",
+          "createdAt": "2026-11-28T05:58:53Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "ostapondo/Plonk",
+      "slug": "ostapondo--plonk",
+      "lastCommitAt": "2026-11-29T12:26:54Z",
+      "signals": {
+        "outsidePRsMerged": 12,
+        "outsidePRsCapped": false,
+        "approxKloc": 43
+      },
+      "goodFirstIssueCount": 5,
+      "issues": [
+        {
+          "number": 13,
+          "title": "Document the loopback HTTP API",
+          "url": "https://github.com/ostapondo/Plonk/issues/13",
+          "kind": "good first issue",
+          "createdAt": "2026-08-08T14:26:25Z",
+          "comments": 0
+        },
+        {
+          "number": 29,
+          "title": "Post a layout you keep going back to",
+          "url": "https://github.com/ostapondo/Plonk/issues/29",
+          "kind": "good first issue",
+          "createdAt": "2026-08-08T17:48:57Z",
+          "comments": 0
+        },
+        {
+          "number": 19,
+          "title": "Voice commands for the pointer tools and the shortcut guide",
+          "url": "https://github.com/ostapondo/Plonk/issues/19",
+          "kind": "good first issue",
+          "createdAt": "2026-08-08T14:27:27Z",
+          "comments": 0
+        },
+        {
+          "number": 16,
+          "title": "CLI is missing commands for several routes",
+          "url": "https://github.com/ostapondo/Plonk/issues/16",
+          "kind": "good first issue",
+          "createdAt": "2026-08-08T14:26:54Z",
+          "comments": 0
+        },
+        {
+          "number": 14,
+          "title": "Add a setup page for another MCP client",
+          "url": "https://github.com/ostapondo/Plonk/issues/14",
+          "kind": "good first issue",
+          "createdAt": "2026-08-08T14:26:34Z",
+          "comments": 0
         }
       ]
     },
@@ -344,7 +409,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-11-28T12:14:08Z",
+      "lastCommitAt": "2026-11-29T12:27:39Z",
       "signals": {
         "outsidePRsMerged": 6,
         "outsidePRsCapped": false
@@ -364,7 +429,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-11-28T12:14:34Z",
+      "lastCommitAt": "2026-11-29T12:27:39Z",
       "signals": {
         "outsidePRsMerged": 6,
         "outsidePRsCapped": false
@@ -384,7 +449,7 @@
     {
       "repo": "farena-ai/sara",
       "slug": "farena-ai--sara",
-      "lastCommitAt": "2026-11-28T10:47:59Z",
+      "lastCommitAt": "2026-11-28T16:37:10Z",
       "signals": {
         "outsidePRsMerged": 4,
         "outsidePRsCapped": false
@@ -486,30 +551,73 @@
       ]
     },
     {
-      "repo": "ykmnkmi/native_toolchain_zig.dart",
-      "slug": "ykmnkmi--native-toolchain-zig-dart",
-      "lastCommitAt": "2026-11-28T09:36:04Z",
+      "repo": "Cassiiopeia/projectops",
+      "slug": "cassiiopeia--projectops",
+      "lastCommitAt": "2026-11-29T12:21:43Z",
       "signals": {
         "outsidePRsMerged": 2,
-        "outsidePRsCapped": false,
-        "approxKloc": 14
+        "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 2,
+      "goodFirstIssueCount": 4,
       "issues": [
         {
-          "number": 9,
-          "title": "Add C/C++ examples using the Zig build system",
-          "url": "https://github.com/ykmnkmi/native_toolchain_zig.dart/issues/9",
+          "number": 1295,
+          "title": "📝[Docs][launch] Document the User-Agent that launch http sends",
+          "url": "https://github.com/Cassiiopeia/projectops/issues/1295",
           "kind": "good first issue",
-          "createdAt": "2026-08-26T06:23:40Z",
-          "comments": 0
+          "createdAt": "2026-11-29T12:15:39Z",
+          "comments": 1
         },
         {
-          "number": 8,
-          "title": "Support Zig 0.14.0",
-          "url": "https://github.com/ykmnkmi/native_toolchain_zig.dart/issues/8",
+          "number": 1292,
+          "title": "🚀[Improvement][doctor] Keep the AI summary key names in one map",
+          "url": "https://github.com/Cassiiopeia/projectops/issues/1292",
           "kind": "good first issue",
-          "createdAt": "2026-04-24T14:42:33Z",
+          "createdAt": "2026-11-29T12:15:33Z",
+          "comments": 1
+        },
+        {
+          "number": 1294,
+          "title": "🚀[Improvement][disk-cleanup] Add --max-seconds to plugin-versions",
+          "url": "https://github.com/Cassiiopeia/projectops/issues/1294",
+          "kind": "good first issue",
+          "createdAt": "2026-11-29T12:15:37Z",
+          "comments": 1
+        },
+        {
+          "number": 1293,
+          "title": "🚀[Improvement][gbrain] Read the host schedulers once for runners and transcript coverage",
+          "url": "https://github.com/Cassiiopeia/projectops/issues/1293",
+          "kind": "good first issue",
+          "createdAt": "2026-11-29T12:15:35Z",
+          "comments": 1
+        },
+        {
+          "number": 1230,
+          "title": "🔍[QA][launch] Check app swipe directions and tool_timeout on a real emulator",
+          "url": "https://github.com/Cassiiopeia/projectops/issues/1230",
+          "kind": "help wanted",
+          "createdAt": "2026-11-17T04:02:30Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
+      "repo": "Fighter90/career-ops-ui",
+      "slug": "fighter90--career-ops-ui",
+      "lastCommitAt": "2026-11-29T12:18:32Z",
+      "signals": {
+        "outsidePRsMerged": 2,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 261,
+          "title": "🤝 Let's build career-ops-ui together — contributors & feedback welcome",
+          "url": "https://github.com/Fighter90/career-ops-ui/issues/261",
+          "kind": "help wanted",
+          "createdAt": "2026-08-14T21:13:58Z",
           "comments": 0
         }
       ]
@@ -572,58 +680,6 @@
       ]
     },
     {
-      "repo": "ClickHouse/loom",
-      "slug": "clickhouse--loom",
-      "lastCommitAt": "2026-11-28T12:08:22Z",
-      "signals": {
-        "outsidePRsMerged": 1,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 1682,
-          "title": "Merged-PR history from Forgejo hosts",
-          "url": "https://github.com/ClickHouse/loom/issues/1682",
-          "kind": "help wanted",
-          "createdAt": "2026-11-28T01:03:06Z",
-          "comments": 1
-        },
-        {
-          "number": 1680,
-          "title": "Index a repository once and add branches to it, instead of a full index per branch",
-          "url": "https://github.com/ClickHouse/loom/issues/1680",
-          "kind": "help wanted",
-          "createdAt": "2026-11-28T00:56:33Z",
-          "comments": 0
-        },
-        {
-          "number": 1678,
-          "title": "The TypeScript tier cannot index a large monorepo through its root tsconfig, and every delta repeats the full cost",
-          "url": "https://github.com/ClickHouse/loom/issues/1678",
-          "kind": "help wanted",
-          "createdAt": "2026-11-28T00:42:24Z",
-          "comments": 0
-        },
-        {
-          "number": 1558,
-          "title": "A code namespace that was never calibrated abstains on most correct hits, because it inherits the memory calibration",
-          "url": "https://github.com/ClickHouse/loom/issues/1558",
-          "kind": "help wanted",
-          "createdAt": "2026-11-26T14:46:51Z",
-          "comments": 1
-        },
-        {
-          "number": 160,
-          "title": "Inspect memories, tune extraction and ask questions through a Loom assistant",
-          "url": "https://github.com/ClickHouse/loom/issues/160",
-          "kind": "help wanted",
-          "createdAt": "2026-10-30T13:40:00Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "grelinfo/grelmicro",
       "slug": "grelinfo--grelmicro",
       "lastCommitAt": "2026-11-27T07:12:30Z",
@@ -652,110 +708,53 @@
       ]
     },
     {
-      "repo": "jasoisjaso/byd-nag-killer",
-      "slug": "jasoisjaso--byd-nag-killer",
-      "lastCommitAt": "2026-11-28T12:07:56Z",
-      "signals": {
-        "outsidePRsMerged": 1,
-        "outsidePRsCapped": false,
-        "approxKloc": 12
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 3,
-          "title": "RE data from an EU (LHD) Sealion 7",
-          "url": "https://github.com/jasoisjaso/byd-nag-killer/issues/3",
-          "kind": "help wanted",
-          "createdAt": "2026-11-09T10:51:20Z",
-          "comments": 2
-        }
-      ]
-    },
-    {
-      "repo": "clipy-recorder/clipy",
-      "slug": "clipy-recorder--clipy",
-      "lastCommitAt": "2026-11-28T12:06:39Z",
+      "repo": "mizchi/zust",
+      "slug": "mizchi--zust",
+      "lastCommitAt": "2026-11-29T12:26:41Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 24,
+      "goodFirstIssueCount": 7,
       "issues": [
         {
-          "number": 228,
-          "title": "Troubleshooting section in CONTRIBUTING for setup failures",
-          "url": "https://github.com/clipy-recorder/clipy/issues/228",
+          "number": 242,
+          "title": "E0255 false positive: `pub use std::fmt::write;` beside an exported `write!` macro",
+          "url": "https://github.com/mizchi/zust/issues/242",
           "kind": "good first issue",
-          "createdAt": "2026-11-28T10:37:54Z",
+          "createdAt": "2026-11-26T11:05:22Z",
           "comments": 1
         },
         {
-          "number": 227,
-          "title": "Check the links in the READMEs and CONTRIBUTING in CI",
-          "url": "https://github.com/clipy-recorder/clipy/issues/227",
+          "number": 345,
+          "title": "survey: a panicking `zurgo check` is counted as a clean check (hides check errors, misfiles crates as build-fail)",
+          "url": "https://github.com/mizchi/zust/issues/345",
           "kind": "good first issue",
-          "createdAt": "2026-11-28T10:37:50Z",
+          "createdAt": "2026-11-28T06:32:43Z",
+          "comments": 0
+        },
+        {
+          "number": 310,
+          "title": "Recursion-limit error: name the originating call by position, not the first macro call on its line",
+          "url": "https://github.com/mizchi/zust/issues/310",
+          "kind": "good first issue",
+          "createdAt": "2026-11-27T13:29:26Z",
           "comments": 1
         },
         {
-          "number": 181,
-          "title": "Unit tests for the X authority helpers in @clipy/capture",
-          "url": "https://github.com/clipy-recorder/clipy/issues/181",
+          "number": 274,
+          "title": "Miscompile: `#[derive(Default)]` on an enum takes the first variant and ignores `#[default]` on a later one",
+          "url": "https://github.com/mizchi/zust/issues/274",
           "kind": "good first issue",
-          "createdAt": "2026-11-28T10:34:32Z",
-          "comments": 1
-        }
-      ]
-    },
-    {
-      "repo": "ponkoengine/ponko",
-      "slug": "ponkoengine--ponko",
-      "lastCommitAt": "2026-11-28T12:09:44Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 15,
-      "issues": [
-        {
-          "number": 663,
-          "title": "Cookbook recipe: a dialogue box that types itself out",
-          "url": "https://github.com/ponkoengine/ponko/issues/663",
-          "kind": "good first issue",
-          "createdAt": "2026-11-26T14:06:28Z",
+          "createdAt": "2026-11-26T17:20:54Z",
           "comments": 0
         },
         {
-          "number": 662,
-          "title": "Ready-made 2D particle effects: sparks, smoke, confetti and a dust puff",
-          "url": "https://github.com/ponkoengine/ponko/issues/662",
+          "number": 246,
+          "title": "unused_parens: remaining missed cases after #244",
+          "url": "https://github.com/mizchi/zust/issues/246",
           "kind": "good first issue",
-          "createdAt": "2026-11-26T14:06:26Z",
-          "comments": 0
-        },
-        {
-          "number": 661,
-          "title": "Debug drawing: a Velocities view that draws an arrow per moving body",
-          "url": "https://github.com/ponkoengine/ponko/issues/661",
-          "kind": "good first issue",
-          "createdAt": "2026-11-26T14:06:22Z",
-          "comments": 0
-        },
-        {
-          "number": 660,
-          "title": "A tiny one-screen game example: catch the falling stars",
-          "url": "https://github.com/ponkoengine/ponko/issues/660",
-          "kind": "good first issue",
-          "createdAt": "2026-11-26T14:06:20Z",
-          "comments": 0
-        },
-        {
-          "number": 659,
-          "title": "Cookbook recipe: afterimages behind a dash",
-          "url": "https://github.com/ponkoengine/ponko/issues/659",
-          "kind": "good first issue",
-          "createdAt": "2026-11-26T14:06:18Z",
+          "createdAt": "2026-11-26T12:09:18Z",
           "comments": 0
         }
       ]
@@ -786,6 +785,58 @@
           "kind": "good first issue",
           "createdAt": "2026-11-08T09:56:41Z",
           "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "hffgzktbcc-blip/ounce-core",
+      "slug": "hffgzktbcc-blip--ounce-core",
+      "lastCommitAt": "2026-11-29T12:26:20Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 2,
+      "issues": [
+        {
+          "number": 637,
+          "title": "The linux-elf README maturity paragraph contradicts itself",
+          "url": "https://github.com/hffgzktbcc-blip/ounce-core/issues/637",
+          "kind": "good first issue",
+          "createdAt": "2026-11-29T11:32:35Z",
+          "comments": 0
+        },
+        {
+          "number": 635,
+          "title": "Refresh CONTRIBUTING.md for first-time contributors",
+          "url": "https://github.com/hffgzktbcc-blip/ounce-core/issues/635",
+          "kind": "good first issue",
+          "createdAt": "2026-11-29T11:32:30Z",
+          "comments": 0
+        },
+        {
+          "number": 648,
+          "title": "Implement SVE/SVE2 (start with the auto-vectorisation subset)",
+          "url": "https://github.com/hffgzktbcc-blip/ounce-core/issues/648",
+          "kind": "help wanted",
+          "createdAt": "2026-11-29T12:30:47Z",
+          "comments": 1
+        },
+        {
+          "number": 298,
+          "title": "Add one more small C library to the Linux ELF differential suite (medium)",
+          "url": "https://github.com/hffgzktbcc-blip/ounce-core/issues/298",
+          "kind": "help wanted",
+          "createdAt": "2026-11-09T14:47:19Z",
+          "comments": 2
+        },
+        {
+          "number": 248,
+          "title": "Independent rerun wanted: Lua math.sin(1) (fixed case) or the 102 paper checks",
+          "url": "https://github.com/hffgzktbcc-blip/ounce-core/issues/248",
+          "kind": "help wanted",
+          "createdAt": "2026-11-08T16:13:53Z",
+          "comments": 2
         }
       ]
     },
@@ -863,7 +914,7 @@
     {
       "repo": "Itqan-community/cms-frontend",
       "slug": "itqan-community--cms-frontend",
-      "lastCommitAt": "2026-11-26T15:46:34Z",
+      "lastCommitAt": "2026-11-29T11:32:16Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
@@ -877,26 +928,6 @@
           "kind": "help wanted",
           "createdAt": "2026-08-05T04:06:19Z",
           "comments": 5
-        }
-      ]
-    },
-    {
-      "repo": "reflopai/reflop",
-      "slug": "reflopai--reflop",
-      "lastCommitAt": "2026-11-28T12:07:50Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 20,
-          "title": "Throughput is far behind local CUDA",
-          "url": "https://github.com/reflopai/reflop/issues/20",
-          "kind": "help wanted",
-          "createdAt": "2026-11-19T11:50:12Z",
-          "comments": 8
         }
       ]
     }

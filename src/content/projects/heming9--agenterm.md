@@ -9,7 +9,7 @@ languages: ["Go", "Rust"]
 languagePcts: [54, 31]
 topics: ["ai-agent", "mcp", "remote-assistance", "remote-control", "self-hosted", "terminal"]
 stars: 107
-forks: 3
+forks: 4
 openIssues: 0
 closedIssues: 1
 watchers: 0
@@ -20,7 +20,7 @@ lastCommitAt: "2026-11-20T11:07:05Z"
 lastReleaseAt: "2026-10-31T15:33:46Z"
 status: "newborn"
 tags: ["solo_builder", "release_machine"]
-healthScore: 97
+healthScore: 96
 undervaluedScore: 37
 maintainers: ["Heming9", "BrethofAI"]
 openGraphImageUrl: "https://opengraph.githubassets.com/aed93736045ed22aee4616102dc304ebe34821c8c0ba8fd114f5d28a89446f85/Heming9/agenterm"

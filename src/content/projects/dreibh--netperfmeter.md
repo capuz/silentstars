@@ -6,8 +6,8 @@ readmeQualityOk: true
 url: "https://github.com/dreibh/netperfmeter"
 homepage: "https://www.nntb.no/~dreibh/netperfmeter/"
 language: "C++"
-languages: ["C++"]
-languagePcts: [35]
+languages: ["C++", "Shell"]
+languagePcts: [35, 21]
 topics: ["dccp", "ip", "ipv4", "ipv6", "measurements", "mptcp", "performance", "quic", "sctp", "tcp"]
 stars: 15
 forks: 6
@@ -17,7 +17,7 @@ watchers: 2
 contributors: 2
 recentReleases: 0
 createdAt: "2014-07-02T12:07:59Z"
-lastCommitAt: "2026-11-27T21:19:54Z"
+lastCommitAt: "2026-11-28T20:15:12Z"
 status: "thriving"
 tags: ["solo_builder", "legacy_hero"]
 healthScore: 99

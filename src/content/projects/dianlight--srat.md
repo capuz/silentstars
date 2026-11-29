@@ -7,17 +7,17 @@ url: "https://github.com/dianlight/srat"
 homepage: "https://deepwiki.com/dianlight/srat/"
 language: "Go"
 languages: ["Go", "TypeScript"]
-languagePcts: [57, 38]
+languagePcts: [57, 39]
 topics: ["addons", "app", "custom-component", "home-assistant", "homeassistant"]
 stars: 11
 forks: 5
-openIssues: 14
-closedIssues: 332
+openIssues: 8
+closedIssues: 339
 watchers: 1
 contributors: 6
 recentReleases: 0
 createdAt: "2024-12-09T07:25:50Z"
-lastCommitAt: "2026-11-28T03:20:37Z"
+lastCommitAt: "2026-11-29T06:09:18Z"
 lastReleaseAt: "2026-05-27T16:50:52Z"
 status: "thriving"
 tags: ["hidden_gem", "funded"]

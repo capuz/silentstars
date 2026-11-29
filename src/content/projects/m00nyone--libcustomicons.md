@@ -9,20 +9,20 @@ language: "Lua"
 languages: ["Lua"]
 languagePcts: [100]
 stars: 9
-forks: 131
+forks: 132
 openIssues: 0
 closedIssues: 2
 watchers: 3
-contributors: 119
+contributors: 121
 recentReleases: 0
 createdAt: "2025-05-05T17:13:44Z"
-lastCommitAt: "2026-11-27T11:34:03Z"
+lastCommitAt: "2026-11-29T01:03:51Z"
 lastReleaseAt: "2025-08-04T13:51:00Z"
 status: "thriving"
 tags: ["fork_magnet"]
-healthScore: 98
+healthScore: 99
 undervaluedScore: 89
-maintainers: ["m00nyONE", "notagarami", "haaidandb"]
+maintainers: ["m00nyONE", "notagarami", "tannerrk"]
 openGraphImageUrl: "https://opengraph.githubassets.com/3f2bc49e1601fd8e1ccaabb909424f13f467d85d55ad82068d34c4855873cace/m00nyONE/LibCustomIcons"
 postedAt: "2026-09-03T08:19:41.539Z"
 ---

@@ -9,7 +9,7 @@ language: "Swift"
 languages: ["Swift", "HTML"]
 languagePcts: [68, 22]
 topics: ["bitcoin", "crypto-wallet", "ios", "self-custody", "swift", "walletconnect"]
-stars: 1
+stars: 2
 forks: 0
 openIssues: 0
 closedIssues: 0
@@ -21,10 +21,10 @@ lastCommitAt: "2026-11-26T17:49:51Z"
 lastReleaseAt: "2026-11-06T06:23:42Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 89
-undervaluedScore: 67
+healthScore: 88
+undervaluedScore: 65
 maintainers: ["OathWallet"]
-openGraphImageUrl: "https://opengraph.githubassets.com/86925ecf1b3e1cc0630155e851d541f2b50d5a7129ded649b857d735124a5f99/OathWallet/oath-wallet"
+openGraphImageUrl: "https://opengraph.githubassets.com/1e873316b7ee4bcb43b313f5360f99239b35d806960c7a0eb293a01d877876a5/OathWallet/oath-wallet"
 postedAt: "2026-11-01T23:05:53.666Z"
 ---
 

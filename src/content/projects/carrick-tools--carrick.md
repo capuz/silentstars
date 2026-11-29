@@ -11,13 +11,13 @@ languagePcts: [70, 29]
 topics: ["ai-agents", "code-intelligence", "developer-tools", "github-actions", "llm", "mcp", "mcp-server", "microservices", "rust", "static-analysis"]
 stars: 6
 forks: 1
-openIssues: 1628
-closedIssues: 888
+openIssues: 1637
+closedIssues: 899
 watchers: 1
 contributors: 3
 recentReleases: 0
 createdAt: "2025-04-03T10:08:36Z"
-lastCommitAt: "2026-11-26T17:10:09Z"
+lastCommitAt: "2026-11-29T11:33:12Z"
 lastReleaseAt: "2025-06-12T12:56:41Z"
 status: "thriving"
 tags: ["solo_builder"]
@@ -40,9 +40,5 @@ Delivered via MCP for AI agents and LSP for IDEs, Carrick ensures models see exi
 
 ## Get started
 
-```bash
-npm install -g carrick
-carrick init
-```
-
-`carrick init` signs you in, connects your agent and downloads your index. The [quick start](https://docs.carrick.tools/quickstart) has the details (Node 24 or newer).
+1. Sign in at [app.carrick.tools](https://app.carrick.tools) with GitHub, install the Carrick GitHub App and pick your repos. Carrick builds the index in the cloud.
+2. Run this in the folder that holds your repos:
