@@ -20,7 +20,7 @@ lastCommitAt: "2026-11-27T18:31:02Z"
 lastReleaseAt: "2026-11-14T13:43:37Z"
 status: "thriving"
 tags: ["solo_builder", "release_machine"]
-healthScore: 77
+healthScore: 76
 undervaluedScore: 24
 maintainers: ["JhuoW"]
 openGraphImageUrl: "https://opengraph.githubassets.com/9ee5ef82944f5b29d74983d494ea1420a33eb270f969bab85efa022aee6edc3f/JhuoW/OpenMathpix"

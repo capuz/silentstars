@@ -12,12 +12,12 @@ topics: ["payloadcms", "portal", "react", "typescript", "website"]
 stars: 7
 forks: 0
 openIssues: 37
-closedIssues: 883
+closedIssues: 884
 watchers: 0
 contributors: 4
 recentReleases: 0
 createdAt: "2025-02-14T21:56:07Z"
-lastCommitAt: "2026-11-30T11:31:54Z"
+lastCommitAt: "2026-11-30T13:08:41Z"
 lastReleaseAt: "2025-07-04T06:43:15Z"
 status: "thriving"
 tags: ["solo_builder"]

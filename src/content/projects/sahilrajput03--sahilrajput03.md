@@ -7,7 +7,7 @@ url: "https://github.com/sahilrajput03/sahilrajput03"
 homepage: "https://sahilrajput.com"
 language: "HTML"
 languages: ["HTML", "JavaScript"]
-languagePcts: [62, 28]
+languagePcts: [60, 30]
 stars: 7
 forks: 8
 openIssues: 0
@@ -16,10 +16,10 @@ watchers: 0
 contributors: 2
 recentReleases: 0
 createdAt: "2020-07-25T09:11:03Z"
-lastCommitAt: "2026-11-28T06:51:52Z"
+lastCommitAt: "2026-11-30T13:07:42Z"
 status: "thriving"
 tags: ["solo_builder", "legacy_hero", "fork_magnet"]
-healthScore: 87
+healthScore: 88
 undervaluedScore: 98
 maintainers: ["sahilrajput03"]
 openGraphImageUrl: "https://opengraph.githubassets.com/2fd26cdb4488f120a93436bd9272fbe56ca1fd90a777c066b45e01de98a39524/sahilrajput03/sahilrajput03"

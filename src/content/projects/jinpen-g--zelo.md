@@ -21,12 +21,13 @@ lastCommitAt: "2026-11-29T11:08:03Z"
 lastReleaseAt: "2026-11-27T16:22:22Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine"]
-healthScore: 80
+healthScore: 79
 undervaluedScore: 38
 maintainers: ["JinPen-G"]
 openGraphImageUrl: "https://opengraph.githubassets.com/9917908203b45dd476dff9ee0ef256eaef3a4065ad0309a4297e9de6b96385cf/JinPen-G/Zelo"
 discussionCount: 3
 promoted: true
+postedAt: "2026-11-30T12:50:21.420Z"
 ---
 
 # Zelo

@@ -1,0 +1,43 @@
+---
+repo: "elkentaro/jp_incidents"
+name: "jp_incidents"
+description: "listing of recent jp incidents"
+readmeQualityOk: true
+url: "https://github.com/elkentaro/jp_incidents"
+language: "Python"
+languages: ["Python"]
+languagePcts: [75]
+stars: 18
+forks: 0
+openIssues: 0
+closedIssues: 0
+watchers: 0
+contributors: 1
+recentReleases: 0
+createdAt: "2026-10-19T08:28:05Z"
+lastCommitAt: "2026-11-30T14:16:19Z"
+status: "thriving"
+tags: ["solo_builder"]
+healthScore: 80
+undervaluedScore: 38
+maintainers: []
+openGraphImageUrl: "https://opengraph.githubassets.com/43e1f2aceb0bd99dad892c7338f3f18be83ca29d3a5fe7dfa26119e56d3f17e2/elkentaro/jp_incidents"
+---
+
+# JP Incident Monitor
+
+A Python collector and static, bilingual dashboard for publicly reported cybersecurity incidents affecting organizations in Japan.
+
+The collector stores normalized incidents in SQLite, polls its sources hourly on the host machine, and writes the complete public dataset to `data/incidents.json` and `feed.xml`. The GitHub Pages site reads the JSON in the browser and paginates it at 100 records per page; feed readers can subscribe to the full-history RSS feed.
+
+## Coverage and confidence
+
+The collector keeps any relevant Japanese incident it finds, regardless of organization size. Its source mix includes broad Japanese/English news searches, security publications, incident aggregators, JPCERT/CC, global outlets filtered for Japan, and direct official-site layers.
+
+The government layer covers:
+
+- Tokyo Metropolitan Government
+- All 23 Tokyo special wards
+- All 20 ordinance-designated cities
+- All 47 prefectural governments
+- National privacy, cyber, financial, communications, industry, health, education, digital, police, and research authorities
