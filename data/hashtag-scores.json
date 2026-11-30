@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-11-23T13:46:55.274Z",
+  "updatedAt": "2026-11-30T14:41:06.074Z",
   "scores": [
     {
-      "tag": "gamedev",
-      "avgLikes": 255.28,
-      "avgReposts": 43.48,
-      "maxLikes": 1012,
+      "tag": "ai",
+      "avgLikes": 503.4,
+      "avgReposts": 23.64,
+      "maxLikes": 1508,
       "recent24h": 25,
-      "score": 212.86
+      "score": 307.15999999999997
     },
     {
-      "tag": "ai",
-      "avgLikes": 87.36,
-      "avgReposts": 23.44,
-      "maxLikes": 418,
-      "recent24h": 25,
-      "score": 98.84
+      "tag": "gamedev",
+      "avgLikes": 165.48,
+      "avgReposts": 31.76,
+      "maxLikes": 469,
+      "recent24h": 24,
+      "score": 149.57999999999998
     },
     {
       "tag": "indiedev",
-      "avgLikes": 102.96,
-      "avgReposts": 17.36,
-      "maxLikes": 339,
+      "avgLikes": 99.52,
+      "avgReposts": 19.44,
+      "maxLikes": 343,
       "recent24h": 25,
-      "score": 97.52
+      "score": 98.92
     },
     {
       "tag": "trpc",
@@ -34,452 +34,452 @@
       "score": 49.81999999999999
     },
     {
-      "tag": "opensource",
-      "avgLikes": 37.32,
-      "avgReposts": 7.04,
-      "maxLikes": 218,
-      "recent24h": 25,
-      "score": 49.22
+      "tag": "spring",
+      "avgLikes": 56.22727272727273,
+      "avgReposts": 4.681818181818182,
+      "maxLikes": 234,
+      "recent24h": 9,
+      "score": 42.336363636363636
     },
     {
       "tag": "linux",
-      "avgLikes": 26.96,
-      "avgReposts": 4.04,
-      "maxLikes": 64,
+      "avgLikes": 27.16,
+      "avgReposts": 3.16,
+      "maxLikes": 62,
       "recent24h": 25,
-      "score": 39.54
+      "score": 38.32
     },
     {
-      "tag": "spring",
-      "avgLikes": 38.84,
-      "avgReposts": 5.72,
-      "maxLikes": 448,
-      "recent24h": 11,
-      "score": 36.8
+      "tag": "opensource",
+      "avgLikes": 25.44,
+      "avgReposts": 3.44,
+      "maxLikes": 62,
+      "recent24h": 25,
+      "score": 37.88
     },
     {
       "tag": "buildinpublic",
-      "avgLikes": 13.28,
-      "avgReposts": 2.28,
-      "maxLikes": 24,
+      "avgLikes": 14.64,
+      "avgReposts": 2.88,
+      "maxLikes": 21,
       "recent24h": 25,
-      "score": 30.06
-    },
-    {
-      "tag": "programming",
-      "avgLikes": 11.4,
-      "avgReposts": 2.64,
-      "maxLikes": 27,
-      "recent24h": 25,
-      "score": 29.66
-    },
-    {
-      "tag": "coding",
-      "avgLikes": 9.8,
-      "avgReposts": 2.2,
-      "maxLikes": 26,
-      "recent24h": 25,
-      "score": 28.200000000000003
+      "score": 31.64
     },
     {
       "tag": "webdev",
-      "avgLikes": 8.08,
-      "avgReposts": 1.76,
-      "maxLikes": 43,
+      "avgLikes": 10.44,
+      "avgReposts": 2.12,
+      "maxLikes": 35,
+      "recent24h": 25,
+      "score": 28.4
+    },
+    {
+      "tag": "programming",
+      "avgLikes": 9.4,
+      "avgReposts": 1.96,
+      "maxLikes": 21,
+      "recent24h": 24,
+      "score": 26.840000000000003
+    },
+    {
+      "tag": "coding",
+      "avgLikes": 8.68,
+      "avgReposts": 1.56,
+      "maxLikes": 22,
       "recent24h": 25,
       "score": 26.68
     },
     {
-      "tag": "llm",
-      "avgLikes": 7.28,
-      "avgReposts": 0.76,
-      "maxLikes": 35,
+      "tag": "machinelearning",
+      "avgLikes": 5.88,
+      "avgReposts": 1.28,
+      "maxLikes": 21,
       "recent24h": 25,
-      "score": 24.78
+      "score": 24.86
+    },
+    {
+      "tag": "llm",
+      "avgLikes": 5.84,
+      "avgReposts": 0.92,
+      "maxLikes": 14,
+      "recent24h": 25,
+      "score": 24.3
     },
     {
       "tag": "100daysofcode",
-      "avgLikes": 6.52,
+      "avgLikes": 6.64,
       "avgReposts": 0.64,
-      "maxLikes": 17,
+      "maxLikes": 20,
       "recent24h": 25,
-      "score": 24.22
-    },
-    {
-      "tag": "azure",
-      "avgLikes": 5.44,
-      "avgReposts": 0.64,
-      "maxLikes": 34,
-      "recent24h": 25,
-      "score": 23.68
+      "score": 24.28
     },
     {
       "tag": "serverless",
-      "avgLikes": 3.88,
-      "avgReposts": 1,
-      "maxLikes": 6,
+      "avgLikes": 4.6,
+      "avgReposts": 0.6,
+      "maxLikes": 7,
       "recent24h": 25,
-      "score": 23.44
-    },
-    {
-      "tag": "machinelearning",
-      "avgLikes": 4.16,
-      "avgReposts": 0.84,
-      "maxLikes": 6,
-      "recent24h": 25,
-      "score": 23.34
+      "score": 23.2
     },
     {
       "tag": "github",
       "avgLikes": 3.84,
-      "avgReposts": 0.64,
-      "maxLikes": 12,
+      "avgReposts": 0.4,
+      "maxLikes": 16,
       "recent24h": 25,
-      "score": 22.88
+      "score": 22.52
     },
     {
       "tag": "devops",
-      "avgLikes": 3.76,
-      "avgReposts": 0.4,
-      "maxLikes": 10,
+      "avgLikes": 4.12,
+      "avgReposts": 0.24,
+      "maxLikes": 19,
       "recent24h": 25,
-      "score": 22.48
-    },
-    {
-      "tag": "react",
-      "avgLikes": 2.28,
-      "avgReposts": 0.8,
-      "maxLikes": 6,
-      "recent24h": 25,
-      "score": 22.34
-    },
-    {
-      "tag": "aws",
-      "avgLikes": 2.4,
-      "avgReposts": 0.52,
-      "maxLikes": 13,
-      "recent24h": 25,
-      "score": 21.98
-    },
-    {
-      "tag": "astro",
-      "avgLikes": 13.72,
-      "avgReposts": 2.6,
-      "maxLikes": 54,
-      "recent24h": 9,
-      "score": 17.96
-    },
-    {
-      "tag": "remix",
-      "avgLikes": 5.4,
-      "avgReposts": 1.48,
-      "maxLikes": 34,
-      "recent24h": 16,
-      "score": 17.72
+      "score": 22.42
     },
     {
       "tag": "kubernetes",
-      "avgLikes": 3.64,
-      "avgReposts": 0.52,
-      "maxLikes": 17,
-      "recent24h": 18,
-      "score": 17
-    },
-    {
-      "tag": "drizzle",
-      "avgLikes": 22.16,
-      "avgReposts": 2.52,
-      "maxLikes": 144,
-      "recent24h": 0,
-      "score": 14.86
-    },
-    {
-      "tag": "developer",
-      "avgLikes": 6.16,
-      "avgReposts": 0.88,
-      "maxLikes": 24,
-      "recent24h": 12,
-      "score": 14.000000000000002
-    },
-    {
-      "tag": "bun",
-      "avgLikes": 17.6,
-      "avgReposts": 2.84,
-      "maxLikes": 158,
-      "recent24h": 1,
-      "score": 13.860000000000001
-    },
-    {
-      "tag": "docker",
-      "avgLikes": 3.24,
-      "avgReposts": 0.36,
-      "maxLikes": 12,
-      "recent24h": 14,
-      "score": 13.360000000000001
-    },
-    {
-      "tag": "postgresql",
-      "avgLikes": 3.56,
-      "avgReposts": 1.04,
-      "maxLikes": 9,
-      "recent24h": 11,
-      "score": 12.14
-    },
-    {
-      "tag": "svelte",
-      "avgLikes": 12.2,
-      "avgReposts": 0.8,
-      "maxLikes": 56,
-      "recent24h": 1,
-      "score": 8.1
-    },
-    {
-      "tag": "mysql",
-      "avgLikes": 1.2,
+      "avgLikes": 3.96,
       "avgReposts": 0.2,
-      "maxLikes": 9,
-      "recent24h": 7,
-      "score": 6.500000000000001
+      "maxLikes": 19,
+      "recent24h": 24,
+      "score": 21.480000000000004
+    },
+    {
+      "tag": "aws",
+      "avgLikes": 1.96,
+      "avgReposts": 0.16,
+      "maxLikes": 5,
+      "recent24h": 25,
+      "score": 21.22
     },
     {
       "tag": "laravel",
-      "avgLikes": 1.08,
-      "avgReposts": 0.08,
-      "maxLikes": 3,
-      "recent24h": 7,
-      "score": 6.260000000000001
+      "avgLikes": 1.76,
+      "avgReposts": 0.04,
+      "maxLikes": 4,
+      "recent24h": 25,
+      "score": 20.94
     },
     {
-      "tag": "sideproject",
-      "avgLikes": 4.12,
-      "avgReposts": 0.92,
-      "maxLikes": 17,
-      "recent24h": 3,
-      "score": 5.840000000000001
+      "tag": "azure",
+      "avgLikes": 5.64,
+      "avgReposts": 1.12,
+      "maxLikes": 105,
+      "recent24h": 16,
+      "score": 17.3
     },
     {
-      "tag": "supabase",
-      "avgLikes": 1.92,
-      "avgReposts": 0,
-      "maxLikes": 6,
+      "tag": "remix",
+      "avgLikes": 6.72,
+      "avgReposts": 1.76,
+      "maxLikes": 26,
+      "recent24h": 14,
+      "score": 17.200000000000003
+    },
+    {
+      "tag": "astro",
+      "avgLikes": 15.36,
+      "avgReposts": 2.56,
+      "maxLikes": 79,
       "recent24h": 6,
-      "score": 5.760000000000001
+      "score": 16.32
     },
     {
-      "tag": "express",
-      "avgLikes": 0.08695652173913043,
-      "avgReposts": 0,
-      "maxLikes": 1,
-      "recent24h": 7,
-      "score": 5.643478260869566
+      "tag": "drizzle",
+      "avgLikes": 21.96,
+      "avgReposts": 2.48,
+      "maxLikes": 144,
+      "recent24h": 1,
+      "score": 15.5
     },
     {
-      "tag": "cloudflare",
-      "avgLikes": 1.16,
-      "avgReposts": 0.16,
+      "tag": "postgresql",
+      "avgLikes": 2.2,
+      "avgReposts": 0.36,
+      "maxLikes": 5,
+      "recent24h": 17,
+      "score": 15.240000000000002
+    },
+    {
+      "tag": "docker",
+      "avgLikes": 2.88,
+      "avgReposts": 0.04,
+      "maxLikes": 10,
+      "recent24h": 17,
+      "score": 15.100000000000001
+    },
+    {
+      "tag": "react",
+      "avgLikes": 2.44,
+      "avgReposts": 0.36,
       "maxLikes": 6,
-      "recent24h": 5,
-      "score": 4.82
+      "recent24h": 13,
+      "score": 12.16
     },
     {
-      "tag": "storybook",
-      "avgLikes": 6.44,
-      "avgReposts": 1.04,
-      "maxLikes": 34,
-      "recent24h": 0,
-      "score": 4.78
+      "tag": "developer",
+      "avgLikes": 4.88,
+      "avgReposts": 0.76,
+      "maxLikes": 11,
+      "recent24h": 10,
+      "score": 11.58
+    },
+    {
+      "tag": "bun",
+      "avgLikes": 11.958333333333334,
+      "avgReposts": 2.1666666666666665,
+      "maxLikes": 61,
+      "recent24h": 1,
+      "score": 10.029166666666669
     },
     {
       "tag": "nodejs",
-      "avgLikes": 1.88,
+      "avgLikes": 1.76,
       "avgReposts": 0.16,
-      "maxLikes": 9,
-      "recent24h": 4,
-      "score": 4.38
+      "maxLikes": 5,
+      "recent24h": 10,
+      "score": 9.120000000000001
     },
     {
-      "tag": "pwa",
-      "avgLikes": 3.32,
-      "avgReposts": 0.68,
-      "maxLikes": 22,
-      "recent24h": 2,
-      "score": 4.279999999999999
-    },
-    {
-      "tag": "angular",
-      "avgLikes": 2.08,
-      "avgReposts": 0.16,
-      "maxLikes": 10,
+      "tag": "svelte",
+      "avgLikes": 8.84,
+      "avgReposts": 0.44,
+      "maxLikes": 56,
       "recent24h": 3,
-      "score": 3.6800000000000006
-    },
-    {
-      "tag": "microservices",
-      "avgLikes": 0.44,
-      "avgReposts": 0.04,
-      "maxLikes": 3,
-      "recent24h": 4,
-      "score": 3.4800000000000004
-    },
-    {
-      "tag": "rails",
-      "avgLikes": 2.84,
-      "avgReposts": 0.24,
-      "maxLikes": 40,
-      "recent24h": 2,
-      "score": 3.38
-    },
-    {
-      "tag": "redis",
-      "avgLikes": 1.2,
-      "avgReposts": 0.04,
-      "maxLikes": 3,
-      "recent24h": 3,
-      "score": 3.0600000000000005
-    },
-    {
-      "tag": "webassembly",
-      "avgLikes": 2.56,
-      "avgReposts": 0.6,
-      "maxLikes": 20,
-      "recent24h": 1,
-      "score": 2.9799999999999995
-    },
-    {
-      "tag": "vite",
-      "avgLikes": 2.44,
-      "avgReposts": 0.08,
-      "maxLikes": 12,
-      "recent24h": 2,
-      "score": 2.94
+      "score": 7.48
     },
     {
       "tag": "nextjs",
-      "avgLikes": 2.12,
-      "avgReposts": 0.12,
-      "maxLikes": 10,
-      "recent24h": 2,
-      "score": 2.84
+      "avgLikes": 2.56,
+      "avgReposts": 0.08,
+      "maxLikes": 7,
+      "recent24h": 7,
+      "score": 7
     },
     {
-      "tag": "prisma",
-      "avgLikes": 0.9047619047619048,
-      "avgReposts": 0.38095238095238093,
-      "maxLikes": 5,
-      "recent24h": 2,
-      "score": 2.623809523809524
+      "tag": "cloudflare",
+      "avgLikes": 0.52,
+      "avgReposts": 0.04,
+      "maxLikes": 3,
+      "recent24h": 7,
+      "score": 5.920000000000001
+    },
+    {
+      "tag": "angular",
+      "avgLikes": 1.28,
+      "avgReposts": 0.16,
+      "maxLikes": 4,
+      "recent24h": 6,
+      "score": 5.680000000000001
+    },
+    {
+      "tag": "graphql",
+      "avgLikes": 0.12,
+      "avgReposts": 0,
+      "maxLikes": 1,
+      "recent24h": 6,
+      "score": 4.86
+    },
+    {
+      "tag": "storybook",
+      "avgLikes": 5.92,
+      "avgReposts": 1.24,
+      "maxLikes": 23,
+      "recent24h": 0,
+      "score": 4.82
+    },
+    {
+      "tag": "cicd",
+      "avgLikes": 1.04,
+      "avgReposts": 0,
+      "maxLikes": 7,
+      "recent24h": 5,
+      "score": 4.52
+    },
+    {
+      "tag": "terraform",
+      "avgLikes": 0.48,
+      "avgReposts": 0.08,
+      "maxLikes": 4,
+      "recent24h": 5,
+      "score": 4.36
     },
     {
       "tag": "sqlite",
-      "avgLikes": 2.24,
-      "avgReposts": 0.4,
-      "maxLikes": 18,
-      "recent24h": 1,
-      "score": 2.5200000000000005
+      "avgLikes": 1.92,
+      "avgReposts": 0.48,
+      "maxLikes": 10,
+      "recent24h": 3,
+      "score": 4.08
+    },
+    {
+      "tag": "sideproject",
+      "avgLikes": 3.739130434782609,
+      "avgReposts": 0.9130434782608695,
+      "maxLikes": 14,
+      "recent24h": 0,
+      "score": 3.2391304347826084
     },
     {
       "tag": "softwaredev",
       "avgLikes": 2.24,
-      "avgReposts": 0.36,
-      "maxLikes": 23,
-      "recent24h": 1,
-      "score": 2.46
+      "avgReposts": 0.24,
+      "maxLikes": 6,
+      "recent24h": 2,
+      "score": 3.08
     },
     {
-      "tag": "vercel",
-      "avgLikes": 1.96,
-      "avgReposts": 0.04,
-      "maxLikes": 13,
+      "tag": "mysql",
+      "avgLikes": 1.04,
+      "avgReposts": 0,
+      "maxLikes": 10,
+      "recent24h": 3,
+      "score": 2.9200000000000004
+    },
+    {
+      "tag": "django",
+      "avgLikes": 1.48,
+      "avgReposts": 0.28,
+      "maxLikes": 9,
+      "recent24h": 2,
+      "score": 2.7600000000000002
+    },
+    {
+      "tag": "nestjs",
+      "avgLikes": 3.5833333333333335,
+      "avgReposts": 0,
+      "maxLikes": 9,
+      "recent24h": 1,
+      "score": 2.591666666666667
+    },
+    {
+      "tag": "express",
+      "avgLikes": 1.3571428571428572,
+      "avgReposts": 0.07142857142857142,
+      "maxLikes": 15,
+      "recent24h": 2,
+      "score": 2.3857142857142857
+    },
+    {
+      "tag": "ansible",
+      "avgLikes": 0.84,
+      "avgReposts": 0.16,
+      "maxLikes": 4,
+      "recent24h": 2,
+      "score": 2.26
+    },
+    {
+      "tag": "rails",
+      "avgLikes": 2.12,
+      "avgReposts": 0.24,
+      "maxLikes": 17,
+      "recent24h": 1,
+      "score": 2.2199999999999998
+    },
+    {
+      "tag": "vite",
+      "avgLikes": 2.32,
+      "avgReposts": 0.08,
+      "maxLikes": 12,
+      "recent24h": 1,
+      "score": 2.08
+    },
+    {
+      "tag": "pwa",
+      "avgLikes": 2.48,
+      "avgReposts": 0.56,
+      "maxLikes": 24,
+      "recent24h": 0,
+      "score": 2.08
+    },
+    {
+      "tag": "devs",
+      "avgLikes": 1.72,
+      "avgReposts": 0.12,
+      "maxLikes": 9,
       "recent24h": 1,
       "score": 1.84
     },
     {
-      "tag": "nestjs",
-      "avgLikes": 3.625,
-      "avgReposts": 0,
-      "maxLikes": 9,
-      "recent24h": 0,
-      "score": 1.8125
-    },
-    {
-      "tag": "tailwindcss",
-      "avgLikes": 1.64,
-      "avgReposts": 0,
+      "tag": "vercel",
+      "avgLikes": 1.92,
+      "avgReposts": 0.04,
       "maxLikes": 6,
       "recent24h": 1,
-      "score": 1.62
+      "score": 1.82
     },
     {
-      "tag": "devs",
-      "avgLikes": 1.12,
-      "avgReposts": 0,
-      "maxLikes": 3,
+      "tag": "supabase",
+      "avgLikes": 1.8,
+      "avgReposts": 0.04,
+      "maxLikes": 5,
       "recent24h": 1,
-      "score": 1.36
+      "score": 1.76
     },
     {
-      "tag": "nuxtjs",
-      "avgLikes": 1.84,
-      "avgReposts": 0.28,
-      "maxLikes": 11,
+      "tag": "webassembly",
+      "avgLikes": 1.16,
+      "avgReposts": 0.2,
+      "maxLikes": 6,
+      "recent24h": 1,
+      "score": 1.6800000000000002
+    },
+    {
+      "tag": "prisma",
+      "avgLikes": 1.6923076923076923,
+      "avgReposts": 0.46153846153846156,
+      "maxLikes": 12,
       "recent24h": 0,
-      "score": 1.34
+      "score": 1.5384615384615383
     },
     {
-      "tag": "mongodb",
-      "avgLikes": 0.72,
-      "avgReposts": 0.08,
-      "maxLikes": 2,
-      "recent24h": 1,
-      "score": 1.28
-    },
-    {
-      "tag": "ansible",
-      "avgLikes": 0.6,
+      "tag": "redis",
+      "avgLikes": 1.28,
       "avgReposts": 0.04,
       "maxLikes": 4,
       "recent24h": 1,
-      "score": 1.1600000000000001
+      "score": 1.5
     },
     {
-      "tag": "django",
-      "avgLikes": 1.32,
-      "avgReposts": 0.28,
-      "maxLikes": 4,
+      "tag": "nuxtjs",
+      "avgLikes": 1.8,
+      "avgReposts": 0.2,
+      "maxLikes": 11,
       "recent24h": 0,
-      "score": 1.08
+      "score": 1.2000000000000002
     },
     {
-      "tag": "deno",
-      "avgLikes": 1.48,
-      "avgReposts": 0.16,
+      "tag": "tailwindcss",
+      "avgLikes": 1.84,
+      "avgReposts": 0.04,
       "maxLikes": 6,
       "recent24h": 0,
       "score": 0.98
-    },
-    {
-      "tag": "netlify",
-      "avgLikes": 0.36,
-      "avgReposts": 0,
-      "maxLikes": 6,
-      "recent24h": 1,
-      "score": 0.98
-    },
-    {
-      "tag": "terraform",
-      "avgLikes": 0.28,
-      "avgReposts": 0,
-      "maxLikes": 3,
-      "recent24h": 1,
-      "score": 0.9400000000000001
     },
     {
       "tag": "fastapi",
-      "avgLikes": 1.4,
+      "avgLikes": 1.48,
       "avgReposts": 0.12,
       "maxLikes": 6,
       "recent24h": 0,
-      "score": 0.8799999999999999
+      "score": 0.9199999999999999
+    },
+    {
+      "tag": "deno",
+      "avgLikes": 1.24,
+      "avgReposts": 0.16,
+      "maxLikes": 6,
+      "recent24h": 0,
+      "score": 0.86
+    },
+    {
+      "tag": "vuejs",
+      "avgLikes": 1.04,
+      "avgReposts": 0.08,
+      "maxLikes": 7,
+      "recent24h": 0,
+      "score": 0.64
     },
     {
       "tag": "hacktoberfest",
@@ -490,28 +490,28 @@
       "score": 0.5800000000000001
     },
     {
-      "tag": "graphql",
-      "avgLikes": 0.8,
+      "tag": "mongodb",
+      "avgLikes": 0.96,
+      "avgReposts": 0.04,
+      "maxLikes": 3,
+      "recent24h": 0,
+      "score": 0.54
+    },
+    {
+      "tag": "microservices",
+      "avgLikes": 0.36,
+      "avgReposts": 0.08,
+      "maxLikes": 3,
+      "recent24h": 0,
+      "score": 0.3
+    },
+    {
+      "tag": "netlify",
+      "avgLikes": 0.44,
       "avgReposts": 0,
       "maxLikes": 6,
       "recent24h": 0,
-      "score": 0.4
-    },
-    {
-      "tag": "vuejs",
-      "avgLikes": 0.76,
-      "avgReposts": 0,
-      "maxLikes": 5,
-      "recent24h": 0,
-      "score": 0.38
-    },
-    {
-      "tag": "cicd",
-      "avgLikes": 0.52,
-      "avgReposts": 0.08,
-      "maxLikes": 4,
-      "recent24h": 0,
-      "score": 0.38
+      "score": 0.22
     }
   ]
 }
