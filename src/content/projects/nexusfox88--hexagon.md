@@ -1,7 +1,7 @@
 ---
 repo: "NexusFox88/Hexagon"
 name: "Hexagon"
-description: "Self-managed Agent fleet control plane with headless agent API, bring your own sandbox, harness and LLM."
+description: "Open-source control plane for running coding agents behind your existing backend. Sessions, Runs and cloud workspaces."
 readmeQualityOk: true
 url: "https://github.com/NexusFox88/Hexagon"
 homepage: "https://hexagon.autos"
@@ -17,20 +17,20 @@ watchers: 2
 contributors: 1
 recentReleases: 0
 createdAt: "2026-11-20T04:17:47Z"
-lastCommitAt: "2026-11-21T10:58:26Z"
+lastCommitAt: "2026-11-30T12:40:30Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 67
-undervaluedScore: 14
+healthScore: 68
+undervaluedScore: 15
 maintainers: ["NexusFox88"]
-openGraphImageUrl: "https://opengraph.githubassets.com/6fc86e8f814d30c4cba604f489d5e87f494396e64d0b65739c8449d145860926/NexusFox88/Hexagon"
+openGraphImageUrl: "https://opengraph.githubassets.com/b88ffdd037a88dc5cb23eeb7873b4521108b079494276ea75e1f2b3ef34fd5fe/NexusFox88/Hexagon"
 promoted: true
 postedAt: "2026-11-22T02:21:53.340Z"
 ---
 
 Bring your Sandbox, Harness and LLM. Ship headless agents through Python, TypeScript or REST.
 
-Build coding agents, internal operators and tool-connected assistants on infrastructure you control. Hexagon handles the execution around the agent: Session state, cloud workspaces, scoped tool access, durable events and result delivery. Your application owns the user experience.
+Add a coding-agent task to the backend and UI you already operate. A user submits a project, leaves the page, and returns to the same task and its results. Hexagon handles the execution around the agent: Session state, cloud workspaces, scoped tool access, durable events and result delivery. Your application owns the user experience.
 
 ## From a prompt to an operated fleet
 

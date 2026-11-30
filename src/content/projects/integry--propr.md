@@ -9,22 +9,22 @@ language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [89]
 topics: ["ai-agents", "antigravity", "claude", "code-review", "codex", "coding-agent", "devtools", "github-automation", "github-bot", "mistral"]
-stars: 44
+stars: 45
 forks: 10
-openIssues: 62
-closedIssues: 1601
+openIssues: 78
+closedIssues: 1602
 watchers: 1
 contributors: 5
 recentReleases: 0
 createdAt: "2025-05-23T13:09:47Z"
-lastCommitAt: "2026-11-29T10:54:35Z"
+lastCommitAt: "2026-11-30T00:25:42Z"
 lastReleaseAt: "2026-08-13T00:09:34Z"
 status: "thriving"
 tags: ["hidden_gem"]
 healthScore: 99
-undervaluedScore: 60
-maintainers: ["integry", "propr-dev[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/35fab2f33e48a0239e6db8eae48382746cbd77bfd365c4d10cf9b9da13f0c50e/integry/propr"
+undervaluedScore: 59
+maintainers: ["integry", "propr-dev[bot]", "proprdev"]
+openGraphImageUrl: "https://opengraph.githubassets.com/6fcb35e1559707750d03003ded1b7ac91bb9fdabfa5223c7be0d096fa2c40354/integry/propr"
 discussionCount: 0
 postedAt: "2026-09-23T08:56:00.034Z"
 ---

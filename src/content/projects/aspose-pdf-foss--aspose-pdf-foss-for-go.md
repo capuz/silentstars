@@ -17,11 +17,11 @@ watchers: 0
 contributors: 3
 recentReleases: 3
 createdAt: "2026-05-21T09:00:22Z"
-lastCommitAt: "2026-11-26T08:44:57Z"
+lastCommitAt: "2026-11-30T10:36:28Z"
 lastReleaseAt: "2026-09-16T09:18:55Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "fork_magnet"]
-healthScore: 96
+healthScore: 98
 undervaluedScore: 83
 maintainers: ["kaferi"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1245479016/951cc047-39ac-4e79-891e-3843dcf07e27"

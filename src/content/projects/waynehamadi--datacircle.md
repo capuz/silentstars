@@ -5,7 +5,7 @@ description: "Find the best GTM APIs"
 readmeQualityOk: true
 url: "https://github.com/waynehamadi/datacircle"
 homepage: "https://datacircle.dev"
-topics: ["api-pricing", "linkedin-api", "linkedin-profile-api", "b2b-data-api", "api-comparison", "gtm", "claude-code-skill", "claude-skills", "agent-skill", "agent-skills"]
+topics: ["api-pricing", "linkedin-api", "api-comparison", "gtm", "claude-code-skill", "claude-skills", "agent-skill", "agent-skills", "b2b-data", "api-benchmark"]
 stars: 3
 forks: 0
 openIssues: 0
@@ -20,7 +20,7 @@ tags: ["solo_builder", "hidden_gem"]
 healthScore: 79
 undervaluedScore: 54
 maintainers: ["waynehamadi", "datacircle-wayne"]
-openGraphImageUrl: "https://opengraph.githubassets.com/7fad44223a8c9888756fa71b77232d8564a21ec29f70e9c4d12f042731cde555/waynehamadi/datacircle"
+openGraphImageUrl: "https://opengraph.githubassets.com/bce9d52c112dd147060db8bfe27e1c2f212b9bd3bbc24a29ec7bcdaa5af3d574/waynehamadi/datacircle"
 promoted: true
 postedAt: "2026-11-23T12:33:01.896Z"
 ---

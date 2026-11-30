@@ -15,12 +15,12 @@ openIssues: 0
 closedIssues: 1
 watchers: 1
 contributors: 4
-recentReleases: 5
+recentReleases: 4
 createdAt: "2024-07-31T10:19:15Z"
-lastCommitAt: "2026-11-29T11:14:06Z"
-lastReleaseAt: "2026-11-29T10:26:13Z"
+lastCommitAt: "2026-11-30T12:31:43Z"
+lastReleaseAt: "2026-11-30T11:47:46Z"
 status: "thriving"
-tags: ["solo_builder", "hidden_gem", "release_machine"]
+tags: ["solo_builder", "hidden_gem"]
 healthScore: 100
 undervaluedScore: 85
 maintainers: ["cuihairu"]
@@ -31,6 +31,6 @@ postedAt: "2026-10-04T10:09:15.128Z"
 
 Croupier is a Server / Agent / SDK platform for game operations and control, intended by default for multiple games and multiple environments within a single game company. The architecture has converged on a unified session transport:
 
-- `Agent <-> Server`: TCP session by default; TLS is opt-in via `server.toAgentTLS` (server side) / `server` + `outboundTLS` (agent side), and the bundled development templates default to plaintext
+- `Agent <-> Server`: TCP session by default; TLS is opt-in — the agent dials with the `server` block's TLS fields (`insecure`/`serverName`/`insecureSkipVerify`) against the Server's `control.cert/key/ca`; Server→Agent dispatch rides that same encrypted session (`agentDispatch.toAgentTLS` is parsed but currently inert), and the bundled development templates default to plaintext
 - `SDK <-> Agent`: TCP session by default, TLS off by default and enabled on demand
 - Both links share the same session transport foundation and differ only in the first handshake message and business semantics

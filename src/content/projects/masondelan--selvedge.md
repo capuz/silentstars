@@ -11,21 +11,21 @@ languagePcts: [98]
 topics: ["agent-memory", "agent-trace", "ai-agent-reasoning", "ai-agents", "ai-code-provenance", "ai-codebase-memory", "ai-coding", "codebase-change-tracking", "decision-memory", "developer-tools"]
 stars: 27
 forks: 1
-openIssues: 3
-closedIssues: 10
+openIssues: 2
+closedIssues: 11
 watchers: 0
 contributors: 4
 recentReleases: 0
 createdAt: "2026-04-22T03:34:11Z"
-lastCommitAt: "2026-11-19T22:50:00Z"
+lastCommitAt: "2026-11-30T05:37:12Z"
 lastReleaseAt: "2026-06-17T03:54:28Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 89
-undervaluedScore: 46
-maintainers: ["masondelan", "dependabot[bot]", "cursoragent"]
+healthScore: 94
+undervaluedScore: 47
+maintainers: ["masondelan", "dependabot[bot]", "maintainer"]
 openGraphImageUrl: "https://opengraph.githubassets.com/2672c9ae67a91977d988ebae69a74a5bf547862a13cf74371a00013e851f4487/masondelan/selvedge"
-discussionCount: 4
+discussionCount: 5
 promoted: true
 postedAt: "2026-11-14T22:12:08.760Z"
 ---
@@ -45,14 +45,16 @@ over stdio, or use the CLI from an agent with shell access. Decisions stay in
 the same SQLite store in `.selvedge/` when you switch tools.
 No hosted account is required; core storage and retrieval make no LLM calls.
 
-[**Get started**](#quickstart) · [Documentation](https://selvedge.sh/start/what-is-selvedge/) · [Agent compatibility](https://selvedge.sh/reference/compatibility/)
+**See what survives a restart.** In the synthetic `selvedge demo --mcp` run,
+Selvedge saves a decision rejecting plaintext API-key storage in `users.api_key`,
+then retrieves the same reason from a fresh local MCP server process. Excerpt:
 
-```bash
-uv tool install --upgrade selvedge
-selvedge demo
+```text
+One decision. Two local MCP server processes.
+[…]
+PASS · rejected · confidence: exact
 ```
 
-Requires [uv](https://docs.astral.sh/uv/getting-started/installation/) and Python.
-Python 3.11–3.14 is recommended; Python 3.10 remains compatible but is end of life.
-The demo uses a temporary database. Follow the [quickstart](#quickstart)
-to connect your agent to a real project.
+**Try a changed decision.** The [Decision Lab](https://github.com/masondelan/selvedge/blob/HEAD/examples/decision-lab) lets you
+check whether a changed export requirement is implemented without breaking
+existing behavior. The basic exercise runs offline.

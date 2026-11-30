@@ -17,7 +17,7 @@ watchers: 3
 contributors: 2
 recentReleases: 0
 createdAt: "2024-09-19T10:58:20Z"
-lastCommitAt: "2026-11-28T23:46:41Z"
+lastCommitAt: "2026-11-30T09:47:44Z"
 lastReleaseAt: "2025-07-06T00:41:20Z"
 status: "thriving"
 tags: ["funded", "under_pressure"]
@@ -29,6 +29,8 @@ fundingLinks: ["GITHUB:https://github.com/macalbert"]
 discussionCount: 3
 postedAt: "2026-10-25T09:07:05.933Z"
 ---
+
+If Envilder helps you, a [star on GitHub](https://github.com/macalbert/envilder) helps other people find it.
 
 ## Why Envilder?
 

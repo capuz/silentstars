@@ -12,16 +12,16 @@ topics: ["multi-agent-ai", "open-source", "python", "ai-agents", "fastapi", "llm
 stars: 8
 forks: 9
 openIssues: 22
-closedIssues: 45
+closedIssues: 46
 watchers: 0
 contributors: 11
 recentReleases: 0
 createdAt: "2026-08-15T21:36:42Z"
-lastCommitAt: "2026-11-29T10:46:13Z"
+lastCommitAt: "2026-11-30T10:33:17Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "fork_magnet"]
 healthScore: 93
-undervaluedScore: 66
+undervaluedScore: 67
 maintainers: ["anubhab7105", "dipanjann804-svg"]
 openGraphImageUrl: "https://opengraph.githubassets.com/31bb04f23859e83900258afe423d677c78717f76623a560912874750727625d0/anubhab7105/Assembly"
 discussionCount: 1

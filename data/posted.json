@@ -2229,15 +2229,18 @@
     }
   },
   {
-    "repo": "farena-ai/sara",
-    "slug": "farena-ai--sara",
+    "repo": "farena-ai/noetrel",
+    "slug": "farena-ai--noetrel",
     "postedAt": "2026-10-31T16:06:55.950Z",
     "platforms": {
       "bsky": {
         "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3mz6oh2exd62n",
         "postedAt": "2026-10-31T16:06:55.950Z"
       }
-    }
+    },
+    "previousSlugs": [
+      "farena-ai--sara"
+    ]
   },
   {
     "repo": "devvvvvX/kanban",

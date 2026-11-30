@@ -17,10 +17,10 @@ watchers: 1
 contributors: 8
 recentReleases: 0
 createdAt: "2020-09-25T14:30:05Z"
-lastCommitAt: "2026-11-29T12:23:39Z"
+lastCommitAt: "2026-11-30T12:39:53Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "legacy_hero"]
-healthScore: 99
+healthScore: 98
 undervaluedScore: 84
 maintainers: ["argobot-hub"]
 openGraphImageUrl: "https://opengraph.githubassets.com/a6dcfb5efdbd87173006039c5a22d4a062fa523dd5696022e0bfc5f8625460a6/euroargodev/argopy-status"

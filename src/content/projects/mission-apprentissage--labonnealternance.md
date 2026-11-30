@@ -10,17 +10,17 @@ languages: ["TypeScript"]
 languagePcts: [87]
 stars: 11
 forks: 6
-openIssues: 433
-closedIssues: 1867
+openIssues: 432
+closedIssues: 1869
 watchers: 3
 contributors: 18
 recentReleases: 0
 createdAt: "2022-10-05T13:20:00Z"
-lastCommitAt: "2026-11-27T15:40:41Z"
+lastCommitAt: "2026-11-30T08:36:51Z"
 lastReleaseAt: "2023-03-29T08:25:23Z"
 status: "thriving"
 tags: ["hidden_gem", "fork_magnet"]
-healthScore: 95
+healthScore: 96
 undervaluedScore: 78
 maintainers: ["kevbarns", "alanlr", "0x68776e64"]
 openGraphImageUrl: "https://opengraph.githubassets.com/4b94b77cb77a58538d52bb60fa6d6f3ad22c3bad55dcb2324b9ccf578d592fe7/mission-apprentissage/labonnealternance"

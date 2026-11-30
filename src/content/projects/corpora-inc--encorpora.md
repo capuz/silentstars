@@ -9,8 +9,8 @@ languages: ["TypeScript"]
 languagePcts: [80]
 stars: 5
 forks: 3
-openIssues: 195
-closedIssues: 461
+openIssues: 196
+closedIssues: 462
 watchers: 2
 contributors: 6
 recentReleases: 0
@@ -18,7 +18,7 @@ createdAt: "2024-11-10T17:05:23Z"
 lastCommitAt: "2026-11-29T08:06:54Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 94
+healthScore: 93
 undervaluedScore: 82
 maintainers: ["skyl"]
 openGraphImageUrl: "https://opengraph.githubassets.com/112b876cf4a5d027ee9d37d73ddb32694f3555303c6db2ee5a30c66a6b5a8601/corpora-inc/encorpora"

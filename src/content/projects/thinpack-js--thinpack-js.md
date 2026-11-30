@@ -10,14 +10,14 @@ languagePcts: [71, 29]
 topics: ["bundler", "executable", "nodejs", "quickjs", "rust", "single-file", "v8"]
 stars: 7
 forks: 1
-openIssues: 9
-closedIssues: 101
+openIssues: 8
+closedIssues: 102
 watchers: 1
 contributors: 2
-recentReleases: 3
+recentReleases: 4
 createdAt: "2026-11-17T07:28:20Z"
-lastCommitAt: "2026-11-29T09:14:24Z"
-lastReleaseAt: "2026-11-26T13:44:25Z"
+lastCommitAt: "2026-11-30T09:40:30Z"
+lastReleaseAt: "2026-11-30T08:51:18Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 98

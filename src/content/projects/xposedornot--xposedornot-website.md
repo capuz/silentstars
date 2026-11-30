@@ -9,7 +9,7 @@ language: "HTML"
 languages: ["HTML"]
 languagePcts: [96]
 stars: 10
-forks: 3
+forks: 2
 openIssues: 0
 closedIssues: 12
 watchers: 1
@@ -19,8 +19,8 @@ createdAt: "2023-12-04T09:43:01Z"
 lastCommitAt: "2026-11-15T11:20:55Z"
 status: "quiet"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 94
-undervaluedScore: 80
+healthScore: 93
+undervaluedScore: 79
 maintainers: ["DevaOnBreaches"]
 openGraphImageUrl: "https://opengraph.githubassets.com/a8382b165e230a4ab8fa33ec3e19aaedfb7c150ad9cd3e93080bb53d5bdc0361/XposedOrNot/XposedOrNot-Website"
 postedAt: "2026-07-08T05:49:30.374Z"

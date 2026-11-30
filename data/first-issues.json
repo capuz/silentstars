@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-11-29T12:34:37.388Z",
+  "collectedAt": "2026-11-30T12:45:36.838Z",
   "projects": [
     {
       "repo": "Code-Society-Lab/matrixpy",
@@ -55,82 +55,9 @@
       ]
     },
     {
-      "repo": "gyrinx-app/gyrinx",
-      "slug": "gyrinx-app--gyrinx",
-      "lastCommitAt": "2026-11-29T11:42:59Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true
-      },
-      "goodFirstIssueCount": 4,
-      "issues": [
-        {
-          "number": 889,
-          "title": "UI tweaks for having duplicate weapons",
-          "url": "https://github.com/gyrinx-app/gyrinx/issues/889",
-          "kind": "good first issue",
-          "createdAt": "2025-08-11T16:38:11Z",
-          "comments": 1
-        },
-        {
-          "number": 178,
-          "title": "Remove equipment name from some upgraded equipment",
-          "url": "https://github.com/gyrinx-app/gyrinx/issues/178",
-          "kind": "good first issue",
-          "createdAt": "2025-05-04T15:06:44Z",
-          "comments": 0
-        },
-        {
-          "number": 839,
-          "title": "Performance: N+1 query problem in equipment category filtering",
-          "url": "https://github.com/gyrinx-app/gyrinx/issues/839",
-          "kind": "good first issue",
-          "createdAt": "2025-08-07T06:23:53Z",
-          "comments": 1
-        },
-        {
-          "number": 991,
-          "title": "Adjust naming conventions for multi-select upgrade items",
-          "url": "https://github.com/gyrinx-app/gyrinx/issues/991",
-          "kind": "good first issue",
-          "createdAt": "2025-09-28T11:41:16Z",
-          "comments": 2
-        }
-      ]
-    },
-    {
-      "repo": "datayoga-io/tracemodel",
-      "slug": "datayoga-io--tracemodel",
-      "lastCommitAt": "2026-11-29T12:28:36Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true,
-        "approxKloc": 23
-      },
-      "goodFirstIssueCount": 2,
-      "issues": [
-        {
-          "number": 34,
-          "title": "Add a test that runs every file in examples/ and apple.ipynb",
-          "url": "https://github.com/datayoga-io/tracemodel/issues/34",
-          "kind": "good first issue",
-          "createdAt": "2026-11-07T13:43:10Z",
-          "comments": 0
-        },
-        {
-          "number": 33,
-          "title": "Example: a SaaS operating model with an MRR roll-forward",
-          "url": "https://github.com/datayoga-io/tracemodel/issues/33",
-          "kind": "good first issue",
-          "createdAt": "2026-11-07T13:43:02Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "Human-Cognome-Project/human-cognome-project",
       "slug": "human-cognome-project--human-cognome-project",
-      "lastCommitAt": "2026-11-28T23:31:16Z",
+      "lastCommitAt": "2026-11-30T01:12:17Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true
@@ -156,22 +83,23 @@
       ]
     },
     {
-      "repo": "Yharnam-Hunters/Paleblood",
-      "slug": "yharnam-hunters--paleblood",
-      "lastCommitAt": "2026-11-29T11:39:36Z",
+      "repo": "fast/logforth",
+      "slug": "fast--logforth",
+      "lastCommitAt": "2026-11-30T12:35:48Z",
       "signals": {
         "outsidePRsMerged": 30,
-        "outsidePRsCapped": true
+        "outsidePRsCapped": true,
+        "approxKloc": 19
       },
-      "goodFirstIssueCount": 0,
+      "goodFirstIssueCount": 1,
       "issues": [
         {
-          "number": 1332,
-          "title": "Help wanted: make Paleblood faster",
-          "url": "https://github.com/Yharnam-Hunters/Paleblood/issues/1332",
-          "kind": "help wanted",
-          "createdAt": "2026-11-23T01:53:08Z",
-          "comments": 0
+          "number": 273,
+          "title": "Investigate binary size footprint and callsite metadata layout of logging macros",
+          "url": "https://github.com/fast/logforth/issues/273",
+          "kind": "good first issue",
+          "createdAt": "2026-11-28T08:16:40Z",
+          "comments": 3
         }
       ]
     },
@@ -230,7 +158,7 @@
     {
       "repo": "eclipse-score/lifecycle",
       "slug": "eclipse-score--lifecycle",
-      "lastCommitAt": "2026-11-27T16:04:13Z",
+      "lastCommitAt": "2026-11-30T10:55:00Z",
       "signals": {
         "outsidePRsMerged": 28,
         "outsidePRsCapped": false
@@ -280,107 +208,190 @@
       ]
     },
     {
-      "repo": "srpadmanabhuni/agentest",
-      "slug": "srpadmanabhuni--agentest",
-      "lastCommitAt": "2026-11-29T12:24:13Z",
+      "repo": "manta-plan/manta",
+      "slug": "manta-plan--manta",
+      "lastCommitAt": "2026-11-30T12:28:58Z",
       "signals": {
-        "outsidePRsMerged": 25,
-        "outsidePRsCapped": false,
-        "approxKloc": 49
+        "outsidePRsMerged": 27,
+        "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 23,
+      "goodFirstIssueCount": 12,
       "issues": [
         {
-          "number": 470,
-          "title": "Tests: add a pass/fail trace pair for T5-007",
-          "url": "https://github.com/srpadmanabhuni/agentest/issues/470",
+          "number": 427,
+          "title": "Website: Change MVP roadmap text",
+          "url": "https://github.com/manta-plan/manta/issues/427",
           "kind": "good first issue",
-          "createdAt": "2026-11-28T15:15:00Z",
+          "createdAt": "2026-11-26T14:29:13Z",
+          "comments": 3
+        },
+        {
+          "number": 99,
+          "title": "[KEY FEATURE] Read logs & terminate runs",
+          "url": "https://github.com/manta-plan/manta/issues/99",
+          "kind": "good first issue",
+          "createdAt": "2026-08-18T14:22:55Z",
           "comments": 0
         },
         {
-          "number": 469,
-          "title": "Tests: add a pass/fail trace pair for X-004",
-          "url": "https://github.com/srpadmanabhuni/agentest/issues/469",
+          "number": 268,
+          "title": "Hide the single-block playbook in the FE",
+          "url": "https://github.com/manta-plan/manta/issues/268",
           "kind": "good first issue",
-          "createdAt": "2026-11-28T15:14:56Z",
+          "createdAt": "2026-11-11T21:20:00Z",
           "comments": 0
         },
         {
-          "number": 443,
-          "title": "CI: confirm the known-fail fixture exits 1 and writes JUnit on a clean runner",
-          "url": "https://github.com/srpadmanabhuni/agentest/issues/443",
+          "number": 249,
+          "title": "Add CI check to ensure we're using same datarecord package version everywhere",
+          "url": "https://github.com/manta-plan/manta/issues/249",
           "kind": "good first issue",
-          "createdAt": "2026-11-28T07:06:02Z",
+          "createdAt": "2026-11-05T13:11:37Z",
           "comments": 0
         },
         {
-          "number": 436,
-          "title": "Add a Langroid adapter example: a recorded run imported into agentest (offline)",
-          "url": "https://github.com/srpadmanabhuni/agentest/issues/436",
+          "number": 23,
+          "title": "[KEY FEATURE] Follow progress/status of runs",
+          "url": "https://github.com/manta-plan/manta/issues/23",
           "kind": "good first issue",
-          "createdAt": "2026-11-28T05:58:54Z",
-          "comments": 0
-        },
-        {
-          "number": 435,
-          "title": "Add a Strands Agents adapter example: a recorded run imported into agentest (offline)",
-          "url": "https://github.com/srpadmanabhuni/agentest/issues/435",
-          "kind": "good first issue",
-          "createdAt": "2026-11-28T05:58:53Z",
+          "createdAt": "2026-07-20T16:32:09Z",
           "comments": 0
         }
       ]
     },
     {
-      "repo": "ostapondo/Plonk",
-      "slug": "ostapondo--plonk",
-      "lastCommitAt": "2026-11-29T12:26:54Z",
+      "repo": "KaotoIO/kaoto",
+      "slug": "kaotoio--kaoto",
+      "lastCommitAt": "2026-11-30T12:38:20Z",
       "signals": {
-        "outsidePRsMerged": 12,
-        "outsidePRsCapped": false,
-        "approxKloc": 43
+        "outsidePRsMerged": 20,
+        "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 5,
+      "goodFirstIssueCount": 6,
       "issues": [
         {
-          "number": 13,
-          "title": "Document the loopback HTTP API",
-          "url": "https://github.com/ostapondo/Plonk/issues/13",
+          "number": 3528,
+          "title": "Flaky e2e: metadata.cy.ts — Metadata tab not found under load (untrue ready signal in loading providers)",
+          "url": "https://github.com/KaotoIO/kaoto/issues/3528",
           "kind": "good first issue",
-          "createdAt": "2026-08-08T14:26:25Z",
+          "createdAt": "2026-07-21T09:09:07Z",
+          "comments": 2
+        },
+        {
+          "number": 3127,
+          "title": "Extract group `vizNode` creation from `BaseVisualEntity`",
+          "url": "https://github.com/KaotoIO/kaoto/issues/3127",
+          "kind": "good first issue",
+          "createdAt": "2026-04-16T07:53:16Z",
           "comments": 0
         },
         {
-          "number": 29,
-          "title": "Post a layout you keep going back to",
-          "url": "https://github.com/ostapondo/Plonk/issues/29",
+          "number": 3557,
+          "title": "Topology View: support multiple routes files in VS Code Kaoto",
+          "url": "https://github.com/KaotoIO/kaoto/issues/3557",
+          "kind": "help wanted",
+          "createdAt": "2026-07-24T11:06:02Z",
+          "comments": 1
+        },
+        {
+          "number": 3789,
+          "title": "caffeine-action kamelet validation isn't triggered",
+          "url": "https://github.com/KaotoIO/kaoto/issues/3789",
+          "kind": "help wanted",
+          "createdAt": "2026-08-26T15:21:44Z",
+          "comments": 2
+        }
+      ]
+    },
+    {
+      "repo": "OWASP/www-project-agent-memory-guard",
+      "slug": "owasp--www-project-agent-memory-guard",
+      "lastCommitAt": "2026-11-30T12:35:08Z",
+      "signals": {
+        "outsidePRsMerged": 17,
+        "outsidePRsCapped": false,
+        "approxKloc": 19
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 5,
+          "title": "Add Redis backend for persistent memory storage",
+          "url": "https://github.com/OWASP/www-project-agent-memory-guard/issues/5",
+          "kind": "help wanted",
+          "createdAt": "2026-05-02T23:42:28Z",
+          "comments": 2
+        }
+      ]
+    },
+    {
+      "repo": "anubhab7105/Assembly",
+      "slug": "anubhab7105--assembly",
+      "lastCommitAt": "2026-11-30T10:33:17Z",
+      "signals": {
+        "outsidePRsMerged": 12,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 142,
+          "title": "[DX] Add first-run bootstrap and one-click Windows launcher for local Assembly(Web)",
+          "url": "https://github.com/anubhab7105/Assembly/issues/142",
+          "kind": "help wanted",
+          "createdAt": "2026-11-29T16:26:12Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "PLC-lang/rusty",
+      "slug": "plc-lang--rusty",
+      "lastCommitAt": "2026-11-24T15:42:53Z",
+      "signals": {
+        "outsidePRsMerged": 11,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 16,
+      "issues": [
+        {
+          "number": 1367,
+          "title": "Enhance missing argument validation",
+          "url": "https://github.com/PLC-lang/rusty/issues/1367",
           "kind": "good first issue",
-          "createdAt": "2026-08-08T17:48:57Z",
+          "createdAt": "2024-11-22T14:25:03Z",
+          "comments": 2
+        },
+        {
+          "number": 555,
+          "title": "Use ANY_NUM/INT functions with ANY_BIT type",
+          "url": "https://github.com/PLC-lang/rusty/issues/555",
+          "kind": "good first issue",
+          "createdAt": "2022-08-29T11:56:50Z",
           "comments": 0
         },
         {
-          "number": 19,
-          "title": "Voice commands for the pointer tools and the shortcut guide",
-          "url": "https://github.com/ostapondo/Plonk/issues/19",
+          "number": 913,
+          "title": "Create utility workspace with macros for all internal naming conventions",
+          "url": "https://github.com/PLC-lang/rusty/issues/913",
           "kind": "good first issue",
-          "createdAt": "2026-08-08T14:27:27Z",
+          "createdAt": "2023-07-18T14:40:08Z",
+          "comments": 1
+        },
+        {
+          "number": 872,
+          "title": "Evaluate all array elements before returning an overflow error",
+          "url": "https://github.com/PLC-lang/rusty/issues/872",
+          "kind": "good first issue",
+          "createdAt": "2023-06-12T13:36:43Z",
           "comments": 0
         },
         {
-          "number": 16,
-          "title": "CLI is missing commands for several routes",
-          "url": "https://github.com/ostapondo/Plonk/issues/16",
+          "number": 1001,
+          "title": "`--annotations` flag",
+          "url": "https://github.com/PLC-lang/rusty/issues/1001",
           "kind": "good first issue",
-          "createdAt": "2026-08-08T14:26:54Z",
-          "comments": 0
-        },
-        {
-          "number": 14,
-          "title": "Add a setup page for another MCP client",
-          "url": "https://github.com/ostapondo/Plonk/issues/14",
-          "kind": "good first issue",
-          "createdAt": "2026-08-08T14:26:34Z",
+          "createdAt": "2023-11-02T11:27:28Z",
           "comments": 0
         }
       ]
@@ -409,7 +420,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-11-29T12:27:39Z",
+      "lastCommitAt": "2026-11-30T12:42:15Z",
       "signals": {
         "outsidePRsMerged": 6,
         "outsidePRsCapped": false
@@ -429,7 +440,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-11-29T12:27:39Z",
+      "lastCommitAt": "2026-11-30T12:42:15Z",
       "signals": {
         "outsidePRsMerged": 6,
         "outsidePRsCapped": false
@@ -447,9 +458,9 @@
       ]
     },
     {
-      "repo": "farena-ai/sara",
-      "slug": "farena-ai--sara",
-      "lastCommitAt": "2026-11-28T16:37:10Z",
+      "repo": "farena-ai/noetrel",
+      "slug": "farena-ai--noetrel",
+      "lastCommitAt": "2026-11-30T11:57:16Z",
       "signals": {
         "outsidePRsMerged": 4,
         "outsidePRsCapped": false
@@ -459,7 +470,7 @@
         {
           "number": 4,
           "title": "Receipt check: one more language",
-          "url": "https://github.com/farena-ai/sara/issues/4",
+          "url": "https://github.com/farena-ai/noetrel/issues/4",
           "kind": "good first issue",
           "createdAt": "2026-10-28T03:19:38Z",
           "comments": 0
@@ -467,7 +478,7 @@
         {
           "number": 8,
           "title": "Translate the gallery pitches and tags",
-          "url": "https://github.com/farena-ai/sara/issues/8",
+          "url": "https://github.com/farena-ai/noetrel/issues/8",
           "kind": "good first issue",
           "createdAt": "2026-10-28T03:19:45Z",
           "comments": 0
@@ -475,7 +486,7 @@
         {
           "number": 12,
           "title": "A new language",
-          "url": "https://github.com/farena-ai/sara/issues/12",
+          "url": "https://github.com/farena-ai/noetrel/issues/12",
           "kind": "good first issue",
           "createdAt": "2026-10-28T03:19:52Z",
           "comments": 0
@@ -483,7 +494,7 @@
         {
           "number": 7,
           "title": "Character gallery: check it at phone width",
-          "url": "https://github.com/farena-ai/sara/issues/7",
+          "url": "https://github.com/farena-ai/noetrel/issues/7",
           "kind": "good first issue",
           "createdAt": "2026-10-28T03:19:44Z",
           "comments": 0
@@ -491,7 +502,7 @@
         {
           "number": 6,
           "title": "Code map eval: harder questions",
-          "url": "https://github.com/farena-ai/sara/issues/6",
+          "url": "https://github.com/farena-ai/noetrel/issues/6",
           "kind": "good first issue",
           "createdAt": "2026-10-28T03:19:42Z",
           "comments": 0
@@ -551,74 +562,22 @@
       ]
     },
     {
-      "repo": "Cassiiopeia/projectops",
-      "slug": "cassiiopeia--projectops",
-      "lastCommitAt": "2026-11-29T12:21:43Z",
+      "repo": "yangheng95/opencorvus",
+      "slug": "yangheng95--opencorvus",
+      "lastCommitAt": "2026-11-30T12:33:18Z",
       "signals": {
-        "outsidePRsMerged": 2,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 4,
-      "issues": [
-        {
-          "number": 1295,
-          "title": "📝[Docs][launch] Document the User-Agent that launch http sends",
-          "url": "https://github.com/Cassiiopeia/projectops/issues/1295",
-          "kind": "good first issue",
-          "createdAt": "2026-11-29T12:15:39Z",
-          "comments": 1
-        },
-        {
-          "number": 1292,
-          "title": "🚀[Improvement][doctor] Keep the AI summary key names in one map",
-          "url": "https://github.com/Cassiiopeia/projectops/issues/1292",
-          "kind": "good first issue",
-          "createdAt": "2026-11-29T12:15:33Z",
-          "comments": 1
-        },
-        {
-          "number": 1294,
-          "title": "🚀[Improvement][disk-cleanup] Add --max-seconds to plugin-versions",
-          "url": "https://github.com/Cassiiopeia/projectops/issues/1294",
-          "kind": "good first issue",
-          "createdAt": "2026-11-29T12:15:37Z",
-          "comments": 1
-        },
-        {
-          "number": 1293,
-          "title": "🚀[Improvement][gbrain] Read the host schedulers once for runners and transcript coverage",
-          "url": "https://github.com/Cassiiopeia/projectops/issues/1293",
-          "kind": "good first issue",
-          "createdAt": "2026-11-29T12:15:35Z",
-          "comments": 1
-        },
-        {
-          "number": 1230,
-          "title": "🔍[QA][launch] Check app swipe directions and tool_timeout on a real emulator",
-          "url": "https://github.com/Cassiiopeia/projectops/issues/1230",
-          "kind": "help wanted",
-          "createdAt": "2026-11-17T04:02:30Z",
-          "comments": 1
-        }
-      ]
-    },
-    {
-      "repo": "Fighter90/career-ops-ui",
-      "slug": "fighter90--career-ops-ui",
-      "lastCommitAt": "2026-11-29T12:18:32Z",
-      "signals": {
-        "outsidePRsMerged": 2,
+        "outsidePRsMerged": 3,
         "outsidePRsCapped": false
       },
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 261,
-          "title": "🤝 Let's build career-ops-ui together — contributors & feedback welcome",
-          "url": "https://github.com/Fighter90/career-ops-ui/issues/261",
+          "number": 31,
+          "title": "[Help wanted] Validate v0.0.63-beta CLI startup on Linux or macOS",
+          "url": "https://github.com/yangheng95/opencorvus/issues/31",
           "kind": "help wanted",
-          "createdAt": "2026-08-14T21:13:58Z",
-          "comments": 0
+          "createdAt": "2026-09-09T17:12:47Z",
+          "comments": 1
         }
       ]
     },
@@ -708,53 +667,53 @@
       ]
     },
     {
-      "repo": "mizchi/zust",
-      "slug": "mizchi--zust",
-      "lastCommitAt": "2026-11-29T12:26:41Z",
+      "repo": "omatheusmesmo/Qlawkus",
+      "slug": "omatheusmesmo--qlawkus",
+      "lastCommitAt": "2026-11-30T11:36:34Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 7,
+      "goodFirstIssueCount": 11,
       "issues": [
         {
-          "number": 242,
-          "title": "E0255 false positive: `pub use std::fmt::write;` beside an exported `write!` macro",
-          "url": "https://github.com/mizchi/zust/issues/242",
+          "number": 643,
+          "title": "Scheduled task templates on the Schedule page",
+          "url": "https://github.com/omatheusmesmo/Qlawkus/issues/643",
           "kind": "good first issue",
-          "createdAt": "2026-11-26T11:05:22Z",
-          "comments": 1
-        },
-        {
-          "number": 345,
-          "title": "survey: a panicking `zurgo check` is counted as a clean check (hides check errors, misfiles crates as build-fail)",
-          "url": "https://github.com/mizchi/zust/issues/345",
-          "kind": "good first issue",
-          "createdAt": "2026-11-28T06:32:43Z",
+          "createdAt": "2026-11-29T14:32:55Z",
           "comments": 0
         },
         {
-          "number": 310,
-          "title": "Recursion-limit error: name the originating call by position, not the first macro call on its line",
-          "url": "https://github.com/mizchi/zust/issues/310",
+          "number": 642,
+          "title": "Curated MCP server catalog in the console",
+          "url": "https://github.com/omatheusmesmo/Qlawkus/issues/642",
           "kind": "good first issue",
-          "createdAt": "2026-11-27T13:29:26Z",
-          "comments": 1
-        },
-        {
-          "number": 274,
-          "title": "Miscompile: `#[derive(Default)]` on an enum takes the first variant and ignores `#[default]` on a later one",
-          "url": "https://github.com/mizchi/zust/issues/274",
-          "kind": "good first issue",
-          "createdAt": "2026-11-26T17:20:54Z",
+          "createdAt": "2026-11-29T14:32:53Z",
           "comments": 0
         },
         {
-          "number": 246,
-          "title": "unused_parens: remaining missed cases after #244",
-          "url": "https://github.com/mizchi/zust/issues/246",
-          "kind": "good first issue",
-          "createdAt": "2026-11-26T12:09:18Z",
+          "number": 646,
+          "title": "Permission buttons on Telegram and Discord and toggle grid in console",
+          "url": "https://github.com/omatheusmesmo/Qlawkus/issues/646",
+          "kind": "help wanted",
+          "createdAt": "2026-11-29T20:38:41Z",
+          "comments": 0
+        },
+        {
+          "number": 644,
+          "title": "The agent creates too many low value skills: add a quality bar, dedup, proposals and provenance",
+          "url": "https://github.com/omatheusmesmo/Qlawkus/issues/644",
+          "kind": "help wanted",
+          "createdAt": "2026-11-29T14:46:57Z",
+          "comments": 0
+        },
+        {
+          "number": 641,
+          "title": "Plan mode: show the steps, run them only after one approval",
+          "url": "https://github.com/omatheusmesmo/Qlawkus/issues/641",
+          "kind": "help wanted",
+          "createdAt": "2026-11-29T14:32:51Z",
           "comments": 0
         }
       ]
@@ -789,9 +748,9 @@
       ]
     },
     {
-      "repo": "hffgzktbcc-blip/ounce-core",
-      "slug": "hffgzktbcc-blip--ounce-core",
-      "lastCommitAt": "2026-11-29T12:26:20Z",
+      "repo": "JinPen-G/Zelo",
+      "slug": "jinpen-g--zelo",
+      "lastCommitAt": "2026-11-29T11:08:03Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
@@ -799,44 +758,72 @@
       "goodFirstIssueCount": 2,
       "issues": [
         {
-          "number": 637,
-          "title": "The linux-elf README maturity paragraph contradicts itself",
-          "url": "https://github.com/hffgzktbcc-blip/ounce-core/issues/637",
+          "number": 6,
+          "title": "[good first issue] Add an English guide for the Tickets admin example / 补充工单后台英文说明",
+          "url": "https://github.com/JinPen-G/Zelo/issues/6",
           "kind": "good first issue",
-          "createdAt": "2026-11-29T11:32:35Z",
+          "createdAt": "2026-11-26T05:50:16Z",
           "comments": 0
         },
         {
-          "number": 635,
-          "title": "Refresh CONTRIBUTING.md for first-time contributors",
-          "url": "https://github.com/hffgzktbcc-blip/ounce-core/issues/635",
+          "number": 5,
+          "title": "[good first issue] Clarify zero-Core MySQL setup / 补齐零 Core MySQL 配置说明",
+          "url": "https://github.com/JinPen-G/Zelo/issues/5",
           "kind": "good first issue",
-          "createdAt": "2026-11-29T11:32:30Z",
+          "createdAt": "2026-11-26T05:49:29Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "rajatim/zhtw",
+      "slug": "rajatim--zhtw",
+      "lastCommitAt": "2026-11-30T12:35:31Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 51,
+          "title": "Independent reproduction requested for public benchmark tracks",
+          "url": "https://github.com/rajatim/zhtw/issues/51",
+          "kind": "good first issue",
+          "createdAt": "2026-07-31T01:23:18Z",
+          "comments": 5
+        },
+        {
+          "number": 10,
+          "title": "feat: 資料庫內容轉換支援 (zhtw-db 插件)",
+          "url": "https://github.com/rajatim/zhtw/issues/10",
+          "kind": "help wanted",
+          "createdAt": "2025-12-26T04:48:18Z",
+          "comments": 5
+        },
+        {
+          "number": 11,
+          "title": "feat: 瀏覽器擴充套件 (Chrome/Firefox)",
+          "url": "https://github.com/rajatim/zhtw/issues/11",
+          "kind": "help wanted",
+          "createdAt": "2025-12-26T05:21:34Z",
           "comments": 0
         },
         {
-          "number": 648,
-          "title": "Implement SVE/SVE2 (start with the auto-vectorisation subset)",
-          "url": "https://github.com/hffgzktbcc-blip/ounce-core/issues/648",
+          "number": 8,
+          "title": "feat: VS Code 擴充套件",
+          "url": "https://github.com/rajatim/zhtw/issues/8",
           "kind": "help wanted",
-          "createdAt": "2026-11-29T12:30:47Z",
-          "comments": 1
+          "createdAt": "2025-12-26T04:10:41Z",
+          "comments": 0
         },
         {
-          "number": 298,
-          "title": "Add one more small C library to the Linux ELF differential suite (medium)",
-          "url": "https://github.com/hffgzktbcc-blip/ounce-core/issues/298",
+          "number": 6,
+          "title": "feat: Office 文件支援 (zhtw-office 插件)",
+          "url": "https://github.com/rajatim/zhtw/issues/6",
           "kind": "help wanted",
-          "createdAt": "2026-11-09T14:47:19Z",
-          "comments": 2
-        },
-        {
-          "number": 248,
-          "title": "Independent rerun wanted: Lua math.sin(1) (fixed case) or the 102 paper checks",
-          "url": "https://github.com/hffgzktbcc-blip/ounce-core/issues/248",
-          "kind": "help wanted",
-          "createdAt": "2026-11-08T16:13:53Z",
-          "comments": 2
+          "createdAt": "2025-12-26T04:10:19Z",
+          "comments": 0
         }
       ]
     },
@@ -914,7 +901,7 @@
     {
       "repo": "Itqan-community/cms-frontend",
       "slug": "itqan-community--cms-frontend",
-      "lastCommitAt": "2026-11-29T11:32:16Z",
+      "lastCommitAt": "2026-11-29T19:24:14Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
@@ -928,6 +915,135 @@
           "kind": "help wanted",
           "createdAt": "2026-08-05T04:06:19Z",
           "comments": 5
+        }
+      ]
+    },
+    {
+      "repo": "mrveiss/AutoBot-AI",
+      "slug": "mrveiss--autobot-ai",
+      "lastCommitAt": "2026-11-30T12:26:42Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 18779,
+          "title": "i18n(ur): translate AutoBot into Urdu — pick one section per PR",
+          "url": "https://github.com/mrveiss/AutoBot-AI/issues/18779",
+          "kind": "help wanted",
+          "createdAt": "2026-10-17T22:01:54Z",
+          "comments": 1
+        },
+        {
+          "number": 18778,
+          "title": "i18n(pt): translate AutoBot into Portuguese — pick one section per PR",
+          "url": "https://github.com/mrveiss/AutoBot-AI/issues/18778",
+          "kind": "help wanted",
+          "createdAt": "2026-10-17T22:01:49Z",
+          "comments": 1
+        },
+        {
+          "number": 18777,
+          "title": "i18n(pl): translate AutoBot into Polish — pick one section per PR",
+          "url": "https://github.com/mrveiss/AutoBot-AI/issues/18777",
+          "kind": "help wanted",
+          "createdAt": "2026-10-17T22:01:44Z",
+          "comments": 1
+        },
+        {
+          "number": 18776,
+          "title": "i18n(lv): translate AutoBot into Latvian — pick one section per PR",
+          "url": "https://github.com/mrveiss/AutoBot-AI/issues/18776",
+          "kind": "help wanted",
+          "createdAt": "2026-10-17T22:01:38Z",
+          "comments": 1
+        },
+        {
+          "number": 18775,
+          "title": "i18n(he): translate AutoBot into Hebrew — pick one section per PR",
+          "url": "https://github.com/mrveiss/AutoBot-AI/issues/18775",
+          "kind": "help wanted",
+          "createdAt": "2026-10-17T22:01:31Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
+      "repo": "IHUI-INF-AI/IHUI-AI",
+      "slug": "ihui-inf-ai--ihui-ai",
+      "lastCommitAt": "2026-11-30T12:33:54Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 22,
+          "title": "🌟 Welcome new contributors! 5 good-first-issues ready",
+          "url": "https://github.com/IHUI-INF-AI/IHUI-AI/issues/22",
+          "kind": "help wanted",
+          "createdAt": "2026-07-27T11:34:04Z",
+          "comments": 2
+        },
+        {
+          "number": 31,
+          "title": "help wanted: 寻求 v2.0 AI 操作系统愿景的社区反馈",
+          "url": "https://github.com/IHUI-INF-AI/IHUI-AI/issues/31",
+          "kind": "help wanted",
+          "createdAt": "2026-08-01T05:44:49Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "lijunzh/koda",
+      "slug": "lijunzh--koda",
+      "lastCommitAt": "2026-11-30T12:34:47Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 1698,
+          "title": "koda --oss on Linux: known limitations, help wanted",
+          "url": "https://github.com/lijunzh/koda/issues/1698",
+          "kind": "help wanted",
+          "createdAt": "2026-11-17T10:24:16Z",
+          "comments": 0
+        },
+        {
+          "number": 1473,
+          "title": "Gemini: known limitations, contributions welcome",
+          "url": "https://github.com/lijunzh/koda/issues/1473",
+          "kind": "help wanted",
+          "createdAt": "2026-11-01T11:55:09Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
+      "repo": "tellok/ha-apple-find",
+      "slug": "tellok--ha-apple-find",
+      "lastCommitAt": "2026-11-30T12:35:09Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false,
+        "approxKloc": 9
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 14,
+          "title": "Track APNs activation signature rejection during new Find My friend registration",
+          "url": "https://github.com/tellok/ha-apple-find/issues/14",
+          "kind": "help wanted",
+          "createdAt": "2026-11-30T06:11:31Z",
+          "comments": 1
         }
       ]
     }

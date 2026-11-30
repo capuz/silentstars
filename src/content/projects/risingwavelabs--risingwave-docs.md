@@ -11,15 +11,15 @@ languagePcts: [100]
 stars: 6
 forks: 19
 openIssues: 191
-closedIssues: 505
+closedIssues: 507
 watchers: 7
 contributors: 56
 recentReleases: 0
 createdAt: "2024-10-21T02:01:43Z"
-lastCommitAt: "2026-11-23T12:31:18Z"
+lastCommitAt: "2026-11-30T07:09:41Z"
 status: "thriving"
 tags: ["needs_contributors", "fork_magnet"]
-healthScore: 89
+healthScore: 91
 undervaluedScore: 84
 maintainers: ["rw-jarvis-bot[bot]", "wjf3121", "cyliu0"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/875864923/75401980-9a68-47bb-b0d8-4c7874e52b4c"

@@ -16,7 +16,7 @@ contributors: 3
 recentReleases: 0
 createdAt: "2022-07-03T21:20:35Z"
 lastCommitAt: "2026-11-16T07:43:51Z"
-status: "thriving"
+status: "quiet"
 tags: ["solo_builder", "fork_magnet"]
 healthScore: 88
 undervaluedScore: 67

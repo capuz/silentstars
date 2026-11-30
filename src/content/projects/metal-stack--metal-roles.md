@@ -10,7 +10,7 @@ languagePcts: [69, 27]
 topics: ["ansible-roles"]
 stars: 5
 forks: 2
-openIssues: 14
+openIssues: 15
 closedIssues: 71
 watchers: 6
 contributors: 24
