@@ -3095,5 +3095,16 @@
       }
     },
     "communityPick": true
+  },
+  {
+    "repo": "jwvanderstam/LocalChat",
+    "slug": "jwvanderstam--localchat",
+    "postedAt": "2026-11-30T14:26:13.044Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n3jwsl6ztc2z",
+        "postedAt": "2026-11-30T14:26:13.044Z"
+      }
+    }
   }
 ]
