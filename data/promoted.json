@@ -186,5 +186,9 @@
   {
     "repo": "HuggingMath/theorem-os",
     "until": "2026-12-30"
+  },
+  {
+    "repo": "lissy93/who-dat",
+    "until": "2026-12-30"
   }
 ]
