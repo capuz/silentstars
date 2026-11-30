@@ -24,6 +24,7 @@ undervaluedScore: 83
 maintainers: ["jwvanderstam", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/a8919d042bf389f155b21f8798f20f0a472cca7dda8e26f8ffb130d431f17fac/jwvanderstam/LocalChat"
 discussionCount: 3
+postedAt: "2026-11-30T14:26:13.044Z"
 ---
 
 # LocalChat

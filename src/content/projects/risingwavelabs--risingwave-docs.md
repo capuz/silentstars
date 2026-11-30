@@ -10,7 +10,7 @@ languages: ["MDX"]
 languagePcts: [100]
 stars: 6
 forks: 19
-openIssues: 191
+openIssues: 192
 closedIssues: 507
 watchers: 7
 contributors: 56

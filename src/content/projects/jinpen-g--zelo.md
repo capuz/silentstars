@@ -17,11 +17,11 @@ watchers: 0
 contributors: 3
 recentReleases: 7
 createdAt: "2026-08-12T17:37:46Z"
-lastCommitAt: "2026-11-29T11:08:03Z"
+lastCommitAt: "2026-11-30T14:52:42Z"
 lastReleaseAt: "2026-11-27T16:22:22Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine"]
-healthScore: 79
+healthScore: 80
 undervaluedScore: 38
 maintainers: ["JinPen-G"]
 openGraphImageUrl: "https://opengraph.githubassets.com/9917908203b45dd476dff9ee0ef256eaef3a4065ad0309a4297e9de6b96385cf/JinPen-G/Zelo"
@@ -32,12 +32,12 @@ postedAt: "2026-11-30T12:50:21.420Z"
 
 # Zelo
 
-**An open-source, multi-tenant SaaS foundation built for AI-native business applications.**
+**An open-source, multi-tenant Business OS foundation (Zelo OS) for interoperable Business Cores and AI-native applications.**
 
-*面向 AI Native 应用的开源多租户 SaaS 底座。*
+*面向多 Core 协同与 AI Native 应用的开源多租户业务操作系统（Zelo OS）底座。*
 
 **English** | [简体中文](https://github.com/JinPen-G/Zelo/blob/HEAD/README.zh-CN.md)
 
 ---
 
-**Zelo** is a standalone, open-source, multi-tenant SaaS foundation. It distills the infrastructure nearly every B2B SaaS product has to rebuild from scratch—authentication, multi-tenancy and organizational RBAC, SaaS subscriptions, a shared admin console, encrypted external integrations, an optional governed AI Native / MCP runtime, and a standardized **pluggable Core lifecycle with independent upgrades**—into a clean, industry-agnostic base.
+**Zelo** is more than a multi-tenant starter kit—it is an open-source **Business OS foundation (`Zelo OS`)** designed so **a single company can power all of its internal and external business systems on one unified Zelo base**.
