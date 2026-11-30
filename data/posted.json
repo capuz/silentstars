@@ -3118,5 +3118,17 @@
       }
     },
     "communityPick": true
+  },
+  {
+    "repo": "lissy93/who-dat",
+    "slug": "lissy93--who-dat",
+    "postedAt": "2026-11-30T19:41:08.315Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n3kifoxj7z2z",
+        "postedAt": "2026-11-30T19:41:08.315Z"
+      }
+    },
+    "communityPick": true
   }
 ]
