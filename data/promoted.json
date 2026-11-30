@@ -194,5 +194,9 @@
   {
     "repo": "thinpack-js/thinpack.js",
     "until": "2026-12-27"
+  },
+  {
+    "repo": "JinPen-G/Zelo",
+    "until": "2026-12-30"
   }
 ]
