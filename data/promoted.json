@@ -182,5 +182,9 @@
   {
     "repo": "JinPen-G/Zelo",
     "until": "2026-12-30"
+  },
+  {
+    "repo": "HuggingMath/theorem-os",
+    "until": "2026-12-30"
   }
 ]
