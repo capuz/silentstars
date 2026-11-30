@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-11-30T15:24:52.797Z",
+  "collectedAt": "2026-11-30T19:36:02.627Z",
   "projects": [
     {
       "repo": "Code-Society-Lab/matrixpy",
@@ -55,9 +55,62 @@
       ]
     },
     {
+      "repo": "Pactwright/Pactwright-studio",
+      "slug": "pactwright--pactwright-studio",
+      "lastCommitAt": "2026-11-30T19:30:31Z",
+      "signals": {
+        "outsidePRsMerged": 30,
+        "outsidePRsCapped": true,
+        "approxKloc": 23
+      },
+      "goodFirstIssueCount": 7,
+      "issues": [
+        {
+          "number": 76,
+          "title": "feat(pact): per-pact page title and Open Graph metadata",
+          "url": "https://github.com/Pactwright/Pactwright-studio/issues/76",
+          "kind": "good first issue",
+          "createdAt": "2026-11-03T17:37:26Z",
+          "comments": 0
+        },
+        {
+          "number": 77,
+          "title": "feat(seo): add robots.txt and a sitemap",
+          "url": "https://github.com/Pactwright/Pactwright-studio/issues/77",
+          "kind": "good first issue",
+          "createdAt": "2026-11-03T17:37:28Z",
+          "comments": 0
+        },
+        {
+          "number": 79,
+          "title": "feat(pact): loading skeleton for the pact page",
+          "url": "https://github.com/Pactwright/Pactwright-studio/issues/79",
+          "kind": "good first issue",
+          "createdAt": "2026-11-03T17:37:32Z",
+          "comments": 0
+        },
+        {
+          "number": 80,
+          "title": "feat(ui): copy buttons for pact IDs, addresses and transaction hashes",
+          "url": "https://github.com/Pactwright/Pactwright-studio/issues/80",
+          "kind": "good first issue",
+          "createdAt": "2026-11-03T17:37:35Z",
+          "comments": 0
+        },
+        {
+          "number": 82,
+          "title": "feat(api): CORS on Studio's public read routes",
+          "url": "https://github.com/Pactwright/Pactwright-studio/issues/82",
+          "kind": "good first issue",
+          "createdAt": "2026-11-03T17:37:40Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
       "repo": "Human-Cognome-Project/human-cognome-project",
       "slug": "human-cognome-project--human-cognome-project",
-      "lastCommitAt": "2026-11-30T15:19:15Z",
+      "lastCommitAt": "2026-11-30T18:02:36Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true
@@ -83,9 +136,61 @@
       ]
     },
     {
+      "repo": "medici-finance/assay",
+      "slug": "medici-finance--assay",
+      "lastCommitAt": "2026-11-30T19:05:14Z",
+      "signals": {
+        "outsidePRsMerged": 30,
+        "outsidePRsCapped": true
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 7897,
+          "title": "Add k8sdockind-mutations.json to the mutation-gate matrix (workflow edit, driver applies)",
+          "url": "https://github.com/medici-finance/assay/issues/7897",
+          "kind": "help wanted",
+          "createdAt": "2026-11-29T18:39:21Z",
+          "comments": 0
+        },
+        {
+          "number": 7878,
+          "title": "Approve the acceptance transitions for the 4 briefs amended in #7868",
+          "url": "https://github.com/medici-finance/assay/issues/7878",
+          "kind": "help wanted",
+          "createdAt": "2026-11-28T20:49:25Z",
+          "comments": 5
+        },
+        {
+          "number": 7785,
+          "title": "Re-run lost-runner build-test shards for #7781 (verifier App lacks actions:write)",
+          "url": "https://github.com/medici-finance/assay/issues/7785",
+          "kind": "help wanted",
+          "createdAt": "2026-11-25T14:33:48Z",
+          "comments": 1
+        },
+        {
+          "number": 6215,
+          "title": "secret scan refuses a Go subtest name that its own exemption text covers",
+          "url": "https://github.com/medici-finance/assay/issues/6215",
+          "kind": "help wanted",
+          "createdAt": "2026-11-11T23:11:38Z",
+          "comments": 3
+        },
+        {
+          "number": 1636,
+          "title": "worker push blocked: origin pushurl is a placeholder, not a real URL",
+          "url": "https://github.com/medici-finance/assay/issues/1636",
+          "kind": "help wanted",
+          "createdAt": "2026-09-24T16:46:38Z",
+          "comments": 2
+        }
+      ]
+    },
+    {
       "repo": "eclipse-score/lifecycle",
       "slug": "eclipse-score--lifecycle",
-      "lastCommitAt": "2026-11-30T14:38:57Z",
+      "lastCommitAt": "2026-11-30T15:22:53Z",
       "signals": {
         "outsidePRsMerged": 29,
         "outsidePRsCapped": false
@@ -187,211 +292,127 @@
       ]
     },
     {
-      "repo": "weizhiao/Relink",
-      "slug": "weizhiao--relink",
-      "lastCommitAt": "2026-11-30T15:21:21Z",
+      "repo": "awslabs/nx-neptune",
+      "slug": "awslabs--nx-neptune",
+      "lastCommitAt": "2026-11-30T19:28:51Z",
       "signals": {
-        "outsidePRsMerged": 20,
+        "outsidePRsMerged": 27,
         "outsidePRsCapped": false,
-        "approxKloc": 36
+        "approxKloc": 49
       },
-      "goodFirstIssueCount": 1,
+      "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 57,
-          "title": "Support DT_PREINIT_ARRAY metadata and execution",
-          "url": "https://github.com/weizhiao/Relink/issues/57",
-          "kind": "good first issue",
-          "createdAt": "2026-05-11T16:04:11Z",
-          "comments": 0
-        },
-        {
-          "number": 54,
-          "title": "Help wanted: BSD mmap backend support",
-          "url": "https://github.com/weizhiao/Relink/issues/54",
+          "number": 578,
+          "title": "Fix: New projection can adopt and reset another projection's graph (graph lookup by name prefix)",
+          "url": "https://github.com/awslabs/nx-neptune/issues/578",
           "kind": "help wanted",
-          "createdAt": "2026-05-10T16:21:51Z",
+          "createdAt": "2026-10-20T18:45:06Z",
+          "comments": 1
+        },
+        {
+          "number": 577,
+          "title": "Fix: Retrying a failed projection imports every edge twice (stale CSVs in staging prefix)",
+          "url": "https://github.com/awslabs/nx-neptune/issues/577",
+          "kind": "help wanted",
+          "createdAt": "2026-10-20T18:45:04Z",
           "comments": 0
         }
       ]
     },
     {
-      "repo": "Altinn/dialogporten",
-      "slug": "altinn--dialogporten",
-      "lastCommitAt": "2026-11-30T14:19:15Z",
+      "repo": "NorthskySocial/northsky-social-app",
+      "slug": "northskysocial--northsky-social-app",
+      "lastCommitAt": "2026-11-30T19:31:08Z",
       "signals": {
-        "outsidePRsMerged": 20,
+        "outsidePRsMerged": 26,
         "outsidePRsCapped": false
       },
       "goodFirstIssueCount": 1,
       "issues": [
         {
-          "number": 2427,
-          "title": "Restrict legal characters in text/plain content fields",
-          "url": "https://github.com/Altinn/dialogporten/issues/2427",
+          "number": 27,
+          "title": "Allow users to submit feedback to userinput.app from within social app",
+          "url": "https://github.com/NorthskySocial/northsky-social-app/issues/27",
           "kind": "good first issue",
-          "createdAt": "2025-06-12T17:25:55Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "horde/imp",
-      "slug": "horde--imp",
-      "lastCommitAt": "2026-11-30T15:15:03Z",
-      "signals": {
-        "outsidePRsMerged": 19,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 2,
-      "issues": [
-        {
-          "number": 133,
-          "title": "Convert IMP colourpickers to browser native",
-          "url": "https://github.com/horde/imp/issues/133",
-          "kind": "good first issue",
-          "createdAt": "2026-11-28T09:42:04Z",
+          "createdAt": "2026-07-29T17:17:31Z",
           "comments": 0
         },
         {
-          "number": 114,
-          "title": "Convert imp from global $conf to ImpConfig",
-          "url": "https://github.com/horde/imp/issues/114",
-          "kind": "good first issue",
-          "createdAt": "2026-09-16T13:39:44Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "torch-spyre/spyre-inference",
-      "slug": "torch-spyre--spyre-inference",
-      "lastCommitAt": "2026-11-30T14:55:06Z",
-      "signals": {
-        "outsidePRsMerged": 16,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 7,
-      "issues": [
-        {
-          "number": 725,
-          "title": "Batch H2D transfers in _build_query_row_tables and attention_mask_tiles_device mirroring",
-          "url": "https://github.com/torch-spyre/spyre-inference/issues/725",
-          "kind": "good first issue",
-          "createdAt": "2026-09-02T00:41:37Z",
-          "comments": 2
-        },
-        {
-          "number": 425,
-          "title": "[quality] TorchSpyreModelRunner.load_model and warming_up_model have no unit test coverage",
-          "url": "https://github.com/torch-spyre/spyre-inference/issues/425",
-          "kind": "good first issue",
-          "createdAt": "2026-07-28T19:10:43Z",
+          "number": 104,
+          "title": "Some instances of Skeet vs. Post not being caught by feature",
+          "url": "https://github.com/NorthskySocial/northsky-social-app/issues/104",
+          "kind": "help wanted",
+          "createdAt": "2026-09-17T06:18:14Z",
           "comments": 1
         },
         {
-          "number": 672,
-          "title": "[Bug]: native rms norm breaks benchmarking",
-          "url": "https://github.com/torch-spyre/spyre-inference/issues/672",
-          "kind": "good first issue",
-          "createdAt": "2026-08-27T14:02:07Z",
-          "comments": 1
-        },
-        {
-          "number": 598,
-          "title": "[Bug]: tiny models rejected with \"0.0 GiB KV cache is needed, which is larger than ... (0.0 GiB)\"",
-          "url": "https://github.com/torch-spyre/spyre-inference/issues/598",
-          "kind": "good first issue",
-          "createdAt": "2026-08-21T19:23:01Z",
+          "number": 99,
+          "title": "Browsing Following results in repeated accounts after the first 100",
+          "url": "https://github.com/NorthskySocial/northsky-social-app/issues/99",
+          "kind": "help wanted",
+          "createdAt": "2026-09-04T19:27:14Z",
           "comments": 2
         },
         {
-          "number": 596,
-          "title": "[Bug]: head_dim padding shim patches nothing for Phi3, making Phi-3-mini unloadable",
-          "url": "https://github.com/torch-spyre/spyre-inference/issues/596",
-          "kind": "good first issue",
-          "createdAt": "2026-08-21T19:22:54Z",
-          "comments": 3
+          "number": 111,
+          "title": "[Blacksky] Posts not loading in saved tab",
+          "url": "https://github.com/NorthskySocial/northsky-social-app/issues/111",
+          "kind": "help wanted",
+          "createdAt": "2026-09-22T11:23:42Z",
+          "comments": 0
         }
       ]
     },
     {
-      "repo": "lukislp/studylife",
-      "slug": "lukislp--studylife",
-      "lastCommitAt": "2026-11-30T15:21:43Z",
+      "repo": "hertz-ai/HARTOS",
+      "slug": "hertz-ai--hartos",
+      "lastCommitAt": "2026-11-30T19:34:32Z",
       "signals": {
-        "outsidePRsMerged": 16,
+        "outsidePRsMerged": 22,
         "outsidePRsCapped": false
       },
       "goodFirstIssueCount": 3,
       "issues": [
         {
-          "number": 431,
-          "title": "README: complete the Project Structure tree",
-          "url": "https://github.com/lukislp/studylife/issues/431",
+          "number": 89,
+          "title": "Comment says central tier refuses to start; the code falls back to flat",
+          "url": "https://github.com/hertz-ai/HARTOS/issues/89",
           "kind": "good first issue",
-          "createdAt": "2026-11-04T18:03:36Z",
+          "createdAt": "2026-07-26T21:38:05Z",
           "comments": 0
         },
         {
-          "number": 430,
-          "title": "check-i18n.py: fail on empty translation values",
-          "url": "https://github.com/lukislp/studylife/issues/430",
+          "number": 88,
+          "title": "get_node_tier() accepts a 'local' topology mode the glossary does not list",
+          "url": "https://github.com/hertz-ai/HARTOS/issues/88",
           "kind": "good first issue",
-          "createdAt": "2026-11-04T18:03:35Z",
+          "createdAt": "2026-07-26T21:37:48Z",
           "comments": 0
         },
         {
-          "number": 429,
-          "title": "Add unit tests for tools/check-date-formats.py",
-          "url": "https://github.com/lukislp/studylife/issues/429",
-          "kind": "good first issue",
-          "createdAt": "2026-11-04T18:03:33Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "hivecommons/hive",
-      "slug": "hivecommons--hive",
-      "lastCommitAt": "2026-11-30T15:11:49Z",
-      "signals": {
-        "outsidePRsMerged": 14,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 19709,
-          "title": "[reviewer] Review backlog (security): Forge PRs now flow into GitHub-client steps later in the eval cycle",
-          "url": "https://github.com/hivecommons/hive/issues/19709",
+          "number": 105,
+          "title": "Design review: tell us what you would have built differently",
+          "url": "https://github.com/hertz-ai/HARTOS/issues/105",
           "kind": "help wanted",
-          "createdAt": "2026-11-24T15:21:33Z",
-          "comments": 6
-        },
-        {
-          "number": 20417,
-          "title": "[scanner] 🌱 test: Forgejo hive lane catalog, contributor-assign, dashboard-hold and ci-state scenarios",
-          "url": "https://github.com/hivecommons/hive/issues/20417",
-          "kind": "help wanted",
-          "createdAt": "2026-11-29T18:05:24Z",
-          "comments": 7
-        },
-        {
-          "number": 20598,
-          "title": "🐛 person's-PR lane write rule: uncovered write paths",
-          "url": "https://github.com/hivecommons/hive/issues/20598",
-          "kind": "help wanted",
-          "createdAt": "2026-11-30T15:05:23Z",
+          "createdAt": "2026-07-27T17:17:32Z",
           "comments": 0
         },
         {
-          "number": 19545,
-          "title": "✨ Egress proxy: refuse lane-authored pushes to a person's PR branch unless merge-method/merge",
-          "url": "https://github.com/hivecommons/hive/issues/19545",
+          "number": 104,
+          "title": "Verify: do three nodes beat one? The convergence threshold (VERIFICATION.md row 16)",
+          "url": "https://github.com/hertz-ai/HARTOS/issues/104",
           "kind": "help wanted",
-          "createdAt": "2026-11-23T14:56:56Z",
-          "comments": 8
+          "createdAt": "2026-07-27T16:03:11Z",
+          "comments": 0
+        },
+        {
+          "number": 103,
+          "title": "Verify: does intelligence compound across nodes? (VERIFICATION.md rows 14-15)",
+          "url": "https://github.com/hertz-ai/HARTOS/issues/103",
+          "kind": "help wanted",
+          "createdAt": "2026-07-27T15:59:14Z",
+          "comments": 0
         }
       ]
     },
@@ -419,7 +440,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-11-30T15:03:52Z",
+      "lastCommitAt": "2026-11-30T19:33:23Z",
       "signals": {
         "outsidePRsMerged": 6,
         "outsidePRsCapped": false
@@ -439,7 +460,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-11-30T15:03:52Z",
+      "lastCommitAt": "2026-11-30T19:34:42Z",
       "signals": {
         "outsidePRsMerged": 6,
         "outsidePRsCapped": false
@@ -457,9 +478,29 @@
       ]
     },
     {
+      "repo": "aiwaf-project/aiwaf",
+      "slug": "aiwaf-project--aiwaf",
+      "lastCommitAt": "2026-11-30T19:30:40Z",
+      "signals": {
+        "outsidePRsMerged": 5,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 37,
+          "title": "Log parsers ignore timezone offsets in timestamps",
+          "url": "https://github.com/aiwaf-project/aiwaf/issues/37",
+          "kind": "good first issue",
+          "createdAt": "2026-11-05T16:39:02Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
       "repo": "farena-ai/noetrel",
       "slug": "farena-ai--noetrel",
-      "lastCommitAt": "2026-11-30T13:57:27Z",
+      "lastCommitAt": "2026-11-30T19:12:31Z",
       "signals": {
         "outsidePRsMerged": 4,
         "outsidePRsCapped": false
@@ -504,6 +545,34 @@
           "url": "https://github.com/farena-ai/noetrel/issues/6",
           "kind": "good first issue",
           "createdAt": "2026-10-28T03:19:42Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "hatchlight/hatchlight",
+      "slug": "hatchlight--hatchlight",
+      "lastCommitAt": "2026-11-30T19:30:17Z",
+      "signals": {
+        "outsidePRsMerged": 4,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 38,
+          "title": "Sign the Windows and macOS installers",
+          "url": "https://github.com/hatchlight/hatchlight/issues/38",
+          "kind": "help wanted",
+          "createdAt": "2026-11-24T03:39:11Z",
+          "comments": 0
+        },
+        {
+          "number": 37,
+          "title": "Run models on your computer on Intel Macs",
+          "url": "https://github.com/hatchlight/hatchlight/issues/37",
+          "kind": "help wanted",
+          "createdAt": "2026-11-24T03:39:08Z",
           "comments": 0
         }
       ]
@@ -561,22 +630,22 @@
       ]
     },
     {
-      "repo": "InfiniteZeroFoundation/DevNet",
-      "slug": "infinitezerofoundation--devnet",
-      "lastCommitAt": "2026-11-30T15:10:23Z",
+      "repo": "SysAdminDoc/CallShield",
+      "slug": "sysadmindoc--callshield",
+      "lastCommitAt": "2026-11-30T19:33:43Z",
       "signals": {
         "outsidePRsMerged": 3,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 3,
+      "goodFirstIssueCount": 1,
       "issues": [
         {
-          "number": 240,
-          "title": "Deeper guide: FL algorithms, FL setups, and worked sketches beyond MNIST",
-          "url": "https://github.com/InfiniteZeroFoundation/DevNet/issues/240",
+          "number": 7,
+          "title": "Simplified Chinese translation exists in a fork, plus a general translation call",
+          "url": "https://github.com/SysAdminDoc/CallShield/issues/7",
           "kind": "good first issue",
-          "createdAt": "2026-10-07T20:39:04Z",
-          "comments": 0
+          "createdAt": "2026-07-30T16:02:10Z",
+          "comments": 5
         }
       ]
     },
@@ -666,168 +735,30 @@
       ]
     },
     {
-      "repo": "triwaca/openDecabot",
-      "slug": "triwaca--opendecabot",
-      "lastCommitAt": "2026-11-30T15:16:01Z",
-      "signals": {
-        "outsidePRsMerged": 1,
-        "outsidePRsCapped": false,
-        "approxKloc": 7
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 6,
-          "title": "Criação de acessórios em 3D para modalidade estoura-balão",
-          "url": "https://github.com/triwaca/openDecabot/issues/6",
-          "kind": "good first issue",
-          "createdAt": "2026-03-20T23:19:54Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "Dodaios/Dodaios",
-      "slug": "dodaios--dodaios",
-      "lastCommitAt": "2026-11-30T14:53:26Z",
-      "signals": {
-        "outsidePRsMerged": 1,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 859,
-          "title": "Rename migration: retire the Personal Jarvis names step by step",
-          "url": "https://github.com/Dodaios/Dodaios/issues/859",
-          "kind": "help wanted",
-          "createdAt": "2026-10-26T13:59:25Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "kunkka19xx/lgtm",
-      "slug": "kunkka19xx--lgtm",
-      "lastCommitAt": "2026-10-22T15:23:35Z",
-      "signals": {
-        "outsidePRsMerged": 1,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 3,
-          "title": "[Help] Testing",
-          "url": "https://github.com/kunkka19xx/lgtm/issues/3",
-          "kind": "help wanted",
-          "createdAt": "2026-09-05T07:20:12Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "Krishnarajan7/Liova",
-      "slug": "krishnarajan7--liova",
-      "lastCommitAt": "2026-11-30T15:15:05Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false,
-        "approxKloc": 49
-      },
-      "goodFirstIssueCount": 6,
-      "issues": [
-        {
-          "number": 11,
-          "title": "Release: a designed DMG install window",
-          "url": "https://github.com/Krishnarajan7/Liova/issues/11",
-          "kind": "good first issue",
-          "createdAt": "2026-10-18T08:32:25Z",
-          "comments": 0
-        },
-        {
-          "number": 6,
-          "title": "Test Liova on Intel Macs, Macs without a notch, and external displays",
-          "url": "https://github.com/Krishnarajan7/Liova/issues/6",
-          "kind": "good first issue",
-          "createdAt": "2026-10-18T07:50:36Z",
-          "comments": 0
-        },
-        {
-          "number": 4,
-          "title": "Shelf: Quick Look preview for files",
-          "url": "https://github.com/Krishnarajan7/Liova/issues/4",
-          "kind": "good first issue",
-          "createdAt": "2026-10-18T07:50:33Z",
-          "comments": 0
-        },
-        {
-          "number": 3,
-          "title": "Timers: let people name a timer",
-          "url": "https://github.com/Krishnarajan7/Liova/issues/3",
-          "kind": "good first issue",
-          "createdAt": "2026-10-18T07:50:31Z",
-          "comments": 0
-        },
-        {
-          "number": 2,
-          "title": "Now Playing: show which app is playing",
-          "url": "https://github.com/Krishnarajan7/Liova/issues/2",
-          "kind": "good first issue",
-          "createdAt": "2026-10-18T07:50:30Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "mizchi/zust",
-      "slug": "mizchi--zust",
-      "lastCommitAt": "2026-11-30T15:15:31Z",
+      "repo": "OliverRomhagen/vrigstad-joyride",
+      "slug": "oliverromhagen--vrigstad-joyride",
+      "lastCommitAt": "2026-11-30T18:32:48Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 6,
+      "goodFirstIssueCount": 4,
       "issues": [
         {
-          "number": 242,
-          "title": "E0255 false positive: `pub use std::fmt::write;` beside an exported `write!` macro",
-          "url": "https://github.com/mizchi/zust/issues/242",
+          "number": 135,
+          "title": "Backgränd 6 is a safehouse",
+          "url": "https://github.com/OliverRomhagen/vrigstad-joyride/issues/135",
           "kind": "good first issue",
-          "createdAt": "2026-11-26T11:05:22Z",
+          "createdAt": "2026-11-13T15:13:50Z",
+          "comments": 0
+        },
+        {
+          "number": 68,
+          "title": "If the game script fails to load, the page shows an error instead of a dead Start button",
+          "url": "https://github.com/OliverRomhagen/vrigstad-joyride/issues/68",
+          "kind": "good first issue",
+          "createdAt": "2026-11-12T12:46:41Z",
           "comments": 1
-        },
-        {
-          "number": 310,
-          "title": "Recursion-limit error: name the originating call by position, not the first macro call on its line",
-          "url": "https://github.com/mizchi/zust/issues/310",
-          "kind": "good first issue",
-          "createdAt": "2026-11-27T13:29:26Z",
-          "comments": 1
-        },
-        {
-          "number": 274,
-          "title": "Miscompile: `#[derive(Default)]` on an enum takes the first variant and ignores `#[default]` on a later one",
-          "url": "https://github.com/mizchi/zust/issues/274",
-          "kind": "good first issue",
-          "createdAt": "2026-11-26T17:20:54Z",
-          "comments": 0
-        },
-        {
-          "number": 246,
-          "title": "unused_parens: remaining missed cases after #244",
-          "url": "https://github.com/mizchi/zust/issues/246",
-          "kind": "good first issue",
-          "createdAt": "2026-11-26T12:09:18Z",
-          "comments": 0
-        },
-        {
-          "number": 245,
-          "title": "E0080 in constants: remaining placement gaps after #238",
-          "url": "https://github.com/mizchi/zust/issues/245",
-          "kind": "good first issue",
-          "createdAt": "2026-11-26T11:32:54Z",
-          "comments": 0
         }
       ]
     },
@@ -861,9 +792,9 @@
       ]
     },
     {
-      "repo": "foam-foundation/foam3",
-      "slug": "foam-foundation--foam3",
-      "lastCommitAt": "2026-11-30T15:05:18Z",
+      "repo": "ashlrai/phantom",
+      "slug": "ashlrai--phantom",
+      "lastCommitAt": "2026-11-30T19:25:48Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
@@ -871,27 +802,87 @@
       "goodFirstIssueCount": 3,
       "issues": [
         {
-          "number": 5561,
-          "title": "Status enum pills: use sentence case for every label",
-          "url": "https://github.com/foam-foundation/foam3/issues/5561",
+          "number": 8585,
+          "title": "Point CONTRIBUTING.md at the Code of Conduct and starter-issue searches",
+          "url": "https://github.com/ashlrai/phantom/issues/8585",
           "kind": "good first issue",
-          "createdAt": "2026-09-22T03:17:46Z",
+          "createdAt": "2026-11-24T07:40:50Z",
           "comments": 0
         },
         {
-          "number": 5540,
-          "title": "Foam Foundation github pages landing page url redirect",
-          "url": "https://github.com/foam-foundation/foam3/issues/5540",
+          "number": 8582,
+          "title": "Add a Good first issue template under .github/ISSUE_TEMPLATE",
+          "url": "https://github.com/ashlrai/phantom/issues/8582",
           "kind": "good first issue",
-          "createdAt": "2026-09-20T21:35:54Z",
+          "createdAt": "2026-11-24T07:40:48Z",
           "comments": 0
         },
         {
-          "number": 5421,
-          "title": "U2: ( enhancement ) copyable icon should be configurable",
-          "url": "https://github.com/foam-foundation/foam3/issues/5421",
+          "number": 8581,
+          "title": "Add an issue-template chooser config with a security contact link",
+          "url": "https://github.com/ashlrai/phantom/issues/8581",
           "kind": "good first issue",
-          "createdAt": "2026-09-04T18:25:34Z",
+          "createdAt": "2026-11-24T07:40:47Z",
+          "comments": 0
+        },
+        {
+          "number": 8584,
+          "title": "Verify and close leftover GitHub milestones M83, M85, M86, and M87",
+          "url": "https://github.com/ashlrai/phantom/issues/8584",
+          "kind": "help wanted",
+          "createdAt": "2026-11-24T07:40:49Z",
+          "comments": 0
+        },
+        {
+          "number": 8583,
+          "title": "phm release notes --repo fails to read published tags that gh can see",
+          "url": "https://github.com/ashlrai/phantom/issues/8583",
+          "kind": "help wanted",
+          "createdAt": "2026-11-24T07:40:48Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "arpitpatel25/ReadAnyDoc",
+      "slug": "arpitpatel25--readanydoc",
+      "lastCommitAt": "2026-11-30T19:27:57Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 3,
+      "issues": [
+        {
+          "number": 5,
+          "title": "LangChain / LlamaIndex: load a whole folder or glob",
+          "url": "https://github.com/arpitpatel25/ReadAnyDoc/issues/5",
+          "kind": "good first issue",
+          "createdAt": "2026-11-15T07:09:45Z",
+          "comments": 0
+        },
+        {
+          "number": 4,
+          "title": "CLI: accept a pydantic class for --schema (module:Class)",
+          "url": "https://github.com/arpitpatel25/ReadAnyDoc/issues/4",
+          "kind": "good first issue",
+          "createdAt": "2026-11-15T07:09:43Z",
+          "comments": 0
+        },
+        {
+          "number": 8,
+          "title": "Benchmark a second model (GPT or a self-hosted vision model)",
+          "url": "https://github.com/arpitpatel25/ReadAnyDoc/issues/8",
+          "kind": "help wanted",
+          "createdAt": "2026-11-15T07:09:51Z",
+          "comments": 0
+        },
+        {
+          "number": 6,
+          "title": "MCP server: accept https URLs as well as local paths",
+          "url": "https://github.com/arpitpatel25/ReadAnyDoc/issues/6",
+          "kind": "help wanted",
+          "createdAt": "2026-11-15T07:09:48Z",
           "comments": 0
         }
       ]
@@ -925,22 +916,30 @@
       ]
     },
     {
-      "repo": "Munich-Quantum-Software-Stack/MQSS-Quantum-Compilation-Suite",
-      "slug": "munich-quantum-software-stack--mqss-quantum-compilation-suite",
-      "lastCommitAt": "2026-11-30T15:16:38Z",
+      "repo": "larchanka/ppc-code-ai-agent",
+      "slug": "larchanka--ppc-code-ai-agent",
+      "lastCommitAt": "2026-11-30T19:29:54Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false,
-        "approxKloc": 16
+        "approxKloc": 24
       },
       "goodFirstIssueCount": 2,
       "issues": [
         {
-          "number": 49,
-          "title": "Connect the Compilation Suite with the MQSS Benchmarking Framework",
-          "url": "https://github.com/Munich-Quantum-Software-Stack/MQSS-Quantum-Compilation-Suite/issues/49",
+          "number": 44,
+          "title": "Refactor env_fallback() Helper in src/header.pl",
+          "url": "https://github.com/larchanka/ppc-code-ai-agent/issues/44",
           "kind": "good first issue",
-          "createdAt": "2026-08-07T07:06:16Z",
+          "createdAt": "2026-11-30T19:13:10Z",
+          "comments": 0
+        },
+        {
+          "number": 37,
+          "title": "Change name from 'CodeAgent' to 'PPCodeAgent'",
+          "url": "https://github.com/larchanka/ppc-code-ai-agent/issues/37",
+          "kind": "good first issue",
+          "createdAt": "2026-11-29T22:03:41Z",
           "comments": 0
         }
       ]
@@ -1033,6 +1032,78 @@
           "kind": "help wanted",
           "createdAt": "2026-08-05T04:06:19Z",
           "comments": 5
+        }
+      ]
+    },
+    {
+      "repo": "mrveiss/AutoBot-AI",
+      "slug": "mrveiss--autobot-ai",
+      "lastCommitAt": "2026-11-30T19:24:07Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 18779,
+          "title": "i18n(ur): translate AutoBot into Urdu — pick one section per PR",
+          "url": "https://github.com/mrveiss/AutoBot-AI/issues/18779",
+          "kind": "help wanted",
+          "createdAt": "2026-10-17T22:01:54Z",
+          "comments": 1
+        },
+        {
+          "number": 18778,
+          "title": "i18n(pt): translate AutoBot into Portuguese — pick one section per PR",
+          "url": "https://github.com/mrveiss/AutoBot-AI/issues/18778",
+          "kind": "help wanted",
+          "createdAt": "2026-10-17T22:01:49Z",
+          "comments": 1
+        },
+        {
+          "number": 18777,
+          "title": "i18n(pl): translate AutoBot into Polish — pick one section per PR",
+          "url": "https://github.com/mrveiss/AutoBot-AI/issues/18777",
+          "kind": "help wanted",
+          "createdAt": "2026-10-17T22:01:44Z",
+          "comments": 1
+        },
+        {
+          "number": 18776,
+          "title": "i18n(lv): translate AutoBot into Latvian — pick one section per PR",
+          "url": "https://github.com/mrveiss/AutoBot-AI/issues/18776",
+          "kind": "help wanted",
+          "createdAt": "2026-10-17T22:01:38Z",
+          "comments": 1
+        },
+        {
+          "number": 18775,
+          "title": "i18n(he): translate AutoBot into Hebrew — pick one section per PR",
+          "url": "https://github.com/mrveiss/AutoBot-AI/issues/18775",
+          "kind": "help wanted",
+          "createdAt": "2026-10-17T22:01:31Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
+      "repo": "adamdecaf/trustprune",
+      "slug": "adamdecaf--trustprune",
+      "lastCommitAt": "2026-11-30T19:28:26Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 8,
+          "title": "store: windows support (XP?, 7, 8, 8.1, 10)",
+          "url": "https://github.com/adamdecaf/trustprune/issues/8",
+          "kind": "help wanted",
+          "createdAt": "2017-10-14T19:03:50Z",
+          "comments": 8
         }
       ]
     }

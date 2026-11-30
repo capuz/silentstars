@@ -28,6 +28,7 @@ undervaluedScore: 68
 maintainers: ["LikC1606", "o06660o"]
 openGraphImageUrl: "https://opengraph.githubassets.com/f6c4047b326d7c800a8048b09675801df49491aca1a2eee76aee204b8dd83db0/HuggingMath/theorem-os"
 promoted: true
+postedAt: "2026-11-30T15:29:55.221Z"
 ---
 
 由<a href="https://www.westlake.edu.cn/">西湖大学</a>

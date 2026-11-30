@@ -11,12 +11,12 @@ languagePcts: [100]
 stars: 6
 forks: 19
 openIssues: 192
-closedIssues: 507
+closedIssues: 508
 watchers: 7
 contributors: 56
 recentReleases: 0
 createdAt: "2024-10-21T02:01:43Z"
-lastCommitAt: "2026-11-30T07:09:41Z"
+lastCommitAt: "2026-11-30T17:57:34Z"
 status: "thriving"
 tags: ["needs_contributors", "fork_magnet"]
 healthScore: 91

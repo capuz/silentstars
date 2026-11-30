@@ -9,22 +9,22 @@ language: "HTML"
 languages: ["HTML", "JavaScript"]
 languagePcts: [49, 34]
 topics: ["android-tv", "pwa", "streaming", "anime", "family", "fire-tv", "free", "home-cinema", "iptv", "live-tv"]
-stars: 73
+stars: 74
 forks: 5
-openIssues: 1
+openIssues: 2
 closedIssues: 6
 watchers: 0
 contributors: 2
 recentReleases: 10
 createdAt: "2026-10-26T02:25:02Z"
-lastCommitAt: "2026-11-30T13:48:39Z"
+lastCommitAt: "2026-11-30T19:17:02Z"
 lastReleaseAt: "2026-11-08T03:00:10Z"
 status: "newborn"
-tags: ["solo_builder", "hidden_gem", "funded", "release_machine"]
-healthScore: 97
-undervaluedScore: 41
-maintainers: ["itbelikethatbruh", "claude"]
-openGraphImageUrl: "https://opengraph.githubassets.com/6feaee55a21b1386fee136302ca7a525949ff2f1c26ff5d692037fb607d45a3c/itbelikethatbruh/MKCinema"
+tags: ["hidden_gem", "funded", "release_machine"]
+healthScore: 95
+undervaluedScore: 40
+maintainers: ["claude", "itbelikethatbruh"]
+openGraphImageUrl: "https://opengraph.githubassets.com/9b9b0e4039363bae46409a3b0f320bc30cd54facb41064a943896fa26a8bb5a3/itbelikethatbruh/MKCinema"
 fundingLinks: ["KO_FI:https://ko-fi.com/mkcinema"]
 promoted: true
 postedAt: "2026-11-11T17:36:20.558Z"

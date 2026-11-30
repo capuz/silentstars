@@ -11,7 +11,7 @@ languagePcts: [70, 29]
 topics: ["ai-agents", "code-intelligence", "developer-tools", "github-actions", "llm", "mcp", "mcp-server", "microservices", "rust", "static-analysis"]
 stars: 6
 forks: 1
-openIssues: 1645
+openIssues: 1646
 closedIssues: 906
 watchers: 1
 contributors: 3

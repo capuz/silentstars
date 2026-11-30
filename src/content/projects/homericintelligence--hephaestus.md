@@ -11,16 +11,16 @@ languagePcts: [99]
 stars: 7
 forks: 1
 openIssues: 3
-closedIssues: 1839
+closedIssues: 1840
 watchers: 0
 contributors: 5
 recentReleases: 0
 createdAt: "2025-12-29T19:05:37Z"
-lastCommitAt: "2026-11-29T21:41:57Z"
+lastCommitAt: "2026-11-30T19:14:53Z"
 lastReleaseAt: "2026-06-13T03:34:21Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 99
+healthScore: 100
 undervaluedScore: 77
 maintainers: ["mvillmow", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/5170c0fbe0efad15d782c3c69a1ca0a931a0a23f552db7ff7a9c797b517090fa/HomericIntelligence/Hephaestus"

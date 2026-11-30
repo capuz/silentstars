@@ -1,7 +1,7 @@
 ---
 repo: "JinPen-G/Zelo"
 name: "Zelo"
-description: "Open-source multi-tenant SaaS foundation (TypeScript, NestJS, React 19, Prisma). Auth, org RBAC, shared admin console, pluggable business Cores & optional governed AI Native / MCP. 面向 AI Native 的开源多租户 SaaS 底座。"
+description: "Zelo OS is an open-source, multi-tenant Business OS foundation for interoperable Business Cores and AI-native applications. TypeScript, NestJS, React and Prisma. AI Native and MCP are optional. 开源多租户 Business OS 底座。"
 readmeQualityOk: true
 url: "https://github.com/JinPen-G/Zelo"
 homepage: "https://jinpen-g.github.io/Zelo-website/"
@@ -24,7 +24,7 @@ tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine"]
 healthScore: 80
 undervaluedScore: 38
 maintainers: ["JinPen-G"]
-openGraphImageUrl: "https://opengraph.githubassets.com/9917908203b45dd476dff9ee0ef256eaef3a4065ad0309a4297e9de6b96385cf/JinPen-G/Zelo"
+openGraphImageUrl: "https://opengraph.githubassets.com/eaf7633e9985eb06c3fb4eb033b89fd566bf5f21a7fed28d8bf071cf897b6376/JinPen-G/Zelo"
 discussionCount: 3
 promoted: true
 postedAt: "2026-11-30T12:50:21.420Z"

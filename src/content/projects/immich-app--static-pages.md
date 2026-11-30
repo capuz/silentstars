@@ -9,14 +9,14 @@ language: "TypeScript"
 languages: ["TypeScript", "Svelte"]
 languagePcts: [49, 48]
 stars: 18
-forks: 84
+forks: 85
 openIssues: 1
 closedIssues: 6
 watchers: 3
 contributors: 116
 recentReleases: 0
 createdAt: "2024-07-01T17:38:28Z"
-lastCommitAt: "2026-11-30T12:30:18Z"
+lastCommitAt: "2026-11-30T17:01:59Z"
 lastReleaseAt: "2026-06-15T18:35:17Z"
 status: "thriving"
 tags: ["hidden_gem", "funded", "fork_magnet"]

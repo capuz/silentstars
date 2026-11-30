@@ -9,13 +9,13 @@ languages: ["C++", "Python"]
 languagePcts: [64, 26]
 stars: 7
 forks: 4
-openIssues: 37
+openIssues: 38
 closedIssues: 73
 watchers: 3
 contributors: 3
 recentReleases: 0
 createdAt: "2026-01-18T19:12:01Z"
-lastCommitAt: "2026-11-30T15:19:15Z"
+lastCommitAt: "2026-11-30T18:02:36Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem"]
 healthScore: 93

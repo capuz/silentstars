@@ -11,7 +11,7 @@ languagePcts: [89]
 topics: ["ai-agents", "antigravity", "claude", "code-review", "codex", "coding-agent", "devtools", "github-automation", "github-bot", "mistral"]
 stars: 45
 forks: 10
-openIssues: 86
+openIssues: 87
 closedIssues: 1602
 watchers: 1
 contributors: 5
@@ -21,7 +21,7 @@ lastCommitAt: "2026-11-30T00:25:42Z"
 lastReleaseAt: "2026-08-13T00:09:34Z"
 status: "thriving"
 tags: ["hidden_gem"]
-healthScore: 99
+healthScore: 98
 undervaluedScore: 59
 maintainers: ["integry", "propr-dev[bot]", "proprdev"]
 openGraphImageUrl: "https://opengraph.githubassets.com/6fcb35e1559707750d03003ded1b7ac91bb9fdabfa5223c7be0d096fa2c40354/integry/propr"

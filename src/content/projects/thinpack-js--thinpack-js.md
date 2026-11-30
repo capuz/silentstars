@@ -10,7 +10,7 @@ languagePcts: [71, 29]
 topics: ["bundler", "executable", "nodejs", "quickjs", "rust", "single-file", "v8"]
 stars: 7
 forks: 1
-openIssues: 8
+openIssues: 9
 closedIssues: 102
 watchers: 1
 contributors: 2

@@ -17,12 +17,12 @@ watchers: 1
 contributors: 2
 recentReleases: 0
 createdAt: "2024-06-04T23:55:48Z"
-lastCommitAt: "2026-11-30T15:22:04Z"
+lastCommitAt: "2026-11-30T17:12:46Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "under_pressure"]
 healthScore: 99
 undervaluedScore: 83
-maintainers: ["amedee", "github-actions[bot]", "Copilot"]
+maintainers: ["amedee", "github-actions[bot]", "pre-commit-ci[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/487d94e3a3216ac531f259458720c586f43570fb4d6c700a32f2ff1c6f3ed611/amedee/ansible-servers"
 postedAt: "2026-10-07T10:37:46.775Z"
 ---

@@ -14,10 +14,10 @@ forks: 1
 openIssues: 0
 closedIssues: 1
 watchers: 1
-contributors: 8
+contributors: 7
 recentReleases: 0
 createdAt: "2020-09-25T14:30:05Z"
-lastCommitAt: "2026-11-30T15:19:58Z"
+lastCommitAt: "2026-11-30T19:34:12Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "legacy_hero"]
 healthScore: 98

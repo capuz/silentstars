@@ -18,7 +18,7 @@ createdAt: "2026-11-10T13:31:37Z"
 lastCommitAt: "2026-11-30T05:46:23Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 89
+healthScore: 82
 undervaluedScore: 35
 maintainers: ["GSX-Eis"]
 openGraphImageUrl: "https://opengraph.githubassets.com/46f80cafbbbc7795cd31943c1d0db566fe147d82a7efad56fbc2e7f96e28fc6f/GSX-Eis/jq-factor-lab"
