@@ -5,7 +5,7 @@ description: "🚀 Everything a developer needs in 2027 tools, AI resources, roa
 readmeQualityOk: true
 url: "https://github.com/DMS-Menula/developer-starter-pack-2027"
 topics: ["2026", "ai-tools", "beginners", "developer", "javascript", "learning", "opensource", "react", "resources", "starter-kit"]
-stars: 90
+stars: 91
 forks: 15
 openIssues: 0
 closedIssues: 1

@@ -14,13 +14,13 @@ openIssues: 0
 closedIssues: 0
 watchers: 0
 contributors: 1
-recentReleases: 8
+recentReleases: 9
 createdAt: "2026-10-27T23:20:09Z"
-lastCommitAt: "2026-11-20T19:04:38Z"
-lastReleaseAt: "2026-11-20T19:09:56Z"
+lastCommitAt: "2026-11-30T22:44:42Z"
+lastReleaseAt: "2026-11-30T22:46:16Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 75
+healthScore: 78
 undervaluedScore: 50
 maintainers: ["anderbytes"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1436381970/7a05b60d-de1e-427b-be5c-c8c2e64ba752"

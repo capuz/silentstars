@@ -9,7 +9,7 @@ language: "HTML"
 languages: ["HTML", "JavaScript"]
 languagePcts: [49, 34]
 topics: ["android-tv", "pwa", "streaming", "anime", "family", "fire-tv", "free", "home-cinema", "iptv", "live-tv"]
-stars: 74
+stars: 76
 forks: 5
 openIssues: 2
 closedIssues: 6
@@ -17,21 +17,21 @@ watchers: 0
 contributors: 2
 recentReleases: 10
 createdAt: "2026-10-26T02:25:02Z"
-lastCommitAt: "2026-11-30T19:17:02Z"
+lastCommitAt: "2026-12-01T07:33:05Z"
 lastReleaseAt: "2026-11-08T03:00:10Z"
 status: "newborn"
 tags: ["hidden_gem", "funded", "release_machine"]
 healthScore: 95
-undervaluedScore: 40
+undervaluedScore: 39
 maintainers: ["claude", "itbelikethatbruh"]
-openGraphImageUrl: "https://opengraph.githubassets.com/9b9b0e4039363bae46409a3b0f320bc30cd54facb41064a943896fa26a8bb5a3/itbelikethatbruh/MKCinema"
+openGraphImageUrl: "https://opengraph.githubassets.com/8a63e8768735dae26419ac392fe20c505e0a7bb618ec2e79cec0c91486a44c6c/itbelikethatbruh/MKCinema"
 fundingLinks: ["KO_FI:https://ko-fi.com/mkcinema"]
 promoted: true
 postedAt: "2026-11-11T17:36:20.558Z"
 ---
 
-MKV, Dolby, DTS and TrueHD right in your browser, the full app on iPhone and iPad with no App Store,<br>
-  and a free home cinema for the whole family on every screen you own.
+The all-in-one cinema player. MKV with Dolby, DTS and TrueHD in any browser, 4K HDR, Smart Play,<br>
+  AI captions, watch parties, live TV and your own files, free on every screen you own.
 
 ## Plays what browsers can't
 

@@ -9,22 +9,22 @@ language: "JavaScript"
 languages: ["JavaScript", "TypeScript"]
 languagePcts: [50, 46]
 topics: ["ai-agents", "mcp", "multi-tenant", "nestjs", "plugin-system", "react", "saas", "typescript", "admin-dashboard", "ai-native"]
-stars: 42
+stars: 43
 forks: 10
-openIssues: 2
+openIssues: 3
 closedIssues: 0
 watchers: 0
 contributors: 3
 recentReleases: 7
 createdAt: "2026-08-12T17:37:46Z"
-lastCommitAt: "2026-11-30T14:52:42Z"
+lastCommitAt: "2026-12-01T06:58:51Z"
 lastReleaseAt: "2026-11-27T16:22:22Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine"]
 healthScore: 80
-undervaluedScore: 38
+undervaluedScore: 37
 maintainers: ["JinPen-G"]
-openGraphImageUrl: "https://opengraph.githubassets.com/eaf7633e9985eb06c3fb4eb033b89fd566bf5f21a7fed28d8bf071cf897b6376/JinPen-G/Zelo"
+openGraphImageUrl: "https://opengraph.githubassets.com/0bf1c1568ee66ca2b7485c4d69d22379270dcbdca538171fa5bbf76274e259a0/JinPen-G/Zelo"
 discussionCount: 3
 promoted: true
 postedAt: "2026-11-30T12:50:21.420Z"
@@ -40,4 +40,6 @@ postedAt: "2026-11-30T12:50:21.420Z"
 
 ---
 
-**Zelo** is more than a multi-tenant starter kit—it is an open-source **Business OS foundation (`Zelo OS`)** designed so **a single company can power all of its internal and external business systems on one unified Zelo base**.
+**Zelo** has one clear goal: **let a single company build and run all of its internal and external business systems on one unified Zelo OS foundation**—internally covering Rental, CRM, TMS, WMS, ERP, and Ticketing, and externally powering branded storefronts, enterprise customer portals, Mini Programs, and governed open APIs.
+
+Each domain plugs in as an autonomous **Core (business package)**. **Employees and users never have to sign out across disconnected tools—they switch workspaces and business domains inside one Zelo shell according to their granted permissions.** The base owns identity, RBAC, canonical object references, reliable events, automation, and optional AI/MCP control planes—**enabling safe cross-Core data interoperability without ever trespassing on any Core's data sovereignty.** The base boots, builds, and exports cleanly with zero Cores installed.

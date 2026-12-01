@@ -5,25 +5,25 @@ description: "It coordinates multiple AI agents to solve a problem independently
 readmeQualityOk: true
 url: "https://github.com/anubhab7105/Assembly"
 homepage: "https://assembly-murex.vercel.app"
-language: "TypeScript"
-languages: ["TypeScript", "Python"]
-languagePcts: [53, 37]
+language: "Python"
+languages: ["Python", "TypeScript"]
+languagePcts: [50, 37]
 topics: ["multi-agent-ai", "open-source", "python", "ai-agents", "fastapi", "llm-orchestration", "nextjs", "typescript"]
 stars: 8
 forks: 9
-openIssues: 22
-closedIssues: 46
+openIssues: 21
+closedIssues: 47
 watchers: 0
 contributors: 11
 recentReleases: 0
 createdAt: "2026-08-15T21:36:42Z"
-lastCommitAt: "2026-11-30T10:33:17Z"
+lastCommitAt: "2026-11-30T21:36:01Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "fork_magnet"]
-healthScore: 92
+healthScore: 93
 undervaluedScore: 67
-maintainers: ["anubhab7105", "dipanjann804-svg"]
-openGraphImageUrl: "https://opengraph.githubassets.com/31bb04f23859e83900258afe423d677c78717f76623a560912874750727625d0/anubhab7105/Assembly"
+maintainers: ["anubhab7105", "shraoshi-2006", "dipanjann804-svg"]
+openGraphImageUrl: "https://opengraph.githubassets.com/1e82ef67ae3469a4408eae87491ee9092d3128088bdf0c236115c27c992f69b5/anubhab7105/Assembly"
 discussionCount: 1
 postedAt: "2026-11-27T13:08:11.077Z"
 ---

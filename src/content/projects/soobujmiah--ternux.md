@@ -15,13 +15,13 @@ openIssues: 0
 closedIssues: 0
 watchers: 0
 contributors: 4
-recentReleases: 5
+recentReleases: 6
 createdAt: "2026-08-13T01:02:33Z"
-lastCommitAt: "2026-11-30T19:12:17Z"
-lastReleaseAt: "2026-11-06T22:21:45Z"
+lastCommitAt: "2026-11-30T20:53:33Z"
+lastReleaseAt: "2026-11-30T20:26:34Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 90
+healthScore: 89
 undervaluedScore: 60
 maintainers: ["soobujmiah"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1332570864/2bdbb754-fc2d-4962-b9f0-040c6910494e"

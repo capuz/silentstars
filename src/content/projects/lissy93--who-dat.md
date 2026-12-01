@@ -27,6 +27,7 @@ maintainers: ["lissy93", "dependabot[bot]", "NotAFlightRisk"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/739454344/acef10a2-609b-4193-8d63-2c0357280428"
 fundingLinks: ["GITHUB:https://github.com/lissy93"]
 promoted: true
+postedAt: "2026-11-30T19:41:08.315Z"
 ---
 
 🔎 A really complete domain lookup (RDAP + WHOIS) API for maximum TLD support

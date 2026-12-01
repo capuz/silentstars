@@ -8,7 +8,7 @@ language: "TypeScript"
 languages: ["TypeScript", "Python"]
 languagePcts: [47, 46]
 topics: ["test-management", "test-case-management", "qa", "software-testing", "test-automation", "self-hosted", "open-source", "quality-assurance", "playwright", "bug-tracking"]
-stars: 4
+stars: 7
 forks: 0
 openIssues: 0
 closedIssues: 0
@@ -19,10 +19,10 @@ createdAt: "2026-07-12T17:52:32Z"
 lastCommitAt: "2026-11-23T12:15:40Z"
 lastReleaseAt: "2026-10-18T18:32:41Z"
 status: "thriving"
-tags: ["solo_builder", "hidden_gem"]
+tags: ["hidden_gem"]
 healthScore: 82
-undervaluedScore: 48
-maintainers: ["Codificadito"]
+undervaluedScore: 45
+maintainers: ["tecjosezuniga-arch", "Codificadito"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1298503003/5f3665f2-1895-49e7-bcca-230ac924b1cc"
 promoted: true
 postedAt: "2026-11-25T03:28:58.981Z"

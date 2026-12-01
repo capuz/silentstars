@@ -7,9 +7,9 @@ url: "https://github.com/farena-ai/noetrel"
 homepage: "https://www.backstagecoding.com"
 language: "TypeScript"
 languages: ["TypeScript", "JavaScript"]
-languagePcts: [66, 24]
+languagePcts: [67, 23]
 topics: ["ai-assistant", "ai-companion", "chatbot", "coding-agent", "home-assistant", "llm", "local-llm", "mcp", "mcp-server", "nodejs"]
-stars: 5
+stars: 6
 forks: 1
 openIssues: 6
 closedIssues: 9
@@ -17,12 +17,12 @@ watchers: 0
 contributors: 3
 recentReleases: 10
 createdAt: "2026-10-28T03:17:03Z"
-lastCommitAt: "2026-11-30T19:12:31Z"
+lastCommitAt: "2026-12-01T08:35:07Z"
 lastReleaseAt: "2026-10-29T02:48:43Z"
 status: "newborn"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine"]
 healthScore: 92
-undervaluedScore: 65
+undervaluedScore: 63
 maintainers: ["farena-ai", "Guilsc"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1436546177/8a88876e-93f4-4e38-aca3-ae53988c402f"
 discussionCount: 1

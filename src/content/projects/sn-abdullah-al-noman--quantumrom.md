@@ -14,11 +14,11 @@ openIssues: 1
 closedIssues: 1
 watchers: 1
 contributors: 6
-recentReleases: 4
+recentReleases: 3
 createdAt: "2025-09-18T01:24:53Z"
 lastCommitAt: "2026-11-17T01:26:14Z"
 lastReleaseAt: "2026-09-11T03:22:30Z"
-status: "thriving"
+status: "quiet"
 tags: ["solo_builder", "hidden_gem", "fork_magnet"]
 healthScore: 79
 undervaluedScore: 63
