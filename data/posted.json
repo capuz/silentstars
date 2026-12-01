@@ -3157,5 +3157,16 @@
       }
     },
     "communityPick": true
+  },
+  {
+    "repo": "hackclub/prometheus",
+    "slug": "hackclub--prometheus",
+    "postedAt": "2026-12-01T21:59:32.585Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n3nam45oag2r",
+        "postedAt": "2026-12-01T21:59:32.585Z"
+      }
+    }
   }
 ]
