@@ -190,5 +190,9 @@
   {
     "repo": "aai-labs/agent-barn",
     "until": "2026-12-31"
+  },
+  {
+    "repo": "KaykCaputo/Whats3DS",
+    "until": "2026-12-31"
   }
 ]
