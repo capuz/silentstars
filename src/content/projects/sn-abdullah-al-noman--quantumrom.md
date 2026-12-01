@@ -8,7 +8,7 @@ homepage: "https://t.me/FlameOSGroupOrg"
 language: "Shell"
 languages: ["Shell", "Python"]
 languagePcts: [68, 32]
-stars: 71
+stars: 72
 forks: 178
 openIssues: 1
 closedIssues: 1
@@ -23,7 +23,7 @@ tags: ["solo_builder", "hidden_gem", "fork_magnet"]
 healthScore: 79
 undervaluedScore: 63
 maintainers: ["SN-Abdullah-Al-Noman", "AlfCraft07"]
-openGraphImageUrl: "https://opengraph.githubassets.com/66281881d1b07a63bf500223262ead075f6a7b38cc910db79e02d62ff9589345/SN-Abdullah-Al-Noman/QuantumROM"
+openGraphImageUrl: "https://opengraph.githubassets.com/5c5f00dd5b5ad063e48425f55991cf9b18954d8d679f1678c827a9e2bfaf3340/SN-Abdullah-Al-Noman/QuantumROM"
 postedAt: "2026-09-19T08:22:57.857Z"
 ---
 

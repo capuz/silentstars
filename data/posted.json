@@ -2762,8 +2762,8 @@
     }
   },
   {
-    "repo": "GSX-Eis/jq-factor-lab",
-    "slug": "gsx-eis--jq-factor-lab",
+    "repo": "GSX-Eis/alphakiln",
+    "slug": "gsx-eis--alphakiln",
     "postedAt": "2026-11-16T04:39:55.630Z",
     "platforms": {
       "bsky": {
@@ -2771,7 +2771,10 @@
         "postedAt": "2026-11-16T04:39:55.630Z"
       }
     },
-    "communityPick": true
+    "communityPick": true,
+    "previousSlugs": [
+      "gsx-eis--jq-factor-lab"
+    ]
   },
   {
     "repo": "matthiaskoenig/sbmlsim",

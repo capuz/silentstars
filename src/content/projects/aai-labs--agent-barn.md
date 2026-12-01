@@ -27,6 +27,7 @@ maintainers: ["dominykas-aai-labs", "kalibetre", "AnaniyaT"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1229946638/86f3e469-7d92-4805-ae95-b4a638387c64"
 discussionCount: 0
 promoted: true
+postedAt: "2026-12-01T09:18:10.933Z"
 ---
 
 # Agent Barn — self-hosted AI agent control plane

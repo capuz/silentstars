@@ -10,7 +10,7 @@ languagePcts: [74, 22]
 topics: ["compiler", "simulation", "simulator", "systemverilog", "verilog", "eda", "hdl", "llvm", "verification"]
 stars: 7
 forks: 1
-openIssues: 467
+openIssues: 469
 closedIssues: 182
 watchers: 1
 contributors: 4

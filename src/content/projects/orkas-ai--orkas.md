@@ -9,7 +9,7 @@ language: "JavaScript"
 languages: ["JavaScript", "TypeScript"]
 languagePcts: [60, 38]
 topics: ["agent-collaboration", "agent-orchestration", "agent-team", "ai-assistant", "ai-team", "ai-workflow", "autonomous-agents", "local-first", "multi-agent", "multi-agent-system"]
-stars: 8000
+stars: 8002
 forks: 520
 openIssues: 12
 closedIssues: 10
@@ -24,7 +24,7 @@ tags: []
 healthScore: 88
 undervaluedScore: 17
 maintainers: ["vaintwyt", "Orkas-AI", "leochenpm"]
-openGraphImageUrl: "https://opengraph.githubassets.com/909736aa659f2cc94ba3e13ffbceb03e54b6763dae27c8c600a01e345c4cbcfd/Orkas-AI/Orkas"
+openGraphImageUrl: "https://opengraph.githubassets.com/3bf183bd99b1ef402d8d67080fbd5da117a58c1c5e667bfeb8242726c87e2f2d/Orkas-AI/Orkas"
 postedAt: "2026-10-21T21:20:39.948Z"
 ---
 

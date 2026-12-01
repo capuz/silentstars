@@ -10,7 +10,7 @@ languages: ["TypeScript"]
 languagePcts: [89]
 topics: ["lf2", "classic", "classic-game", "indie-game", "indiegame", "littlefighter2", "old-school-game", "remake-games", "indie-game-dev"]
 stars: 3
-forks: 1
+forks: 2
 openIssues: 0
 closedIssues: 2
 watchers: 2
@@ -22,7 +22,7 @@ lastReleaseAt: "2026-09-29T16:07:28Z"
 status: "thriving"
 tags: ["solo_builder"]
 healthScore: 98
-undervaluedScore: 99
+undervaluedScore: 100
 maintainers: ["gimhol"]
 openGraphImageUrl: "https://opengraph.githubassets.com/b757ebcda95526235ac62cb10c7f8ba76c0dd489bc5a1d1603b875f7818b9116/gimhol/Little-Fighter-Wemake"
 discussionCount: 3

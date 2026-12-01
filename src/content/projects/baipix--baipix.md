@@ -10,7 +10,7 @@ languages: ["TypeScript"]
 languagePcts: [81]
 topics: ["design-tool", "open-source", "pixel-art", "pixel-art-editor", "react", "svg", "typescript", "animation", "aseprite-alternative", "browser"]
 stars: 20
-forks: 13
+forks: 14
 openIssues: 65
 closedIssues: 316
 watchers: 1
@@ -22,7 +22,7 @@ lastReleaseAt: "2026-10-20T23:26:57Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine", "fork_magnet"]
 healthScore: 96
-undervaluedScore: 60
+undervaluedScore: 61
 maintainers: ["Todo-bai", "mykola-lp", "abhirajadhikary06"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1388251891/fca86812-0697-4e0f-9e46-5dfda72a8ef7"
 discussionCount: 4

@@ -7,16 +7,16 @@ url: "https://github.com/mission-apprentissage/labonnealternance"
 homepage: "https://labonnealternance.apprentissage.beta.gouv.fr/"
 language: "TypeScript"
 languages: ["TypeScript"]
-languagePcts: [87]
+languagePcts: [86]
 stars: 11
 forks: 6
-openIssues: 443
-closedIssues: 1878
+openIssues: 440
+closedIssues: 1882
 watchers: 3
 contributors: 18
 recentReleases: 0
 createdAt: "2022-10-05T13:20:00Z"
-lastCommitAt: "2026-12-01T08:27:59Z"
+lastCommitAt: "2026-12-01T11:24:31Z"
 lastReleaseAt: "2023-03-29T08:25:23Z"
 status: "thriving"
 tags: ["hidden_gem", "fork_magnet"]
