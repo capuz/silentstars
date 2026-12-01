@@ -190,5 +190,9 @@
   {
     "repo": "lissy93/who-dat",
     "until": "2026-12-30"
+  },
+  {
+    "repo": "aai-labs/agent-barn",
+    "until": "2026-12-31"
   }
 ]
