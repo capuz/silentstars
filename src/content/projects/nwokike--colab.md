@@ -15,14 +15,14 @@ openIssues: 0
 closedIssues: 2
 watchers: 2
 contributors: 3
-recentReleases: 4
+recentReleases: 3
 createdAt: "2026-06-27T20:19:36Z"
 lastCommitAt: "2026-11-10T18:43:38Z"
 lastReleaseAt: "2026-11-10T17:05:53Z"
 status: "quiet"
 tags: []
 healthScore: 87
-undervaluedScore: 56
+undervaluedScore: 53
 maintainers: ["Nwokike", "GrCOTE7"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1282471700/377e67c7-8435-4bac-90c2-355168fa5a2a"
 promoted: true

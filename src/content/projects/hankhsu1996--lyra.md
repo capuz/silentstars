@@ -11,16 +11,16 @@ topics: ["compiler", "simulation", "simulator", "systemverilog", "verilog", "eda
 stars: 7
 forks: 1
 openIssues: 469
-closedIssues: 182
+closedIssues: 185
 watchers: 1
 contributors: 4
 recentReleases: 0
 createdAt: "2025-04-22T05:42:03Z"
-lastCommitAt: "2026-12-01T08:10:57Z"
+lastCommitAt: "2026-12-01T20:35:56Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 85
-undervaluedScore: 66
+undervaluedScore: 67
 maintainers: ["hankhsu1996"]
 openGraphImageUrl: "https://opengraph.githubassets.com/4acfdcd679cd55d87d3e7ef719746d5b6067b62002083436dd2b61dd02a3a80b/hankhsu1996/lyra"
 discussionCount: 0

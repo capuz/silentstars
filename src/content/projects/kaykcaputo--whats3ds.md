@@ -8,23 +8,25 @@ language: "Go"
 languages: ["Go", "C"]
 languagePcts: [52, 40]
 topics: ["3ds", "3ds-homebrew", "arm", "c", "devkitarm", "devkitpro", "embedded", "embedded-software", "embedded-systems", "golang"]
-stars: 17
-forks: 2
-openIssues: 0
+stars: 20
+forks: 1
+openIssues: 13
 closedIssues: 1
 watchers: 0
 contributors: 1
-recentReleases: 4
+recentReleases: 5
 createdAt: "2026-11-29T01:59:22Z"
-lastCommitAt: "2026-11-30T14:53:13Z"
-lastReleaseAt: "2026-11-30T04:19:21Z"
+lastCommitAt: "2026-12-01T21:23:44Z"
+lastReleaseAt: "2026-12-01T16:08:03Z"
 status: "newborn"
-tags: ["solo_builder", "hidden_gem"]
-healthScore: 89
-undervaluedScore: 44
+tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine", "under_pressure"]
+healthScore: 71
+undervaluedScore: 30
 maintainers: ["KaykCaputo"]
-openGraphImageUrl: "https://opengraph.githubassets.com/223465696bf2952713ea265fb41540ecfdcc721021573bebfdf4c6d71f842bf7/KaykCaputo/Whats3DS"
+openGraphImageUrl: "https://opengraph.githubassets.com/d38494db3d1cfeefa12029015bd9e2286a244b23f4dd591142501bfe7a3d96ac/KaykCaputo/Whats3DS"
+discussionCount: 1
 promoted: true
+postedAt: "2026-12-01T12:10:02.674Z"
 ---
 
 # Whats3DS
@@ -37,7 +39,11 @@ Thanks to [devkitPro](https://github.com/devkitPro) and [Whatsmeow](https://gith
 
 ## Install
 
-To install from the HOME Menu on a console with custom firmware and FBI, open **FBI → Remote Install → Scan QR Code** and scan the code on the release page. [FBI install QR code](https://github.com/KaykCaputo/Whats3DS/releases/latest)
+To install or update from the HOME Menu on a console with custom firmware and FBI, open **FBI → Remote Install → Scan QR Code** and scan the code below.
+
+This QR code always installs the latest stable release.
+
+[Download the latest CIA](https://github.com/KaykCaputo/Whats3DS/releases/latest/download/whats3ds.cia)
 
 ### Homebrew Launcher
 
@@ -49,5 +55,3 @@ In either version, open **WhatsApp → Linked devices → Link a device** on you
 To build locally, run `make build` with Go 1.26 and Docker. The file is saved to `build/whats3ds.3dsx`. Run `make run` to launch it in Azahar.
 
 Run `make cia` to also build `build/whats3ds.cia`.
-
-To disconnect, open **⋮ → Settings → Unlink device**.

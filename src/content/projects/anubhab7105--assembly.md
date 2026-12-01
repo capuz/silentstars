@@ -1,7 +1,7 @@
 ---
 repo: "anubhab7105/Assembly"
 name: "Assembly"
-description: "It coordinates multiple AI agents to solve a problem independently, compare their responses, examine disagreements, and synthesize an answer with sources and uncertainty notes where possible."
+description: "Assembly is a local-first multi-agent AI workspace where specialized agents independently investigate problems, develop solutions, and challenge ideas through structured disagreement. Their perspectives are synthesized into comprehensive results, while users retain control over AI providers, API keys, and local execution."
 readmeQualityOk: true
 url: "https://github.com/anubhab7105/Assembly"
 homepage: "https://assembly-murex.vercel.app"
@@ -9,21 +9,21 @@ language: "Python"
 languages: ["Python", "TypeScript"]
 languagePcts: [50, 37]
 topics: ["multi-agent-ai", "open-source", "python", "ai-agents", "fastapi", "llm-orchestration", "nextjs", "typescript"]
-stars: 8
+stars: 9
 forks: 9
-openIssues: 21
-closedIssues: 47
+openIssues: 20
+closedIssues: 48
 watchers: 0
 contributors: 11
 recentReleases: 0
 createdAt: "2026-08-15T21:36:42Z"
-lastCommitAt: "2026-11-30T21:36:01Z"
+lastCommitAt: "2026-12-01T14:33:30Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "fork_magnet"]
 healthScore: 93
-undervaluedScore: 67
-maintainers: ["anubhab7105", "shraoshi-2006", "dipanjann804-svg"]
-openGraphImageUrl: "https://opengraph.githubassets.com/1e82ef67ae3469a4408eae87491ee9092d3128088bdf0c236115c27c992f69b5/anubhab7105/Assembly"
+undervaluedScore: 66
+maintainers: ["anubhab7105", "shraoshi-2006", "koyelkar24"]
+openGraphImageUrl: "https://opengraph.githubassets.com/82e79834a853dbffb8a73d835cc5e1b3ddfaa3ee8a7358d1bf55956fa44ee19e/anubhab7105/Assembly"
 discussionCount: 1
 postedAt: "2026-11-27T13:08:11.077Z"
 ---

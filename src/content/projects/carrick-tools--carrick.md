@@ -7,17 +7,17 @@ url: "https://github.com/carrick-tools/carrick"
 homepage: "https://carrick.tools"
 language: "Rust"
 languages: ["Rust", "TypeScript"]
-languagePcts: [70, 30]
+languagePcts: [69, 30]
 topics: ["ai-agents", "code-intelligence", "developer-tools", "github-actions", "llm", "mcp", "mcp-server", "microservices", "rust", "static-analysis"]
 stars: 6
 forks: 1
-openIssues: 1658
-closedIssues: 916
+openIssues: 1663
+closedIssues: 922
 watchers: 1
 contributors: 3
 recentReleases: 0
 createdAt: "2025-04-03T10:08:36Z"
-lastCommitAt: "2026-12-01T10:53:22Z"
+lastCommitAt: "2026-12-01T19:10:35Z"
 lastReleaseAt: "2025-06-12T12:56:41Z"
 status: "thriving"
 tags: ["solo_builder"]

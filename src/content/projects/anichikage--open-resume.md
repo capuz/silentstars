@@ -21,7 +21,7 @@ lastCommitAt: "2026-11-11T10:07:30Z"
 lastReleaseAt: "2026-10-27T03:10:16Z"
 status: "quiet"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 59
+healthScore: 58
 undervaluedScore: 22
 maintainers: ["AniChikage"]
 openGraphImageUrl: "https://opengraph.githubassets.com/c42e7ad81b072a7136b8cf7778b870d20344d04716e47cf902ac6e19085fb112/AniChikage/open-resume"

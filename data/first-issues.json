@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-01T12:05:11.708Z",
+  "collectedAt": "2026-12-01T21:54:39.792Z",
   "projects": [
     {
       "repo": "Code-Society-Lab/matrixpy",
@@ -55,53 +55,37 @@
       ]
     },
     {
-      "repo": "cuentalibre-app/cuentalibre",
-      "slug": "cuentalibre-app--cuentalibre",
-      "lastCommitAt": "2026-12-01T11:57:59Z",
+      "repo": "velt-lang/velt",
+      "slug": "velt-lang--velt",
+      "lastCommitAt": "2026-12-01T20:51:53Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true
       },
-      "goodFirstIssueCount": 8,
+      "goodFirstIssueCount": 3,
       "issues": [
         {
-          "number": 170,
-          "title": "Translate the demo Home screen into Valencian (valencià)",
-          "url": "https://github.com/cuentalibre-app/cuentalibre/issues/170",
+          "number": 52,
+          "title": "Test infra cleanups: fmt gate for goldens, Cranelift release in goldens, flaky timing test, difftest generator",
+          "url": "https://github.com/velt-lang/velt/issues/52",
           "kind": "good first issue",
-          "createdAt": "2026-11-25T20:43:16Z",
+          "createdAt": "2026-10-01T08:54:18Z",
+          "comments": 1
+        },
+        {
+          "number": 51,
+          "title": "Diagnostics and fix-its for common TS/JS idioms",
+          "url": "https://github.com/velt-lang/velt/issues/51",
+          "kind": "good first issue",
+          "createdAt": "2026-10-01T08:54:14Z",
           "comments": 0
         },
         {
-          "number": 169,
-          "title": "Translate the demo Home screen into Galician (galego)",
-          "url": "https://github.com/cuentalibre-app/cuentalibre/issues/169",
+          "number": 55,
+          "title": "Logical assignment operators `??=`, `&&=`, `||=`",
+          "url": "https://github.com/velt-lang/velt/issues/55",
           "kind": "good first issue",
-          "createdAt": "2026-11-25T20:43:14Z",
-          "comments": 0
-        },
-        {
-          "number": 166,
-          "title": "Translate the demo Home screen into Basque (euskara)",
-          "url": "https://github.com/cuentalibre-app/cuentalibre/issues/166",
-          "kind": "good first issue",
-          "createdAt": "2026-11-25T20:31:52Z",
-          "comments": 0
-        },
-        {
-          "number": 165,
-          "title": "Translate the demo Home screen into Catalan (català)",
-          "url": "https://github.com/cuentalibre-app/cuentalibre/issues/165",
-          "kind": "good first issue",
-          "createdAt": "2026-11-25T20:31:50Z",
-          "comments": 0
-        },
-        {
-          "number": 164,
-          "title": "Translate the demo Home screen into English",
-          "url": "https://github.com/cuentalibre-app/cuentalibre/issues/164",
-          "kind": "good first issue",
-          "createdAt": "2026-11-25T20:31:48Z",
+          "createdAt": "2026-10-01T08:54:28Z",
           "comments": 0
         }
       ]
@@ -109,7 +93,7 @@
     {
       "repo": "Human-Cognome-Project/human-cognome-project",
       "slug": "human-cognome-project--human-cognome-project",
-      "lastCommitAt": "2026-12-01T01:55:58Z",
+      "lastCommitAt": "2026-12-01T17:57:12Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true
@@ -135,61 +119,121 @@
       ]
     },
     {
-      "repo": "near/mpc",
-      "slug": "near--mpc",
-      "lastCommitAt": "2026-12-01T11:46:26Z",
+      "repo": "nirholas/three.ws",
+      "slug": "nirholas--three-ws",
+      "lastCommitAt": "2026-12-01T21:49:43Z",
       "signals": {
-        "outsidePRsMerged": 29,
-        "outsidePRsCapped": false
+        "outsidePRsMerged": 30,
+        "outsidePRsCapped": true
       },
-      "goodFirstIssueCount": 24,
+      "goodFirstIssueCount": 2,
       "issues": [
         {
-          "number": 1643,
-          "title": "convert request into proper types as early as possible",
-          "url": "https://github.com/near/mpc/issues/1643",
+          "number": 344,
+          "title": "Money Pulse: compact numbers roll over into the wrong unit (`$1000`, `1000.0k`)",
+          "url": "https://github.com/nirholas/three.ws/issues/344",
           "kind": "good first issue",
-          "createdAt": "2025-12-10T10:40:38Z",
-          "comments": 3
+          "createdAt": "2026-09-30T08:14:46Z",
+          "comments": 1
         },
         {
-          "number": 2350,
-          "title": "Define a systematic approach to secret redaction",
-          "url": "https://github.com/near/mpc/issues/2350",
+          "number": 341,
+          "title": "Upload check: `isValidGlbMagic` skips the declared-length check the server enforces",
+          "url": "https://github.com/nirholas/three.ws/issues/341",
           "kind": "good first issue",
-          "createdAt": "2026-03-09T09:57:20Z",
-          "comments": 3
+          "createdAt": "2026-09-30T08:14:32Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "agentproto/ts",
+      "slug": "agentproto--ts",
+      "lastCommitAt": "2026-12-01T20:50:16Z",
+      "signals": {
+        "outsidePRsMerged": 30,
+        "outsidePRsCapped": true
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 1203,
+          "title": "wallet: ConvertEdge.cap is declared and schema'd but no code path enforces it (AIP-49)",
+          "url": "https://github.com/agentproto/ts/issues/1203",
+          "kind": "help wanted",
+          "createdAt": "2026-09-06T17:03:30Z",
+          "comments": 1
         },
         {
-          "number": 1279,
-          "title": "Don't set custom targets for tracing",
-          "url": "https://github.com/near/mpc/issues/1279",
-          "kind": "good first issue",
-          "createdAt": "2025-10-14T07:39:02Z",
-          "comments": 5
+          "number": 344,
+          "title": "Auto-merge: close the ci.yml self-edit hole (a required status check, not CODEOWNERS)",
+          "url": "https://github.com/agentproto/ts/issues/344",
+          "kind": "help wanted",
+          "createdAt": "2026-07-15T16:16:12Z",
+          "comments": 1
         },
         {
-          "number": 2753,
-          "title": "Add test coverage for send_indexer_height in mock network",
-          "url": "https://github.com/near/mpc/issues/2753",
-          "kind": "good first issue",
-          "createdAt": "2026-04-08T11:31:00Z",
+          "number": 326,
+          "title": "fix(runtime): persist gateway configuration across daemon restart",
+          "url": "https://github.com/agentproto/ts/issues/326",
+          "kind": "help wanted",
+          "createdAt": "2026-07-14T22:04:23Z",
+          "comments": 1
+        },
+        {
+          "number": 186,
+          "title": "Adapter reliability: mastracode-print ENOBUFS crash, claude-code model-param reject, usage_update coverage gaps",
+          "url": "https://github.com/agentproto/ts/issues/186",
+          "kind": "help wanted",
+          "createdAt": "2026-07-03T21:24:31Z",
           "comments": 2
-        },
+        }
+      ]
+    },
+    {
+      "repo": "Kong/developer.konghq.com",
+      "slug": "kong--developer-konghq-com",
+      "lastCommitAt": "2026-12-01T21:09:54Z",
+      "signals": {
+        "outsidePRsMerged": 30,
+        "outsidePRsCapped": true
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
         {
-          "number": 4895,
-          "title": "Rename foreign-tx-validation -> Read RPC",
-          "url": "https://github.com/near/mpc/issues/4895",
-          "kind": "good first issue",
-          "createdAt": "2026-10-22T09:57:11Z",
-          "comments": 4
+          "number": 2921,
+          "title": "Dev Portal: Cookie custom modal",
+          "url": "https://github.com/Kong/developer.konghq.com/issues/2921",
+          "kind": "help wanted",
+          "createdAt": "2025-09-17T21:40:26Z",
+          "comments": 2
+        }
+      ]
+    },
+    {
+      "repo": "Kromatic-Innovation/athenaeum",
+      "slug": "kromatic-innovation--athenaeum",
+      "lastCommitAt": "2026-12-01T21:18:17Z",
+      "signals": {
+        "outsidePRsMerged": 30,
+        "outsidePRsCapped": true
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 1101,
+          "title": "WONT: LLM provider adapters (OpenAI / Gemini / local / Mistral / Bedrock) — seam exists, adapters do not",
+          "url": "https://github.com/Kromatic-Innovation/athenaeum/issues/1101",
+          "kind": "help wanted",
+          "createdAt": "2026-08-23T23:13:04Z",
+          "comments": 2
         }
       ]
     },
     {
       "repo": "eclipse-score/lifecycle",
       "slug": "eclipse-score--lifecycle",
-      "lastCommitAt": "2026-12-01T10:43:37Z",
+      "lastCommitAt": "2026-12-01T16:26:19Z",
       "signals": {
         "outsidePRsMerged": 29,
         "outsidePRsCapped": false
@@ -202,7 +246,7 @@
           "url": "https://github.com/eclipse-score/lifecycle/issues/545",
           "kind": "good first issue",
           "createdAt": "2026-08-27T08:04:15Z",
-          "comments": 3
+          "comments": 4
         },
         {
           "number": 329,
@@ -291,156 +335,6 @@
       ]
     },
     {
-      "repo": "twin-te/twin-te",
-      "slug": "twin-te--twin-te",
-      "lastCommitAt": "2026-12-01T11:39:54Z",
-      "signals": {
-        "outsidePRsMerged": 28,
-        "outsidePRsCapped": false,
-        "approxKloc": 34
-      },
-      "goodFirstIssueCount": 8,
-      "issues": [
-        {
-          "number": 444,
-          "title": "特殊科目で科目の順番がソートされていない",
-          "url": "https://github.com/twin-te/twin-te/issues/444",
-          "kind": "good first issue",
-          "createdAt": "2026-06-17T08:29:13Z",
-          "comments": 0
-        },
-        {
-          "number": 464,
-          "title": "[front] 授業情報の編集で担当教員を入力しないと保存できない",
-          "url": "https://github.com/twin-te/twin-te/issues/464",
-          "kind": "good first issue",
-          "createdAt": "2026-07-23T11:32:04Z",
-          "comments": 0
-        },
-        {
-          "number": 352,
-          "title": "[front] どのサービスで連携ログインしたかを確認できるようにする",
-          "url": "https://github.com/twin-te/twin-te/issues/352",
-          "kind": "good first issue",
-          "createdAt": "2025-10-19T07:46:41Z",
-          "comments": 0
-        },
-        {
-          "number": 375,
-          "title": "[sponsorship] 「寄付ページへ」ボタンの当たり判定が文字にしかない",
-          "url": "https://github.com/twin-te/twin-te/issues/375",
-          "kind": "good first issue",
-          "createdAt": "2025-12-06T05:29:59Z",
-          "comments": 0
-        },
-        {
-          "number": 403,
-          "title": "https://app.twinte.net/course/:id で存在しないidのページに飛ぶとエラー画面になる",
-          "url": "https://github.com/twin-te/twin-te/issues/403",
-          "kind": "good first issue",
-          "createdAt": "2026-04-04T15:13:21Z",
-          "comments": 1
-        }
-      ]
-    },
-    {
-      "repo": "jianghailong-xy/orbit",
-      "slug": "jianghailong-xy--orbit",
-      "lastCommitAt": "2026-12-01T11:47:55Z",
-      "signals": {
-        "outsidePRsMerged": 18,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 5,
-      "issues": [
-        {
-          "number": 161,
-          "title": "docs: add a deployment secret-rotation runbook",
-          "url": "https://github.com/jianghailong-xy/orbit/issues/161",
-          "kind": "good first issue",
-          "createdAt": "2026-11-13T15:57:36Z",
-          "comments": 1
-        },
-        {
-          "number": 164,
-          "title": "docs: add a runner error-message index",
-          "url": "https://github.com/jianghailong-xy/orbit/issues/164",
-          "kind": "good first issue",
-          "createdAt": "2026-11-13T15:57:46Z",
-          "comments": 0
-        },
-        {
-          "number": 163,
-          "title": "docs: add an end-to-end first-contribution walkthrough",
-          "url": "https://github.com/jianghailong-xy/orbit/issues/163",
-          "kind": "good first issue",
-          "createdAt": "2026-11-13T15:57:43Z",
-          "comments": 0
-        },
-        {
-          "number": 160,
-          "title": "docs: add a glossary of Orbit terms",
-          "url": "https://github.com/jianghailong-xy/orbit/issues/160",
-          "kind": "good first issue",
-          "createdAt": "2026-11-13T15:57:33Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "osfv/BraveDebloater",
-      "slug": "osfv--bravedebloater",
-      "lastCommitAt": "2026-12-01T12:00:28Z",
-      "signals": {
-        "outsidePRsMerged": 17,
-        "outsidePRsCapped": false,
-        "approxKloc": 15
-      },
-      "goodFirstIssueCount": 3,
-      "issues": [
-        {
-          "number": 44,
-          "title": "Pester unit tests for the DNS and backup validators",
-          "url": "https://github.com/osfv/BraveDebloater/issues/44",
-          "kind": "good first issue",
-          "createdAt": "2026-09-11T17:24:52Z",
-          "comments": 1
-        },
-        {
-          "number": 47,
-          "title": "Screenshots for DNS control and restore",
-          "url": "https://github.com/osfv/BraveDebloater/issues/47",
-          "kind": "good first issue",
-          "createdAt": "2026-09-11T17:27:57Z",
-          "comments": 0
-        },
-        {
-          "number": 14,
-          "title": "Add screenshots for dry-run and Doctor mode",
-          "url": "https://github.com/osfv/BraveDebloater/issues/14",
-          "kind": "good first issue",
-          "createdAt": "2026-05-31T18:53:59Z",
-          "comments": 0
-        },
-        {
-          "number": 46,
-          "title": "Package for winget, Chocolatey, or Homebrew",
-          "url": "https://github.com/osfv/BraveDebloater/issues/46",
-          "kind": "help wanted",
-          "createdAt": "2026-09-11T17:27:16Z",
-          "comments": 0
-        },
-        {
-          "number": 45,
-          "title": "Verify Beta and Nightly profile roots on every platform",
-          "url": "https://github.com/osfv/BraveDebloater/issues/45",
-          "kind": "help wanted",
-          "createdAt": "2026-09-11T17:25:26Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "GRTLCollaboration/GRTeclyn",
       "slug": "grtlcollaboration--grteclyn",
       "lastCommitAt": "2026-11-27T16:58:09Z",
@@ -462,9 +356,89 @@
       ]
     },
     {
+      "repo": "hivecommons/hive",
+      "slug": "hivecommons--hive",
+      "lastCommitAt": "2026-12-01T21:40:35Z",
+      "signals": {
+        "outsidePRsMerged": 8,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 20869,
+          "title": "🐛 bug: agent PR bodies lose the hive signature line, keep a stale one, or don't end with it",
+          "url": "https://github.com/hivecommons/hive/issues/20869",
+          "kind": "help wanted",
+          "createdAt": "2026-12-01T16:21:06Z",
+          "comments": 3
+        },
+        {
+          "number": 20940,
+          "title": "[selfreport] unclassified_error_repeated: rewrote a Claude model id to the backend's naming convention",
+          "url": "https://github.com/hivecommons/hive/issues/20940",
+          "kind": "help wanted",
+          "createdAt": "2026-12-01T19:50:55Z",
+          "comments": 1
+        },
+        {
+          "number": 20882,
+          "title": "[scanner] Record why a workflow hand-off was not started: scrubbed tail of the agent's final screen",
+          "url": "https://github.com/hivecommons/hive/issues/20882",
+          "kind": "help wanted",
+          "createdAt": "2026-12-01T17:09:05Z",
+          "comments": 4
+        },
+        {
+          "number": 17091,
+          "title": "📝 RFC: v7 - Hive for teams (shared sessions, org policy, multi-forge, entitlements, audit)",
+          "url": "https://github.com/hivecommons/hive/issues/17091",
+          "kind": "help wanted",
+          "createdAt": "2026-11-07T19:48:28Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "zuiho-kai/bothouse",
+      "slug": "zuiho-kai--bothouse",
+      "lastCommitAt": "2026-12-01T17:02:16Z",
+      "signals": {
+        "outsidePRsMerged": 7,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 3,
+      "issues": [
+        {
+          "number": 2305,
+          "title": "[Epic] 桌宠：桌面显示、直播、一张图拆成 Live2D（新人欢迎认领）",
+          "url": "https://github.com/zuiho-kai/bothouse/issues/2305",
+          "kind": "good first issue",
+          "createdAt": "2026-11-27T02:54:11Z",
+          "comments": 4
+        },
+        {
+          "number": 2306,
+          "title": "[Epic] 硬件端 bothouse-iot：表盘皮肤、语音交互、更多板子和传感器（新人欢迎认领）",
+          "url": "https://github.com/zuiho-kai/bothouse/issues/2306",
+          "kind": "good first issue",
+          "createdAt": "2026-11-27T02:54:13Z",
+          "comments": 2
+        },
+        {
+          "number": 2314,
+          "title": "[Epic] 跨机连接：社区自托管中继，两台电脑不在同一个 Tailscale 也能连（新人欢迎认领）",
+          "url": "https://github.com/zuiho-kai/bothouse/issues/2314",
+          "kind": "good first issue",
+          "createdAt": "2026-11-27T07:03:00Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-01T11:52:05Z",
+      "lastCommitAt": "2026-12-01T21:50:02Z",
       "signals": {
         "outsidePRsMerged": 6,
         "outsidePRsCapped": false
@@ -484,7 +458,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-01T11:52:05Z",
+      "lastCommitAt": "2026-12-01T21:50:02Z",
       "signals": {
         "outsidePRsMerged": 6,
         "outsidePRsCapped": false
@@ -504,7 +478,7 @@
     {
       "repo": "farena-ai/noetrel",
       "slug": "farena-ai--noetrel",
-      "lastCommitAt": "2026-12-01T10:14:38Z",
+      "lastCommitAt": "2026-12-01T13:30:59Z",
       "signals": {
         "outsidePRsMerged": 4,
         "outsidePRsCapped": false
@@ -556,7 +530,7 @@
     {
       "repo": "baipix/baipix",
       "slug": "baipix--baipix",
-      "lastCommitAt": "2026-11-30T20:57:59Z",
+      "lastCommitAt": "2026-12-01T21:49:24Z",
       "signals": {
         "outsidePRsMerged": 3,
         "outsidePRsCapped": false
@@ -606,46 +580,44 @@
       ]
     },
     {
-      "repo": "EuroEval/EuroEval",
-      "slug": "euroeval--euroeval",
-      "lastCommitAt": "2026-12-01T11:55:34Z",
+      "repo": "blowhorn-ai/blowhorn-mcp",
+      "slug": "blowhorn-ai--blowhorn-mcp",
+      "lastCommitAt": "2026-12-01T21:51:48Z",
       "signals": {
-        "outsidePRsMerged": 3,
-        "outsidePRsCapped": false
+        "outsidePRsMerged": 2,
+        "outsidePRsCapped": false,
+        "approxKloc": 14
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 105,
+          "title": "Refresh GitHub issue templates with changes from blowhorn-site",
+          "url": "https://github.com/blowhorn-ai/blowhorn-mcp/issues/105",
+          "kind": "help wanted",
+          "createdAt": "2026-12-01T16:48:43Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "ecdye/macSubtitleOCR",
+      "slug": "ecdye--macsubtitleocr",
+      "lastCommitAt": "2026-12-01T21:37:46Z",
+      "signals": {
+        "outsidePRsMerged": 2,
+        "outsidePRsCapped": false,
+        "approxKloc": 19
       },
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 467,
-          "title": "Detect if model has been trained on the benchmarks",
-          "url": "https://github.com/EuroEval/EuroEval/issues/467",
+          "number": 38,
+          "title": "Add support for OCR output on burned in Subtitles",
+          "url": "https://github.com/ecdye/macSubtitleOCR/issues/38",
           "kind": "help wanted",
-          "createdAt": "2024-06-13T04:12:49Z",
-          "comments": 4
-        },
-        {
-          "number": 391,
-          "title": "[BENCHMARK DATASET REQUEST] Inburgeringsexamen",
-          "url": "https://github.com/EuroEval/EuroEval/issues/391",
-          "kind": "help wanted",
-          "createdAt": "2024-04-15T20:47:26Z",
-          "comments": 1
-        },
-        {
-          "number": 1250,
-          "title": "[LANGUAGE REQUEST] Scots",
-          "url": "https://github.com/EuroEval/EuroEval/issues/1250",
-          "kind": "help wanted",
-          "createdAt": "2025-09-14T16:11:09Z",
+          "createdAt": "2024-12-25T18:14:28Z",
           "comments": 3
-        },
-        {
-          "number": 1384,
-          "title": "[LANGUAGE REQUEST] Montenegrin",
-          "url": "https://github.com/EuroEval/EuroEval/issues/1384",
-          "kind": "help wanted",
-          "createdAt": "2025-11-22T15:56:11Z",
-          "comments": 0
         }
       ]
     },
@@ -709,7 +681,7 @@
     {
       "repo": "grelinfo/grelmicro",
       "slug": "grelinfo--grelmicro",
-      "lastCommitAt": "2026-12-01T09:08:44Z",
+      "lastCommitAt": "2026-12-01T12:10:47Z",
       "signals": {
         "outsidePRsMerged": 1,
         "outsidePRsCapped": false
@@ -735,53 +707,74 @@
       ]
     },
     {
-      "repo": "apex-engine-dev/apex-verify",
-      "slug": "apex-engine-dev--apex-verify",
-      "lastCommitAt": "2026-12-01T11:57:05Z",
+      "repo": "margelo/nitro-ui",
+      "slug": "margelo--nitro-ui",
+      "lastCommitAt": "2026-12-01T21:50:31Z",
+      "signals": {
+        "outsidePRsMerged": 1,
+        "outsidePRsCapped": false,
+        "approxKloc": 43
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 498,
+          "title": "FInish the bundler",
+          "url": "https://github.com/margelo/nitro-ui/issues/498",
+          "kind": "help wanted",
+          "createdAt": "2026-11-04T10:00:58Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "IgorGanapolsky/ThumbGate",
+      "slug": "igorganapolsky--thumbgate",
+      "lastCommitAt": "2026-12-01T21:48:08Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 6,
+      "goodFirstIssueCount": 23,
       "issues": [
         {
-          "number": 44,
-          "title": "Docs: a short how-to for checking Claude Code changes before you merge",
-          "url": "https://github.com/apex-engine-dev/apex-verify/issues/44",
+          "number": 5447,
+          "title": "docs: GUIDE.md setup pins thumbgate@1.35.0; GUIDE.md is not a sync-version target",
+          "url": "https://github.com/IgorGanapolsky/ThumbGate/issues/5447",
           "kind": "good first issue",
-          "createdAt": "2026-11-26T13:08:38Z",
+          "createdAt": "2026-12-01T16:44:33Z",
+          "comments": 1
+        },
+        {
+          "number": 5496,
+          "title": "site: connectors, host-matrix and platform-partners pages have no Open Graph tags",
+          "url": "https://github.com/IgorGanapolsky/ThumbGate/issues/5496",
+          "kind": "good first issue",
+          "createdAt": "2026-12-01T18:09:30Z",
+          "comments": 1
+        },
+        {
+          "number": 5495,
+          "title": "site: blog page has no meta description",
+          "url": "https://github.com/IgorGanapolsky/ThumbGate/issues/5495",
+          "kind": "good first issue",
+          "createdAt": "2026-12-01T18:09:29Z",
           "comments": 0
         },
         {
-          "number": 43,
-          "title": "Add a real-library task to the benchmark from a bug you know",
-          "url": "https://github.com/apex-engine-dev/apex-verify/issues/43",
+          "number": 5493,
+          "title": "test: add parseArgs tests for scripts/memory-vs-rag-route.js",
+          "url": "https://github.com/IgorGanapolsky/ThumbGate/issues/5493",
           "kind": "good first issue",
-          "createdAt": "2026-11-26T13:08:36Z",
+          "createdAt": "2026-12-01T18:09:27Z",
           "comments": 0
         },
         {
-          "number": 42,
-          "title": "Run the GitHub Action on one of your own repositories and add the result to USE-CASES.md",
-          "url": "https://github.com/apex-engine-dev/apex-verify/issues/42",
+          "number": 5492,
+          "title": "test: add tests for the statistics helpers in scripts/eval-risk-model.js",
+          "url": "https://github.com/IgorGanapolsky/ThumbGate/issues/5492",
           "kind": "good first issue",
-          "createdAt": "2026-11-26T13:08:34Z",
-          "comments": 0
-        },
-        {
-          "number": 41,
-          "title": "Run the 5-second demo on Windows and report what you see",
-          "url": "https://github.com/apex-engine-dev/apex-verify/issues/41",
-          "kind": "good first issue",
-          "createdAt": "2026-11-26T13:08:32Z",
-          "comments": 0
-        },
-        {
-          "number": 40,
-          "title": "Try the no-key checker with Gemini CLI signed in with Google, and record the verdicts",
-          "url": "https://github.com/apex-engine-dev/apex-verify/issues/40",
-          "kind": "good first issue",
-          "createdAt": "2026-11-26T13:08:30Z",
+          "createdAt": "2026-12-01T18:09:26Z",
           "comments": 0
         }
       ]
@@ -812,6 +805,42 @@
           "kind": "good first issue",
           "createdAt": "2026-11-08T09:56:41Z",
           "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "mizchi/zust",
+      "slug": "mizchi--zust",
+      "lastCommitAt": "2026-12-01T21:51:50Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 3,
+      "issues": [
+        {
+          "number": 246,
+          "title": "unused_parens: remaining missed cases after #244",
+          "url": "https://github.com/mizchi/zust/issues/246",
+          "kind": "good first issue",
+          "createdAt": "2026-11-26T12:09:18Z",
+          "comments": 0
+        },
+        {
+          "number": 245,
+          "title": "E0080 in constants: remaining placement gaps after #238",
+          "url": "https://github.com/mizchi/zust/issues/245",
+          "kind": "good first issue",
+          "createdAt": "2026-11-26T11:32:54Z",
+          "comments": 0
+        },
+        {
+          "number": 212,
+          "title": "tests/selfhost.sh: the ast_summary step no longer builds (regions.rs / wf.rs missing from build_ast_summary.py)",
+          "url": "https://github.com/mizchi/zust/issues/212",
+          "kind": "good first issue",
+          "createdAt": "2026-11-25T19:11:51Z",
+          "comments": 1
         }
       ]
     },
@@ -847,6 +876,59 @@
           "url": "https://github.com/JinPen-G/Zelo/issues/26",
           "kind": "help wanted",
           "createdAt": "2026-11-30T19:59:00Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "KaykCaputo/Whats3DS",
+      "slug": "kaykcaputo--whats3ds",
+      "lastCommitAt": "2026-12-01T21:23:44Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false,
+        "approxKloc": 5
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 2,
+          "title": "Document the 3DS controls in the README",
+          "url": "https://github.com/KaykCaputo/Whats3DS/issues/2",
+          "kind": "good first issue",
+          "createdAt": "2026-12-01T14:14:05Z",
+          "comments": 0
+        },
+        {
+          "number": 14,
+          "title": "Investigate occasional out-of-memory crashes on the original 3DS",
+          "url": "https://github.com/KaykCaputo/Whats3DS/issues/14",
+          "kind": "help wanted",
+          "createdAt": "2026-12-01T14:14:17Z",
+          "comments": 0
+        },
+        {
+          "number": 12,
+          "title": "Play videos received in chat",
+          "url": "https://github.com/KaykCaputo/Whats3DS/issues/12",
+          "kind": "help wanted",
+          "createdAt": "2026-12-01T14:14:15Z",
+          "comments": 0
+        },
+        {
+          "number": 11,
+          "title": "Investigate voice calling on the original 3DS",
+          "url": "https://github.com/KaykCaputo/Whats3DS/issues/11",
+          "kind": "help wanted",
+          "createdAt": "2026-12-01T14:14:14Z",
+          "comments": 0
+        },
+        {
+          "number": 9,
+          "title": "Add playback and recording for voice messages",
+          "url": "https://github.com/KaykCaputo/Whats3DS/issues/9",
+          "kind": "help wanted",
+          "createdAt": "2026-12-01T14:14:12Z",
           "comments": 0
         }
       ]
@@ -925,7 +1007,7 @@
     {
       "repo": "Itqan-community/cms-frontend",
       "slug": "itqan-community--cms-frontend",
-      "lastCommitAt": "2026-12-01T10:51:15Z",
+      "lastCommitAt": "2026-12-01T14:08:18Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
@@ -943,22 +1025,105 @@
       ]
     },
     {
-      "repo": "FlorianBruniaux/google-search-console-mcp",
-      "slug": "florianbruniaux--google-search-console-mcp",
-      "lastCommitAt": "2026-12-01T12:00:07Z",
+      "repo": "frus-rs/frus",
+      "slug": "frus-rs--frus",
+      "lastCommitAt": "2026-12-01T20:48:25Z",
       "signals": {
         "outsidePRsMerged": 0,
-        "outsidePRsCapped": false,
-        "approxKloc": 50
+        "outsidePRsCapped": false
       },
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 6,
-          "title": "Evaluation: collect independent FR/EN cases and freeze task-specific release gates",
-          "url": "https://github.com/FlorianBruniaux/google-search-console-mcp/issues/6",
+          "number": 214,
+          "title": "A text field gets none of the system's text services: spell check, autocorrect, process-text",
+          "url": "https://github.com/frus-rs/frus/issues/214",
           "kind": "help wanted",
-          "createdAt": "2026-09-29T06:37:38Z",
+          "createdAt": "2026-10-09T08:19:51Z",
+          "comments": 1
+        },
+        {
+          "number": 288,
+          "title": "frus run --hot: run it end to end on Linux and macOS",
+          "url": "https://github.com/frus-rs/frus/issues/288",
+          "kind": "help wanted",
+          "createdAt": "2026-10-19T15:16:48Z",
+          "comments": 0
+        },
+        {
+          "number": 221,
+          "title": "Every image is decoded at full size",
+          "url": "https://github.com/frus-rs/frus/issues/221",
+          "kind": "help wanted",
+          "createdAt": "2026-10-09T08:20:14Z",
+          "comments": 0
+        },
+        {
+          "number": 45,
+          "title": "A field cannot say what it is for, so autofill never happens",
+          "url": "https://github.com/frus-rs/frus/issues/45",
+          "kind": "help wanted",
+          "createdAt": "2026-09-05T15:32:42Z",
+          "comments": 1
+        },
+        {
+          "number": 56,
+          "title": "Text: bidi, complex scripts, fallback chains and emoji",
+          "url": "https://github.com/frus-rs/frus/issues/56",
+          "kind": "help wanted",
+          "createdAt": "2026-09-05T15:36:24Z",
+          "comments": 2
+        }
+      ]
+    },
+    {
+      "repo": "Kaos599/Maglev",
+      "slug": "kaos599--maglev",
+      "lastCommitAt": "2026-12-01T21:46:27Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 254,
+          "title": "TLA+ state machines for every feature (tracking)",
+          "url": "https://github.com/Kaos599/Maglev/issues/254",
+          "kind": "help wanted",
+          "createdAt": "2026-11-27T17:04:50Z",
+          "comments": 5
+        },
+        {
+          "number": 220,
+          "title": "Repair the Maestro E2E flows for 1.0 and make tag runs actually test",
+          "url": "https://github.com/Kaos599/Maglev/issues/220",
+          "kind": "help wanted",
+          "createdAt": "2026-11-27T08:41:33Z",
+          "comments": 2
+        },
+        {
+          "number": 225,
+          "title": "Sort downloads into subfolders by type (design discussion first)",
+          "url": "https://github.com/Kaos599/Maglev/issues/225",
+          "kind": "help wanted",
+          "createdAt": "2026-11-27T09:55:19Z",
+          "comments": 0
+        },
+        {
+          "number": 223,
+          "title": "Translate Maglev into Spanish (Español) 🇪🇸",
+          "url": "https://github.com/Kaos599/Maglev/issues/223",
+          "kind": "help wanted",
+          "createdAt": "2026-11-27T09:48:23Z",
+          "comments": 0
+        },
+        {
+          "number": 222,
+          "title": "Translate Maglev into Korean (한국어) 🇰🇷",
+          "url": "https://github.com/Kaos599/Maglev/issues/222",
+          "kind": "help wanted",
+          "createdAt": "2026-11-27T09:48:20Z",
           "comments": 0
         }
       ]

@@ -21,10 +21,11 @@ lastCommitAt: "2026-12-01T10:13:04Z"
 lastReleaseAt: "2026-10-15T06:42:58Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 89
+healthScore: 90
 undervaluedScore: 63
 maintainers: ["LikC1606", "o06660o"]
-openGraphImageUrl: "https://repository-images.githubusercontent.com/1410035547/9cf0b23a-4d8e-4faf-ac22-1f65c8887b25"
+openGraphImageUrl: "https://repository-images.githubusercontent.com/1410035547/cd1ea006-a308-415e-8c50-7d0fd9102460"
+discussionCount: 1
 promoted: true
 postedAt: "2026-11-30T15:29:55.221Z"
 ---

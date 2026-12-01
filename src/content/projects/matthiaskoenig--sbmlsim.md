@@ -17,7 +17,7 @@ watchers: 1
 contributors: 6
 recentReleases: 0
 createdAt: "2019-10-02T11:24:50Z"
-lastCommitAt: "2026-12-01T11:52:29Z"
+lastCommitAt: "2026-12-01T21:51:32Z"
 lastReleaseAt: "2020-11-11T22:00:57Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "legacy_hero", "fork_magnet"]
@@ -30,6 +30,6 @@ postedAt: "2026-11-16T12:05:24.686Z"
 
 # sbmlsim: SBML simulation made easy
 
-`sbmlsim` is a collection of python utilities for the simulation of models in the [Systems Biology Markup Language](https://sbml.org) (SBML), with four simulation engines, compared in the [benchmarks](https://matthiaskoenig.github.io/sbmlsim/benchmarks/): the Rust engine [sbmlsim-core](https://github.com/matthiaskoenig/sbmlsim-core) (the model compiled to WebAssembly), [libroadrunner](https://libroadrunner.org), which is the default and the reference the others are measured against, [COPASI](https://copasi.org) and [AMICI](https://github.com/AMICI-dev/AMICI).
+`sbmlsim` is a collection of python utilities for the simulation of models in the [Systems Biology Markup Language](https://sbml.org) (SBML), simulated with the Rust engine [sbmlsim-core](https://github.com/matthiaskoenig/sbmlsim-core) (the model compiled to WebAssembly); [sbmlsim-compare](https://github.com/matthiaskoenig/sbmlsim-compare) compares it with [libroadrunner](https://libroadrunner.org), [COPASI](https://copasi.org) and [AMICI](https://github.com/AMICI-dev/AMICI).
 
 Features include

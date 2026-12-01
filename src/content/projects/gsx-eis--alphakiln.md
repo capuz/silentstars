@@ -16,20 +16,21 @@ watchers: 1
 contributors: 1
 recentReleases: 0
 createdAt: "2026-11-10T13:31:37Z"
-lastCommitAt: "2026-11-30T05:46:23Z"
+lastCommitAt: "2026-12-01T20:58:15Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 82
-undervaluedScore: 35
+healthScore: 89
+undervaluedScore: 36
 maintainers: ["GSX-Eis"]
 openGraphImageUrl: "https://opengraph.githubassets.com/edd95edecd3d34bdd41b6fe1db53ac7aa5401f2717f64df36e8d630f0b2aa90b/GSX-Eis/alphakiln"
-promoted: true
 postedAt: "2026-11-16T04:39:55.630Z"
 ---
 
-# JQ Factor Lab
+# AlphaKiln
 
 **An AI-native, end-to-end quantitative research harness — one closed loop from Factor Mining → Factor Evaluation → Factor Synthesis → Local Backtest via CLI and MCP.**
+
+**100% Local & Offline · Zero Telemetry / Zero Data Upload · Once dependencies are installed, the full workflow runs air-gapped** *(network access occurs only when you opt in to fetch optional public market benchmarks)*
 
 English · [简体中文](https://github.com/GSX-Eis/alphakiln/blob/HEAD/README.zh-CN.md)
 
