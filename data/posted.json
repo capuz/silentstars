@@ -3130,5 +3130,17 @@
       }
     },
     "communityPick": true
+  },
+  {
+    "repo": "aai-labs/agent-barn",
+    "slug": "aai-labs--agent-barn",
+    "postedAt": "2026-12-01T09:18:10.933Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n3lw2oq32z2b",
+        "postedAt": "2026-12-01T09:18:10.933Z"
+      }
+    },
+    "communityPick": true
   }
 ]
