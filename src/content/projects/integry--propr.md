@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-01T21:31:39Z"
 lastReleaseAt: "2026-08-13T00:09:34Z"
 status: "thriving"
 tags: ["hidden_gem"]
-healthScore: 100
+healthScore: 99
 undervaluedScore: 60
 maintainers: ["integry", "czehentner", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/6fcb35e1559707750d03003ded1b7ac91bb9fdabfa5223c7be0d096fa2c40354/integry/propr"

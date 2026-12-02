@@ -17,11 +17,11 @@ watchers: 178
 contributors: 20
 recentReleases: 0
 createdAt: "2026-04-29T12:19:08Z"
-lastCommitAt: "2026-11-30T22:42:37Z"
+lastCommitAt: "2026-12-01T22:32:01Z"
 lastReleaseAt: "2026-07-09T13:38:36Z"
 status: "thriving"
 tags: []
-healthScore: 87
+healthScore: 88
 undervaluedScore: 17
 maintainers: ["vaintwyt", "Orkas-AI", "leochenpm"]
 openGraphImageUrl: "https://opengraph.githubassets.com/dae3f65f82604bfeab225f4a69eccff5be7ad031f4af870139664f48283ae896/Orkas-AI/Orkas"

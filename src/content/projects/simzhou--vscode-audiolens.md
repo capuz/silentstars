@@ -25,7 +25,6 @@ healthScore: 78
 undervaluedScore: 21
 maintainers: ["SimZhou", "a5632645", "penguinway"]
 openGraphImageUrl: "https://opengraph.githubassets.com/bb6f82587375d39bbb025da8661a49d96a0ecc120ecc48d344e62375fe3fb63d/SimZhou/vscode-audiolens"
-promoted: true
 postedAt: "2026-11-02T15:25:23.833Z"
 ---
 

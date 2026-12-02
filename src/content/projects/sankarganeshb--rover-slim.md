@@ -26,7 +26,6 @@ undervaluedScore: 77
 maintainers: ["SankarGaneshb"]
 openGraphImageUrl: "https://opengraph.githubassets.com/b47182e2a7b5a44001b123a1dc216c7ffeed9f7cbc07403e4f54364c21488c3b/SankarGaneshb/rover-slim"
 fundingLinks: ["GITHUB:https://github.com/SankarGaneshb"]
-promoted: true
 postedAt: "2026-11-02T18:04:21.312Z"
 ---
 
