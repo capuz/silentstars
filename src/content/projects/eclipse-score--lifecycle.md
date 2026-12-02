@@ -10,20 +10,20 @@ languages: ["C++"]
 languagePcts: [71]
 stars: 9
 forks: 41
-openIssues: 94
-closedIssues: 260
+openIssues: 93
+closedIssues: 262
 watchers: 1
 contributors: 66
 recentReleases: 4
 createdAt: "2025-09-09T09:52:08Z"
-lastCommitAt: "2026-12-01T16:26:19Z"
+lastCommitAt: "2026-12-02T07:18:10Z"
 lastReleaseAt: "2026-10-29T14:05:09Z"
 status: "thriving"
 tags: ["needs_contributors", "hidden_gem", "fork_magnet"]
-healthScore: 93
+healthScore: 94
 undervaluedScore: 96
-maintainers: ["eclipse-score-bot", "NicolasFussberger", "cameron-craig-etas"]
-openGraphImageUrl: "https://opengraph.githubassets.com/89dd8afcd4e200e1387761fb9aa441af0ad4a634c841c53abaf8d1d21598af6c/eclipse-score/lifecycle"
+maintainers: ["eclipse-score-bot", "NicolasFussberger", "MilanTripkovic02"]
+openGraphImageUrl: "https://opengraph.githubassets.com/c63927cbbfa5bb1a8c6fc1eec9932366785b43731cf476207acffde1c07f5295/eclipse-score/lifecycle"
 postedAt: "2026-08-31T10:05:29.134Z"
 ---
 

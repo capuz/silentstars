@@ -7,7 +7,7 @@ url: "https://github.com/JinPen-G/Zelo"
 homepage: "https://jinpen-g.github.io/Zelo-website/"
 language: "JavaScript"
 languages: ["JavaScript", "TypeScript"]
-languagePcts: [50, 46]
+languagePcts: [48, 48]
 topics: ["ai-agents", "mcp", "multi-tenant", "nestjs", "plugin-system", "react", "saas", "typescript", "admin-dashboard", "ai-native"]
 stars: 43
 forks: 10
@@ -17,10 +17,10 @@ watchers: 0
 contributors: 3
 recentReleases: 7
 createdAt: "2026-08-12T17:37:46Z"
-lastCommitAt: "2026-12-01T11:31:57Z"
+lastCommitAt: "2026-12-02T06:49:28Z"
 lastReleaseAt: "2026-11-27T16:22:22Z"
 status: "thriving"
-tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine"]
+tags: ["needs_contributors", "hidden_gem", "release_machine"]
 healthScore: 80
 undervaluedScore: 37
 maintainers: ["JinPen-G"]

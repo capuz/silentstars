@@ -14,12 +14,12 @@ openIssues: 0
 closedIssues: 1
 watchers: 2
 contributors: 1
-recentReleases: 5
+recentReleases: 3
 createdAt: "2016-12-17T17:18:51Z"
 lastCommitAt: "2026-12-01T18:10:40Z"
 lastReleaseAt: "2026-09-12T04:56:28Z"
 status: "thriving"
-tags: ["solo_builder", "hidden_gem", "legacy_hero", "release_machine"]
+tags: ["solo_builder", "hidden_gem", "legacy_hero"]
 healthScore: 98
 undervaluedScore: 77
 maintainers: ["bashmohandes", "dependabot[bot]"]

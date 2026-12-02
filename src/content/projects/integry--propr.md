@@ -10,14 +10,14 @@ languages: ["TypeScript"]
 languagePcts: [89]
 topics: ["ai-agents", "antigravity", "claude", "code-review", "codex", "coding-agent", "devtools", "github-automation", "github-bot", "mistral"]
 stars: 45
-forks: 11
-openIssues: 39
-closedIssues: 1668
+forks: 12
+openIssues: 43
+closedIssues: 1669
 watchers: 1
 contributors: 6
 recentReleases: 0
 createdAt: "2025-05-23T13:09:47Z"
-lastCommitAt: "2026-12-01T21:31:39Z"
+lastCommitAt: "2026-12-02T06:32:47Z"
 lastReleaseAt: "2026-08-13T00:09:34Z"
 status: "thriving"
 tags: ["hidden_gem"]

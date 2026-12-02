@@ -8,7 +8,7 @@ language: "Python"
 languages: ["Python"]
 languagePcts: [92]
 topics: ["ai-security", "application-security", "cli", "code-review", "code-scanning", "cybersecurity", "dependency-scanning", "devsecops", "fastapi", "llm"]
-stars: 1
+stars: 2
 forks: 0
 openIssues: 0
 closedIssues: 0

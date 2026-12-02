@@ -9,7 +9,7 @@ language: "Python"
 languages: ["Python"]
 languagePcts: [99]
 topics: ["sbml", "sbml-simulation"]
-stars: 13
+stars: 14
 forks: 8
 openIssues: 6
 closedIssues: 281
@@ -17,14 +17,14 @@ watchers: 1
 contributors: 6
 recentReleases: 0
 createdAt: "2019-10-02T11:24:50Z"
-lastCommitAt: "2026-12-01T23:56:04Z"
+lastCommitAt: "2026-12-02T09:27:00Z"
 lastReleaseAt: "2020-11-11T22:00:57Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "legacy_hero", "fork_magnet"]
 healthScore: 100
-undervaluedScore: 81
+undervaluedScore: 79
 maintainers: ["matthiaskoenig"]
-openGraphImageUrl: "https://opengraph.githubassets.com/4c139326c6a3e122e9548612145a38e85e24f427a71a5c9295c7d8b166d21532/matthiaskoenig/sbmlsim"
+openGraphImageUrl: "https://opengraph.githubassets.com/52e826f9d5b41e9368fb0423fc026ca350856ec6b1197ea4788f90c08d6ade28/matthiaskoenig/sbmlsim"
 postedAt: "2026-11-16T12:05:24.686Z"
 ---
 

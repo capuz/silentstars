@@ -17,15 +17,16 @@ watchers: 0
 contributors: 1
 recentReleases: 10
 createdAt: "2026-11-02T23:01:36Z"
-lastCommitAt: "2026-12-01T17:22:59Z"
+lastCommitAt: "2026-12-02T05:59:20Z"
 lastReleaseAt: "2026-11-30T19:07:00Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 77
-undervaluedScore: 47
+undervaluedScore: 50
 maintainers: ["moskwen"]
 openGraphImageUrl: "https://opengraph.githubassets.com/d17aac982943473fe400ee49b7a1158ddf394f5daa7ee400fe96dae391ec14c3/moskwen/slskprime"
 promoted: true
+postedAt: "2026-12-02T00:07:31.437Z"
 ---
 
 # slskprime

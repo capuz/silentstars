@@ -9,7 +9,7 @@ language: "Python"
 languages: ["Python"]
 languagePcts: [98]
 topics: ["agent-memory", "agent-trace", "ai-agent-reasoning", "ai-agents", "ai-code-provenance", "ai-codebase-memory", "ai-coding", "codebase-change-tracking", "decision-memory", "developer-tools"]
-stars: 27
+stars: 28
 forks: 1
 openIssues: 2
 closedIssues: 11
@@ -24,7 +24,7 @@ tags: ["solo_builder", "hidden_gem"]
 healthScore: 94
 undervaluedScore: 47
 maintainers: ["masondelan", "dependabot[bot]", "maintainer"]
-openGraphImageUrl: "https://opengraph.githubassets.com/2672c9ae67a91977d988ebae69a74a5bf547862a13cf74371a00013e851f4487/masondelan/selvedge"
+openGraphImageUrl: "https://opengraph.githubassets.com/b40f7da1abb9616e67e83a05681acff855e9fddb25deaa2ec1a284a7c574ba45/masondelan/selvedge"
 discussionCount: 5
 promoted: true
 postedAt: "2026-11-14T22:12:08.760Z"

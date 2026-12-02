@@ -9,7 +9,7 @@ language: "TypeScript"
 languages: ["TypeScript", "Svelte"]
 languagePcts: [49, 48]
 stars: 18
-forks: 87
+forks: 88
 openIssues: 1
 closedIssues: 6
 watchers: 3

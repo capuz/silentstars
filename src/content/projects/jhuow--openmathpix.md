@@ -9,7 +9,7 @@ languages: ["TypeScript"]
 languagePcts: [76]
 topics: ["latex", "mathpix", "mathpix-ocr", "paddleocr", "paddleocr-vl", "paddlepaddle", "mathpix-alternative", "latex-ocr", "latex-ocr-document-ai", "math-ocr"]
 stars: 189
-forks: 29
+forks: 30
 openIssues: 2
 closedIssues: 2
 watchers: 18
