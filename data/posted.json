@@ -3168,5 +3168,17 @@
         "postedAt": "2026-12-01T21:59:32.585Z"
       }
     }
+  },
+  {
+    "repo": "moskwen/slskprime",
+    "slug": "moskwen--slskprime",
+    "postedAt": "2026-12-02T00:07:31.437Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n3nhqx3ey62a",
+        "postedAt": "2026-12-02T00:07:31.437Z"
+      }
+    },
+    "communityPick": true
   }
 ]
