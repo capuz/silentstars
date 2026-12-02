@@ -186,5 +186,9 @@
   {
     "repo": "moskwen/slskprime",
     "until": "2026-12-31"
+  },
+  {
+    "repo": "ankit-kumar-khandelwal/tracernest-logger",
+    "until": "2027-01-01"
   }
 ]
