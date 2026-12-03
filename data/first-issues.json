@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-02T09:34:36.693Z",
+  "collectedAt": "2026-12-03T03:02:48.292Z",
   "projects": [
     {
       "repo": "Code-Society-Lab/matrixpy",
@@ -55,106 +55,46 @@
       ]
     },
     {
-      "repo": "eclipse-score/lifecycle",
-      "slug": "eclipse-score--lifecycle",
-      "lastCommitAt": "2026-12-02T07:18:10Z",
+      "repo": "streamplace/streamplace",
+      "slug": "streamplace--streamplace",
+      "lastCommitAt": "2026-12-03T02:22:13Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true
       },
-      "goodFirstIssueCount": 7,
+      "goodFirstIssueCount": 3,
       "issues": [
         {
-          "number": 545,
-          "title": "Make config python script detect hash collisions",
-          "url": "https://github.com/eclipse-score/lifecycle/issues/545",
+          "number": 628,
+          "title": "push notification: turn on or off for particular streamers",
+          "url": "https://github.com/streamplace/streamplace/issues/628",
           "kind": "good first issue",
-          "createdAt": "2026-08-27T08:04:15Z",
-          "comments": 4
-        },
-        {
-          "number": 329,
-          "title": "Mocks for lifecycle",
-          "url": "https://github.com/eclipse-score/lifecycle/issues/329",
-          "kind": "good first issue",
-          "createdAt": "2026-07-16T13:40:10Z",
+          "createdAt": "2025-09-29T17:17:28Z",
           "comments": 1
         },
         {
-          "number": 842,
-          "title": "Move all \"Default\" asserts to debug",
-          "url": "https://github.com/eclipse-score/lifecycle/issues/842",
+          "number": 843,
+          "title": "Ability to view just the chat as a streamer",
+          "url": "https://github.com/streamplace/streamplace/issues/843",
           "kind": "good first issue",
-          "createdAt": "2026-10-22T12:57:03Z",
-          "comments": 0
+          "createdAt": "2026-01-16T01:31:46Z",
+          "comments": 2
         },
         {
-          "number": 488,
-          "title": "Make use of static create methods",
-          "url": "https://github.com/eclipse-score/lifecycle/issues/488",
-          "kind": "good first issue",
-          "createdAt": "2026-08-18T10:13:34Z",
-          "comments": 0
-        },
-        {
-          "number": 424,
-          "title": "Update legacy ProcessGroupManager names",
-          "url": "https://github.com/eclipse-score/lifecycle/issues/424",
-          "kind": "good first issue",
-          "createdAt": "2026-08-06T08:31:01Z",
+          "number": 885,
+          "title": "Feat : Add Owncast for multicast",
+          "url": "https://github.com/streamplace/streamplace/issues/885",
+          "kind": "help wanted",
+          "createdAt": "2026-01-26T19:09:00Z",
           "comments": 1
-        }
-      ]
-    },
-    {
-      "repo": "goat-si/goat",
-      "slug": "goat-si--goat",
-      "lastCommitAt": "2026-12-02T07:32:40Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true
-      },
-      "goodFirstIssueCount": 6,
-      "issues": [
-        {
-          "number": 3693,
-          "title": "mobile: Android swipe action labels are clipped at larger text sizes (port upstream 81e9368c4a)",
-          "url": "https://github.com/goat-si/goat/issues/3693",
-          "kind": "good first issue",
-          "createdAt": "2026-11-17T15:27:23Z",
-          "comments": 0
         },
         {
-          "number": 3598,
-          "title": "Web: the refused own-server banner hides its pair-again step below 400 px",
-          "url": "https://github.com/goat-si/goat/issues/3598",
-          "kind": "good first issue",
-          "createdAt": "2026-11-16T19:06:59Z",
+          "number": 521,
+          "title": "mobile streaming: add a microphone mute button",
+          "url": "https://github.com/streamplace/streamplace/issues/521",
+          "kind": "help wanted",
+          "createdAt": "2025-08-29T00:21:59Z",
           "comments": 0
-        },
-        {
-          "number": 3566,
-          "title": "GOAT Bot: the refusal sentence reads \"GOAT on This device did not accept this device\" for a primary with a generic name",
-          "url": "https://github.com/goat-si/goat/issues/3566",
-          "kind": "good first issue",
-          "createdAt": "2026-11-16T15:36:50Z",
-          "comments": 0
-        },
-        {
-          "number": 3520,
-          "title": "Testing policy asks for an issue reference 'in the test or a comment', but lint rejects issue numbers in comments",
-          "url": "https://github.com/goat-si/goat/issues/3520",
-          "kind": "good first issue",
-          "createdAt": "2026-11-16T08:18:44Z",
-          "comments": 0
-        },
-        {
-          "number": 3496,
-          "title": "mobile (iOS): the Settings screen title stays English when the app language is Korean",
-          "url": "https://github.com/goat-si/goat/issues/3496",
-          "kind": "good first issue",
-          "createdAt": "2026-11-16T04:47:54Z",
-          "comments": 1
         }
       ]
     },
@@ -182,34 +122,6 @@
           "url": "https://github.com/Human-Cognome-Project/human-cognome-project/issues/59",
           "kind": "good first issue",
           "createdAt": "2026-08-30T19:17:03Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "moonbitlang/moon",
-      "slug": "moonbitlang--moon",
-      "lastCommitAt": "2026-12-02T09:26:40Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 967,
-          "title": "`moon update` tried to write registry index into read-only `MOON_HOME`",
-          "url": "https://github.com/moonbitlang/moon/issues/967",
-          "kind": "help wanted",
-          "createdAt": "2025-08-17T07:38:09Z",
-          "comments": 1
-        },
-        {
-          "number": 1310,
-          "title": "Promotion of expect test should be done in one shot",
-          "url": "https://github.com/moonbitlang/moon/issues/1310",
-          "kind": "help wanted",
-          "createdAt": "2025-12-11T06:48:11Z",
           "comments": 0
         }
       ]
@@ -267,125 +179,170 @@
       ]
     },
     {
-      "repo": "db-ux-design-system/core-web",
-      "slug": "db-ux-design-system--core-web",
-      "lastCommitAt": "2026-12-02T08:38:54Z",
+      "repo": "eclipse-score/lifecycle",
+      "slug": "eclipse-score--lifecycle",
+      "lastCommitAt": "2026-12-02T14:34:22Z",
       "signals": {
-        "outsidePRsMerged": 27,
+        "outsidePRsMerged": 28,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 3,
+      "goodFirstIssueCount": 7,
       "issues": [
         {
-          "number": 2862,
-          "title": "open `accessibility checker` issue",
-          "url": "https://github.com/db-ux-design-system/core-web/issues/2862",
+          "number": 545,
+          "title": "Make config python script detect hash collisions",
+          "url": "https://github.com/eclipse-score/lifecycle/issues/545",
           "kind": "good first issue",
-          "createdAt": "2024-07-16T04:36:24Z",
+          "createdAt": "2026-08-27T08:04:15Z",
+          "comments": 4
+        },
+        {
+          "number": 329,
+          "title": "Mocks for lifecycle",
+          "url": "https://github.com/eclipse-score/lifecycle/issues/329",
+          "kind": "good first issue",
+          "createdAt": "2026-07-16T13:40:10Z",
           "comments": 1
         },
         {
-          "number": 3039,
-          "title": "style: evaluate the best visually-hidden-solution",
-          "url": "https://github.com/db-ux-design-system/core-web/issues/3039",
+          "number": 842,
+          "title": "Move all \"Default\" asserts to debug",
+          "url": "https://github.com/eclipse-score/lifecycle/issues/842",
           "kind": "good first issue",
-          "createdAt": "2024-08-14T05:45:29Z",
+          "createdAt": "2026-10-22T12:57:03Z",
+          "comments": 0
+        },
+        {
+          "number": 488,
+          "title": "Make use of static create methods",
+          "url": "https://github.com/eclipse-score/lifecycle/issues/488",
+          "kind": "good first issue",
+          "createdAt": "2026-08-18T10:13:34Z",
+          "comments": 0
+        },
+        {
+          "number": 424,
+          "title": "Update legacy ProcessGroupManager names",
+          "url": "https://github.com/eclipse-score/lifecycle/issues/424",
+          "kind": "good first issue",
+          "createdAt": "2026-08-06T08:31:01Z",
           "comments": 1
         }
       ]
     },
     {
-      "repo": "gateweavehq/agents",
-      "slug": "gateweavehq--agents",
-      "lastCommitAt": "2026-12-02T09:24:03Z",
+      "repo": "conforma/cli",
+      "slug": "conforma--cli",
+      "lastCommitAt": "2026-12-03T01:58:26Z",
       "signals": {
-        "outsidePRsMerged": 26,
+        "outsidePRsMerged": 24,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 15,
+      "issues": [
+        {
+          "number": 3656,
+          "title": "Configure REVIEW_SKIP_AUTHORS to skip Renovate bot reviews",
+          "url": "https://github.com/conforma/cli/issues/3656",
+          "kind": "good first issue",
+          "createdAt": "2026-10-29T12:22:20Z",
+          "comments": 2
+        },
+        {
+          "number": 3451,
+          "title": "Document expected skill format in AGENTS.md to prevent design-level rework on skill PRs",
+          "url": "https://github.com/conforma/cli/issues/3451",
+          "kind": "good first issue",
+          "createdAt": "2026-08-03T15:01:43Z",
+          "comments": 2
+        },
+        {
+          "number": 3389,
+          "title": "Add product naming guidance to conforma/cli AGENTS.md to prevent stale name usage in generated code",
+          "url": "https://github.com/conforma/cli/issues/3389",
+          "kind": "good first issue",
+          "createdAt": "2026-07-08T14:45:02Z",
+          "comments": 3
+        },
+        {
+          "number": 948,
+          "title": "Implement a type flag for `ec init policies`",
+          "url": "https://github.com/conforma/cli/issues/948",
+          "kind": "good first issue",
+          "createdAt": "2023-08-16T21:19:31Z",
+          "comments": 0
+        },
+        {
+          "number": 946,
+          "title": "Create a more useful example rego file for `ec init policies`",
+          "url": "https://github.com/conforma/cli/issues/946",
+          "kind": "good first issue",
+          "createdAt": "2023-08-16T21:10:08Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "speedyk-005/yasbd-lib",
+      "slug": "speedyk-005--yasbd-lib",
+      "lastCommitAt": "2026-12-03T02:53:54Z",
+      "signals": {
+        "outsidePRsMerged": 23,
+        "outsidePRsCapped": false,
+        "approxKloc": 10
+      },
+      "goodFirstIssueCount": 4,
+      "issues": [
+        {
+          "number": 374,
+          "title": "🚀  Showcase: what are you building with yasbd?",
+          "url": "https://github.com/speedyk-005/yasbd-lib/issues/374",
+          "kind": "good first issue",
+          "createdAt": "2026-10-07T03:49:49Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "jianghailong-xy/orbit",
+      "slug": "jianghailong-xy--orbit",
+      "lastCommitAt": "2026-12-03T02:49:16Z",
+      "signals": {
+        "outsidePRsMerged": 18,
         "outsidePRsCapped": false
       },
       "goodFirstIssueCount": 5,
       "issues": [
         {
-          "number": 403,
-          "title": "Add unit tests for the relative dates Agents shows",
-          "url": "https://github.com/gateweavehq/agents/issues/403",
+          "number": 161,
+          "title": "docs: add a deployment secret-rotation runbook",
+          "url": "https://github.com/jianghailong-xy/orbit/issues/161",
           "kind": "good first issue",
-          "createdAt": "2026-11-30T16:06:43Z",
-          "comments": 5
+          "createdAt": "2026-11-13T15:57:36Z",
+          "comments": 1
         },
         {
-          "number": 402,
-          "title": "Clear the Biome notes in four test files",
-          "url": "https://github.com/gateweavehq/agents/issues/402",
+          "number": 164,
+          "title": "docs: add a runner error-message index",
+          "url": "https://github.com/jianghailong-xy/orbit/issues/164",
           "kind": "good first issue",
-          "createdAt": "2026-11-30T16:06:40Z",
-          "comments": 2
-        },
-        {
-          "number": 401,
-          "title": "Add unit tests for the adapters' small helpers in util.ts",
-          "url": "https://github.com/gateweavehq/agents/issues/401",
-          "kind": "good first issue",
-          "createdAt": "2026-11-30T16:06:39Z",
+          "createdAt": "2026-11-13T15:57:46Z",
           "comments": 0
         },
         {
-          "number": 400,
-          "title": "`gateweave-agents check` suggests an apply command that forgets `--dir`",
-          "url": "https://github.com/gateweavehq/agents/issues/400",
+          "number": 163,
+          "title": "docs: add an end-to-end first-contribution walkthrough",
+          "url": "https://github.com/jianghailong-xy/orbit/issues/163",
           "kind": "good first issue",
-          "createdAt": "2026-11-30T16:06:37Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "bigstack-oss/cubecos",
-      "slug": "bigstack-oss--cubecos",
-      "lastCommitAt": "2026-12-02T05:59:29Z",
-      "signals": {
-        "outsidePRsMerged": 21,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 11,
-      "issues": [
-        {
-          "number": 976,
-          "title": "[Task] Measure baseline edge-k3s footprint (go/no-go)",
-          "url": "https://github.com/bigstack-oss/cubecos/issues/976",
-          "kind": "good first issue",
-          "createdAt": "2026-06-16T02:53:23Z",
+          "createdAt": "2026-11-13T15:57:43Z",
           "comments": 0
         },
         {
-          "number": 966,
-          "title": "[Task] Container-image multi-arch sweep + bump old pins",
-          "url": "https://github.com/bigstack-oss/cubecos/issues/966",
+          "number": 160,
+          "title": "docs: add a glossary of Orbit terms",
+          "url": "https://github.com/jianghailong-xy/orbit/issues/160",
           "kind": "good first issue",
-          "createdAt": "2026-06-16T02:45:22Z",
-          "comments": 0
-        },
-        {
-          "number": 965,
-          "title": "[Task] Arch-swap component package/download refs",
-          "url": "https://github.com/bigstack-oss/cubecos/issues/965",
-          "kind": "good first issue",
-          "createdAt": "2026-06-16T02:45:20Z",
-          "comments": 0
-        },
-        {
-          "number": 958,
-          "title": "[Task] Service inventory + coverage register",
-          "url": "https://github.com/bigstack-oss/cubecos/issues/958",
-          "kind": "good first issue",
-          "createdAt": "2026-06-15T10:04:42Z",
-          "comments": 0
-        },
-        {
-          "number": 953,
-          "title": "[Task] Harden Docker to the CIS Docker Benchmark",
-          "url": "https://github.com/bigstack-oss/cubecos/issues/953",
-          "kind": "good first issue",
-          "createdAt": "2026-06-15T07:32:50Z",
+          "createdAt": "2026-11-13T15:57:33Z",
           "comments": 0
         }
       ]
@@ -412,101 +369,101 @@
       ]
     },
     {
-      "repo": "ClickHouse/loom",
-      "slug": "clickhouse--loom",
-      "lastCommitAt": "2026-12-02T09:30:07Z",
+      "repo": "Aquaticats/Monochromatic",
+      "slug": "aquaticats--monochromatic",
+      "lastCommitAt": "2026-12-03T02:58:48Z",
       "signals": {
         "outsidePRsMerged": 6,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 5,
+      "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 1988,
-          "title": "Options of loom period-digest, reextract, reconcile-status and demote-activity-narration print no help text",
-          "url": "https://github.com/ClickHouse/loom/issues/1988",
-          "kind": "good first issue",
-          "createdAt": "2026-12-02T05:22:02Z",
-          "comments": 1
-        },
-        {
-          "number": 2007,
-          "title": "loom participant retire cannot retire an orphaned participant after container replacement or host reboot",
-          "url": "https://github.com/ClickHouse/loom/issues/2007",
+          "number": 250,
+          "title": "Decide: how to eliminate per-package mise task `extends` boilerplate (4 prototypes built, vote needed)",
+          "url": "https://github.com/Aquaticats/Monochromatic/issues/250",
           "kind": "help wanted",
-          "createdAt": "2026-12-02T08:56:45Z",
+          "createdAt": "2026-06-11T04:05:41Z",
+          "comments": 3
+        }
+      ]
+    },
+    {
+      "repo": "Aquaticats/Monochromatic",
+      "slug": "aquaticats--monochromatic",
+      "lastCommitAt": "2026-12-03T02:58:48Z",
+      "signals": {
+        "outsidePRsMerged": 6,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 250,
+          "title": "Decide: how to eliminate per-package mise task `extends` boilerplate (4 prototypes built, vote needed)",
+          "url": "https://github.com/Aquaticats/Monochromatic/issues/250",
+          "kind": "help wanted",
+          "createdAt": "2026-06-11T04:05:41Z",
+          "comments": 3
+        }
+      ]
+    },
+    {
+      "repo": "baipix/baipix",
+      "slug": "baipix--baipix",
+      "lastCommitAt": "2026-12-02T21:47:39Z",
+      "signals": {
+        "outsidePRsMerged": 4,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 7,
+      "issues": [
+        {
+          "number": 88,
+          "title": "Export several sizes at once",
+          "url": "https://github.com/baipix/baipix/issues/88",
+          "kind": "good first issue",
+          "createdAt": "2026-09-27T19:14:59Z",
           "comments": 0
         },
         {
-          "number": 1558,
-          "title": "A code namespace that was never calibrated abstains on most correct hits, because it inherits the memory calibration",
-          "url": "https://github.com/ClickHouse/loom/issues/1558",
-          "kind": "help wanted",
-          "createdAt": "2026-11-26T14:46:51Z",
-          "comments": 4
+          "number": 660,
+          "title": "More onion skin options",
+          "url": "https://github.com/baipix/baipix/issues/660",
+          "kind": "good first issue",
+          "createdAt": "2026-11-01T20:37:36Z",
+          "comments": 0
         },
         {
-          "number": 1925,
-          "title": "Dashboard controls have accessible names that leave out their visible text (WCAG 2.5.3)",
-          "url": "https://github.com/ClickHouse/loom/issues/1925",
-          "kind": "help wanted",
-          "createdAt": "2026-12-01T11:58:02Z",
-          "comments": 1
+          "number": 942,
+          "title": "Sprite sheet export: spacing between cells and power-of-two size",
+          "url": "https://github.com/baipix/baipix/issues/942",
+          "kind": "good first issue",
+          "createdAt": "2026-12-01T23:00:20Z",
+          "comments": 0
         },
         {
-          "number": 1176,
-          "title": "Check data-access guidance against its source schema and permissions",
-          "url": "https://github.com/ClickHouse/loom/issues/1176",
-          "kind": "help wanted",
-          "createdAt": "2026-11-22T16:33:16Z",
-          "comments": 1
-        }
-      ]
-    },
-    {
-      "repo": "Aquaticats/Monochromatic",
-      "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-02T09:28:40Z",
-      "signals": {
-        "outsidePRsMerged": 6,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
+          "number": 939,
+          "title": "Timeline: the loop's total duration, and stretch several frames keeping their rhythm",
+          "url": "https://github.com/baipix/baipix/issues/939",
+          "kind": "good first issue",
+          "createdAt": "2026-12-01T23:00:10Z",
+          "comments": 0
+        },
         {
-          "number": 250,
-          "title": "Decide: how to eliminate per-package mise task `extends` boilerplate (4 prototypes built, vote needed)",
-          "url": "https://github.com/Aquaticats/Monochromatic/issues/250",
-          "kind": "help wanted",
-          "createdAt": "2026-06-11T04:05:41Z",
-          "comments": 3
-        }
-      ]
-    },
-    {
-      "repo": "Aquaticats/Monochromatic",
-      "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-02T09:28:40Z",
-      "signals": {
-        "outsidePRsMerged": 6,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 250,
-          "title": "Decide: how to eliminate per-package mise task `extends` boilerplate (4 prototypes built, vote needed)",
-          "url": "https://github.com/Aquaticats/Monochromatic/issues/250",
-          "kind": "help wanted",
-          "createdAt": "2026-06-11T04:05:41Z",
-          "comments": 3
+          "number": 830,
+          "title": "Add a single npm run verify command",
+          "url": "https://github.com/baipix/baipix/issues/830",
+          "kind": "good first issue",
+          "createdAt": "2026-11-12T21:16:24Z",
+          "comments": 2
         }
       ]
     },
     {
       "repo": "farena-ai/noetrel",
       "slug": "farena-ai--noetrel",
-      "lastCommitAt": "2026-12-02T08:41:52Z",
+      "lastCommitAt": "2026-12-02T18:45:22Z",
       "signals": {
         "outsidePRsMerged": 4,
         "outsidePRsCapped": false
@@ -551,111 +508,6 @@
           "url": "https://github.com/farena-ai/noetrel/issues/6",
           "kind": "good first issue",
           "createdAt": "2026-10-28T03:19:42Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "baipix/baipix",
-      "slug": "baipix--baipix",
-      "lastCommitAt": "2026-12-01T23:22:42Z",
-      "signals": {
-        "outsidePRsMerged": 3,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 8,
-      "issues": [
-        {
-          "number": 88,
-          "title": "Export several sizes at once",
-          "url": "https://github.com/baipix/baipix/issues/88",
-          "kind": "good first issue",
-          "createdAt": "2026-09-27T19:14:59Z",
-          "comments": 0
-        },
-        {
-          "number": 660,
-          "title": "More onion skin options",
-          "url": "https://github.com/baipix/baipix/issues/660",
-          "kind": "good first issue",
-          "createdAt": "2026-11-01T20:37:36Z",
-          "comments": 0
-        },
-        {
-          "number": 942,
-          "title": "Sprite sheet export: spacing between cells and power-of-two size",
-          "url": "https://github.com/baipix/baipix/issues/942",
-          "kind": "good first issue",
-          "createdAt": "2026-12-01T23:00:20Z",
-          "comments": 0
-        },
-        {
-          "number": 939,
-          "title": "Timeline: the loop's total duration, and stretch several frames keeping their rhythm",
-          "url": "https://github.com/baipix/baipix/issues/939",
-          "kind": "good first issue",
-          "createdAt": "2026-12-01T23:00:10Z",
-          "comments": 0
-        },
-        {
-          "number": 937,
-          "title": "A grayscale view, to check values",
-          "url": "https://github.com/baipix/baipix/issues/937",
-          "kind": "good first issue",
-          "createdAt": "2026-12-01T23:00:06Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "short-number/short-number",
-      "slug": "short-number--short-number",
-      "lastCommitAt": "2026-12-02T09:29:41Z",
-      "signals": {
-        "outsidePRsMerged": 2,
-        "outsidePRsCapped": false,
-        "approxKloc": 1
-      },
-      "goodFirstIssueCount": 10,
-      "issues": [
-        {
-          "number": 49,
-          "title": "README says numbers below 1000 are returned as is",
-          "url": "https://github.com/short-number/short-number/issues/49",
-          "kind": "good first issue",
-          "createdAt": "2026-12-01T18:28:17Z",
-          "comments": 1
-        },
-        {
-          "number": 56,
-          "title": "Small dead bits in SetLoader and Lang",
-          "url": "https://github.com/short-number/short-number/issues/56",
-          "kind": "good first issue",
-          "createdAt": "2026-12-01T18:28:32Z",
-          "comments": 0
-        },
-        {
-          "number": 55,
-          "title": "Typo in Number::short() docblock",
-          "url": "https://github.com/short-number/short-number/issues/55",
-          "kind": "good first issue",
-          "createdAt": "2026-12-01T18:28:30Z",
-          "comments": 0
-        },
-        {
-          "number": 54,
-          "title": "CI passes deprecated --no-suggest",
-          "url": "https://github.com/short-number/short-number/issues/54",
-          "kind": "good first issue",
-          "createdAt": "2026-12-01T18:28:27Z",
-          "comments": 0
-        },
-        {
-          "number": 53,
-          "title": "Dev container is on PHP 8.1",
-          "url": "https://github.com/short-number/short-number/issues/53",
-          "kind": "good first issue",
-          "createdAt": "2026-12-01T18:28:25Z",
           "comments": 0
         }
       ]
@@ -746,53 +598,45 @@
       ]
     },
     {
-      "repo": "open-winmale/wmshare",
-      "slug": "open-winmale--wmshare",
-      "lastCommitAt": "2026-12-02T09:29:24Z",
+      "repo": "qts2218346424-cyber/coreforge-kaoyan",
+      "slug": "qts2218346424-cyber--coreforge-kaoyan",
+      "lastCommitAt": "2026-12-03T02:50:50Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 5,
+      "goodFirstIssueCount": 4,
       "issues": [
         {
-          "number": 9,
-          "title": "[tool] check_version.py 增加 --apply：发版时自动推进 SECURITY.md 支持版本表",
-          "url": "https://github.com/open-winmale/wmshare/issues/9",
+          "number": 10,
+          "title": "扩充本地 Vault 解析、SM-2 闪卡与 KaTeX 渲染回归测试",
+          "url": "https://github.com/qts2218346424-cyber/coreforge-kaoyan/issues/10",
           "kind": "good first issue",
-          "createdAt": "2026-11-12T10:14:54Z",
+          "createdAt": "2026-12-03T02:57:27Z",
+          "comments": 0
+        },
+        {
+          "number": 9,
+          "title": "补充界面英文 i18n 文本与国际用户快速引导",
+          "url": "https://github.com/qts2218346424-cyber/coreforge-kaoyan/issues/9",
+          "kind": "good first issue",
+          "createdAt": "2026-12-03T02:57:25Z",
           "comments": 0
         },
         {
           "number": 8,
-          "title": "[docs] docs/QUICKSTART_EN.md 交叉校对：英文润色 + 数字与测试锚点一致性",
-          "url": "https://github.com/open-winmale/wmshare/issues/8",
+          "title": "新增 408 / 数学单步交互仿真实验室（如红黑树调整、B+ 树分裂、梯度下降）",
+          "url": "https://github.com/qts2218346424-cyber/coreforge-kaoyan/issues/8",
           "kind": "good first issue",
-          "createdAt": "2026-11-12T10:14:51Z",
+          "createdAt": "2026-12-03T02:57:22Z",
           "comments": 0
         },
         {
           "number": 7,
-          "title": "[example] 新增 16_moneyflow_board.py：全市场资金流快照入门分析",
-          "url": "https://github.com/open-winmale/wmshare/issues/7",
+          "title": "补充 2025 真题整卷与数学二 / 英语二真题题库（含勘误）",
+          "url": "https://github.com/qts2218346424-cyber/coreforge-kaoyan/issues/7",
           "kind": "good first issue",
-          "createdAt": "2026-11-12T10:14:49Z",
-          "comments": 0
-        },
-        {
-          "number": 6,
-          "title": "[infra] 新增 issue 模板「数据异常反馈」：附 symbol/日期/期望值/实际值",
-          "url": "https://github.com/open-winmale/wmshare/issues/6",
-          "kind": "good first issue",
-          "createdAt": "2026-11-12T10:14:27Z",
-          "comments": 0
-        },
-        {
-          "number": 5,
-          "title": "[docs] GUIDE 新增「分位怎么算对」小节：* 与 index.trend 的适用边界",
-          "url": "https://github.com/open-winmale/wmshare/issues/5",
-          "kind": "good first issue",
-          "createdAt": "2026-11-12T10:14:25Z",
+          "createdAt": "2026-12-03T02:57:20Z",
           "comments": 0
         }
       ]
@@ -827,9 +671,45 @@
       ]
     },
     {
+      "repo": "geoserver/geoserver-cloud",
+      "slug": "geoserver--geoserver-cloud",
+      "lastCommitAt": "2026-12-03T02:53:18Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 3,
+      "issues": [
+        {
+          "number": 133,
+          "title": "SLD REST Service extension",
+          "url": "https://github.com/geoserver/geoserver-cloud/issues/133",
+          "kind": "good first issue",
+          "createdAt": "2021-12-27T21:27:22Z",
+          "comments": 2
+        },
+        {
+          "number": 157,
+          "title": "YSLD Styling",
+          "url": "https://github.com/geoserver/geoserver-cloud/issues/157",
+          "kind": "good first issue",
+          "createdAt": "2022-01-13T23:10:01Z",
+          "comments": 4
+        },
+        {
+          "number": 139,
+          "title": "libjpeg-turbo Map Encoder Extension",
+          "url": "https://github.com/geoserver/geoserver-cloud/issues/139",
+          "kind": "good first issue",
+          "createdAt": "2021-12-27T21:31:57Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
       "repo": "JinPen-G/Zelo",
       "slug": "jinpen-g--zelo",
-      "lastCommitAt": "2026-12-02T06:49:28Z",
+      "lastCommitAt": "2026-12-02T16:29:54Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
@@ -850,14 +730,6 @@
           "url": "https://github.com/JinPen-G/Zelo/issues/5",
           "kind": "good first issue",
           "createdAt": "2026-11-26T05:49:29Z",
-          "comments": 0
-        },
-        {
-          "number": 26,
-          "title": "[documentation] Add an English entry guide for Example Records Core",
-          "url": "https://github.com/JinPen-G/Zelo/issues/26",
-          "kind": "help wanted",
-          "createdAt": "2026-11-30T19:59:00Z",
           "comments": 0
         }
       ]
@@ -989,7 +861,7 @@
     {
       "repo": "Itqan-community/cms-frontend",
       "slug": "itqan-community--cms-frontend",
-      "lastCommitAt": "2026-12-02T00:40:44Z",
+      "lastCommitAt": "2026-12-03T02:27:29Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
@@ -1007,9 +879,29 @@
       ]
     },
     {
-      "repo": "Anime-Vanguards/roblox-object-renderer",
-      "slug": "anime-vanguards--roblox-object-renderer",
-      "lastCommitAt": "2026-12-02T09:11:55Z",
+      "repo": "rigplane/rigplane-core",
+      "slug": "rigplane--rigplane-core",
+      "lastCommitAt": "2026-12-03T02:57:12Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 3916,
+          "title": "Looking for a native Japanese speaker to review the Japanese UI translation (日本語UIの翻訳レビュー協力者募集)",
+          "url": "https://github.com/rigplane/rigplane-core/issues/3916",
+          "kind": "good first issue",
+          "createdAt": "2026-09-28T22:55:36Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "happy-dwarf-team/anvil",
+      "slug": "happy-dwarf-team--anvil",
+      "lastCommitAt": "2026-12-03T02:52:42Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
@@ -1017,11 +909,11 @@
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 12,
-          "title": "Help wanted: fit layered clothing to the character",
-          "url": "https://github.com/Anime-Vanguards/roblox-object-renderer/issues/12",
+          "number": 469,
+          "title": "Testing Anvil on the Steam Deck",
+          "url": "https://github.com/happy-dwarf-team/anvil/issues/469",
           "kind": "help wanted",
-          "createdAt": "2026-12-01T03:30:38Z",
+          "createdAt": "2026-11-18T02:32:04Z",
           "comments": 0
         }
       ]

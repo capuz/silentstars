@@ -7,7 +7,7 @@ url: "https://github.com/peikk0/dotfiles"
 homepage: "https://gitlab.com/peikk0/dotfiles"
 language: "Shell"
 languages: ["Shell", "Lua"]
-languagePcts: [48, 35]
+languagePcts: [43, 41]
 topics: ["dotfiles", "zsh", "vim", "i3", "mutt", "git", "tmux", "irssi", "bash", "x11"]
 stars: 7
 forks: 3
@@ -17,11 +17,11 @@ watchers: 1
 contributors: 2
 recentReleases: 0
 createdAt: "2013-02-03T22:10:38Z"
-lastCommitAt: "2026-12-01T17:23:51Z"
+lastCommitAt: "2026-12-03T02:02:56Z"
 status: "thriving"
 tags: ["solo_builder", "legacy_hero"]
-healthScore: 77
-undervaluedScore: 77
+healthScore: 78
+undervaluedScore: 79
 maintainers: ["peikk0"]
 openGraphImageUrl: "https://opengraph.githubassets.com/8a584594c46b62acf94d5b97660395ff9028c9d80a5d5d970357d2039b82874f/peikk0/dotfiles"
 postedAt: "2026-11-19T12:09:36.224Z"

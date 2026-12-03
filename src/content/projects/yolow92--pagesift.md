@@ -1,15 +1,15 @@
 ---
 repo: "YOLOW92/pagesift"
 name: "pagesift"
-description: "Local-first web & document ingestion engine in Rust — HTTP/browser capture, layout-aware PDF/Office/OCR parsing, persistent sync, verifiable data graphs, and evidence-grounded AI context."
+description: "Local-first web & document ingestion engine in Rust — adaptive standalone/server/Docker-swarm deployment, HTTP/browser capture, layout-aware PDF/Office/OCR parsing, persistent sync, verifiable data graphs, and evidence-grounded AI context."
 readmeQualityOk: true
 url: "https://github.com/YOLOW92/pagesift"
 homepage: "https://pagesift.tech"
 language: "Rust"
 languages: ["Rust"]
-languagePcts: [84]
+languagePcts: [77]
 topics: ["ai-agents", "browser-automation", "data-extraction", "firecrawl", "html-to-markdown", "markdown", "mcp", "pdf-extraction", "rag", "rust"]
-stars: 320
+stars: 321
 forks: 37
 openIssues: 1
 closedIssues: 2
@@ -17,21 +17,21 @@ watchers: 2
 contributors: 2
 recentReleases: 10
 createdAt: "2026-10-20T17:30:59Z"
-lastCommitAt: "2026-11-23T13:42:09Z"
+lastCommitAt: "2026-12-02T23:05:50Z"
 lastReleaseAt: "2026-10-26T08:07:54Z"
 status: "newborn"
 tags: ["solo_builder", "release_machine"]
-healthScore: 89
+healthScore: 92
 undervaluedScore: 30
 maintainers: ["YOLOW92"]
-openGraphImageUrl: "https://opengraph.githubassets.com/456b73657219fef793934d6cf8dd3f0d24dd94126d95e607b95e74e4d5d7437d/YOLOW92/pagesift"
+openGraphImageUrl: "https://opengraph.githubassets.com/544ded413942ebbe95bf0b20a2aecf1a64021ca866fbb218ad7522ec88d2f79f/YOLOW92/pagesift"
 discussionCount: 1
 postedAt: "2026-10-31T02:07:17.829Z"
 ---
 
-# pagesift 1.7.0
+# pagesift 1.8.0
 
-**Local-first web & document ingestion engine in Rust — HTTP/browser capture, layout-aware PDF/Office/OCR parsing, persistent sync, verifiable data graphs, evidence-grounded AI context, and live claim resolution.**  
-One self-hosted Rust binary with a CLI, Firecrawl v1/v2 & Jina Reader HTTP APIs, an MCP server, a C ABI, and native Python / Node.js packages.
+**Local-first Rust web & document ingestion engine — native YOLOW parsers, cgroup-aware adaptive resource governance, persistent Loop sync, verifiable DataGraph, budget-compiled ContextPack, and live Resolve verification.**  
+One self-hosted Rust binary with a CLI, Firecrawl v1/v2 & Jina Reader HTTP APIs, an MCP server, a C ABI, and native Python / Node.js packages (local & remote CDP across Linux, macOS, and Windows).
 
 **English** · [简体中文](https://github.com/YOLOW92/pagesift/blob/HEAD/docs/README.zh-CN.md) · [日本語](https://github.com/YOLOW92/pagesift/blob/HEAD/docs/README.ja.md) · [Español](https://github.com/YOLOW92/pagesift/blob/HEAD/docs/README.es.md)

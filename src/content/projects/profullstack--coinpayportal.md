@@ -11,13 +11,13 @@ languagePcts: [86]
 topics: ["api", "blockchain", "cryptocurrency", "payments", "webhooks"]
 stars: 22
 forks: 25
-openIssues: 0
+openIssues: 1
 closedIssues: 94
 watchers: 0
 contributors: 21
 recentReleases: 0
 createdAt: "2025-11-26T13:29:53Z"
-lastCommitAt: "2026-12-02T02:57:38Z"
+lastCommitAt: "2026-12-02T17:59:15Z"
 lastReleaseAt: "2026-07-26T09:36:26Z"
 status: "thriving"
 tags: ["hidden_gem", "fork_magnet"]

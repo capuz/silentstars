@@ -23,7 +23,7 @@ tags: ["solo_builder", "hidden_gem"]
 healthScore: 89
 undervaluedScore: 39
 maintainers: ["GSX-Eis"]
-openGraphImageUrl: "https://opengraph.githubassets.com/edd95edecd3d34bdd41b6fe1db53ac7aa5401f2717f64df36e8d630f0b2aa90b/GSX-Eis/alphakiln"
+openGraphImageUrl: "https://opengraph.githubassets.com/fb5f5a1f630e4bd718b146e1c2fb83b559344cc60faf22c4946ceaee3cf9992d/GSX-Eis/alphakiln"
 postedAt: "2026-11-16T04:39:55.630Z"
 ---
 

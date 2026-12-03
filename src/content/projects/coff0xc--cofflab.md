@@ -1,0 +1,48 @@
+---
+repo: "Coff0xc/cofflab"
+name: "cofflab"
+description: "Curated public PoCs and exploits, verified by read-only review; a growing subset is reproduced in an isolated sandbox. CVE and non-CVE entries, trilingual index."
+readmeQualityOk: true
+url: "https://github.com/Coff0xc/cofflab"
+language: "Python"
+languages: ["Python", "HTML"]
+languagePcts: [48, 35]
+topics: ["cve", "cybersecurity", "exploit", "infosec", "poc", "proof-of-concept", "sandbox", "security-research", "vulnerability", "vulnerability-research"]
+stars: 6
+forks: 2
+openIssues: 1
+closedIssues: 0
+watchers: 0
+contributors: 1
+recentReleases: 3
+createdAt: "2026-11-19T02:57:38Z"
+lastCommitAt: "2026-12-03T02:55:20Z"
+lastReleaseAt: "2026-11-30T07:15:18Z"
+status: "newborn"
+tags: ["solo_builder", "hidden_gem"]
+healthScore: 80
+undervaluedScore: 51
+maintainers: ["Coff0xc"]
+openGraphImageUrl: "https://opengraph.githubassets.com/8edf2d9cf026ebdcb5f38aacecb56276b7ec171d0f5e3c83321568208d099d57/Coff0xc/cofflab"
+---
+
+**English** | [繁體中文](https://github.com/Coff0xc/cofflab/blob/HEAD/README.zh-TW.md)
+
+# cofflab
+
+A curated collection of public PoCs for CVE and non-CVE vulnerabilities, maintained by Coff0xc. Each entry records the product, scores, and dates.
+
+Only publicly available material is collected. For authorized security research and defense only.
+
+Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exploitation, an entry needs a public PoC and CVSS 8.5 or above.
+
+---
+
+## Categories
+
+- [Web / CMS (515)](https://github.com/Coff0xc/cofflab/blob/HEAD/categories/web.md)
+- [AI / LLM (112)](https://github.com/Coff0xc/cofflab/blob/HEAD/categories/ai.md)
+- [Network & Security (458)](https://github.com/Coff0xc/cofflab/blob/HEAD/categories/net.md)
+- [Runtime / Framework / Browser (268)](https://github.com/Coff0xc/cofflab/blob/HEAD/categories/runtime.md)
+- [Database (58)](https://github.com/Coff0xc/cofflab/blob/HEAD/categories/db.md)
+- [OS / System / DevOps (168)](https://github.com/Coff0xc/cofflab/blob/HEAD/categories/os.md)

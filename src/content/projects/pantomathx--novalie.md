@@ -24,7 +24,6 @@ healthScore: 78
 undervaluedScore: 14
 maintainers: ["PantomathX", "Pantoget", "Pantomath01"]
 openGraphImageUrl: "https://opengraph.githubassets.com/b8c3c1d4c578479f4c8613be7cc6d7c79c44b07a8f67bc57f04bc1487ec23bb7/PantomathX/Novalie"
-promoted: true
 postedAt: "2026-11-03T10:59:38.724Z"
 ---
 

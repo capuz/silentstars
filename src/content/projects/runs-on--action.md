@@ -22,7 +22,7 @@ lastReleaseAt: "2026-07-02T07:23:59Z"
 status: "quiet"
 tags: ["solo_builder", "hidden_gem", "fork_magnet"]
 healthScore: 80
-undervaluedScore: 74
+undervaluedScore: 71
 maintainers: ["crohr", "afreyermuth98", "garysassano"]
 openGraphImageUrl: "https://opengraph.githubassets.com/dbf1c7cf5e806f4509f1682478a7ad6bf848cab20bdc6ccc21ecc36e9599f19e/runs-on/action"
 postedAt: "2026-10-11T10:21:15.448Z"

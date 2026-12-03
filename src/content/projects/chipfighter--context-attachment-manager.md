@@ -1,14 +1,14 @@
 ---
 repo: "chipfighter/context-attachment-manager"
 name: "context-attachment-manager"
-description: "Keep long, image-heavy Codex and Claude Code chats fast: earlier images become ID placeholders the model fetches back on demand, even after compaction. Local, cache-friendly, MIT."
+description: "Keep long, image-heavy AI agent chats fast (Codex, Claude Code, WorkBuddy, Gemini CLI, DeepSeek Harness, Hermes Agent & more): earlier images become ID placeholders the model fetches back on demand, even after compaction. Local, cache-friendly, MIT."
 readmeQualityOk: true
 url: "https://github.com/chipfighter/context-attachment-manager"
 language: "TypeScript"
 languages: ["TypeScript"]
-languagePcts: [90]
+languagePcts: [89]
 topics: ["codex", "codex-plugin", "context-management", "developer-tools", "mcp", "claude-code", "claude-code-plugin", "image-generation", "ai-agents", "multimodal"]
-stars: 841
+stars: 842
 forks: 84
 openIssues: 0
 closedIssues: 14
@@ -16,11 +16,11 @@ watchers: 1
 contributors: 8
 recentReleases: 10
 createdAt: "2026-09-24T05:00:09Z"
-lastCommitAt: "2026-11-28T14:20:06Z"
+lastCommitAt: "2026-12-02T23:46:40Z"
 lastReleaseAt: "2026-10-21T13:07:33Z"
 status: "thriving"
 tags: ["solo_builder", "release_machine"]
-healthScore: 98
+healthScore: 99
 undervaluedScore: 26
 maintainers: ["chipfighter", "TeapoyY", "IbukiFuko"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1384702527/6eb1460c-2d64-4c28-a917-848d562824d6"

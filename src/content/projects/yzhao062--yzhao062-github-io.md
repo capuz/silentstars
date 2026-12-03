@@ -7,7 +7,7 @@ url: "https://github.com/yzhao062/yzhao062.github.io"
 homepage: "https://yzhao062.github.io/"
 language: "HTML"
 languages: ["HTML"]
-languagePcts: [67]
+languagePcts: [68]
 stars: 10
 forks: 27
 openIssues: 0
@@ -16,7 +16,7 @@ watchers: 1
 contributors: 21
 recentReleases: 0
 createdAt: "2023-05-18T02:24:55Z"
-lastCommitAt: "2026-12-02T06:57:21Z"
+lastCommitAt: "2026-12-03T01:29:29Z"
 status: "thriving"
 tags: ["funded", "fork_magnet"]
 healthScore: 90

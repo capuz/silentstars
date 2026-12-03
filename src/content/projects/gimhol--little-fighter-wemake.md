@@ -17,11 +17,11 @@ watchers: 2
 contributors: 2
 recentReleases: 4
 createdAt: "2025-06-25T04:40:13Z"
-lastCommitAt: "2026-11-26T05:47:50Z"
+lastCommitAt: "2026-12-02T17:15:59Z"
 lastReleaseAt: "2026-09-29T16:07:28Z"
 status: "thriving"
 tags: ["solo_builder"]
-healthScore: 97
+healthScore: 99
 undervaluedScore: 100
 maintainers: ["gimhol"]
 openGraphImageUrl: "https://opengraph.githubassets.com/b757ebcda95526235ac62cb10c7f8ba76c0dd489bc5a1d1603b875f7818b9116/gimhol/Little-Fighter-Wemake"

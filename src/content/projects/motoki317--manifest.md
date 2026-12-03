@@ -12,17 +12,17 @@ stars: 8
 forks: 1
 openIssues: 1
 closedIssues: 11
-watchers: 1
+watchers: 0
 contributors: 4
 recentReleases: 0
 createdAt: "2023-04-07T10:50:06Z"
-lastCommitAt: "2026-12-02T06:37:42Z"
+lastCommitAt: "2026-12-03T01:56:42Z"
 status: "thriving"
 tags: ["solo_builder"]
-healthScore: 98
-undervaluedScore: 75
+healthScore: 97
+undervaluedScore: 76
 maintainers: ["moto-renovate[bot]", "motoki317"]
-openGraphImageUrl: "https://opengraph.githubassets.com/e484bb868eb3a62645af5c249d7c3732ce19e608cd80d90f1a72d9743a4cea89/motoki317/manifest"
+openGraphImageUrl: "https://opengraph.githubassets.com/351a3a00a068300054cea04d664ebb7b12c2e0c748645ea511a1c0891c49a0d5/motoki317/manifest"
 postedAt: "2026-08-04T06:15:28.702Z"
 ---
 

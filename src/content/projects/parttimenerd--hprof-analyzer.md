@@ -15,13 +15,13 @@ openIssues: 0
 closedIssues: 1
 watchers: 0
 contributors: 4
-recentReleases: 8
+recentReleases: 7
 createdAt: "2026-07-14T09:55:32Z"
 lastCommitAt: "2026-11-26T14:42:43Z"
 lastReleaseAt: "2026-11-26T15:54:36Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 98
+healthScore: 97
 undervaluedScore: 68
 maintainers: ["parttimenerd"]
 openGraphImageUrl: "https://opengraph.githubassets.com/66655bb6ce97e66f3ef5f15e579872311c9264dcc92344e8366c47c5bbf294d7/parttimenerd/hprof-analyzer"

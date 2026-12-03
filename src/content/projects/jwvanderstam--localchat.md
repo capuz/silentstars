@@ -19,7 +19,7 @@ lastCommitAt: "2026-11-30T23:23:54Z"
 lastReleaseAt: "2026-11-25T08:36:51Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 99
+healthScore: 98
 undervaluedScore: 84
 maintainers: ["jwvanderstam", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/a8919d042bf389f155b21f8798f20f0a472cca7dda8e26f8ffb130d431f17fac/jwvanderstam/LocalChat"

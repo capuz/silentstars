@@ -6,7 +6,7 @@ readmeQualityOk: true
 url: "https://github.com/Itqan-community/cms-frontend"
 language: "TypeScript"
 languages: ["TypeScript"]
-languagePcts: [74]
+languagePcts: [75]
 stars: 18
 forks: 35
 openIssues: 9
@@ -15,7 +15,7 @@ watchers: 0
 contributors: 20
 recentReleases: 0
 createdAt: "2025-08-26T17:37:40Z"
-lastCommitAt: "2026-12-02T00:40:44Z"
+lastCommitAt: "2026-12-03T02:27:29Z"
 lastReleaseAt: "2026-06-22T13:06:06Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "fork_magnet"]

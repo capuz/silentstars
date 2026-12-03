@@ -20,12 +20,13 @@ createdAt: "2026-11-17T06:46:04Z"
 lastCommitAt: "2026-12-02T08:44:25Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 88
+healthScore: 87
 undervaluedScore: 47
 maintainers: ["ankit-kumar-khandelwal", "vishalnawal", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/c17ac5cce6854c1f581042bbd05f0d9a829b63cba47e3fe0868e40911c9ab841/ankit-kumar-khandelwal/tracernest-logger"
 discussionCount: 1
 promoted: true
+postedAt: "2026-12-02T09:38:36.429Z"
 ---
 
 # TracerNest

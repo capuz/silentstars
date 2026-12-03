@@ -10,17 +10,17 @@ languagePcts: [71, 29]
 topics: ["bundler", "executable", "nodejs", "quickjs", "rust", "single-file", "v8"]
 stars: 7
 forks: 1
-openIssues: 9
-closedIssues: 102
+openIssues: 4
+closedIssues: 107
 watchers: 1
 contributors: 2
 recentReleases: 5
 createdAt: "2026-11-17T07:28:20Z"
-lastCommitAt: "2026-12-01T04:22:34Z"
+lastCommitAt: "2026-12-03T02:27:51Z"
 lastReleaseAt: "2026-11-30T15:15:28Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 98
+healthScore: 99
 undervaluedScore: 61
 maintainers: ["0x5457", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/f5e64adfabb0d3f06f39c81544c0056918832e72bebdf99f33b5bb551e1745a5/thinpack-js/thinpack.js"
