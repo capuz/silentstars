@@ -3192,5 +3192,16 @@
       }
     },
     "communityPick": true
+  },
+  {
+    "repo": "externpro/externpro",
+    "slug": "externpro--externpro",
+    "postedAt": "2026-12-03T03:06:46.744Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n3qcafq2n225",
+        "postedAt": "2026-12-03T03:06:46.744Z"
+      }
+    }
   }
 ]
