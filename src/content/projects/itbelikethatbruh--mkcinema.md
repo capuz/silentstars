@@ -24,7 +24,7 @@ tags: ["hidden_gem", "funded", "release_machine"]
 healthScore: 95
 undervaluedScore: 39
 maintainers: ["claude", "itbelikethatbruh"]
-openGraphImageUrl: "https://opengraph.githubassets.com/a8f952bb669b394a08a64a971b0b018335f7588648c9d4334bef92588e4aead5/itbelikethatbruh/MKCinema"
+openGraphImageUrl: "https://repository-images.githubusercontent.com/1433815400/6de89e92-1acb-478c-a252-47b9b228ac3a"
 fundingLinks: ["KO_FI:https://ko-fi.com/mkcinema"]
 promoted: true
 postedAt: "2026-11-11T17:36:20.558Z"

@@ -6,8 +6,8 @@ readmeQualityOk: true
 url: "https://github.com/Nwokike/proot-distro"
 homepage: "https://play.google.com/store/apps/details?id=ng.kiri.prootdistro"
 language: "Python"
-languages: ["Python", "JavaScript"]
-languagePcts: [69, 28]
+languages: ["Python"]
+languagePcts: [100]
 topics: ["alpine", "android", "containers", "debian", "docker", "flet", "flutter", "linux", "linux-on-android", "oci"]
 stars: 8
 forks: 1

@@ -9,7 +9,7 @@ language: "TypeScript"
 languages: ["TypeScript", "Python"]
 languagePcts: [48, 40]
 topics: ["ai", "ai-assistant", "electron", "game-development", "game-engine", "gamedev", "jrpg", "level-editor", "phaser", "pixel-art"]
-stars: 11
+stars: 12
 forks: 3
 openIssues: 25
 closedIssues: 9
@@ -22,9 +22,9 @@ lastReleaseAt: "2026-09-24T01:00:10Z"
 status: "thriving"
 tags: ["release_machine"]
 healthScore: 85
-undervaluedScore: 54
+undervaluedScore: 52
 maintainers: ["MovieHolic-Plex", "github-actions[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/257a265c201a08f569ea9081c6ebc7de8ea6b3f73cf6a71af6709a2c3eb52624/MovieHolic-Plex/OpenRPGMaker"
+openGraphImageUrl: "https://opengraph.githubassets.com/f884ee7c51ac5b1cb7812e2305561a7a046ec33c24f50e43b40ba0ce2ce4e67f/MovieHolic-Plex/OpenRPGMaker"
 postedAt: "2026-10-30T10:31:15.033Z"
 ---
 

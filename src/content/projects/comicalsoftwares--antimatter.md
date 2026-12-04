@@ -26,6 +26,7 @@ undervaluedScore: 70
 maintainers: ["ComicalSoftwares", "Samiyyan", "LiteBands-Pro"]
 openGraphImageUrl: "https://opengraph.githubassets.com/5ca79e27b211b3f4642031c90ac3b2064c46b9c9a9d720406dc7f47f69f6e4c5/ComicalSoftwares/Antimatter"
 promoted: true
+postedAt: "2026-12-04T20:06:58.240Z"
 ---
 
 # Antimatter

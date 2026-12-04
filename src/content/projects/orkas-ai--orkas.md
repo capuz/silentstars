@@ -11,7 +11,7 @@ languagePcts: [60, 38]
 topics: ["agent-collaboration", "agent-orchestration", "agent-team", "ai-assistant", "ai-team", "ai-workflow", "autonomous-agents", "local-first", "multi-agent", "multi-agent-system"]
 stars: 7692
 forks: 510
-openIssues: 14
+openIssues: 15
 closedIssues: 10
 watchers: 177
 contributors: 20

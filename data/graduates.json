@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-04T20:03:06.715Z",
+  "checkedAt": "2026-12-04T20:35:35.279Z",
   "stars": {
     "0sec-labs/0sec": 1718,
     "AgnesAI-Labs/agnes-harness": 3840,
@@ -8,17 +8,17 @@
     "ColinGPT9/clips-studio": 799,
     "cortex-docs/cortex": 3284,
     "fanyuantaier/wechatauto-replica": 769,
-    "farming-labs/farm.js": 812,
+    "farming-labs/farm.js": 814,
     "fufankeji/deepseek-harness-studio": 736,
-    "hajisensai/hibiki": 1036,
+    "hajisensai/hibiki": 1037,
     "KunoLu/640-skills": 557,
     "LivXue/dsh-plugin-shop": 666,
-    "misakano7545/workbuddy2api-panel": 1703,
+    "misakano7545/workbuddy2api-panel": 1704,
     "OluOlus/ops-agent-controller": 588,
-    "poco-ai/Agentero": 3112,
+    "poco-ai/Agentero": 3113,
     "smartdoca/doca": 716,
     "webbrain-one/webbrain": 1852,
-    "wesmar/wsa-next": 1072,
+    "wesmar/wsa-next": 1079,
     "wuyoscar/AISafetyHot-Hub": 2042
   }
 }

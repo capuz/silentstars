@@ -17,16 +17,15 @@ watchers: 0
 contributors: 5
 recentReleases: 2
 createdAt: "2026-10-08T09:03:59Z"
-lastCommitAt: "2026-12-04T15:42:58Z"
+lastCommitAt: "2026-12-04T20:13:00Z"
 lastReleaseAt: "2026-12-04T07:04:43Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 89
+healthScore: 90
 undervaluedScore: 72
 maintainers: ["LikC1606"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1410035547/cd1ea006-a308-415e-8c50-7d0fd9102460"
 discussionCount: 2
-promoted: true
 postedAt: "2026-11-30T15:29:55.221Z"
 ---
 
