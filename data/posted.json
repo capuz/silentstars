@@ -3217,5 +3217,17 @@
         "postedAt": "2026-12-04T04:51:51.142Z"
       }
     }
+  },
+  {
+    "repo": "ComicalSoftwares/Antimatter",
+    "slug": "comicalsoftwares--antimatter",
+    "postedAt": "2026-12-04T20:06:58.240Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n3ulpl4qx22b",
+        "postedAt": "2026-12-04T20:06:58.240Z"
+      }
+    },
+    "communityPick": true
   }
 ]
