@@ -17,10 +17,10 @@ watchers: 1
 contributors: 3
 recentReleases: 0
 createdAt: "2025-08-26T06:47:08Z"
-lastCommitAt: "2026-11-27T11:56:54Z"
+lastCommitAt: "2026-12-04T09:49:16Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 86
+healthScore: 88
 undervaluedScore: 89
 maintainers: ["NikKurkov", "0xJoba"]
 openGraphImageUrl: "https://opengraph.githubassets.com/bcefecaff3be047e2ce19e8149e98406e0e538d533990115c3131d5551b3877f/NikKurkov/sitewatcher"

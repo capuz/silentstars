@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-03T12:19:17Z"
 lastReleaseAt: "2026-12-03T12:19:09Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "fork_magnet"]
-healthScore: 99
+healthScore: 98
 undervaluedScore: 75
 maintainers: ["renovate[bot]", "bkenez", "distro-ci[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/5c05fa12c49164bc69f26a43ada3bde96f8860d82e36712978420ba8ac743ccc/camunda/camunda-distributions"

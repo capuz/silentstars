@@ -7,9 +7,9 @@ url: "https://github.com/itbelikethatbruh/MKCinema"
 homepage: "https://mkcinema.app"
 language: "HTML"
 languages: ["HTML", "JavaScript"]
-languagePcts: [49, 34]
+languagePcts: [49, 35]
 topics: ["android-tv", "pwa", "streaming", "anime", "family", "fire-tv", "free", "home-cinema", "iptv", "live-tv"]
-stars: 76
+stars: 77
 forks: 5
 openIssues: 2
 closedIssues: 6
@@ -17,14 +17,14 @@ watchers: 0
 contributors: 2
 recentReleases: 10
 createdAt: "2026-10-26T02:25:02Z"
-lastCommitAt: "2026-12-03T11:02:16Z"
+lastCommitAt: "2026-12-04T19:56:00Z"
 lastReleaseAt: "2026-11-08T03:00:10Z"
 status: "newborn"
 tags: ["hidden_gem", "funded", "release_machine"]
 healthScore: 95
 undervaluedScore: 39
 maintainers: ["claude", "itbelikethatbruh"]
-openGraphImageUrl: "https://opengraph.githubassets.com/8a63e8768735dae26419ac392fe20c505e0a7bb618ec2e79cec0c91486a44c6c/itbelikethatbruh/MKCinema"
+openGraphImageUrl: "https://opengraph.githubassets.com/a8f952bb669b394a08a64a971b0b018335f7588648c9d4334bef92588e4aead5/itbelikethatbruh/MKCinema"
 fundingLinks: ["KO_FI:https://ko-fi.com/mkcinema"]
 promoted: true
 postedAt: "2026-11-11T17:36:20.558Z"
@@ -35,7 +35,7 @@ The all-in-one cinema player. MKV with Dolby, DTS and TrueHD in any browser, 4K 
 
 ## Plays what browsers can't
 
-Most web players give up at the first MKV file and send you off to VLC. MKCinema doesn't. Its player engine runs inside the browser and handles what browsers can't on their own:
+Most web players give up at the first MKV file and send you off to another app. MKCinema doesn't. Its player engine runs inside the browser and handles what browsers can't on their own:
 
 - **MKV, MP4 and TS files** play directly, repackaged on the fly with no server in between.
 - **Dolby Digital, Dolby Digital Plus, DTS and TrueHD sound** is converted as it plays, 5.1 included, so you never get a silent film.
@@ -43,4 +43,4 @@ Most web players give up at the first MKV file and send you off to VLC. MKCinema
 - **Every audio and subtitle track** inside the file, including styled anime subtitles and picture-based (PGS) Blu-ray subtitles.
 - **iPhone and iPad** play MKV files in Safari, with nothing to install.
 
-For almost everything you watch, you won't need another app. Handing off to VLC is still one press away for the odd file the browser really can't decode, such as 4K HEVC on a phone.
+For almost everything you watch, you won't need another app. For the odd file a device really can't decode, such as 4K HEVC on an older phone, MKCinema moves on to a copy that plays.

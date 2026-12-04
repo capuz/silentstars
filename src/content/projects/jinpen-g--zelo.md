@@ -17,11 +17,11 @@ watchers: 0
 contributors: 3
 recentReleases: 7
 createdAt: "2026-08-12T17:37:46Z"
-lastCommitAt: "2026-12-04T03:59:09Z"
+lastCommitAt: "2026-12-04T11:27:52Z"
 lastReleaseAt: "2026-11-27T16:22:22Z"
 status: "thriving"
 tags: ["needs_contributors", "hidden_gem", "release_machine"]
-healthScore: 79
+healthScore: 77
 undervaluedScore: 37
 maintainers: ["JinPen-G"]
 openGraphImageUrl: "https://opengraph.githubassets.com/01a6102ea5aa150e257f64609e2aabea6527a71ede08f023684db0bb7a19264f/JinPen-G/Zelo"

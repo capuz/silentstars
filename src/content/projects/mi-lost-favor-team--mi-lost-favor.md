@@ -11,18 +11,18 @@ languagePcts: [98]
 stars: 12
 forks: 8
 openIssues: 0
-closedIssues: 3
+closedIssues: 4
 watchers: 2
 contributors: 10
 recentReleases: 1
 createdAt: "2025-05-10T13:44:11Z"
-lastCommitAt: "2026-12-03T09:51:35Z"
+lastCommitAt: "2026-12-04T19:30:00Z"
 lastReleaseAt: "2026-11-06T16:21:45Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "fork_magnet"]
 healthScore: 100
 undervaluedScore: 85
-maintainers: ["Kisuny", "saeta-hmm", "WhitePhant0m"]
+maintainers: ["Kisuny", "saeta-hmm", "truepurpledino"]
 openGraphImageUrl: "https://opengraph.githubassets.com/47607a62326ad1d1fd762dedbab3f9be7a6b98604f21bec6387e3f843ca593db/MI-Lost-Favor-Team/MI-Lost-Favor"
 postedAt: "2026-11-28T12:22:33.458Z"
 ---

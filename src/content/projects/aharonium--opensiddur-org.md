@@ -1,0 +1,36 @@
+---
+repo: "aharonium/opensiddur.org"
+name: "opensiddur.org"
+description: "Site code (PHP, JS) and content resources (JSON) for opensiddur.org"
+readmeQualityOk: true
+url: "https://github.com/aharonium/opensiddur.org"
+homepage: "https://opensiddur.org"
+language: "PHP"
+languages: ["PHP"]
+languagePcts: [72]
+stars: 12
+forks: 3
+openIssues: 1
+closedIssues: 1
+watchers: 2
+contributors: 2
+recentReleases: 0
+createdAt: "2017-04-26T22:37:03Z"
+lastCommitAt: "2026-12-04T19:23:41Z"
+status: "thriving"
+tags: ["solo_builder", "hidden_gem", "legacy_hero"]
+healthScore: 84
+undervaluedScore: 67
+maintainers: ["aharonium"]
+openGraphImageUrl: "https://opengraph.githubassets.com/465a42e8bea914e45e7e0dcf74b6be7fd30982906d1a9a60503d63629159fbf7/aharonium/opensiddur.org"
+---
+
+# opensiddur.org
+
+This is the repository of my work on the Open Siddur Project's website containing modified theme files, custom plugins, and every post and page, category in, and contributor to -- the Open Siddur Project.
+
+The JSON files are generated and updated nightly, as needed. Plugins, javascript files, and modified theme files are updated ever so often.
+
+Inspect the "open_content_license" to determine the specific license for the content of any specific post. Content in all other files (pages, authors, category) is shared under a <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International</a> license.
+
+The license of all the custom plugins and javascript is LGPL 3.0+. Note, most of plugin and JS files were created with the specific needs of our project site in mind. If you intend to adapt or reuse them, you will likely need to modify them to your specfic requirements.

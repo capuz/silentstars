@@ -15,13 +15,13 @@ openIssues: 0
 closedIssues: 17
 watchers: 1
 contributors: 3
-recentReleases: 7
+recentReleases: 6
 createdAt: "2024-10-26T16:39:27Z"
 lastCommitAt: "2026-12-02T06:03:20Z"
 lastReleaseAt: "2026-09-12T11:32:21Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 96
+healthScore: 95
 undervaluedScore: 86
 maintainers: ["SkyEye-FAST", "dependabot[bot]", "Kaohaaa"]
 openGraphImageUrl: "https://opengraph.githubassets.com/893fde03421ae242fed46bcc4e7f3f39b0f93b3a82a4a2047512a665021d8574/SkyEye-FAST/unicucumber"

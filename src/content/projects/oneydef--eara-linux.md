@@ -21,10 +21,10 @@ lastCommitAt: "2026-11-25T08:12:24Z"
 lastReleaseAt: "2026-11-10T19:20:07Z"
 status: "thriving"
 tags: ["needs_contributors", "hidden_gem", "funded", "release_machine"]
-healthScore: 84
+healthScore: 83
 undervaluedScore: 43
 maintainers: ["oneydef", "mendumohanpramodh-debug", "alevas"]
-openGraphImageUrl: "https://opengraph.githubassets.com/be63e9be2cf9cbd6b4fed110596841731dc4e4b8210163c60d52df83be276581/oneydef/EarA-linux"
+openGraphImageUrl: "https://opengraph.githubassets.com/6dcfa0f8a028c7de3bb76e17b182bcf79a812b47da832c59c68c78d17ef1527f/oneydef/EarA-linux"
 fundingLinks: ["BUY_ME_A_COFFEE:https://buymeacoffee.com/r18fon7sj9"]
 discussionCount: 5
 postedAt: "2026-10-29T12:34:03.259Z"

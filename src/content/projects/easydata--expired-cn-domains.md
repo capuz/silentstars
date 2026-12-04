@@ -14,10 +14,10 @@ watchers: 1
 contributors: 1
 recentReleases: 0
 createdAt: "2023-11-09T10:13:56Z"
-lastCommitAt: "2026-12-03T06:21:11Z"
+lastCommitAt: "2026-12-04T07:32:50Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 79
+healthScore: 80
 undervaluedScore: 72
 maintainers: ["vimagick"]
 openGraphImageUrl: "https://opengraph.githubassets.com/46124216e0691dce037275e29928351c623663b18a46a2ac17babfcb577eb3de/EasyData/expired-cn-domains"

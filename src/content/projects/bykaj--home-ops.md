@@ -17,12 +17,12 @@ watchers: 0
 contributors: 2
 recentReleases: 0
 createdAt: "2025-06-09T15:23:13Z"
-lastCommitAt: "2026-12-03T23:29:09Z"
+lastCommitAt: "2026-12-04T19:43:38Z"
 status: "thriving"
 tags: ["hidden_gem"]
 healthScore: 95
 undervaluedScore: 78
-maintainers: ["bykaj", "bykaj-assistant[bot]"]
+maintainers: ["bykaj-assistant[bot]", "bykaj"]
 openGraphImageUrl: "https://opengraph.githubassets.com/d9c4f7ddf1c7db3a2425c32be6a775c9aeab4a6d564d1adb708f00cea1f72911/bykaj/home-ops"
 postedAt: "2026-07-19T06:19:37.500Z"
 ---

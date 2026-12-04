@@ -7,22 +7,22 @@ url: "https://github.com/2AMLogic/klayout-tools"
 homepage: "https://klayout-tools.org"
 language: "Python"
 languages: ["Python", "Shell"]
-languagePcts: [74, 23]
+languagePcts: [75, 22]
 stars: 6
 forks: 2
-openIssues: 74
-closedIssues: 4376
+openIssues: 73
+closedIssues: 4406
 watchers: 0
 contributors: 3
 recentReleases: 7
 createdAt: "2026-07-28T20:56:04Z"
-lastCommitAt: "2026-12-04T04:13:46Z"
+lastCommitAt: "2026-12-04T19:21:48Z"
 lastReleaseAt: "2026-11-15T20:16:17Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 100
 undervaluedScore: 72
-maintainers: ["loom-fleet-dispatch[bot]", "rjwalters"]
+maintainers: ["loom-fleet-dispatch[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/3fba5a6111546f5c6f46be5f78897c37e87a91c9b7cae7f623d9f4e3ea998d39/2AMLogic/klayout-tools"
 postedAt: "2026-10-16T08:33:31.631Z"
 ---

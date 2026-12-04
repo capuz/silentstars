@@ -16,10 +16,10 @@ watchers: 5
 contributors: 11
 recentReleases: 0
 createdAt: "2017-08-08T10:07:18Z"
-lastCommitAt: "2026-12-03T22:11:04Z"
+lastCommitAt: "2026-12-04T14:52:20Z"
 lastReleaseAt: "2023-06-22T19:19:27Z"
 status: "thriving"
-tags: ["solo_builder", "hidden_gem", "legacy_hero"]
+tags: ["hidden_gem", "legacy_hero"]
 healthScore: 96
 undervaluedScore: 71
 maintainers: ["credfeto", "dnyw4l3n13"]

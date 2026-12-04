@@ -3111,8 +3111,8 @@
     }
   },
   {
-    "repo": "HuggingMath/theorem-os",
-    "slug": "huggingmath--theorem-os",
+    "repo": "HuggingMath/theorem-os-harness",
+    "slug": "huggingmath--theorem-os-harness",
     "postedAt": "2026-11-30T15:29:55.221Z",
     "platforms": {
       "bsky": {
@@ -3120,7 +3120,10 @@
         "postedAt": "2026-11-30T15:29:55.221Z"
       }
     },
-    "communityPick": true
+    "communityPick": true,
+    "previousSlugs": [
+      "huggingmath--theorem-os"
+    ]
   },
   {
     "repo": "lissy93/who-dat",

@@ -7,22 +7,22 @@ url: "https://github.com/eclipse-score/lifecycle"
 homepage: "https://eclipse-score.github.io/lifecycle"
 language: "C++"
 languages: ["C++"]
-languagePcts: [71]
+languagePcts: [74]
 stars: 9
 forks: 42
-openIssues: 90
-closedIssues: 267
+openIssues: 214
+closedIssues: 271
 watchers: 1
 contributors: 66
 recentReleases: 3
 createdAt: "2025-09-09T09:52:08Z"
-lastCommitAt: "2026-12-03T15:59:07Z"
+lastCommitAt: "2026-12-04T17:44:27Z"
 lastReleaseAt: "2026-10-29T14:05:09Z"
 status: "thriving"
 tags: ["needs_contributors", "hidden_gem", "fork_magnet"]
-healthScore: 93
-undervaluedScore: 96
-maintainers: ["eclipse-score-bot", "NicolasFussberger", "MilanTripkovic02"]
+healthScore: 90
+undervaluedScore: 93
+maintainers: ["NicolasFussberger", "eclipse-score-bot", "MilanTripkovic02"]
 openGraphImageUrl: "https://opengraph.githubassets.com/c63927cbbfa5bb1a8c6fc1eec9932366785b43731cf476207acffde1c07f5295/eclipse-score/lifecycle"
 postedAt: "2026-08-31T10:05:29.134Z"
 ---

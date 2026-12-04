@@ -8,7 +8,7 @@ language: "Python"
 languages: ["Python", "JavaScript"]
 languagePcts: [71, 22]
 topics: ["active-learning", "agi", "ai", "artificial-general-intelligence", "causal-discovery", "cuda", "program-synthesis", "python", "self-improvement", "world-models"]
-stars: 16
+stars: 15
 forks: 1
 openIssues: 0
 closedIssues: 0
@@ -20,10 +20,10 @@ lastCommitAt: "2026-11-03T13:45:42Z"
 lastReleaseAt: "2026-10-31T11:05:39Z"
 status: "quiet"
 tags: []
-healthScore: 78
+healthScore: 77
 undervaluedScore: 14
 maintainers: ["PantomathX", "Pantoget", "Pantomath01"]
-openGraphImageUrl: "https://opengraph.githubassets.com/b8c3c1d4c578479f4c8613be7cc6d7c79c44b07a8f67bc57f04bc1487ec23bb7/PantomathX/Novalie"
+openGraphImageUrl: "https://opengraph.githubassets.com/aa4ae582d0659edd8859bccdb9af3220a4a11a3688a22698db3c77e41afc8a78/PantomathX/Novalie"
 postedAt: "2026-11-03T10:59:38.724Z"
 ---
 

@@ -24,7 +24,7 @@ tags: []
 healthScore: 87
 undervaluedScore: 17
 maintainers: ["vaintwyt", "Orkas-AI", "leochenpm"]
-openGraphImageUrl: "https://opengraph.githubassets.com/e80aaa7673513bd4cee02b1859a777a5235cef448c7866e63cdb4ec05dc13952/Orkas-AI/Orkas"
+openGraphImageUrl: "https://opengraph.githubassets.com/5195c02adc246c04d84411c07eff7d7ecc807a4a11e62c6cfd343a0319857af2/Orkas-AI/Orkas"
 postedAt: "2026-10-21T21:20:39.948Z"
 ---
 

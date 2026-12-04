@@ -6,25 +6,26 @@ readmeQualityOk: true
 url: "https://github.com/ankit-kumar-khandelwal/tracernest-logger"
 homepage: "https://tracernest.info"
 language: "TypeScript"
-languages: ["TypeScript", "HTML"]
-languagePcts: [67, 23]
+languages: ["TypeScript"]
+languagePcts: [71]
 topics: ["backend", "dashboard", "debugging", "developer-tools", "express", "logging", "monitoring", "nodejs", "observability", "open-source"]
 stars: 7
 forks: 0
-openIssues: 6
-closedIssues: 2
+openIssues: 0
+closedIssues: 8
 watchers: 0
 contributors: 2
 recentReleases: 10
 createdAt: "2026-11-17T06:46:04Z"
-lastCommitAt: "2026-12-03T13:13:23Z"
+lastCommitAt: "2026-12-04T12:48:37Z"
 lastReleaseAt: "2026-12-03T15:28:59Z"
 status: "newborn"
-tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine"]
-healthScore: 84
-undervaluedScore: 53
+tags: ["solo_builder", "hidden_gem", "funded", "release_machine"]
+healthScore: 99
+undervaluedScore: 65
 maintainers: ["ankit-kumar-khandelwal", "vishalnawal", "dependabot[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/f021604f355356ee172f3ef7061af9454bcde8bc6b997123704566451b1519fb/ankit-kumar-khandelwal/tracernest-logger"
+openGraphImageUrl: "https://opengraph.githubassets.com/228846aad6550ee23f3f329b55dc29fe729562186b54cc4765ea4af0be43305f/ankit-kumar-khandelwal/tracernest-logger"
+fundingLinks: ["GITHUB:https://github.com/ankit-kumar-khandelwal", "PATREON:https://patreon.com/AnkitKhandelwal"]
 discussionCount: 1
 promoted: true
 postedAt: "2026-12-02T09:38:36.429Z"
@@ -36,7 +37,7 @@ postedAt: "2026-12-02T09:38:36.429Z"
 
 **Self-hosted observability and operations dashboard for Node.js & Laravel 13 applications.**
 
-*Centralized visibility into application logs, HTTP requests and responses, application health, operational diagnostics, and critical events through a configurable dashboard integrated directly into your existing backend.*
+_Centralized visibility into application logs, HTTP requests and responses, application health, operational diagnostics, and critical events through a configurable dashboard integrated directly into your existing backend._
 
 [**npm Package**](https://www.npmjs.com/package/tracernest-logger) &bull; [**GitHub Repository**](https://github.com/ankit-kumar-khandelwal/tracernest-logger) &bull; [**Documentation**](https://github.com/ankit-kumar-khandelwal/tracernest-logger/blob/main/docs/introduction.md) &bull; [**Security & Supply Chain**](#socketdev--supply-chain-security-verification) &bull; [**Report an Issue**](https://github.com/ankit-kumar-khandelwal/tracernest-logger/issues)
 

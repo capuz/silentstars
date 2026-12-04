@@ -9,7 +9,7 @@ language: "Swift"
 languages: ["Swift"]
 languagePcts: [99]
 topics: ["ai-agents", "cli", "macos", "mcp", "mcp-server", "model-context-protocol", "network-diagnostics", "network-monitor", "swift", "wifi"]
-stars: 7
+stars: 8
 forks: 0
 openIssues: 0
 closedIssues: 0
@@ -22,9 +22,9 @@ lastReleaseAt: "2026-10-31T15:03:30Z"
 status: "newborn"
 tags: ["hidden_gem", "release_machine"]
 healthScore: 88
-undervaluedScore: 57
+undervaluedScore: 56
 maintainers: ["seifip"]
-openGraphImageUrl: "https://opengraph.githubassets.com/319398645f528760778463ccdee98596da9ff7628229edb8e5f393fe32674f01/seifip/kilobat-cli"
+openGraphImageUrl: "https://opengraph.githubassets.com/b57ca852b036c26bc791f676e01dcc92cbd79b89a47d1085465cb5a0b2986350/seifip/kilobat-cli"
 postedAt: "2026-10-30T11:11:14.626Z"
 ---
 

@@ -5,11 +5,11 @@ description: "My dotfiles -- Mirror of https://gitlab.com/peikk0/dotfiles"
 readmeQualityOk: true
 url: "https://github.com/peikk0/dotfiles"
 homepage: "https://gitlab.com/peikk0/dotfiles"
-language: "Shell"
-languages: ["Shell", "Lua"]
-languagePcts: [43, 42]
+language: "Lua"
+languages: ["Lua", "Shell"]
+languagePcts: [65, 22]
 topics: ["dotfiles", "zsh", "vim", "i3", "mutt", "git", "tmux", "irssi", "bash", "x11"]
-stars: 7
+stars: 6
 forks: 3
 openIssues: 0
 closedIssues: 0
@@ -17,13 +17,13 @@ watchers: 1
 contributors: 2
 recentReleases: 0
 createdAt: "2013-02-03T22:10:38Z"
-lastCommitAt: "2026-12-03T17:24:16Z"
+lastCommitAt: "2026-12-04T17:24:31Z"
 status: "thriving"
 tags: ["solo_builder", "legacy_hero"]
-healthScore: 77
-undervaluedScore: 79
+healthScore: 78
+undervaluedScore: 81
 maintainers: ["peikk0"]
-openGraphImageUrl: "https://opengraph.githubassets.com/8a584594c46b62acf94d5b97660395ff9028c9d80a5d5d970357d2039b82874f/peikk0/dotfiles"
+openGraphImageUrl: "https://opengraph.githubassets.com/569c500a6345d96ab9e28d0be91e735e453086c8f75fdfa540bb85d535251648/peikk0/dotfiles"
 postedAt: "2026-11-19T12:09:36.224Z"
 ---
 

@@ -7,24 +7,24 @@ url: "https://github.com/thinpack-js/thinpack.js"
 homepage: "https://thinpack.dev"
 language: "JavaScript"
 languages: ["JavaScript", "Rust"]
-languagePcts: [70, 30]
-topics: ["bundler", "executable", "nodejs", "quickjs", "rust", "single-file", "v8"]
-stars: 7
-forks: 2
+languagePcts: [69, 31]
+topics: ["bundler", "executable", "nodejs", "quickjs", "rust", "single-file", "v8", "cli", "typescript", "vercel-pkg-alternative"]
+stars: 12
+forks: 3
 openIssues: 4
 closedIssues: 107
 watchers: 1
 contributors: 3
 recentReleases: 5
 createdAt: "2026-11-17T07:28:20Z"
-lastCommitAt: "2026-12-04T04:37:31Z"
+lastCommitAt: "2026-12-04T11:24:52Z"
 lastReleaseAt: "2026-11-30T15:15:28Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 99
-undervaluedScore: 68
+undervaluedScore: 62
 maintainers: ["0x5457", "dependabot[bot]", "buttercannfly"]
-openGraphImageUrl: "https://opengraph.githubassets.com/bf609ad6ce65ddb10fc752da5b59ee3297606be840218f8403d329d179881c70/thinpack-js/thinpack.js"
+openGraphImageUrl: "https://opengraph.githubassets.com/963d7c7b661a1e6583ad1ac584e7c4c62a893ca6e28b47defbe34d53d383b76e/thinpack-js/thinpack.js"
 discussionCount: 0
 promoted: true
 postedAt: "2026-11-27T16:38:49.629Z"

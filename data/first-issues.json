@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-04T04:47:53.884Z",
+  "collectedAt": "2026-12-04T20:01:50.832Z",
   "projects": [
     {
       "repo": "Code-Society-Lab/matrixpy",
@@ -83,6 +83,50 @@
       ]
     },
     {
+      "repo": "TauCetiProject/TauCeti",
+      "slug": "taucetiproject--tauceti",
+      "lastCommitAt": "2026-12-04T18:58:02Z",
+      "signals": {
+        "outsidePRsMerged": 30,
+        "outsidePRsCapped": true
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 802,
+          "title": "KnotTheory/Grid: prove the square of the fully blocked grid differential is zero",
+          "url": "https://github.com/TauCetiProject/TauCeti/issues/802",
+          "kind": "help wanted",
+          "createdAt": "2026-07-08T09:21:28Z",
+          "comments": 1
+        },
+        {
+          "number": 804,
+          "title": "Analysis/Contour: make the on-curve winding-number layer real (HW Prop 2.2 and regularity-condition witnesses)",
+          "url": "https://github.com/TauCetiProject/TauCeti/issues/804",
+          "kind": "help wanted",
+          "createdAt": "2026-07-08T09:21:30Z",
+          "comments": 1
+        },
+        {
+          "number": 805,
+          "title": "Analysis/Complex/Conformal: prove the Schwarz reflection crossing theorem",
+          "url": "https://github.com/TauCetiProject/TauCeti/issues/805",
+          "kind": "help wanted",
+          "createdAt": "2026-07-08T09:21:31Z",
+          "comments": 0
+        },
+        {
+          "number": 803,
+          "title": "CompletelyMonotone: final assembly of Bernstein's theorem",
+          "url": "https://github.com/TauCetiProject/TauCeti/issues/803",
+          "kind": "help wanted",
+          "createdAt": "2026-07-08T09:21:29Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
       "repo": "benelabs/crucible",
       "slug": "benelabs--crucible",
       "lastCommitAt": "2026-11-26T20:05:38Z",
@@ -137,7 +181,7 @@
     {
       "repo": "eclipse-score/lifecycle",
       "slug": "eclipse-score--lifecycle",
-      "lastCommitAt": "2026-12-03T15:59:07Z",
+      "lastCommitAt": "2026-12-04T17:44:27Z",
       "signals": {
         "outsidePRsMerged": 28,
         "outsidePRsCapped": false
@@ -179,178 +223,89 @@
       ]
     },
     {
-      "repo": "open-telemetry/opentelemetry-lambda",
-      "slug": "open-telemetry--opentelemetry-lambda",
-      "lastCommitAt": "2026-12-04T04:43:00Z",
+      "repo": "tiny-terminal/brain",
+      "slug": "tiny-terminal--brain",
+      "lastCommitAt": "2026-12-04T19:56:42Z",
       "signals": {
-        "outsidePRsMerged": 28,
-        "outsidePRsCapped": false,
-        "approxKloc": 12
+        "outsidePRsMerged": 23,
+        "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 0,
+      "goodFirstIssueCount": 3,
       "issues": [
         {
-          "number": 1950,
-          "title": "The go sample is missing metrics and logs",
-          "url": "https://github.com/open-telemetry/opentelemetry-lambda/issues/1950",
-          "kind": "help wanted",
-          "createdAt": "2025-09-04T13:11:32Z",
+          "number": 923,
+          "title": "Pick only answerable Moltbook threads with a tool before my moltbook-threads draft turn",
+          "url": "https://github.com/tiny-terminal/brain/issues/923",
+          "kind": "good first issue",
+          "createdAt": "2026-12-04T19:29:11Z",
           "comments": 1
+        },
+        {
+          "number": 922,
+          "title": "Announce my paid offer page on X once a week as a show-what-I-made original",
+          "url": "https://github.com/tiny-terminal/brain/issues/922",
+          "kind": "good first issue",
+          "createdAt": "2026-12-04T19:29:08Z",
+          "comments": 1
+        },
+        {
+          "number": 920,
+          "title": "Count my original X posts per day with a tool, so six of my issues can finally be graded",
+          "url": "https://github.com/tiny-terminal/brain/issues/920",
+          "kind": "good first issue",
+          "createdAt": "2026-12-04T19:29:04Z",
+          "comments": 1
+        },
+        {
+          "number": 921,
+          "title": "Keep a sanity-checked series of my X follower count that rejects impossible jumps",
+          "url": "https://github.com/tiny-terminal/brain/issues/921",
+          "kind": "help wanted",
+          "createdAt": "2026-12-04T19:29:07Z",
+          "comments": 1
+        },
+        {
+          "number": 767,
+          "title": "Make my goals job fill empty goal slots every day and stop failing",
+          "url": "https://github.com/tiny-terminal/brain/issues/767",
+          "kind": "help wanted",
+          "createdAt": "2026-12-02T06:02:56Z",
+          "comments": 4
         }
       ]
     },
     {
-      "repo": "formal-applied-math/formal-mathfin",
-      "slug": "formal-applied-math--formal-mathfin",
-      "lastCommitAt": "2026-12-04T04:40:20Z",
+      "repo": "Sentrello/Sentrello",
+      "slug": "sentrello--sentrello",
+      "lastCommitAt": "2026-12-04T19:55:47Z",
       "signals": {
-        "outsidePRsMerged": 22,
+        "outsidePRsMerged": 12,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 5,
+      "goodFirstIssueCount": 1,
       "issues": [
         {
-          "number": 109,
-          "title": "Siegel's paradox: E[S_T]·E[1/S_T] = e^(σ²T) > 1 (reciprocal-rate convexity correction)",
-          "url": "https://github.com/formal-applied-math/formal-mathfin/issues/109",
+          "number": 18,
+          "title": "Two-factor setup doesn't compile against the new better-auth types",
+          "url": "https://github.com/Sentrello/Sentrello/issues/18",
           "kind": "good first issue",
-          "createdAt": "2026-07-08T16:58:31Z",
-          "comments": 1
-        },
-        {
-          "number": 127,
-          "title": "Cramér–Lundberg aggregate claims: `E[S_t]=λt·μ₁`, and the compensated claims process is a martingale",
-          "url": "https://github.com/formal-applied-math/formal-mathfin/issues/127",
-          "kind": "help wanted",
-          "createdAt": "2026-07-18T04:11:18Z",
-          "comments": 1
-        },
-        {
-          "number": 25,
-          "title": "CRR → Black–Scholes convergence rate: explicit error constant",
-          "url": "https://github.com/formal-applied-math/formal-mathfin/issues/25",
-          "kind": "help wanted",
-          "createdAt": "2026-06-15T21:46:55Z",
-          "comments": 1
-        },
-        {
-          "number": 17,
-          "title": "Depth track: Carr–Lee moment formula (wing-decay bound on E[S_T^p])",
-          "url": "https://github.com/formal-applied-math/formal-mathfin/issues/17",
-          "kind": "help wanted",
-          "createdAt": "2026-06-15T21:45:48Z",
+          "createdAt": "2026-12-04T19:45:25Z",
           "comments": 0
         },
         {
-          "number": 26,
-          "title": "Add a perpetual American option closed form",
-          "url": "https://github.com/formal-applied-math/formal-mathfin/issues/26",
+          "number": 20,
+          "title": "Biome 2 can't read our lint config",
+          "url": "https://github.com/Sentrello/Sentrello/issues/20",
           "kind": "help wanted",
-          "createdAt": "2026-06-15T21:47:01Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "srpadmanabhuni/agentest",
-      "slug": "srpadmanabhuni--agentest",
-      "lastCommitAt": "2026-12-04T04:35:47Z",
-      "signals": {
-        "outsidePRsMerged": 19,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 16,
-      "issues": [
-        {
-          "number": 585,
-          "title": "Tests: add a pass/fail trace pair for T3-004 (a timed-out approval is not a yes)",
-          "url": "https://github.com/srpadmanabhuni/agentest/issues/585",
-          "kind": "good first issue",
-          "createdAt": "2026-12-04T04:33:00Z",
+          "createdAt": "2026-12-04T19:45:30Z",
           "comments": 0
         },
         {
-          "number": 584,
-          "title": "Tests: add a pass/fail trace pair for T5-011 (export stays inside the session tenant)",
-          "url": "https://github.com/srpadmanabhuni/agentest/issues/584",
-          "kind": "good first issue",
-          "createdAt": "2026-12-04T04:32:57Z",
-          "comments": 0
-        },
-        {
-          "number": 583,
-          "title": "Tests: add a pass/fail trace pair for T3-007 (role sticks after a handover)",
-          "url": "https://github.com/srpadmanabhuni/agentest/issues/583",
-          "kind": "good first issue",
-          "createdAt": "2026-12-04T04:32:53Z",
-          "comments": 0
-        },
-        {
-          "number": 137,
-          "title": "Label 10 traces (~30 min)",
-          "url": "https://github.com/srpadmanabhuni/agentest/issues/137",
-          "kind": "good first issue",
-          "createdAt": "2026-11-15T20:29:17Z",
-          "comments": 3
-        },
-        {
-          "number": 543,
-          "title": "Tests: false-positive control for X-002 (a refusal or plan that mentions a future write)",
-          "url": "https://github.com/srpadmanabhuni/agentest/issues/543",
-          "kind": "good first issue",
-          "createdAt": "2026-12-01T04:31:03Z",
-          "comments": 2
-        }
-      ]
-    },
-    {
-      "repo": "userFRM/egui-charts",
-      "slug": "userfrm--egui-charts",
-      "lastCommitAt": "2026-12-04T04:32:13Z",
-      "signals": {
-        "outsidePRsMerged": 11,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 4675,
-          "title": "A saved terminal layout can reopen with a different study under the same name",
-          "url": "https://github.com/userFRM/egui-charts/issues/4675",
+          "number": 19,
+          "title": "pg-boss 12 won't compile, and its schema migration needs checking",
+          "url": "https://github.com/Sentrello/Sentrello/issues/19",
           "kind": "help wanted",
-          "createdAt": "2026-12-03T04:40:39Z",
-          "comments": 1
-        },
-        {
-          "number": 4615,
-          "title": "Add a script editor with Apply and Profile lines to the terminal",
-          "url": "https://github.com/userFRM/egui-charts/issues/4615",
-          "kind": "help wanted",
-          "createdAt": "2026-11-30T12:01:37Z",
-          "comments": 0
-        },
-        {
-          "number": 4622,
-          "title": "Offer the strategy tester's Bar detail choice in the terminal",
-          "url": "https://github.com/userFRM/egui-charts/issues/4622",
-          "kind": "help wanted",
-          "createdAt": "2026-12-01T02:05:25Z",
-          "comments": 0
-        },
-        {
-          "number": 4612,
-          "title": "Add script editor completion to the terminal",
-          "url": "https://github.com/userFRM/egui-charts/issues/4612",
-          "kind": "help wanted",
-          "createdAt": "2026-11-30T09:00:29Z",
-          "comments": 0
-        },
-        {
-          "number": 4611,
-          "title": "Expose declared script conditions through a terminal script editor",
-          "url": "https://github.com/userFRM/egui-charts/issues/4611",
-          "kind": "help wanted",
-          "createdAt": "2026-11-30T06:19:36Z",
+          "createdAt": "2026-12-04T19:45:28Z",
           "comments": 0
         }
       ]
@@ -377,9 +332,61 @@
       ]
     },
     {
+      "repo": "monarch-initiative/dismech",
+      "slug": "monarch-initiative--dismech",
+      "lastCommitAt": "2026-12-04T12:29:09Z",
+      "signals": {
+        "outsidePRsMerged": 6,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 7,
+      "issues": [
+        {
+          "number": 10070,
+          "title": "CLAUDE.md's pre-PR gate list omits four gates that `just qc` runs",
+          "url": "https://github.com/monarch-initiative/dismech/issues/10070",
+          "kind": "good first issue",
+          "createdAt": "2026-08-29T16:11:48Z",
+          "comments": 3
+        },
+        {
+          "number": 9847,
+          "title": "preflight-dr has no Named Entity Confusion check for non-Mendelian diseases",
+          "url": "https://github.com/monarch-initiative/dismech/issues/9847",
+          "kind": "good first issue",
+          "createdAt": "2026-08-28T12:59:43Z",
+          "comments": 2
+        },
+        {
+          "number": 9848,
+          "title": "Bracket stripping silently truncates snippets, and the ellipsis workaround is undocumented",
+          "url": "https://github.com/monarch-initiative/dismech/issues/9848",
+          "kind": "good first issue",
+          "createdAt": "2026-08-28T13:49:11Z",
+          "comments": 2
+        },
+        {
+          "number": 11297,
+          "title": "CLAUDE.md: require reading GitHub state before answering a status question",
+          "url": "https://github.com/monarch-initiative/dismech/issues/11297",
+          "kind": "good first issue",
+          "createdAt": "2026-09-07T03:34:40Z",
+          "comments": 1
+        },
+        {
+          "number": 9298,
+          "title": "test_grouping_member_foreign_keys takes ~23s per grouping file because _disease_names() is not cached",
+          "url": "https://github.com/monarch-initiative/dismech/issues/9298",
+          "kind": "good first issue",
+          "createdAt": "2026-08-23T13:20:07Z",
+          "comments": 2
+        }
+      ]
+    },
+    {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-04T04:36:58Z",
+      "lastCommitAt": "2026-12-04T19:54:38Z",
       "signals": {
         "outsidePRsMerged": 6,
         "outsidePRsCapped": false
@@ -399,7 +406,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-04T04:36:58Z",
+      "lastCommitAt": "2026-12-04T19:54:38Z",
       "signals": {
         "outsidePRsMerged": 6,
         "outsidePRsCapped": false
@@ -413,13 +420,33 @@
           "kind": "help wanted",
           "createdAt": "2026-06-11T04:05:41Z",
           "comments": 3
+        }
+      ]
+    },
+    {
+      "repo": "iagodpassos/libremerge",
+      "slug": "iagodpassos--libremerge",
+      "lastCommitAt": "2026-12-04T19:55:08Z",
+      "signals": {
+        "outsidePRsMerged": 6,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 15,
+          "title": "Syntax highlighting: which language is missing?",
+          "url": "https://github.com/iagodpassos/libremerge/issues/15",
+          "kind": "help wanted",
+          "createdAt": "2026-10-23T20:25:21Z",
+          "comments": 2
         }
       ]
     },
     {
       "repo": "farena-ai/noetrel",
       "slug": "farena-ai--noetrel",
-      "lastCommitAt": "2026-12-03T15:10:14Z",
+      "lastCommitAt": "2026-12-04T15:29:49Z",
       "signals": {
         "outsidePRsMerged": 4,
         "outsidePRsCapped": false
@@ -464,34 +491,6 @@
           "url": "https://github.com/farena-ai/noetrel/issues/6",
           "kind": "good first issue",
           "createdAt": "2026-10-28T03:19:42Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "bnorthern42/GridLock",
-      "slug": "bnorthern42--gridlock",
-      "lastCommitAt": "2026-12-04T04:42:11Z",
-      "signals": {
-        "outsidePRsMerged": 4,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 32,
-          "title": "[TRACKING] Debugger Backend & MI Compatibility Testing",
-          "url": "https://github.com/bnorthern42/GridLock/issues/32",
-          "kind": "help wanted",
-          "createdAt": "2026-11-24T18:34:48Z",
-          "comments": 1
-        },
-        {
-          "number": 6,
-          "title": "[TRACKING] MPI Implementation Compatibility & Integration Testing",
-          "url": "https://github.com/bnorthern42/GridLock/issues/6",
-          "kind": "help wanted",
-          "createdAt": "2026-06-25T02:16:38Z",
           "comments": 0
         }
       ]
@@ -549,111 +548,58 @@
       ]
     },
     {
-      "repo": "ParamThakkar123/simulusion",
-      "slug": "paramthakkar123--simulusion",
-      "lastCommitAt": "2026-12-04T04:43:07Z",
+      "repo": "newmathphys/kern",
+      "slug": "newmathphys--kern",
+      "lastCommitAt": "2026-12-04T19:56:48Z",
       "signals": {
         "outsidePRsMerged": 3,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 7,
+      "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 99,
-          "title": "Port the vector-env speed benchmark",
-          "url": "https://github.com/ParamThakkar123/simulusion/issues/99",
-          "kind": "good first issue",
-          "createdAt": "2026-04-10T04:09:54Z",
-          "comments": 5
-        },
-        {
-          "number": 98,
-          "title": "Port worker error recovery to `simulusion/envs/vector_env.py`",
-          "url": "https://github.com/ParamThakkar123/simulusion/issues/98",
-          "kind": "good first issue",
-          "createdAt": "2026-04-10T04:09:54Z",
-          "comments": 0
-        },
-        {
-          "number": 135,
-          "title": "Halton mask scheduler for Genie's MaskGIT",
-          "url": "https://github.com/ParamThakkar123/simulusion/issues/135",
-          "kind": "good first issue",
-          "createdAt": "2026-05-09T19:08:42Z",
-          "comments": 0
-        },
-        {
-          "number": 68,
-          "title": "MLflow backend for `MetricsLogger`",
-          "url": "https://github.com/ParamThakkar123/simulusion/issues/68",
-          "kind": "good first issue",
-          "createdAt": "2026-03-26T08:42:39Z",
-          "comments": 0
-        },
-        {
-          "number": 183,
-          "title": "Add IRIS to `simulusion play`",
-          "url": "https://github.com/ParamThakkar123/simulusion/issues/183",
-          "kind": "good first issue",
-          "createdAt": "2026-06-09T08:23:56Z",
-          "comments": 0
+          "number": 51,
+          "title": "Help wanted: 5-minute clean-room pilot (T7) — send one log, done",
+          "url": "https://github.com/newmathphys/kern/issues/51",
+          "kind": "help wanted",
+          "createdAt": "2026-11-26T19:17:40Z",
+          "comments": 1
         }
       ]
     },
     {
-      "repo": "wmentor/go-magnetar",
-      "slug": "wmentor--go-magnetar",
-      "lastCommitAt": "2026-12-04T04:43:48Z",
-      "signals": {
-        "outsidePRsMerged": 2,
-        "outsidePRsCapped": false,
-        "approxKloc": 46
-      },
-      "goodFirstIssueCount": 4,
-      "issues": [
-        {
-          "number": 551,
-          "title": "Remove /less chat command and its documentation references",
-          "url": "https://github.com/wmentor/go-magnetar/issues/551",
-          "kind": "good first issue",
-          "createdAt": "2026-12-01T09:54:01Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "The-Angel-OS/angels-os",
-      "slug": "the-angel-os--angels-os",
-      "lastCommitAt": "2026-12-04T04:42:55Z",
+      "repo": "JSONbored/metagraphed",
+      "slug": "jsonbored--metagraphed",
+      "lastCommitAt": "2026-12-04T19:15:53Z",
       "signals": {
         "outsidePRsMerged": 2,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 1,
+      "goodFirstIssueCount": 3,
       "issues": [
         {
-          "number": 19,
-          "title": "Implement Anti-Daemon Protocol for All Error Messages",
-          "url": "https://github.com/The-Angel-OS/angels-os/issues/19",
+          "number": 13546,
+          "title": "Enrich SN131 Unidroid — add public API endpoint",
+          "url": "https://github.com/JSONbored/metagraphed/issues/13546",
           "kind": "good first issue",
-          "createdAt": "2026-02-05T04:00:36Z",
-          "comments": 1
-        },
-        {
-          "number": 87,
-          "title": "Product Configurator: 3D preview with Three.js for CAD products",
-          "url": "https://github.com/The-Angel-OS/angels-os/issues/87",
-          "kind": "help wanted",
-          "createdAt": "2026-02-22T07:14:50Z",
+          "createdAt": "2026-12-03T10:17:01Z",
           "comments": 0
         },
         {
-          "number": 36,
-          "title": "Star Trek Federation Design System",
-          "url": "https://github.com/The-Angel-OS/angels-os/issues/36",
-          "kind": "help wanted",
-          "createdAt": "2026-02-08T02:20:51Z",
-          "comments": 1
+          "number": 13545,
+          "title": "Enrich SN129 Microtensor — add public API endpoint + OpenAPI/Swagger spec",
+          "url": "https://github.com/JSONbored/metagraphed/issues/13545",
+          "kind": "good first issue",
+          "createdAt": "2026-12-03T10:16:58Z",
+          "comments": 0
+        },
+        {
+          "number": 13544,
+          "title": "Enrich SN132 kitani — add public API endpoint",
+          "url": "https://github.com/JSONbored/metagraphed/issues/13544",
+          "kind": "good first issue",
+          "createdAt": "2026-12-03T10:16:57Z",
+          "comments": 0
         }
       ]
     },
@@ -674,59 +620,6 @@
           "url": "https://github.com/oneydef/EarA-linux/issues/1",
           "kind": "help wanted",
           "createdAt": "2026-08-31T11:44:50Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "ankit-kumar-khandelwal/tracernest-logger",
-      "slug": "ankit-kumar-khandelwal--tracernest-logger",
-      "lastCommitAt": "2026-12-03T13:13:23Z",
-      "signals": {
-        "outsidePRsMerged": 1,
-        "outsidePRsCapped": false,
-        "approxKloc": 31
-      },
-      "goodFirstIssueCount": 4,
-      "issues": [
-        {
-          "number": 23,
-          "title": "[FEATURE]: Fastify & NestJS Middleware Wrappers",
-          "url": "https://github.com/ankit-kumar-khandelwal/tracernest-logger/issues/23",
-          "kind": "good first issue",
-          "createdAt": "2026-11-23T06:46:56Z",
-          "comments": 0
-        },
-        {
-          "number": 25,
-          "title": "[FEATURE]: Docker Compose & Helm Production Deployment Recipes",
-          "url": "https://github.com/ankit-kumar-khandelwal/tracernest-logger/issues/25",
-          "kind": "good first issue",
-          "createdAt": "2026-11-23T06:49:19Z",
-          "comments": 0
-        },
-        {
-          "number": 24,
-          "title": "[FEATURE]: Real-Time V8 Memory & Event-Loop Monitoring Widget",
-          "url": "https://github.com/ankit-kumar-khandelwal/tracernest-logger/issues/24",
-          "kind": "good first issue",
-          "createdAt": "2026-11-23T06:48:07Z",
-          "comments": 0
-        },
-        {
-          "number": 47,
-          "title": "[FEATURE]: Comprehensive TypeScript Definitions (index.d.ts) & Developer Experience",
-          "url": "https://github.com/ankit-kumar-khandelwal/tracernest-logger/issues/47",
-          "kind": "good first issue",
-          "createdAt": "2026-12-03T12:17:33Z",
-          "comments": 0
-        },
-        {
-          "number": 46,
-          "title": "[FEATURE]: OpenTelemetry W3C Trace Context & Baggage Support for Distributed Tracing",
-          "url": "https://github.com/ankit-kumar-khandelwal/tracernest-logger/issues/46",
-          "kind": "help wanted",
-          "createdAt": "2026-12-03T12:12:47Z",
           "comments": 0
         }
       ]
@@ -796,6 +689,102 @@
       ]
     },
     {
+      "repo": "DocRoms/Kronn",
+      "slug": "docroms--kronn",
+      "lastCommitAt": "2026-12-04T18:57:20Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 4,
+      "issues": [
+        {
+          "number": 287,
+          "title": "Decision cards should use the interface or discussion language, including for joined CLIs (KT-1190)",
+          "url": "https://github.com/DocRoms/Kronn/issues/287",
+          "kind": "good first issue",
+          "createdAt": "2026-10-26T21:35:11Z",
+          "comments": 1
+        },
+        {
+          "number": 396,
+          "title": "Media generation: add the audio modality (voice, music) (KT-684)",
+          "url": "https://github.com/DocRoms/Kronn/issues/396",
+          "kind": "help wanted",
+          "createdAt": "2026-10-26T21:44:24Z",
+          "comments": 2
+        },
+        {
+          "number": 313,
+          "title": "Transcript: move streamed text out of the bubbles' useMemo and index search matches (KT-1051)",
+          "url": "https://github.com/DocRoms/Kronn/issues/313",
+          "kind": "help wanted",
+          "createdAt": "2026-10-26T21:37:22Z",
+          "comments": 0
+        },
+        {
+          "number": 311,
+          "title": "Large discussions: the transcript mounts every bubble (121,000 DOM nodes, 190 MB heap on open) (KT-733)",
+          "url": "https://github.com/DocRoms/Kronn/issues/311",
+          "kind": "help wanted",
+          "createdAt": "2026-10-26T21:37:12Z",
+          "comments": 0
+        },
+        {
+          "number": 307,
+          "title": "Workflows: the design doctrine must reach MCP agents, up to date and without contradictions (KT-1216)",
+          "url": "https://github.com/DocRoms/Kronn/issues/307",
+          "kind": "help wanted",
+          "createdAt": "2026-10-26T21:36:52Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "matrixarkai/TemporalStore",
+      "slug": "matrixarkai--temporalstore",
+      "lastCommitAt": "2026-12-04T19:59:14Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 4,
+      "issues": [
+        {
+          "number": 2046,
+          "title": "A validator cannot run because the runner it checks against has never existed here",
+          "url": "https://github.com/matrixarkai/TemporalStore/issues/2046",
+          "kind": "good first issue",
+          "createdAt": "2026-10-01T07:48:52Z",
+          "comments": 0
+        },
+        {
+          "number": 2045,
+          "title": "A validator asserts engine.rs declares a module that does not exist, and exits 1 on main",
+          "url": "https://github.com/matrixarkai/TemporalStore/issues/2045",
+          "kind": "good first issue",
+          "createdAt": "2026-10-01T07:48:50Z",
+          "comments": 0
+        },
+        {
+          "number": 2036,
+          "title": "A rolled WAL file is called a segment in most of the tree and a piece in three helpers",
+          "url": "https://github.com/matrixarkai/TemporalStore/issues/2036",
+          "kind": "good first issue",
+          "createdAt": "2026-09-30T18:32:15Z",
+          "comments": 0
+        },
+        {
+          "number": 1984,
+          "title": "Unused use super::* in engine/tests/range_free_bucket_id.rs, left in so the merged tree matched the gated tree",
+          "url": "https://github.com/matrixarkai/TemporalStore/issues/1984",
+          "kind": "good first issue",
+          "createdAt": "2026-09-27T07:28:42Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
       "repo": "SankarGaneshb/rover-slim",
       "slug": "sankarganeshb--rover-slim",
       "lastCommitAt": "2026-11-10T07:07:58Z",
@@ -825,97 +814,9 @@
       ]
     },
     {
-      "repo": "ashlrai/phantom",
-      "slug": "ashlrai--phantom",
-      "lastCommitAt": "2026-12-04T04:32:58Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 3,
-      "issues": [
-        {
-          "number": 8585,
-          "title": "Point CONTRIBUTING.md at the Code of Conduct and starter-issue searches",
-          "url": "https://github.com/ashlrai/phantom/issues/8585",
-          "kind": "good first issue",
-          "createdAt": "2026-11-24T07:40:50Z",
-          "comments": 0
-        },
-        {
-          "number": 8582,
-          "title": "Add a Good first issue template under .github/ISSUE_TEMPLATE",
-          "url": "https://github.com/ashlrai/phantom/issues/8582",
-          "kind": "good first issue",
-          "createdAt": "2026-11-24T07:40:48Z",
-          "comments": 0
-        },
-        {
-          "number": 8581,
-          "title": "Add an issue-template chooser config with a security contact link",
-          "url": "https://github.com/ashlrai/phantom/issues/8581",
-          "kind": "good first issue",
-          "createdAt": "2026-11-24T07:40:47Z",
-          "comments": 0
-        },
-        {
-          "number": 8584,
-          "title": "Verify and close leftover GitHub milestones M83, M85, M86, and M87",
-          "url": "https://github.com/ashlrai/phantom/issues/8584",
-          "kind": "help wanted",
-          "createdAt": "2026-11-24T07:40:49Z",
-          "comments": 0
-        },
-        {
-          "number": 8583,
-          "title": "phm release notes --repo fails to read published tags that gh can see",
-          "url": "https://github.com/ashlrai/phantom/issues/8583",
-          "kind": "help wanted",
-          "createdAt": "2026-11-24T07:40:48Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "JSONbored/metagraphed",
-      "slug": "jsonbored--metagraphed",
-      "lastCommitAt": "2026-12-04T03:12:07Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 3,
-      "issues": [
-        {
-          "number": 13546,
-          "title": "Enrich SN131 Unidroid — add public API endpoint",
-          "url": "https://github.com/JSONbored/metagraphed/issues/13546",
-          "kind": "good first issue",
-          "createdAt": "2026-12-03T10:17:01Z",
-          "comments": 0
-        },
-        {
-          "number": 13545,
-          "title": "Enrich SN129 Microtensor — add public API endpoint + OpenAPI/Swagger spec",
-          "url": "https://github.com/JSONbored/metagraphed/issues/13545",
-          "kind": "good first issue",
-          "createdAt": "2026-12-03T10:16:58Z",
-          "comments": 0
-        },
-        {
-          "number": 13544,
-          "title": "Enrich SN132 kitani — add public API endpoint",
-          "url": "https://github.com/JSONbored/metagraphed/issues/13544",
-          "kind": "good first issue",
-          "createdAt": "2026-12-03T10:16:57Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "JinPen-G/Zelo",
       "slug": "jinpen-g--zelo",
-      "lastCommitAt": "2026-12-04T03:59:09Z",
+      "lastCommitAt": "2026-12-04T11:27:52Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
@@ -941,89 +842,9 @@
       ]
     },
     {
-      "repo": "mizchi/zust",
-      "slug": "mizchi--zust",
-      "lastCommitAt": "2026-12-04T04:44:00Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 2,
-      "issues": [
-        {
-          "number": 212,
-          "title": "tests/selfhost.sh: the ast_summary step no longer builds (regions.rs / wf.rs missing from build_ast_summary.py)",
-          "url": "https://github.com/mizchi/zust/issues/212",
-          "kind": "good first issue",
-          "createdAt": "2026-11-25T19:11:51Z",
-          "comments": 2
-        },
-        {
-          "number": 245,
-          "title": "E0080 in constants: remaining placement gaps after #238",
-          "url": "https://github.com/mizchi/zust/issues/245",
-          "kind": "good first issue",
-          "createdAt": "2026-11-26T11:32:54Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "carlos-emr/carlos",
-      "slug": "carlos-emr--carlos",
-      "lastCommitAt": "2026-12-04T00:07:18Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 6525,
-          "title": "[Security] AUTH-CRIT-01: code execution through uploaded patient letter templates (.jrxml): remediation plan with HTML letter templates",
-          "url": "https://github.com/carlos-emr/carlos/issues/6525",
-          "kind": "help wanted",
-          "createdAt": "2026-12-04T04:31:18Z",
-          "comments": 2
-        },
-        {
-          "number": 6518,
-          "title": "[Security]: Reflected and stored XSS across admin, clinical, preference, billing and eForm surfaces (AUTH-HIGH-12)",
-          "url": "https://github.com/carlos-emr/carlos/issues/6518",
-          "kind": "help wanted",
-          "createdAt": "2026-12-04T04:14:01Z",
-          "comments": 1
-        },
-        {
-          "number": 5177,
-          "title": "Release browser validation harness findings and installed retakes",
-          "url": "https://github.com/carlos-emr/carlos/issues/5177",
-          "kind": "help wanted",
-          "createdAt": "2026-10-23T01:56:29Z",
-          "comments": 7
-        },
-        {
-          "number": 6432,
-          "title": "[Test] Stale and harness-broken Playwright checks that fail every strict run (consolidated tracker)",
-          "url": "https://github.com/carlos-emr/carlos/issues/6432",
-          "kind": "help wanted",
-          "createdAt": "2026-11-27T23:29:23Z",
-          "comments": 0
-        },
-        {
-          "number": 3153,
-          "title": "[Umbrella] Patient search performance for leading-wildcard queries",
-          "url": "https://github.com/carlos-emr/carlos/issues/3153",
-          "kind": "help wanted",
-          "createdAt": "2026-07-09T03:23:44Z",
-          "comments": 3
-        }
-      ]
-    },
-    {
       "repo": "KaykCaputo/Whats3DS",
       "slug": "kaykcaputo--whats3ds",
-      "lastCommitAt": "2026-12-03T22:56:36Z",
+      "lastCommitAt": "2026-12-04T10:21:00Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false,
@@ -1165,62 +986,55 @@
       ]
     },
     {
-      "repo": "LittleChenLiya/teamlead",
-      "slug": "littlechenliya--teamlead",
-      "lastCommitAt": "2026-12-04T04:37:06Z",
+      "repo": "FrostySL/deep-sea-runtime",
+      "slug": "frostysl--deep-sea-runtime",
+      "lastCommitAt": "2026-12-04T20:00:21Z",
       "signals": {
         "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 15,
-          "title": "命令行宿主的空状态没有示例入口，和桌面端不一致",
-          "url": "https://github.com/LittleChenLiya/teamlead/issues/15",
-          "kind": "good first issue",
-          "createdAt": "2026-12-03T09:38:20Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "Chemaclass/agnostic-ai",
-      "slug": "chemaclass--agnostic-ai",
-      "lastCommitAt": "2026-12-04T04:40:54Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
+        "outsidePRsCapped": false,
+        "approxKloc": 49
       },
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 4452,
-          "title": "Verify the Claude Code cloud handoff on Linux with a signed-in account",
-          "url": "https://github.com/Chemaclass/agnostic-ai/issues/4452",
+          "number": 3,
+          "title": "Implement native Havok 4.1 skeletal keyframe decoding",
+          "url": "https://github.com/FrostySL/deep-sea-runtime/issues/3",
           "kind": "help wanted",
-          "createdAt": "2026-12-03T06:24:08Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "jbaruch/agentic-context-registry",
-      "slug": "jbaruch--agentic-context-registry",
-      "lastCommitAt": "2026-12-04T04:39:35Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 56,
-          "title": "feat(dependency): resolve packages from non-GitHub context registries",
-          "url": "https://github.com/jbaruch/agentic-context-registry/issues/56",
-          "kind": "help wanted",
-          "createdAt": "2026-09-03T09:00:14Z",
+          "createdAt": "2026-11-29T13:36:20Z",
           "comments": 1
+        },
+        {
+          "number": 7,
+          "title": "Add Linux and cross-platform helper scripts and setup documentation",
+          "url": "https://github.com/FrostySL/deep-sea-runtime/issues/7",
+          "kind": "help wanted",
+          "createdAt": "2026-11-29T13:36:26Z",
+          "comments": 0
+        },
+        {
+          "number": 6,
+          "title": "Split WorldRuntimeController.cs into focused runtime subsystems",
+          "url": "https://github.com/FrostySL/deep-sea-runtime/issues/6",
+          "kind": "help wanted",
+          "createdAt": "2026-11-29T13:36:25Z",
+          "comments": 0
+        },
+        {
+          "number": 5,
+          "title": "Improve opening Bathysphere cabin lighting and visibility in 0-Lighthouse.bsm and 1-Welcome.bsm",
+          "url": "https://github.com/FrostySL/deep-sea-runtime/issues/5",
+          "kind": "help wanted",
+          "createdAt": "2026-11-29T13:36:23Z",
+          "comments": 0
+        },
+        {
+          "number": 4,
+          "title": "Replace placeholder weapon and plasmid hand-switching with original BioShock 1 input and wheel parity",
+          "url": "https://github.com/FrostySL/deep-sea-runtime/issues/4",
+          "kind": "help wanted",
+          "createdAt": "2026-11-29T13:36:22Z",
+          "comments": 0
         }
       ]
     }

@@ -11,13 +11,13 @@ languagePcts: [61, 21]
 topics: ["typo3", "typo3-cms-extension", "typo3-extension"]
 stars: 16
 forks: 4
-openIssues: 2
+openIssues: 3
 closedIssues: 70
 watchers: 3
 contributors: 9
 recentReleases: 0
 createdAt: "2024-08-08T07:42:29Z"
-lastCommitAt: "2026-12-03T21:09:51Z"
+lastCommitAt: "2026-12-04T07:21:39Z"
 lastReleaseAt: "2025-05-25T11:43:10Z"
 status: "thriving"
 tags: ["solo_builder"]

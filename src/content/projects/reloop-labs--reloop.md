@@ -17,11 +17,11 @@ watchers: 1
 contributors: 11
 recentReleases: 0
 createdAt: "2025-07-23T17:12:45Z"
-lastCommitAt: "2026-11-29T17:57:11Z"
+lastCommitAt: "2026-12-04T08:21:11Z"
 lastReleaseAt: "2026-08-15T08:14:00Z"
 status: "thriving"
 tags: ["funded"]
-healthScore: 93
+healthScore: 95
 undervaluedScore: 43
 maintainers: ["pranavp10", "twinkalp10", "alfarhans"]
 openGraphImageUrl: "https://opengraph.githubassets.com/bf18486a0fcc28c68e12de55ae12a43dcf143daa96d1989e6834e15e942006a3/reloop-labs/reloop"

@@ -20,10 +20,11 @@ lastCommitAt: "2026-12-04T04:36:53Z"
 lastReleaseAt: "2026-12-04T04:37:20Z"
 status: "thriving"
 tags: ["solo_builder", "fork_magnet"]
-healthScore: 83
+healthScore: 82
 undervaluedScore: 78
 maintainers: ["roncodes"]
 openGraphImageUrl: "https://opengraph.githubassets.com/412d82fd211df4c99dd40da66750c211459f9f6aab54d41b1cc94fbefc79bb91/fleetbase/solid"
+postedAt: "2026-12-04T04:51:51.142Z"
 ---
 
 Solid Protocol extension to store and share Fleetbase data in Solid pods.
