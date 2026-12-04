@@ -3229,5 +3229,17 @@
       }
     },
     "communityPick": true
+  },
+  {
+    "repo": "Daronely/JarBrowser",
+    "slug": "daronely--jarbrowser",
+    "postedAt": "2026-12-04T20:39:30.479Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n3unjqugmx2z",
+        "postedAt": "2026-12-04T20:39:30.479Z"
+      }
+    },
+    "communityPick": true
   }
 ]
