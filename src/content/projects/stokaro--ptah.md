@@ -17,13 +17,13 @@ watchers: 0
 contributors: 4
 recentReleases: 6
 createdAt: "2025-06-01T23:22:06Z"
-lastCommitAt: "2026-12-02T10:18:40Z"
+lastCommitAt: "2026-12-04T02:51:37Z"
 lastReleaseAt: "2026-09-22T21:57:50Z"
 status: "thriving"
 tags: ["hidden_gem", "release_machine"]
 healthScore: 99
 undervaluedScore: 74
-maintainers: ["denisvmedia", "renovate[bot]"]
+maintainers: ["denisvmedia", "renovate[bot]", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/4d6f704cb8c9bbf80f461538fc84f6b4ee5a257af368e91917ec5f72d433d218/stokaro/ptah"
 discussionCount: 2
 postedAt: "2026-11-17T12:29:50.936Z"

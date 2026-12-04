@@ -4,26 +4,27 @@ name: "thinpack.js"
 description: "Node.js apps as one executable. Hello World on Linux x64: 4.1 MiB (Thinpack/QuickJS), 104.1 MiB (Bun), 143.7 MiB (Node SEA). Also supports V8."
 readmeQualityOk: true
 url: "https://github.com/thinpack-js/thinpack.js"
+homepage: "https://thinpack.dev"
 language: "JavaScript"
 languages: ["JavaScript", "Rust"]
-languagePcts: [71, 29]
+languagePcts: [70, 30]
 topics: ["bundler", "executable", "nodejs", "quickjs", "rust", "single-file", "v8"]
 stars: 7
-forks: 1
+forks: 2
 openIssues: 4
 closedIssues: 107
 watchers: 1
-contributors: 2
+contributors: 3
 recentReleases: 5
 createdAt: "2026-11-17T07:28:20Z"
-lastCommitAt: "2026-12-03T02:27:51Z"
+lastCommitAt: "2026-12-04T04:37:31Z"
 lastReleaseAt: "2026-11-30T15:15:28Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 99
-undervaluedScore: 61
-maintainers: ["0x5457", "dependabot[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/f5e64adfabb0d3f06f39c81544c0056918832e72bebdf99f33b5bb551e1745a5/thinpack-js/thinpack.js"
+undervaluedScore: 68
+maintainers: ["0x5457", "dependabot[bot]", "buttercannfly"]
+openGraphImageUrl: "https://opengraph.githubassets.com/bf609ad6ce65ddb10fc752da5b59ee3297606be840218f8403d329d179881c70/thinpack-js/thinpack.js"
 discussionCount: 0
 promoted: true
 postedAt: "2026-11-27T16:38:49.629Z"

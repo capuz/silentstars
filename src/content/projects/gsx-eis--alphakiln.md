@@ -8,22 +8,22 @@ language: "Python"
 languages: ["Python"]
 languagePcts: [100]
 topics: ["ai-agents", "algorithmic-trading", "alpha-research", "backtesting", "duckdb", "factor-investing", "mcp", "python", "quantitative-finance", "time-series"]
-stars: 22
+stars: 25
 forks: 3
 openIssues: 0
 closedIssues: 0
 watchers: 1
 contributors: 1
-recentReleases: 1
+recentReleases: 2
 createdAt: "2026-11-10T13:31:37Z"
-lastCommitAt: "2026-12-02T08:52:09Z"
-lastReleaseAt: "2026-12-02T06:19:05Z"
+lastCommitAt: "2026-12-03T07:51:02Z"
+lastReleaseAt: "2026-12-03T07:51:13Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 89
-undervaluedScore: 39
+undervaluedScore: 41
 maintainers: ["GSX-Eis"]
-openGraphImageUrl: "https://opengraph.githubassets.com/fb5f5a1f630e4bd718b146e1c2fb83b559344cc60faf22c4946ceaee3cf9992d/GSX-Eis/alphakiln"
+openGraphImageUrl: "https://opengraph.githubassets.com/29f68b3444a7d5b9f7254e3308d9095e3204f77643088ef8fe1ba8308b77db20/GSX-Eis/alphakiln"
 postedAt: "2026-11-16T04:39:55.630Z"
 ---
 

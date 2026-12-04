@@ -19,7 +19,7 @@ lastCommitAt: "2026-12-01T17:40:59Z"
 lastReleaseAt: "2022-06-12T04:16:32Z"
 status: "thriving"
 tags: ["legacy_hero", "fork_magnet"]
-healthScore: 99
+healthScore: 98
 undervaluedScore: 71
 maintainers: ["github-actions[bot]", "Maaaaaarrk", "claude"]
 openGraphImageUrl: "https://opengraph.githubassets.com/c84995d814a7258b36619fefc5db02bec4b2776db6d188db2d23f698b73643f7/Maaaaaarrk/HiimFilter-PD2-Filter"

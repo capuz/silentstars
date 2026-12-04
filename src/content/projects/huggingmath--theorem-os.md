@@ -7,7 +7,7 @@ url: "https://github.com/HuggingMath/theorem-os"
 homepage: "https://theoremos.top/en/"
 language: "Lean"
 languages: ["Lean", "TypeScript"]
-languagePcts: [45, 36]
+languagePcts: [47, 34]
 topics: ["ai-agents", "ai-for-math", "formal-verification", "lean4", "mathlib", "theorem-proving", "westlakenlp", "human-ai-collaboration", "llm-agents", "neuro-symbolic"]
 stars: 3
 forks: 1
@@ -17,7 +17,7 @@ watchers: 0
 contributors: 5
 recentReleases: 1
 createdAt: "2026-10-08T09:03:59Z"
-lastCommitAt: "2026-12-02T20:54:23Z"
+lastCommitAt: "2026-12-03T15:57:23Z"
 lastReleaseAt: "2026-10-15T06:42:58Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem"]

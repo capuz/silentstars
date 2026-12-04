@@ -11,19 +11,20 @@ languagePcts: [67, 23]
 topics: ["backend", "dashboard", "debugging", "developer-tools", "express", "logging", "monitoring", "nodejs", "observability", "open-source"]
 stars: 7
 forks: 0
-openIssues: 3
+openIssues: 6
 closedIssues: 2
 watchers: 0
 contributors: 2
-recentReleases: 0
+recentReleases: 10
 createdAt: "2026-11-17T06:46:04Z"
-lastCommitAt: "2026-12-02T08:44:25Z"
+lastCommitAt: "2026-12-03T13:13:23Z"
+lastReleaseAt: "2026-12-03T15:28:59Z"
 status: "newborn"
-tags: ["solo_builder", "hidden_gem"]
-healthScore: 87
-undervaluedScore: 47
+tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine"]
+healthScore: 84
+undervaluedScore: 53
 maintainers: ["ankit-kumar-khandelwal", "vishalnawal", "dependabot[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/c17ac5cce6854c1f581042bbd05f0d9a829b63cba47e3fe0868e40911c9ab841/ankit-kumar-khandelwal/tracernest-logger"
+openGraphImageUrl: "https://opengraph.githubassets.com/f021604f355356ee172f3ef7061af9454bcde8bc6b997123704566451b1519fb/ankit-kumar-khandelwal/tracernest-logger"
 discussionCount: 1
 promoted: true
 postedAt: "2026-12-02T09:38:36.429Z"

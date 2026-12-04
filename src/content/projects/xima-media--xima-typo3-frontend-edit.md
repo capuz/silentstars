@@ -12,16 +12,16 @@ topics: ["typo3", "typo3-cms-extension", "typo3-extension"]
 stars: 16
 forks: 4
 openIssues: 2
-closedIssues: 69
+closedIssues: 70
 watchers: 3
 contributors: 9
 recentReleases: 0
 createdAt: "2024-08-08T07:42:29Z"
-lastCommitAt: "2026-11-29T03:39:07Z"
+lastCommitAt: "2026-12-03T21:09:51Z"
 lastReleaseAt: "2025-05-25T11:43:10Z"
 status: "thriving"
 tags: ["solo_builder"]
-healthScore: 97
+healthScore: 98
 undervaluedScore: 71
 maintainers: ["konradmichalik", "renovate[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/699bfec2960999ab3c1a49c1fe3df7fce147d3498301c81316f348255534c817/xima-media/xima-typo3-frontend-edit"

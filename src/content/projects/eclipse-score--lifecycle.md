@@ -9,14 +9,14 @@ language: "C++"
 languages: ["C++"]
 languagePcts: [71]
 stars: 9
-forks: 41
-openIssues: 91
-closedIssues: 264
+forks: 42
+openIssues: 90
+closedIssues: 267
 watchers: 1
 contributors: 66
-recentReleases: 4
+recentReleases: 3
 createdAt: "2025-09-09T09:52:08Z"
-lastCommitAt: "2026-12-02T14:34:22Z"
+lastCommitAt: "2026-12-03T15:59:07Z"
 lastReleaseAt: "2026-10-29T14:05:09Z"
 status: "thriving"
 tags: ["needs_contributors", "hidden_gem", "fork_magnet"]
@@ -41,4 +41,4 @@ High level functionality provided by Lifecycle:
     * **Run Target Management**: Determining which components are active at any given time by activating and deactivating named Run Targets in response to requests from a StateManager.
     * **Dependency Resolution**: Ensuring components start and stop in the correct order based on declared startup and shutdown dependencies.
     * **Failure Recovery**: Detecting unexpected process termination and executing configured recovery actions such as restarting a component or switching to a recovery Run Target.
-    * **External Watchdog Integration**: Compatible with external watchdogs through a configurable watchdog device file.
+    * **External Watchdog Integration**: Integrate custom watchdog connection via bazel label flag.

@@ -21,12 +21,11 @@ lastCommitAt: "2026-11-04T13:44:01Z"
 lastReleaseAt: "2026-11-04T13:34:23Z"
 status: "quiet"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 68
+healthScore: 67
 undervaluedScore: 55
 maintainers: ["annoyingmouse", "dependabot[bot]"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1434257355/04148c88-0861-4804-aaa4-37efbae37118"
 discussionCount: 0
-promoted: true
 postedAt: "2026-11-04T08:11:23.965Z"
 ---
 

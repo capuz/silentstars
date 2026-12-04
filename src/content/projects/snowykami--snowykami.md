@@ -19,7 +19,7 @@ lastCommitAt: "2026-11-01T04:16:56Z"
 status: "quiet"
 tags: ["solo_builder"]
 healthScore: 64
-undervaluedScore: 77
+undervaluedScore: 55
 maintainers: ["github-actions[bot]", "snowykami"]
 openGraphImageUrl: "https://opengraph.githubassets.com/49f8f560fc8c8874db1ee8aaefb73a262dfc402ce7180988562eb9ee031cdb31/snowykami/snowykami"
 postedAt: "2026-07-11T06:04:09.099Z"

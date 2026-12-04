@@ -16,14 +16,14 @@ watchers: 0
 contributors: 2
 recentReleases: 10
 createdAt: "2026-10-30T19:37:52Z"
-lastCommitAt: "2026-12-02T19:02:15Z"
+lastCommitAt: "2026-12-04T02:39:41Z"
 lastReleaseAt: "2026-10-31T15:33:46Z"
 status: "newborn"
 tags: ["solo_builder", "release_machine"]
 healthScore: 99
 undervaluedScore: 37
 maintainers: ["Heming9", "BrethofAI"]
-openGraphImageUrl: "https://opengraph.githubassets.com/aed93736045ed22aee4616102dc304ebe34821c8c0ba8fd114f5d28a89446f85/Heming9/agenterm"
+openGraphImageUrl: "https://opengraph.githubassets.com/58c971b6e66c03cc8b650cfc2bea9e9b62a360dbe888e4d0c61b866bdb62efd9/Heming9/agenterm"
 promoted: true
 postedAt: "2026-11-25T03:28:53.300Z"
 ---

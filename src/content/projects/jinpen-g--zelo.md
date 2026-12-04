@@ -5,26 +5,26 @@ description: "Zelo OS is an open-source, multi-tenant Business OS foundation for
 readmeQualityOk: true
 url: "https://github.com/JinPen-G/Zelo"
 homepage: "https://jinpen-g.github.io/Zelo-website/"
-language: "JavaScript"
-languages: ["JavaScript", "TypeScript"]
-languagePcts: [48, 48]
+language: "TypeScript"
+languages: ["TypeScript"]
+languagePcts: [74]
 topics: ["ai-agents", "mcp", "multi-tenant", "nestjs", "plugin-system", "react", "saas", "typescript", "admin-dashboard", "ai-native"]
 stars: 43
-forks: 11
+forks: 10
 openIssues: 3
 closedIssues: 0
 watchers: 0
 contributors: 3
 recentReleases: 7
 createdAt: "2026-08-12T17:37:46Z"
-lastCommitAt: "2026-12-02T16:29:54Z"
+lastCommitAt: "2026-12-04T03:59:09Z"
 lastReleaseAt: "2026-11-27T16:22:22Z"
 status: "thriving"
 tags: ["needs_contributors", "hidden_gem", "release_machine"]
 healthScore: 79
-undervaluedScore: 38
+undervaluedScore: 37
 maintainers: ["JinPen-G"]
-openGraphImageUrl: "https://opengraph.githubassets.com/0bf1c1568ee66ca2b7485c4d69d22379270dcbdca538171fa5bbf76274e259a0/JinPen-G/Zelo"
+openGraphImageUrl: "https://opengraph.githubassets.com/01a6102ea5aa150e257f64609e2aabea6527a71ede08f023684db0bb7a19264f/JinPen-G/Zelo"
 discussionCount: 3
 promoted: true
 postedAt: "2026-11-30T12:50:21.420Z"

@@ -7,7 +7,7 @@ url: "https://github.com/OathWallet/oath-wallet"
 homepage: "https://oathwallet.org"
 language: "Swift"
 languages: ["Swift", "HTML"]
-languagePcts: [69, 21]
+languagePcts: [68, 21]
 topics: ["bitcoin", "crypto-wallet", "ios", "self-custody", "swift", "walletconnect"]
 stars: 2
 forks: 1
@@ -17,7 +17,7 @@ watchers: 0
 contributors: 1
 recentReleases: 10
 createdAt: "2026-10-30T17:08:49Z"
-lastCommitAt: "2026-12-03T02:49:30Z"
+lastCommitAt: "2026-12-03T14:32:14Z"
 lastReleaseAt: "2026-11-06T06:23:42Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]

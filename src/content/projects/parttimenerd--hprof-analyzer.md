@@ -15,7 +15,7 @@ openIssues: 0
 closedIssues: 1
 watchers: 0
 contributors: 4
-recentReleases: 7
+recentReleases: 6
 createdAt: "2026-07-14T09:55:32Z"
 lastCommitAt: "2026-11-26T14:42:43Z"
 lastReleaseAt: "2026-11-26T15:54:36Z"

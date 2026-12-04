@@ -6,7 +6,7 @@ readmeQualityOk: true
 url: "https://github.com/proompteng/lab"
 language: "TypeScript"
 languages: ["TypeScript", "Python"]
-languagePcts: [54, 37]
+languagePcts: [54, 36]
 stars: 7
 forks: 1
 openIssues: 0
@@ -15,13 +15,13 @@ watchers: 1
 contributors: 4
 recentReleases: 0
 createdAt: "2024-03-23T00:07:38Z"
-lastCommitAt: "2026-12-03T00:14:31Z"
+lastCommitAt: "2026-12-04T00:29:47Z"
 lastReleaseAt: "2024-08-25T04:14:58Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 100
 undervaluedScore: 78
-maintainers: ["gregkonush", "tuslagch"]
+maintainers: ["gregkonush"]
 openGraphImageUrl: "https://opengraph.githubassets.com/24b0bf17847ce83a32a1c0fa2dc234d0cc71e188d79701e4b27b112d4b5b9768/proompteng/lab"
 postedAt: "2026-08-05T06:11:42.802Z"
 ---

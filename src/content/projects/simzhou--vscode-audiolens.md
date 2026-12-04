@@ -9,7 +9,7 @@ language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [97]
 topics: ["audio", "audio-processing", "vscode", "vscode-extension", "audio-analysis", "kaldi", "pcm", "remote-development", "spectrogram", "speech-processing"]
-stars: 80
+stars: 81
 forks: 13
 openIssues: 3
 closedIssues: 9
@@ -21,10 +21,10 @@ lastCommitAt: "2026-11-24T11:57:56Z"
 lastReleaseAt: "2026-06-08T02:49:57Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 77
+healthScore: 76
 undervaluedScore: 21
 maintainers: ["SimZhou", "a5632645", "penguinway"]
-openGraphImageUrl: "https://opengraph.githubassets.com/bb6f82587375d39bbb025da8661a49d96a0ecc120ecc48d344e62375fe3fb63d/SimZhou/vscode-audiolens"
+openGraphImageUrl: "https://opengraph.githubassets.com/bcf07ef4b1f502b23c7c47ea65b44b02aaa943ce1bf6a6828dd938314ada6a66/SimZhou/vscode-audiolens"
 postedAt: "2026-11-02T15:25:23.833Z"
 ---
 

@@ -13,15 +13,15 @@ forks: 10
 openIssues: 0
 closedIssues: 2
 watchers: 1
-contributors: 19
-recentReleases: 2
+contributors: 20
+recentReleases: 3
 createdAt: "2021-07-05T07:55:49Z"
-lastCommitAt: "2026-12-01T16:49:57Z"
-lastReleaseAt: "2026-12-01T15:07:30Z"
+lastCommitAt: "2026-12-03T13:48:49Z"
+lastReleaseAt: "2026-12-03T14:11:46Z"
 status: "thriving"
 tags: ["hidden_gem", "legacy_hero", "fork_magnet"]
 healthScore: 99
-undervaluedScore: 99
+undervaluedScore: 100
 maintainers: ["thibault", "tut-tuuut", "pyDez"]
 openGraphImageUrl: "https://opengraph.githubassets.com/2ccc527dbdac2c90aaf552fa599679a349ce29b3814febe4edcfd48c895f7c21/MTES-MCT/envergo"
 postedAt: "2026-08-13T05:22:15.856Z"

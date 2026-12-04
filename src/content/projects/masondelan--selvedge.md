@@ -25,7 +25,7 @@ healthScore: 93
 undervaluedScore: 47
 maintainers: ["masondelan", "dependabot[bot]", "maintainer"]
 openGraphImageUrl: "https://opengraph.githubassets.com/b40f7da1abb9616e67e83a05681acff855e9fddb25deaa2ec1a284a7c574ba45/masondelan/selvedge"
-discussionCount: 5
+discussionCount: 6
 promoted: true
 postedAt: "2026-11-14T22:12:08.760Z"
 ---

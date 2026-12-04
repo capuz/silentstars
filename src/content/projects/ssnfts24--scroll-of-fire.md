@@ -15,14 +15,14 @@ openIssues: 0
 closedIssues: 0
 watchers: 1
 contributors: 2
-recentReleases: 0
+recentReleases: 1
 createdAt: "2025-05-22T01:30:55Z"
-lastCommitAt: "2026-12-02T23:44:30Z"
-lastReleaseAt: "2025-10-21T14:55:15Z"
+lastCommitAt: "2026-12-04T03:52:16Z"
+lastReleaseAt: "2026-12-04T01:55:04Z"
 status: "thriving"
 tags: ["solo_builder", "funded"]
 healthScore: 90
-undervaluedScore: 72
+undervaluedScore: 74
 maintainers: ["ssnfts24"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/988049260/be0a9b0f-0fc1-488a-a2ac-e861d539217c"
 fundingLinks: ["PATREON:https://patreon.com/ssnfts24", "CUSTOM:https://www.patreon.com/posts/scroll-of-fire-140996048"]

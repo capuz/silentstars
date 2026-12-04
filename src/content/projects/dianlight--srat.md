@@ -7,23 +7,23 @@ url: "https://github.com/dianlight/srat"
 homepage: "https://deepwiki.com/dianlight/srat/"
 language: "Go"
 languages: ["Go", "TypeScript"]
-languagePcts: [57, 39]
+languagePcts: [57, 38]
 topics: ["addons", "app", "custom-component", "home-assistant", "homeassistant"]
 stars: 11
 forks: 5
-openIssues: 10
-closedIssues: 342
+openIssues: 9
+closedIssues: 343
 watchers: 1
-contributors: 6
+contributors: 7
 recentReleases: 0
 createdAt: "2024-12-09T07:25:50Z"
-lastCommitAt: "2026-12-02T23:35:27Z"
+lastCommitAt: "2026-12-03T22:08:42Z"
 lastReleaseAt: "2026-05-27T16:50:52Z"
 status: "thriving"
 tags: ["hidden_gem", "funded"]
 healthScore: 99
 undervaluedScore: 81
-maintainers: ["renovate[bot]", "dianlight", "github-actions[bot]"]
+maintainers: ["renovate[bot]", "dianlight", "EmperorHeyman"]
 openGraphImageUrl: "https://opengraph.githubassets.com/d2ad7c223eba0137dadaa089d0b7c92b5825bd76389e963ac0678675eeb92ffd/dianlight/srat"
 fundingLinks: ["GITHUB:https://github.com/dianlight", "BUY_ME_A_COFFEE:https://buymeacoffee.com/ypKZ2I0"]
 discussionCount: 14
@@ -36,7 +36,5 @@ SRAT (SambaNAS Rest Administration Tool) is a system designed to provide a simpl
 
 2026.10.1 is the first stable release of SRAT. The generally available surface covers disks and partitionless volumes, mounts, Samba shares and users, the dashboard, Home Assistant integration, and SMART/health monitoring. Some features remain behind the `experimental_lab_mode` setting on a per-tier basis:
 
-- **Beta** — visible when `experimental_lab_mode` is enabled: HDIdle per-disk control, the smb.conf view, Use NFS for Home Assistant, SMB over QUIC, and addon-side mDNS registration.
+- **Beta** — visible when `experimental_lab_mode` is enabled: HDIdle per-disk control, the smb.conf view, Use NFS for Home Assistant, SMB over QUIC, addon-side mDNS registration, and share subfolders.
 - **Alpha** — Home Assistant custom-component tools (install/upgrade/uninstall of the SRAT custom component); excluded from release builds entirely, so not part of 2026.10.1.
-
-Legacy SambaNAS YAML configuration is retired progressively — SRAT is set to become the preferred way to configure and use this addon, eventually "retiring" the YAML configuration.

@@ -7,7 +7,7 @@ url: "https://github.com/aai-labs/agent-barn"
 homepage: "https://agentbarn.dev"
 language: "Python"
 languages: ["Python", "TypeScript"]
-languagePcts: [71, 28]
+languagePcts: [71, 27]
 topics: ["agent", "agent-skills", "agentic-ai", "helm", "helm-charts", "kubernetes", "python", "cli", "cli-tool"]
 stars: 116
 forks: 7
@@ -17,11 +17,11 @@ watchers: 0
 contributors: 13
 recentReleases: 2
 createdAt: "2026-05-05T14:30:13Z"
-lastCommitAt: "2026-12-01T19:27:27Z"
+lastCommitAt: "2026-12-03T13:27:24Z"
 lastReleaseAt: "2026-09-08T16:32:14Z"
 status: "thriving"
 tags: []
-healthScore: 87
+healthScore: 88
 undervaluedScore: 34
 maintainers: ["dominykas-aai-labs", "AnaniyaT", "kalibetre"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1229946638/86f3e469-7d92-4805-ae95-b4a638387c64"

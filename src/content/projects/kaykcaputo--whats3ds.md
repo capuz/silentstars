@@ -6,24 +6,24 @@ readmeQualityOk: true
 url: "https://github.com/KaykCaputo/Whats3DS"
 language: "Go"
 languages: ["Go", "C"]
-languagePcts: [52, 40]
+languagePcts: [54, 37]
 topics: ["3ds", "3ds-homebrew", "arm", "c", "devkitarm", "devkitpro", "embedded", "embedded-software", "embedded-systems", "golang"]
-stars: 24
+stars: 26
 forks: 1
 openIssues: 13
 closedIssues: 1
 watchers: 0
 contributors: 1
-recentReleases: 2
+recentReleases: 3
 createdAt: "2026-11-29T01:59:22Z"
-lastCommitAt: "2026-12-01T21:23:44Z"
-lastReleaseAt: "2026-12-01T16:08:03Z"
+lastCommitAt: "2026-12-03T22:56:36Z"
+lastReleaseAt: "2026-12-03T12:23:29Z"
 status: "newborn"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "under_pressure"]
 healthScore: 71
-undervaluedScore: 27
+undervaluedScore: 30
 maintainers: ["KaykCaputo"]
-openGraphImageUrl: "https://opengraph.githubassets.com/175fd64761eea0b5394f26e7199470f8f05fcdb420e1d7a7b9d19c0baa1930e0/KaykCaputo/Whats3DS"
+openGraphImageUrl: "https://opengraph.githubassets.com/0bfb791f775ed8ea14d3eff7958983b79d6cf98c99ce850499ca71416c16802b/KaykCaputo/Whats3DS"
 discussionCount: 1
 promoted: true
 postedAt: "2026-12-01T12:10:02.674Z"
