@@ -3203,5 +3203,16 @@
         "postedAt": "2026-12-03T03:06:46.744Z"
       }
     }
+  },
+  {
+    "repo": "fleetbase/solid",
+    "slug": "fleetbase--solid",
+    "postedAt": "2026-12-04T04:51:51.142Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n3syl7fngw2y",
+        "postedAt": "2026-12-04T04:51:51.142Z"
+      }
+    }
   }
 ]
