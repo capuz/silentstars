@@ -24,7 +24,6 @@ healthScore: 82
 undervaluedScore: 28
 maintainers: ["JhuoW"]
 openGraphImageUrl: "https://opengraph.githubassets.com/88cd2d980e990bd54eada43e43a5d0e95e660540f5a92e56e12652c6892b4be3/JhuoW/OpenMathpix"
-promoted: true
 postedAt: "2026-11-05T14:14:14.691Z"
 ---
 

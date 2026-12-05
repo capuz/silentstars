@@ -10,19 +10,19 @@ languages: ["Go", "TypeScript"]
 languagePcts: [57, 38]
 topics: ["addons", "app", "custom-component", "home-assistant", "homeassistant"]
 stars: 11
-forks: 5
+forks: 6
 openIssues: 10
-closedIssues: 343
+closedIssues: 346
 watchers: 1
 contributors: 7
 recentReleases: 0
 createdAt: "2024-12-09T07:25:50Z"
-lastCommitAt: "2026-12-04T11:22:43Z"
+lastCommitAt: "2026-12-05T11:04:14Z"
 lastReleaseAt: "2026-05-27T16:50:52Z"
 status: "thriving"
-tags: ["hidden_gem", "funded"]
+tags: ["hidden_gem", "funded", "fork_magnet"]
 healthScore: 99
-undervaluedScore: 81
+undervaluedScore: 82
 maintainers: ["renovate[bot]", "dianlight", "EmperorHeyman"]
 openGraphImageUrl: "https://opengraph.githubassets.com/d2ad7c223eba0137dadaa089d0b7c92b5825bd76389e963ac0678675eeb92ffd/dianlight/srat"
 fundingLinks: ["GITHUB:https://github.com/dianlight", "BUY_ME_A_COFFEE:https://buymeacoffee.com/ypKZ2I0"]

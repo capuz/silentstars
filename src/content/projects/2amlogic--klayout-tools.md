@@ -10,19 +10,19 @@ languages: ["Python", "Shell"]
 languagePcts: [75, 22]
 stars: 6
 forks: 2
-openIssues: 74
-closedIssues: 4406
+openIssues: 85
+closedIssues: 4434
 watchers: 0
 contributors: 3
-recentReleases: 7
+recentReleases: 8
 createdAt: "2026-07-28T20:56:04Z"
-lastCommitAt: "2026-12-04T19:21:48Z"
-lastReleaseAt: "2026-11-15T20:16:17Z"
+lastCommitAt: "2026-12-05T12:00:40Z"
+lastReleaseAt: "2026-12-05T04:30:12Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 100
+healthScore: 99
 undervaluedScore: 72
-maintainers: ["loom-fleet-dispatch[bot]"]
+maintainers: ["loom-fleet-dispatch[bot]", "rjwalters"]
 openGraphImageUrl: "https://opengraph.githubassets.com/3fba5a6111546f5c6f46be5f78897c37e87a91c9b7cae7f623d9f4e3ea998d39/2AMLogic/klayout-tools"
 postedAt: "2026-10-16T08:33:31.631Z"
 ---

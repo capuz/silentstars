@@ -22,7 +22,7 @@ lastReleaseAt: "2026-07-26T09:36:26Z"
 status: "thriving"
 tags: ["hidden_gem", "fork_magnet"]
 healthScore: 99
-undervaluedScore: 77
+undervaluedScore: 78
 maintainers: ["ralyodio", "sh1pt-actions-fleet[bot]", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/9ccfd207a8c3dda6e7391535ff59ed7a2eb46d527d43fc7b626bee11949b00b0/profullstack/coinpayportal"
 postedAt: "2026-08-01T06:19:05.392Z"

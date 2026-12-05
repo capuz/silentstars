@@ -8,7 +8,7 @@ homepage: "https://d77void.sourceforge.io"
 language: "CSS"
 languages: ["CSS"]
 languagePcts: [63]
-stars: 16
+stars: 17
 forks: 5
 openIssues: 0
 closedIssues: 3
@@ -20,9 +20,9 @@ lastCommitAt: "2026-12-04T16:14:17Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 97
-undervaluedScore: 74
+undervaluedScore: 73
 maintainers: ["dani-77", "claude"]
-openGraphImageUrl: "https://opengraph.githubassets.com/6d7517ff77d82651d70b2f46ce60522879b7f68ed5a4d0148e334ee8d4a95cf1/d77void/d77void"
+openGraphImageUrl: "https://opengraph.githubassets.com/06167d43e6877fe6833cff618a35b48ebac81ed3f07aecd5743d113787d560c5/d77void/d77void"
 postedAt: "2026-07-09T20:49:35.337Z"
 ---
 

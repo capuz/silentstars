@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-03T14:32:14Z"
 lastReleaseAt: "2026-11-06T06:23:42Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 89
+healthScore: 88
 undervaluedScore: 74
 maintainers: ["OathWallet"]
 openGraphImageUrl: "https://opengraph.githubassets.com/1e873316b7ee4bcb43b313f5360f99239b35d806960c7a0eb293a01d877876a5/OathWallet/oath-wallet"

@@ -9,14 +9,14 @@ language: "MDX"
 languages: ["MDX"]
 languagePcts: [100]
 stars: 6
-forks: 19
-openIssues: 190
-closedIssues: 516
+forks: 20
+openIssues: 189
+closedIssues: 517
 watchers: 7
 contributors: 56
 recentReleases: 0
 createdAt: "2024-10-21T02:01:43Z"
-lastCommitAt: "2026-12-04T07:39:51Z"
+lastCommitAt: "2026-12-05T00:14:02Z"
 status: "thriving"
 tags: ["needs_contributors", "fork_magnet"]
 healthScore: 91

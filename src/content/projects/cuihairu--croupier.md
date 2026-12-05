@@ -7,7 +7,7 @@ url: "https://github.com/cuihairu/croupier"
 homepage: "https://cuihairu.github.io/croupier/"
 language: "Go"
 languages: ["Go", "TypeScript"]
-languagePcts: [59, 27]
+languagePcts: [60, 28]
 topics: ["clickhouse", "game", "game-analytics", "game-backend", "game-telemetry", "golang", "jaeger", "liveops", "logging", "metrics"]
 stars: 11
 forks: 1
@@ -17,7 +17,7 @@ watchers: 1
 contributors: 4
 recentReleases: 4
 createdAt: "2024-07-31T10:19:15Z"
-lastCommitAt: "2026-12-04T20:32:03Z"
+lastCommitAt: "2026-12-05T12:27:26Z"
 lastReleaseAt: "2026-12-04T03:47:48Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]

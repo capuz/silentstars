@@ -26,7 +26,6 @@ undervaluedScore: 20
 maintainers: ["akii-technologies"]
 openGraphImageUrl: "https://opengraph.githubassets.com/4e78533e821d2124e90a6d90998aa8a4db7f9fe268ab670c6f4f4f9828d1cb3a/akii-technologies-ltd/akii-seo-ai-search-optimizer"
 discussionCount: 0
-promoted: true
 postedAt: "2026-11-05T00:29:41.580Z"
 ---
 

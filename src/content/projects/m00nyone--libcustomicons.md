@@ -9,7 +9,7 @@ language: "Lua"
 languages: ["Lua"]
 languagePcts: [100]
 stars: 9
-forks: 133
+forks: 134
 openIssues: 0
 closedIssues: 2
 watchers: 3

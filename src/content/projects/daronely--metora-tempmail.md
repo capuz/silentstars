@@ -9,7 +9,7 @@ language: "HTML"
 languages: ["HTML", "PHP"]
 languagePcts: [60, 40]
 topics: ["cpanel", "email", "free", "hosting", "mail", "metora", "tempmail", "ui", "ux"]
-stars: 49
+stars: 50
 forks: 5
 openIssues: 0
 closedIssues: 0
@@ -24,7 +24,7 @@ tags: ["hidden_gem"]
 healthScore: 73
 undervaluedScore: 18
 maintainers: ["Daronely"]
-openGraphImageUrl: "https://opengraph.githubassets.com/cabb3dcb54225ee39b01ca306660e8f1f3bc9a6ac2c1dace2fb9d762cae9d616/Daronely/metora-tempmail"
+openGraphImageUrl: "https://opengraph.githubassets.com/2cd1f57e822362098bd1d30ae62baa1ec0056aa15216c47d2840ac37b32e6ae7/Daronely/metora-tempmail"
 promoted: true
 postedAt: "2026-11-17T14:56:18.760Z"
 ---

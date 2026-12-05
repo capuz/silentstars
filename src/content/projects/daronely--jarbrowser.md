@@ -5,11 +5,11 @@ description: "🫙 One exe = one browser. Rust launcher that clones itself into 
 readmeQualityOk: true
 url: "https://github.com/Daronely/JarBrowser"
 homepage: "https://github.com/Daronely/JarBrowser/releases/latest"
-language: "C"
-languages: ["C"]
-languagePcts: [93]
+language: "Rust"
+languages: ["Rust"]
+languagePcts: [100]
 topics: ["browser", "multi-profile", "rust", "webview2", "windows", "wry", "linux", "privacy", "tao", "webkitgtk"]
-stars: 2
+stars: 7
 forks: 0
 openIssues: 0
 closedIssues: 0
@@ -17,37 +17,32 @@ watchers: 0
 contributors: 1
 recentReleases: 10
 createdAt: "2026-12-02T19:19:50Z"
-lastCommitAt: "2026-12-04T20:22:24Z"
+lastCommitAt: "2026-12-05T12:05:53Z"
 lastReleaseAt: "2026-12-04T19:21:17Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 80
-undervaluedScore: 41
+undervaluedScore: 46
 maintainers: ["Daronely"]
-openGraphImageUrl: "https://opengraph.githubassets.com/048f217a608ce3d14fbd645f0637ec1f6e2ce89c70f037d9647045ce9a837dea/Daronely/JarBrowser"
+openGraphImageUrl: "https://opengraph.githubassets.com/794a5309195a4a73b96142f633be5b42a237b925795f7370c3fcd70003a89ef2/Daronely/JarBrowser"
 promoted: true
+postedAt: "2026-12-04T20:39:30.479Z"
 ---
 
-# 🫙 JarBrowser 3.7.0 — built-in VPN
+# 🫙 JarBrowser
 
-**One exe = one browser.** A tiny, self-contained app in Rust that clones itself into as many isolated browsers as you want — each with its own cookies, sessions, saved passwords, search engine and jar color.
+**One binary. Infinite isolated browsers. A built-in userspace VPN. No install, no admin rights.**
 
-**JarBrowser is the launcher.** Every browser you create from it is a *separate exe* with its **own cookies, sessions and passwords** — log into 10 accounts on the same site, side by side.
+`Windows` · `Debian / Ubuntu (.deb)` · `Rust + WebView` · `~3 MB exe` · `no telemetry`
+
+**🆕 v3.10.0 — the browsing release:** VPN **subscriptions** (paste your sub URL, every config imports; `type=ws` links finally dial), a real **History page** (`Ctrl+H`, per-jar, searchable), **dark mode** for every jar's pages (moon in the toolbar), omnibox **search suggestions** (history + engine autocomplete), and the launcher now shows a fresh jar the instant it's sealed. [Release notes →](https://github.com/Daronely/JarBrowser/blob/HEAD/../../releases/latest)
+
+📞 **+98 999 960 295** · ✈️ Telegram: **[@daronelydev](https://t.me/daronelydev)** — questions, ideas, jars.
+
+**English** · [فارسی](#farsi) · [中文](#chinese) · [Русский](#russian)
 
 ---
 
-## The launcher
+## What is this?
 
-A dark, app-style manager for your browsers — and it's *only* a launcher:
-
-- **Create new browser** — copies the exe with a random name + distinct jar color (the exe's actual icon changes too)
-- **Double-click a card** (or hit **Launch**) to open that browser
-- **✎ Edit** opens a slide-over panel per jar:
-  - rename (moves the exe, its data folder & registry entry)
-  - 16-color jar picker — the exe's Windows icon is re-stamped to the color you pick
-  - delete, with confirm
-- Live filter box, per-card stats (logins / sites), no browser chrome in the launcher — ever
-
-## The browsers
-
-Normal tabbed windows — nothing browser-related is crippled:
+Every copy of `JarBrowser.exe` **clones itself** into a new browser. Each copy — a *jar* — gets its own cookies, passwords, history, icon and color. No virtual machines, no containers, no admin rights: a folder of exes, each one a sealed universe.
