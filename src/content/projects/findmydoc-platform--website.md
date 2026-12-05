@@ -11,7 +11,7 @@ languagePcts: [98]
 topics: ["payloadcms", "portal", "react", "typescript", "website"]
 stars: 7
 forks: 0
-openIssues: 35
+openIssues: 36
 closedIssues: 896
 watchers: 0
 contributors: 4

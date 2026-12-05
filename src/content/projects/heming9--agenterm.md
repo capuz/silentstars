@@ -20,7 +20,7 @@ lastCommitAt: "2026-12-04T16:07:53Z"
 lastReleaseAt: "2026-10-31T15:33:46Z"
 status: "newborn"
 tags: ["solo_builder", "release_machine"]
-healthScore: 99
+healthScore: 98
 undervaluedScore: 37
 maintainers: ["Heming9", "BrethofAI"]
 openGraphImageUrl: "https://opengraph.githubassets.com/58c971b6e66c03cc8b650cfc2bea9e9b62a360dbe888e4d0c61b866bdb62efd9/Heming9/agenterm"

@@ -17,7 +17,7 @@ lastCommitAt: "2026-12-05T04:07:07Z"
 lastReleaseAt: "2026-11-26T06:37:07Z"
 status: "thriving"
 tags: []
-healthScore: 93
+healthScore: 92
 undervaluedScore: 47
 maintainers: ["DMS-Menula", "DMS-ranil", "pacocartones"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1117547644/718954bf-466a-43f8-932a-7504d98d1dd9"

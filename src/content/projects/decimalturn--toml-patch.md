@@ -9,7 +9,7 @@ language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [87]
 topics: ["comment-preserving", "toml", "toml-config", "toml-parser", "toml-parsing", "toml-edit", "toml-patch", "comments", "toml-format", "toml-formatter"]
-stars: 9
+stars: 10
 forks: 2
 openIssues: 6
 closedIssues: 18
@@ -21,10 +21,10 @@ lastCommitAt: "2026-12-02T04:04:36Z"
 lastReleaseAt: "2026-01-18T04:55:37Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "funded"]
-healthScore: 94
-undervaluedScore: 76
+healthScore: 93
+undervaluedScore: 75
 maintainers: ["DecimalTurn"]
-openGraphImageUrl: "https://opengraph.githubassets.com/78e5df8ef57da27c517fd74437a5ef1f9ea2de36cb732ed681c62d8e581942ed/DecimalTurn/toml-patch"
+openGraphImageUrl: "https://opengraph.githubassets.com/1c487d848f5cae5a80bccc87fe87dba89e29535cb7fcdfba52a597a80f2eb13b/DecimalTurn/toml-patch"
 fundingLinks: ["GITHUB:https://github.com/DecimalTurn"]
 discussionCount: 2
 postedAt: "2026-08-07T05:19:39.636Z"
