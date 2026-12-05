@@ -3252,5 +3252,17 @@
         "postedAt": "2026-12-05T12:38:28.085Z"
       }
     }
+  },
+  {
+    "repo": "dev-null-sec/bg3-save-workbench",
+    "slug": "dev-null-sec--bg3-save-workbench",
+    "postedAt": "2026-12-05T19:49:39.033Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n3x37jh5hw24",
+        "postedAt": "2026-12-05T19:49:39.033Z"
+      }
+    },
+    "communityPick": true
   }
 ]
