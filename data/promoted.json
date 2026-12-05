@@ -162,5 +162,9 @@
   {
     "repo": "Daronely/JarBrowser",
     "until": "2027-01-03"
+  },
+  {
+    "repo": "dev-null-sec/bg3-save-workbench",
+    "until": "2027-01-04"
   }
 ]
