@@ -16,12 +16,12 @@ watchers: 1
 contributors: 12
 recentReleases: 0
 createdAt: "2025-03-04T08:42:06Z"
-lastCommitAt: "2026-12-05T05:19:50Z"
+lastCommitAt: "2026-12-06T03:10:26Z"
 status: "thriving"
 tags: []
 healthScore: 97
 undervaluedScore: 76
-maintainers: ["boddumanohar", "noctarius", "wmousa"]
+maintainers: ["michixs", "boddumanohar", "noctarius"]
 openGraphImageUrl: "https://opengraph.githubassets.com/794e74f4718bd5fc41a1321b83817545428dc92efab188ac69e8be4fe6111654/simplyblock/documentation"
 postedAt: "2026-10-26T09:24:36.515Z"
 ---

@@ -24,7 +24,7 @@ tags: ["solo_builder", "hidden_gem", "funded", "release_machine"]
 healthScore: 99
 undervaluedScore: 65
 maintainers: ["ankit-kumar-khandelwal", "vishalnawal", "dependabot[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/228846aad6550ee23f3f329b55dc29fe729562186b54cc4765ea4af0be43305f/ankit-kumar-khandelwal/tracernest-logger"
+openGraphImageUrl: "https://opengraph.githubassets.com/d1dfd18a725f8edd85d7c8a1a65033d2171bc9d413a84bc822e8484aee705b03/ankit-kumar-khandelwal/tracernest-logger"
 fundingLinks: ["GITHUB:https://github.com/ankit-kumar-khandelwal", "PATREON:https://patreon.com/AnkitKhandelwal"]
 discussionCount: 1
 promoted: true

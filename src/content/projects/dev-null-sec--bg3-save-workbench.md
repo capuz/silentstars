@@ -28,6 +28,7 @@ undervaluedScore: 49
 maintainers: ["dev-null-sec"]
 openGraphImageUrl: "https://opengraph.githubassets.com/3b8037a3c63f98a625dc5ccdb34327d5b779bb7b46487457c447df3ce0c6b0ba/dev-null-sec/bg3-save-workbench"
 promoted: true
+postedAt: "2026-12-05T19:49:39.033Z"
 ---
 
 &nbsp;&nbsp;·&nbsp;&nbsp;

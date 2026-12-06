@@ -7,7 +7,7 @@ url: "https://github.com/masumi-network/sokosumi"
 homepage: "https://sokosumi.com"
 language: "TypeScript"
 languages: ["TypeScript"]
-languagePcts: [93]
+languagePcts: [94]
 stars: 13
 forks: 8
 openIssues: 33
@@ -16,7 +16,7 @@ watchers: 1
 contributors: 15
 recentReleases: 10
 createdAt: "2025-02-03T12:40:15Z"
-lastCommitAt: "2026-12-05T18:21:00Z"
+lastCommitAt: "2026-12-06T09:33:51Z"
 lastReleaseAt: "2026-12-01T14:26:50Z"
 status: "thriving"
 tags: ["hidden_gem", "release_machine", "fork_magnet"]

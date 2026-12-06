@@ -10,19 +10,19 @@ languages: ["Python"]
 languagePcts: [82]
 topics: ["editor", "ide", "lightweight", "lightweight-app", "optimized", "python", "code-edit", "code-editing", "code-editor", "code-editors"]
 stars: 10
-forks: 3
+forks: 4
 openIssues: 0
 closedIssues: 1
 watchers: 3
 contributors: 3
 recentReleases: 4
 createdAt: "2026-03-29T20:26:23Z"
-lastCommitAt: "2026-12-04T22:59:07Z"
+lastCommitAt: "2026-12-06T10:58:32Z"
 lastReleaseAt: "2026-11-15T13:26:06Z"
 status: "thriving"
 tags: ["solo_builder"]
 healthScore: 99
-undervaluedScore: 70
+undervaluedScore: 72
 maintainers: ["ComicalSoftwares", "Samiyyan", "LiteBands-Pro"]
 openGraphImageUrl: "https://opengraph.githubassets.com/5ca79e27b211b3f4642031c90ac3b2064c46b9c9a9d720406dc7f47f69f6e4c5/ComicalSoftwares/Antimatter"
 promoted: true
@@ -32,12 +32,6 @@ postedAt: "2026-12-04T20:06:58.240Z"
 # Antimatter
 
 A modern, fast and responsive Python/Markdown IDE written in **Python and PyQt6**
-
-> **Important**
->
-> **Project is currently in maintenance mode**
-> We will not merge new PRs adding next features on the roadmap until maintenance mode is over.
-> Next patches/updates/nightlies will focus on stability rather than adding features. Thank you for understanding.
 
 > **Warning**
 >

@@ -17,11 +17,11 @@ watchers: 0
 contributors: 3
 recentReleases: 0
 createdAt: "2026-05-02T20:06:21Z"
-lastCommitAt: "2026-12-05T05:26:46Z"
+lastCommitAt: "2026-12-06T05:26:44Z"
 lastReleaseAt: "2026-05-04T21:44:30Z"
 status: "thriving"
 tags: ["hidden_gem"]
-healthScore: 99
+healthScore: 98
 undervaluedScore: 54
 maintainers: ["github-actions[bot]", "thomas-stegemann", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/933c1756b0dfd0346b3f05c72c62869adf319f5c23d5cdaaa4f3cda261b0f772/Kuestenlogik/Bowire"

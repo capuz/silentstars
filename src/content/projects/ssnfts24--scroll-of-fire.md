@@ -1,7 +1,7 @@
 ---
 repo: "ssnfts24/scroll-of-fire"
 name: "scroll-of-fire"
-description: "Living architecture of resonance. The Scroll of Fire Codex. A self-evolving manuscript blending physics, frequency, consciousness, and code into one harmonic system."
+description: "codexofreality.org: the Codex of Reality, the Living Sphere, and the Pattern year, live."
 readmeQualityOk: true
 url: "https://github.com/ssnfts24/scroll-of-fire"
 homepage: "https://ssnfts24.github.io/scroll-of-fire/"
@@ -17,7 +17,7 @@ watchers: 1
 contributors: 2
 recentReleases: 9
 createdAt: "2025-05-22T01:30:55Z"
-lastCommitAt: "2026-12-05T10:33:03Z"
+lastCommitAt: "2026-12-06T05:22:20Z"
 lastReleaseAt: "2026-12-05T10:58:13Z"
 status: "thriving"
 tags: ["solo_builder", "funded", "release_machine"]

@@ -24,7 +24,6 @@ healthScore: 71
 undervaluedScore: 44
 maintainers: ["Deftr0y"]
 openGraphImageUrl: "https://opengraph.githubassets.com/739a2f789755f5c0d08aede00babbe0a834a50a614c8f53788c8981ee5f95406/Deftr0y/PeerBrush"
-promoted: true
 postedAt: "2026-11-06T12:25:37.144Z"
 ---
 

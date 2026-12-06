@@ -15,10 +15,10 @@ watchers: 1
 contributors: 3
 recentReleases: 0
 createdAt: "2022-07-03T21:20:35Z"
-lastCommitAt: "2026-11-16T07:43:51Z"
-status: "quiet"
+lastCommitAt: "2026-12-06T01:02:28Z"
+status: "thriving"
 tags: ["solo_builder", "fork_magnet"]
-healthScore: 85
+healthScore: 93
 undervaluedScore: 67
 maintainers: ["klutchell-renovate[bot]", "klutchell"]
 openGraphImageUrl: "https://opengraph.githubassets.com/13ff240460b4fd5802f048e8c870ebc711f1fda5b17d0f00a95ecc0879a0f628/klutchell/balena-tailscale"

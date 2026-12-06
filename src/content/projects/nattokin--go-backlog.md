@@ -11,19 +11,19 @@ languagePcts: [100]
 topics: ["backlog", "nulab-backlog", "backlog-client", "backlog-api"]
 stars: 5
 forks: 2
-openIssues: 18
-closedIssues: 257
+openIssues: 8
+closedIssues: 276
 watchers: 1
 contributors: 5
 recentReleases: 0
 createdAt: "2020-03-24T13:03:28Z"
-lastCommitAt: "2026-12-05T16:58:22Z"
+lastCommitAt: "2026-12-06T10:03:55Z"
 lastReleaseAt: "2026-04-17T15:51:01Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "legacy_hero"]
-healthScore: 98
+healthScore: 99
 undervaluedScore: 89
-maintainers: ["nattokin", "Yshuro", "dependabot[bot]"]
+maintainers: ["nattokin"]
 openGraphImageUrl: "https://opengraph.githubassets.com/783fc54d52199c17d0e0f326e84c4073f6a2dc90ed94493a158d3e64196f7e67/nattokin/go-backlog"
 postedAt: "2026-10-25T08:46:46.552Z"
 ---

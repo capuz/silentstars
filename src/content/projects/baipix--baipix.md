@@ -9,8 +9,8 @@ language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [81]
 topics: ["design-tool", "open-source", "pixel-art", "pixel-art-editor", "react", "svg", "typescript", "animation", "aseprite-alternative", "browser"]
-stars: 21
-forks: 15
+stars: 22
+forks: 16
 openIssues: 65
 closedIssues: 325
 watchers: 1

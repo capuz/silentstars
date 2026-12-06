@@ -15,9 +15,9 @@ openIssues: 26
 closedIssues: 9
 watchers: 0
 contributors: 7
-recentReleases: 10
+recentReleases: 9
 createdAt: "2026-06-22T19:14:44Z"
-lastCommitAt: "2026-12-04T21:34:45Z"
+lastCommitAt: "2026-12-06T09:27:37Z"
 lastReleaseAt: "2026-09-24T01:00:10Z"
 status: "thriving"
 tags: ["release_machine"]

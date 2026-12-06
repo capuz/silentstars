@@ -19,9 +19,9 @@ recentReleases: 1
 createdAt: "2026-11-21T20:23:06Z"
 lastCommitAt: "2026-11-21T21:19:17Z"
 lastReleaseAt: "2026-11-21T21:02:12Z"
-status: "newborn"
+status: "quiet"
 tags: ["solo_builder", "hidden_gem", "funded"]
-healthScore: 75
+healthScore: 74
 undervaluedScore: 23
 maintainers: ["alidexter001"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1466925640/e1ad2956-0a9d-4861-a1f1-84bfba168812"

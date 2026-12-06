@@ -1,13 +1,13 @@
 ---
 repo: "YOLOW92/pagesift"
 name: "pagesift"
-description: "Local-first web & document ingestion engine in Rust — adaptive standalone/server/Docker-swarm deployment, HTTP/browser capture, layout-aware PDF/Office/OCR parsing, persistent sync, verifiable data graphs, and evidence-grounded AI context."
+description: "Local-first Rust web & document ingestion engine — native YOLOW parsers, cgroup-aware governance, persistent Loop sync, DataGraph, ContextPack, Resolve verification, and wired Mesh / Compute / Runtime workflows (CLI, HTTP, MCP, Python, Node.js, C ABI, Docker Swarm)."
 readmeQualityOk: true
 url: "https://github.com/YOLOW92/pagesift"
 homepage: "https://pagesift.tech"
 language: "Rust"
 languages: ["Rust"]
-languagePcts: [77]
+languagePcts: [86]
 topics: ["ai-agents", "browser-automation", "data-extraction", "firecrawl", "html-to-markdown", "markdown", "mcp", "pdf-extraction", "rag", "rust"]
 stars: 322
 forks: 37
@@ -17,19 +17,19 @@ watchers: 2
 contributors: 2
 recentReleases: 10
 createdAt: "2026-10-20T17:30:59Z"
-lastCommitAt: "2026-12-03T10:42:26Z"
+lastCommitAt: "2026-12-06T09:02:15Z"
 lastReleaseAt: "2026-10-26T08:07:54Z"
 status: "newborn"
 tags: ["solo_builder", "release_machine"]
 healthScore: 92
 undervaluedScore: 30
 maintainers: ["YOLOW92"]
-openGraphImageUrl: "https://opengraph.githubassets.com/26ef1a7f2b9b4ae226fe55a5296a9b40605c2dfd190a74861a88c1b83aac0c9b/YOLOW92/pagesift"
+openGraphImageUrl: "https://opengraph.githubassets.com/993b6f80ce22a9f049c6339865c819f1002ba33e55d4f9241f09954d6ea74e32/YOLOW92/pagesift"
 discussionCount: 1
 postedAt: "2026-10-31T02:07:17.829Z"
 ---
 
-# pagesift 1.8.0
+# pagesift 1.8.1
 
 **Local-first Rust web & document ingestion engine — native YOLOW parsers, cgroup-aware adaptive resource governance, persistent Loop sync, verifiable DataGraph, budget-compiled ContextPack, and live Resolve verification.**  
 One self-hosted Rust binary with a CLI, Firecrawl v1/v2 & Jina Reader HTTP APIs, an MCP server, a C ABI, and native Python / Node.js packages (local & remote CDP across Linux, macOS, and Windows).

@@ -19,7 +19,7 @@ lastCommitAt: "2026-12-05T06:05:54Z"
 lastReleaseAt: "2024-08-25T04:14:58Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 100
+healthScore: 99
 undervaluedScore: 78
 maintainers: ["gregkonush"]
 openGraphImageUrl: "https://opengraph.githubassets.com/24b0bf17847ce83a32a1c0fa2dc234d0cc71e188d79701e4b27b112d4b5b9768/proompteng/lab"

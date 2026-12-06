@@ -9,18 +9,18 @@ languages: ["Rust", "TypeScript"]
 languagePcts: [53, 45]
 stars: 5
 forks: 0
-openIssues: 1
-closedIssues: 8
+openIssues: 0
+closedIssues: 9
 watchers: 1
-contributors: 4
+contributors: 5
 recentReleases: 0
 createdAt: "2024-08-31T20:29:49Z"
-lastCommitAt: "2026-11-13T10:00:37Z"
-status: "quiet"
+lastCommitAt: "2026-12-06T08:03:17Z"
+status: "thriving"
 tags: []
-healthScore: 87
-undervaluedScore: 77
-maintainers: ["aussedatlo", "dependabot[bot]"]
+healthScore: 98
+undervaluedScore: 79
+maintainers: ["aussedatlo", "dependabot[bot]", "aussedatlo-bot"]
 openGraphImageUrl: "https://opengraph.githubassets.com/5c56795096c3d2c7b57c16f0c391a56ec8a54b9004d0992d96bf6dabca395b30/aussedatlo/banalize"
 postedAt: "2026-09-13T08:33:41.998Z"
 ---

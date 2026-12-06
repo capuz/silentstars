@@ -15,7 +15,7 @@ watchers: 3
 contributors: 8
 recentReleases: 0
 createdAt: "2021-08-25T01:02:33Z"
-lastCommitAt: "2026-12-05T00:36:37Z"
+lastCommitAt: "2026-12-06T05:09:51Z"
 lastReleaseAt: "2022-06-12T04:16:32Z"
 status: "thriving"
 tags: ["legacy_hero", "fork_magnet"]
@@ -29,7 +29,7 @@ postedAt: "2026-11-23T13:41:07.202Z"
 # Project Diablo 2 (PD2) Hiim Loot Filters
 * by *Maaaark
 * by *Hiimdave
-## Last updated December 5th Season 14 - build 278
+## Last updated December 6th Season 14 - build 279
 ## [Hiim PD2 Resources](https://maaaaaarrk.github.io/Hiim-PD2-Resources/)
 ## Put all feedback in the PD2 Discord #lootfilter channel
 ## [Compare the Hiim styles side by side](https://github.com/Maaaaaarrk/HiimFilter-PD2-Filter/blob/HEAD/filtergroups/HIIM_STYLES.md)
