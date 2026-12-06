@@ -3264,5 +3264,16 @@
       }
     },
     "communityPick": true
+  },
+  {
+    "repo": "cd000242-sudo/naver",
+    "slug": "cd000242-sudo--naver",
+    "postedAt": "2026-12-06T12:36:55.514Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n3ytio7zsj2y",
+        "postedAt": "2026-12-06T12:36:55.514Z"
+      }
+    }
   }
 ]
