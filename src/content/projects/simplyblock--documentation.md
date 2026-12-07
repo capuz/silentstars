@@ -16,12 +16,12 @@ watchers: 1
 contributors: 12
 recentReleases: 0
 createdAt: "2025-03-04T08:42:06Z"
-lastCommitAt: "2026-12-07T01:57:43Z"
+lastCommitAt: "2026-12-07T13:19:15Z"
 status: "thriving"
 tags: ["hidden_gem"]
 healthScore: 97
 undervaluedScore: 76
-maintainers: ["michixs", "boddumanohar", "noctarius"]
+maintainers: ["michixs", "noctarius", "boddumanohar"]
 openGraphImageUrl: "https://opengraph.githubassets.com/794e74f4718bd5fc41a1321b83817545428dc92efab188ac69e8be4fe6111654/simplyblock/documentation"
 postedAt: "2026-10-26T09:24:36.515Z"
 ---

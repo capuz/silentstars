@@ -6,8 +6,8 @@ readmeQualityOk: true
 url: "https://github.com/ericcornelissen/js-regex-security-scanner"
 homepage: "https://hub.docker.com/r/ericornelissen/js-re-scan"
 language: "JavaScript"
-languages: ["JavaScript"]
-languagePcts: [72]
+languages: ["JavaScript", "Makefile"]
+languagePcts: [71, 20]
 topics: ["javascript", "redos", "sast", "regex", "security", "regular-expression", "scanner", "static-analysis"]
 stars: 8
 forks: 2

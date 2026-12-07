@@ -10,21 +10,22 @@ languages: ["TypeScript", "JavaScript"]
 languagePcts: [51, 45]
 stars: 2
 forks: 1
-openIssues: 0
-closedIssues: 0
+openIssues: 2
+closedIssues: 1
 watchers: 0
 contributors: 3
 recentReleases: 8
 createdAt: "2026-11-19T13:20:33Z"
-lastCommitAt: "2026-12-07T12:35:50Z"
+lastCommitAt: "2026-12-07T12:48:02Z"
 lastReleaseAt: "2026-12-01T15:16:40Z"
 status: "newborn"
-tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 89
-undervaluedScore: 74
+tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine"]
+healthScore: 86
+undervaluedScore: 71
 maintainers: ["duncan-m", "dependabot[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/c42467311bd18262967582da786ab5b9f6e1b31e8b10902fb2f0e88347f058de/duncan-m/auto-story-map"
+openGraphImageUrl: "https://opengraph.githubassets.com/8a109fd1eb8e208ba4c664b6c05298df29f119d9048731e9a385e72064a11486/duncan-m/auto-story-map"
 promoted: true
+postedAt: "2026-12-07T12:44:21.713Z"
 ---
 
 # Auto Story Map

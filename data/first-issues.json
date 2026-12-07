@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-07T12:39:00.300Z",
+  "collectedAt": "2026-12-07T14:08:40.215Z",
   "projects": [
     {
       "repo": "Code-Society-Lab/matrixpy",
@@ -55,110 +55,6 @@
       ]
     },
     {
-      "repo": "Nixitov/Riptide-Native",
-      "slug": "nixitov--riptide-native",
-      "lastCommitAt": "2026-12-07T12:35:05Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true
-      },
-      "goodFirstIssueCount": 9,
-      "issues": [
-        {
-          "number": 932,
-          "title": "docs(plans): add the XNetworking provider spec",
-          "url": "https://github.com/Nixitov/Riptide-Native/issues/932",
-          "kind": "good first issue",
-          "createdAt": "2026-12-05T17:55:15Z",
-          "comments": 1
-        },
-        {
-          "number": 1254,
-          "title": "docs(live-runs): record skipped_views, skipped_draws and copies with the stream counters",
-          "url": "https://github.com/Nixitov/Riptide-Native/issues/1254",
-          "kind": "good first issue",
-          "createdAt": "2026-12-06T17:03:27Z",
-          "comments": 0
-        },
-        {
-          "number": 1241,
-          "title": "feat(xgamesave): read stored blobs (slot 20)",
-          "url": "https://github.com/Nixitov/Riptide-Native/issues/1241",
-          "kind": "good first issue",
-          "createdAt": "2026-12-06T17:01:57Z",
-          "comments": 0
-        },
-        {
-          "number": 1238,
-          "title": "test(render): cover the duplicate and dword-range user-data errors",
-          "url": "https://github.com/Nixitov/Riptide-Native/issues/1238",
-          "kind": "good first issue",
-          "createdAt": "2026-12-06T17:01:18Z",
-          "comments": 0
-        },
-        {
-          "number": 1235,
-          "title": "test(render): exercise the native_pack_coverage CLI exit contract",
-          "url": "https://github.com/Nixitov/Riptide-Native/issues/1235",
-          "kind": "good first issue",
-          "createdAt": "2026-12-06T17:01:02Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "argyelan-ai/mission-control",
-      "slug": "argyelan-ai--mission-control",
-      "lastCommitAt": "2026-12-07T12:26:03Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true
-      },
-      "goodFirstIssueCount": 3,
-      "issues": [
-        {
-          "number": 10,
-          "title": "Slim the release image: drop test dependencies from requirements.lock",
-          "url": "https://github.com/argyelan-ai/mission-control/issues/10",
-          "kind": "good first issue",
-          "createdAt": "2026-07-03T12:46:19Z",
-          "comments": 0
-        },
-        {
-          "number": 4,
-          "title": "Self-host fonts (next/font/local) — remove Google Fonts fetch from the build",
-          "url": "https://github.com/argyelan-ai/mission-control/issues/4",
-          "kind": "good first issue",
-          "createdAt": "2026-07-03T08:36:25Z",
-          "comments": 0
-        },
-        {
-          "number": 3,
-          "title": "i18n: translate remaining German UI strings",
-          "url": "https://github.com/argyelan-ai/mission-control/issues/3",
-          "kind": "good first issue",
-          "createdAt": "2026-07-03T08:36:04Z",
-          "comments": 0
-        },
-        {
-          "number": 6,
-          "title": "Submit MC to self-hosting app stores (CasaOS, Umbrel, Runtipi)",
-          "url": "https://github.com/argyelan-ai/mission-control/issues/6",
-          "kind": "help wanted",
-          "createdAt": "2026-07-03T08:36:28Z",
-          "comments": 2
-        },
-        {
-          "number": 7,
-          "title": "Windows validation report wanted (WSL2 + native PowerShell path)",
-          "url": "https://github.com/argyelan-ai/mission-control/issues/7",
-          "kind": "help wanted",
-          "createdAt": "2026-07-03T08:36:29Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "Human-Cognome-Project/human-cognome-project",
       "slug": "human-cognome-project--human-cognome-project",
       "lastCommitAt": "2026-12-01T17:57:12Z",
@@ -189,7 +85,7 @@
     {
       "repo": "eclipse-score/lifecycle",
       "slug": "eclipse-score--lifecycle",
-      "lastCommitAt": "2026-12-07T11:15:25Z",
+      "lastCommitAt": "2026-12-07T13:20:55Z",
       "signals": {
         "outsidePRsMerged": 29,
         "outsidePRsCapped": false
@@ -283,103 +179,250 @@
       ]
     },
     {
-      "repo": "hivecommons/hive",
-      "slug": "hivecommons--hive",
-      "lastCommitAt": "2026-12-07T10:11:07Z",
+      "repo": "turf-tools/turf-tools",
+      "slug": "turf-tools--turf-tools",
+      "lastCommitAt": "2026-12-07T14:00:02Z",
       "signals": {
-        "outsidePRsMerged": 21,
+        "outsidePRsMerged": 26,
         "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 2,
+      "issues": [
+        {
+          "number": 73,
+          "title": "Highlight buildings not in a turf",
+          "url": "https://github.com/turf-tools/turf-tools/issues/73",
+          "kind": "good first issue",
+          "createdAt": "2026-09-03T17:44:19Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "wheelgap/wheelgap",
+      "slug": "wheelgap--wheelgap",
+      "lastCommitAt": "2026-12-07T13:59:33Z",
+      "signals": {
+        "outsidePRsMerged": 25,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 6,
+      "issues": [
+        {
+          "number": 971,
+          "title": "Package wheelgap on conda-forge",
+          "url": "https://github.com/wheelgap/wheelgap/issues/971",
+          "kind": "help wanted",
+          "createdAt": "2026-12-06T17:54:00Z",
+          "comments": 3
+        },
+        {
+          "number": 972,
+          "title": "Poetry plugin: `poetry wheelgap` checks poetry.lock for wheel gaps (design first)",
+          "url": "https://github.com/wheelgap/wheelgap/issues/972",
+          "kind": "help wanted",
+          "createdAt": "2026-12-06T17:54:02Z",
+          "comments": 2
+        },
+        {
+          "number": 958,
+          "title": "--dockerfile-inputs: with PyTorch's --extra-index-url, keep only the names that index serves unknown (design first)",
+          "url": "https://github.com/wheelgap/wheelgap/issues/958",
+          "kind": "help wanted",
+          "createdAt": "2026-12-06T11:45:19Z",
+          "comments": 2
+        },
+        {
+          "number": 968,
+          "title": "`wheelgap init`: write the [tool.wheelgap] config and a CI workflow in one command",
+          "url": "https://github.com/wheelgap/wheelgap/issues/968",
+          "kind": "help wanted",
+          "createdAt": "2026-12-06T17:53:56Z",
+          "comments": 2
+        },
+        {
+          "number": 966,
+          "title": "Check a public GitHub repo by name: `uvx wheelgap gh:OWNER/NAME` (design first)",
+          "url": "https://github.com/wheelgap/wheelgap/issues/966",
+          "kind": "help wanted",
+          "createdAt": "2026-12-06T17:51:56Z",
+          "comments": 2
+        }
+      ]
+    },
+    {
+      "repo": "aws/jsii-compiler",
+      "slug": "aws--jsii-compiler",
+      "lastCommitAt": "2026-12-07T13:49:14Z",
+      "signals": {
+        "outsidePRsMerged": 24,
+        "outsidePRsCapped": false,
+        "approxKloc": 34
+      },
+      "goodFirstIssueCount": 3,
+      "issues": [
+        {
+          "number": 3166,
+          "title": "A class implementing an unresolvable type fails with JSII9997 \"Unable to resolve type\"",
+          "url": "https://github.com/aws/jsii-compiler/issues/3166",
+          "kind": "good first issue",
+          "createdAt": "2026-11-28T04:44:35Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "OCA/timesheet",
+      "slug": "oca--timesheet",
+      "lastCommitAt": "2026-12-07T14:01:15Z",
+      "signals": {
+        "outsidePRsMerged": 23,
+        "outsidePRsCapped": false,
+        "approxKloc": 15
       },
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 21982,
-          "title": "🐛 Contributor profile keeps a stale model and effort after the relay stops reporting one",
-          "url": "https://github.com/hivecommons/hive/issues/21982",
+          "number": 966,
+          "title": "Migration to version 20.0",
+          "url": "https://github.com/OCA/timesheet/issues/966",
           "kind": "help wanted",
-          "createdAt": "2026-12-07T12:33:44Z",
+          "createdAt": "2026-10-05T09:31:49Z",
+          "comments": 2
+        }
+      ]
+    },
+    {
+      "repo": "ivan-pinatti-labs/docker-torrent-box-with-vpn",
+      "slug": "ivan-pinatti-labs--docker-torrent-box-with-vpn",
+      "lastCommitAt": "2026-12-07T12:52:06Z",
+      "signals": {
+        "outsidePRsMerged": 16,
+        "outsidePRsCapped": false,
+        "approxKloc": 45
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 113,
+          "title": "CodeRabbit does not auto-review bot pull requests (hardcoded upstream)",
+          "url": "https://github.com/ivan-pinatti-labs/docker-torrent-box-with-vpn/issues/113",
+          "kind": "help wanted",
+          "createdAt": "2026-08-24T15:17:56Z",
+          "comments": 2
+        },
+        {
+          "number": 128,
+          "title": "Report the broken fork checkout in linuxserver/github-workflows",
+          "url": "https://github.com/ivan-pinatti-labs/docker-torrent-box-with-vpn/issues/128",
+          "kind": "help wanted",
+          "createdAt": "2026-08-25T14:30:45Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
+      "repo": "rcgiri-physics/physverify",
+      "slug": "rcgiri-physics--physverify",
+      "lastCommitAt": "2026-12-07T13:59:35Z",
+      "signals": {
+        "outsidePRsMerged": 15,
+        "outsidePRsCapped": false,
+        "approxKloc": 29
+      },
+      "goodFirstIssueCount": 4,
+      "issues": [
+        {
+          "number": 187,
+          "title": "Recipe: check a quantity with units (Planck's law integrates to sigma T^4)",
+          "url": "https://github.com/rcgiri-physics/physverify/issues/187",
+          "kind": "good first issue",
+          "createdAt": "2026-12-07T02:15:04Z",
           "comments": 0
         },
         {
-          "number": 21974,
-          "title": "✨ plain_text_agent_footer has no Settings control or admin-MCP write, so a hosted hive can't turn it on",
-          "url": "https://github.com/hivecommons/hive/issues/21974",
-          "kind": "help wanted",
-          "createdAt": "2026-12-07T11:50:46Z",
+          "number": 186,
+          "title": "Reference: KdV single soliton",
+          "url": "https://github.com/rcgiri-physics/physverify/issues/186",
+          "kind": "good first issue",
+          "createdAt": "2026-12-07T02:15:01Z",
+          "comments": 0
+        },
+        {
+          "number": 185,
+          "title": "Reference: viscous Burgers travelling wave",
+          "url": "https://github.com/rcgiri-physics/physverify/issues/185",
+          "kind": "good first issue",
+          "createdAt": "2026-12-07T02:14:58Z",
+          "comments": 0
+        },
+        {
+          "number": 159,
+          "title": "Write a seeded bug for the benchmark",
+          "url": "https://github.com/rcgiri-physics/physverify/issues/159",
+          "kind": "good first issue",
+          "createdAt": "2026-12-04T14:40:08Z",
           "comments": 1
         },
         {
-          "number": 21980,
-          "title": "[scanner] ✨ [v6] admin-MCP write for plain_text_agent_footer after forward-merge of #21978",
-          "url": "https://github.com/hivecommons/hive/issues/21980",
+          "number": 190,
+          "title": "Report a solver option that has no effect",
+          "url": "https://github.com/rcgiri-physics/physverify/issues/190",
           "kind": "help wanted",
-          "createdAt": "2026-12-07T12:10:42Z",
-          "comments": 2
-        },
-        {
-          "number": 21574,
-          "title": "📝 RFC: Per-repo path ignore list so the hive skips out-of-scope files",
-          "url": "https://github.com/hivecommons/hive/issues/21574",
-          "kind": "help wanted",
-          "createdAt": "2026-12-05T04:20:06Z",
-          "comments": 2
-        },
-        {
-          "number": 21582,
-          "title": "📝 RFC: Native final-review stage before merge admission",
-          "url": "https://github.com/hivecommons/hive/issues/21582",
-          "kind": "help wanted",
-          "createdAt": "2026-12-05T05:06:26Z",
-          "comments": 3
+          "createdAt": "2026-12-07T02:15:11Z",
+          "comments": 0
         }
       ]
     },
     {
-      "repo": "canonical/myna",
-      "slug": "canonical--myna",
-      "lastCommitAt": "2026-12-07T12:30:47Z",
+      "repo": "antoinecellerier/dmm-tools",
+      "slug": "antoinecellerier--dmm-tools",
+      "lastCommitAt": "2026-12-07T13:58:55Z",
       "signals": {
-        "outsidePRsMerged": 18,
+        "outsidePRsMerged": 15,
         "outsidePRsCapped": false
       },
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 17,
-          "title": "Post-processing pipeline",
-          "url": "https://github.com/canonical/myna/issues/17",
+          "number": 44,
+          "title": "Help wanted: OWON CM2100B verification (real hardware needed)",
+          "url": "https://github.com/antoinecellerier/dmm-tools/issues/44",
           "kind": "help wanted",
-          "createdAt": "2026-09-07T06:50:54Z",
+          "createdAt": "2026-10-01T23:27:36Z",
+          "comments": 6
+        },
+        {
+          "number": 25,
+          "title": "Help wanted: UT-D07A / UT-D07B Bluetooth reports (UT61+, UT161, UT171, UT181A on Windows, macOS, Linux)",
+          "url": "https://github.com/antoinecellerier/dmm-tools/issues/25",
+          "kind": "help wanted",
+          "createdAt": "2026-09-22T20:38:03Z",
           "comments": 4
         },
         {
-          "number": 35,
-          "title": "[Chinese] add opencc after recognization result for Simplified/Traditional Chinese",
-          "url": "https://github.com/canonical/myna/issues/35",
+          "number": 4,
+          "title": "Help wanted: UT171 protocol verification (real hardware needed)",
+          "url": "https://github.com/antoinecellerier/dmm-tools/issues/4",
           "kind": "help wanted",
-          "createdAt": "2026-09-24T08:40:18Z",
-          "comments": 2
-        }
-      ]
-    },
-    {
-      "repo": "OWASP/www-project-agent-memory-guard",
-      "slug": "owasp--www-project-agent-memory-guard",
-      "lastCommitAt": "2026-12-07T12:34:52Z",
-      "signals": {
-        "outsidePRsMerged": 17,
-        "outsidePRsCapped": false,
-        "approxKloc": 19
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
+          "createdAt": "2026-03-21T11:28:14Z",
+          "comments": 0
+        },
         {
-          "number": 5,
-          "title": "Add Redis backend for persistent memory storage",
-          "url": "https://github.com/OWASP/www-project-agent-memory-guard/issues/5",
+          "number": 15,
+          "title": "Help wanted: UT803 protocol verification (real hardware needed)",
+          "url": "https://github.com/antoinecellerier/dmm-tools/issues/15",
           "kind": "help wanted",
-          "createdAt": "2026-05-02T23:42:28Z",
-          "comments": 2
+          "createdAt": "2026-04-10T09:19:39Z",
+          "comments": 1
+        },
+        {
+          "number": 12,
+          "title": "Help wanted: UT8802 protocol verification (real hardware needed)",
+          "url": "https://github.com/antoinecellerier/dmm-tools/issues/12",
+          "kind": "help wanted",
+          "createdAt": "2026-04-09T19:27:52Z",
+          "comments": 1
         }
       ]
     },
@@ -405,54 +448,73 @@
       ]
     },
     {
-      "repo": "lambdaworks/zio-elasticsearch",
-      "slug": "lambdaworks--zio-elasticsearch",
-      "lastCommitAt": "2026-12-07T12:32:38Z",
+      "repo": "GSA/MasteringAgenticAISystems_supplementals",
+      "slug": "gsa--masteringagenticaisystems-supplementals",
+      "lastCommitAt": "2026-12-07T14:03:21Z",
       "signals": {
-        "outsidePRsMerged": 9,
-        "outsidePRsCapped": false,
-        "approxKloc": 42
+        "outsidePRsMerged": 8,
+        "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 4,
+      "goodFirstIssueCount": 8,
       "issues": [
         {
-          "number": 930,
-          "title": "Small codebase cleanups",
-          "url": "https://github.com/lambdaworks/zio-elasticsearch/issues/930",
-          "kind": "good first issue",
-          "createdAt": "2026-11-18T13:23:23Z",
-          "comments": 0
-        },
-        {
-          "number": 907,
-          "title": "Support `match_none` and `parent_id` queries",
-          "url": "https://github.com/lambdaworks/zio-elasticsearch/issues/907",
-          "kind": "good first issue",
-          "createdAt": "2026-11-18T12:47:28Z",
-          "comments": 0
-        },
-        {
-          "number": 91,
-          "title": "Implement Query API",
-          "url": "https://github.com/lambdaworks/zio-elasticsearch/issues/91",
-          "kind": "good first issue",
-          "createdAt": "2023-02-08T23:00:21Z",
-          "comments": 4
-        },
-        {
-          "number": 118,
-          "title": "Implement Aggregations",
-          "url": "https://github.com/lambdaworks/zio-elasticsearch/issues/118",
-          "kind": "good first issue",
-          "createdAt": "2023-03-17T11:17:11Z",
-          "comments": 5
-        },
-        {
-          "number": 863,
-          "title": "Support missing aggregation parameters",
-          "url": "https://github.com/lambdaworks/zio-elasticsearch/issues/863",
+          "number": 165,
+          "title": "[Content Review]: Quizzes — Part 5: 5.1 to 5.5",
+          "url": "https://github.com/GSA/MasteringAgenticAISystems_supplementals/issues/165",
           "kind": "help wanted",
-          "createdAt": "2026-10-06T20:52:38Z",
+          "createdAt": "2026-10-06T12:48:48Z",
+          "comments": 0
+        },
+        {
+          "number": 154,
+          "title": "[Content Review]: Slides — Ch 6.6 (Query Decomposition and Adaptive Retrieval)",
+          "url": "https://github.com/GSA/MasteringAgenticAISystems_supplementals/issues/154",
+          "kind": "help wanted",
+          "createdAt": "2026-10-06T12:48:08Z",
+          "comments": 0
+        },
+        {
+          "number": 153,
+          "title": "[Content Review]: Slides — Ch 6.5 (Production RAG Systems)",
+          "url": "https://github.com/GSA/MasteringAgenticAISystems_supplementals/issues/153",
+          "kind": "help wanted",
+          "createdAt": "2026-10-06T12:48:04Z",
+          "comments": 0
+        },
+        {
+          "number": 33,
+          "title": "[Content Review]: Ch 1.7A — Relational Reasoning with Knowledge Graphs - The Fundamentals, Integration, and Extraction",
+          "url": "https://github.com/GSA/MasteringAgenticAISystems_supplementals/issues/33",
+          "kind": "help wanted",
+          "createdAt": "2026-10-06T12:40:47Z",
+          "comments": 1
+        },
+        {
+          "number": 120,
+          "title": "[Content Review]: Slides — Ch 3.4 (Tuning Model Parameters for Production Performance)",
+          "url": "https://github.com/GSA/MasteringAgenticAISystems_supplementals/issues/120",
+          "kind": "help wanted",
+          "createdAt": "2026-10-06T12:46:04Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
+      "repo": "LudwigKienle/ai-video-production-editor",
+      "slug": "ludwigkienle--ai-video-production-editor",
+      "lastCommitAt": "2026-12-07T14:02:46Z",
+      "signals": {
+        "outsidePRsMerged": 6,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 4,
+          "title": "Add workflow screenshots or GIFs to the README/docs",
+          "url": "https://github.com/LudwigKienle/ai-video-production-editor/issues/4",
+          "kind": "good first issue",
+          "createdAt": "2026-06-16T15:38:21Z",
           "comments": 0
         }
       ]
@@ -460,7 +522,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-07T12:26:01Z",
+      "lastCommitAt": "2026-12-07T13:58:26Z",
       "signals": {
         "outsidePRsMerged": 6,
         "outsidePRsCapped": false
@@ -480,7 +542,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-07T12:26:01Z",
+      "lastCommitAt": "2026-12-07T13:58:26Z",
       "signals": {
         "outsidePRsMerged": 6,
         "outsidePRsCapped": false
@@ -602,146 +664,9 @@
       ]
     },
     {
-      "repo": "linx-systems/clamui",
-      "slug": "linx-systems--clamui",
-      "lastCommitAt": "2026-12-07T12:32:26Z",
-      "signals": {
-        "outsidePRsMerged": 4,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 195,
-          "title": "Arm64 AppImage",
-          "url": "https://github.com/linx-systems/clamui/issues/195",
-          "kind": "help wanted",
-          "createdAt": "2026-08-15T08:54:09Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "ZIZKA-AI-SL/ZizkaDB",
-      "slug": "zizka-ai-sl--zizkadb",
-      "lastCommitAt": "2026-12-07T12:28:48Z",
-      "signals": {
-        "outsidePRsMerged": 3,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 11,
-      "issues": [
-        {
-          "number": 380,
-          "title": "Encode remaining URL path parameters in the Python and TypeScript SDKs (follow-up to #373)",
-          "url": "https://github.com/ZIZKA-AI-SL/ZizkaDB/issues/380",
-          "kind": "good first issue",
-          "createdAt": "2026-11-04T14:35:46Z",
-          "comments": 0
-        },
-        {
-          "number": 210,
-          "title": "OSS scope messaging cleanup (README, robots, signup funnel)",
-          "url": "https://github.com/ZIZKA-AI-SL/ZizkaDB/issues/210",
-          "kind": "good first issue",
-          "createdAt": "2026-09-17T13:50:55Z",
-          "comments": 0
-        },
-        {
-          "number": 234,
-          "title": "Prevent embedding worker from recreating events after GDPR forget",
-          "url": "https://github.com/ZIZKA-AI-SL/ZizkaDB/issues/234",
-          "kind": "good first issue",
-          "createdAt": "2026-10-06T19:54:52Z",
-          "comments": 0
-        },
-        {
-          "number": 252,
-          "title": "Follow-ups from the ENV default change: remaining raw ENV checks and a test-order import error",
-          "url": "https://github.com/ZIZKA-AI-SL/ZizkaDB/issues/252",
-          "kind": "good first issue",
-          "createdAt": "2026-10-14T10:25:06Z",
-          "comments": 0
-        },
-        {
-          "number": 114,
-          "title": "A 2 A (Agent to Agent ) Protocol Testing",
-          "url": "https://github.com/ZIZKA-AI-SL/ZizkaDB/issues/114",
-          "kind": "good first issue",
-          "createdAt": "2026-08-02T12:44:32Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "vllm-project/tpu-inference",
-      "slug": "vllm-project--tpu-inference",
-      "lastCommitAt": "2026-12-07T11:55:24Z",
-      "signals": {
-        "outsidePRsMerged": 3,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 5,
-      "issues": [
-        {
-          "number": 957,
-          "title": "[Bug]: Qwen2.5-VL Multimodal - Video",
-          "url": "https://github.com/vllm-project/tpu-inference/issues/957",
-          "kind": "good first issue",
-          "createdAt": "2025-10-27T23:52:19Z",
-          "comments": 3
-        },
-        {
-          "number": 967,
-          "title": "[New Model]: Qwen3-Next Support",
-          "url": "https://github.com/vllm-project/tpu-inference/issues/967",
-          "kind": "good first issue",
-          "createdAt": "2025-10-29T07:30:31Z",
-          "comments": 4
-        }
-      ]
-    },
-    {
-      "repo": "c-w-z/commit-decision-record",
-      "slug": "c-w-z--commit-decision-record",
-      "lastCommitAt": "2026-12-07T12:29:22Z",
-      "signals": {
-        "outsidePRsMerged": 3,
-        "outsidePRsCapped": false,
-        "approxKloc": 2
-      },
-      "goodFirstIssueCount": 3,
-      "issues": [
-        {
-          "number": 84,
-          "title": "docs: use the gh placeholders {owner} and {repo} in each gh api command",
-          "url": "https://github.com/c-w-z/commit-decision-record/issues/84",
-          "kind": "good first issue",
-          "createdAt": "2026-12-02T06:44:08Z",
-          "comments": 0
-        },
-        {
-          "number": 33,
-          "title": "Reuse GitHub's default labels during template setup",
-          "url": "https://github.com/c-w-z/commit-decision-record/issues/33",
-          "kind": "good first issue",
-          "createdAt": "2026-11-29T03:06:04Z",
-          "comments": 0
-        },
-        {
-          "number": 20,
-          "title": "Markdown link check fails in a local repository without a Git remote",
-          "url": "https://github.com/c-w-z/commit-decision-record/issues/20",
-          "kind": "good first issue",
-          "createdAt": "2026-11-28T07:16:33Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "grelinfo/grelmicro",
       "slug": "grelinfo--grelmicro",
-      "lastCommitAt": "2026-12-07T07:28:07Z",
+      "lastCommitAt": "2026-12-07T13:03:19Z",
       "signals": {
         "outsidePRsMerged": 3,
         "outsidePRsCapped": false
@@ -762,42 +687,6 @@
           "url": "https://github.com/grelinfo/grelmicro/issues/756",
           "kind": "help wanted",
           "createdAt": "2026-08-16T14:22:14Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "JSONbored/metagraphed",
-      "slug": "jsonbored--metagraphed",
-      "lastCommitAt": "2026-12-07T11:58:13Z",
-      "signals": {
-        "outsidePRsMerged": 2,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 3,
-      "issues": [
-        {
-          "number": 13546,
-          "title": "Enrich SN131 Unidroid — add public API endpoint",
-          "url": "https://github.com/JSONbored/metagraphed/issues/13546",
-          "kind": "good first issue",
-          "createdAt": "2026-12-03T10:17:01Z",
-          "comments": 0
-        },
-        {
-          "number": 13545,
-          "title": "Enrich SN129 Microtensor — add public API endpoint + OpenAPI/Swagger spec",
-          "url": "https://github.com/JSONbored/metagraphed/issues/13545",
-          "kind": "good first issue",
-          "createdAt": "2026-12-03T10:16:58Z",
-          "comments": 0
-        },
-        {
-          "number": 13544,
-          "title": "Enrich SN132 kitani — add public API endpoint",
-          "url": "https://github.com/JSONbored/metagraphed/issues/13544",
-          "kind": "good first issue",
-          "createdAt": "2026-12-03T10:16:57Z",
           "comments": 0
         }
       ]
@@ -896,6 +785,42 @@
       ]
     },
     {
+      "repo": "JSONbored/metagraphed",
+      "slug": "jsonbored--metagraphed",
+      "lastCommitAt": "2026-12-07T12:47:18Z",
+      "signals": {
+        "outsidePRsMerged": 1,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 3,
+      "issues": [
+        {
+          "number": 13546,
+          "title": "Enrich SN131 Unidroid — add public API endpoint",
+          "url": "https://github.com/JSONbored/metagraphed/issues/13546",
+          "kind": "good first issue",
+          "createdAt": "2026-12-03T10:17:01Z",
+          "comments": 0
+        },
+        {
+          "number": 13545,
+          "title": "Enrich SN129 Microtensor — add public API endpoint + OpenAPI/Swagger spec",
+          "url": "https://github.com/JSONbored/metagraphed/issues/13545",
+          "kind": "good first issue",
+          "createdAt": "2026-12-03T10:16:58Z",
+          "comments": 0
+        },
+        {
+          "number": 13544,
+          "title": "Enrich SN132 kitani — add public API endpoint",
+          "url": "https://github.com/JSONbored/metagraphed/issues/13544",
+          "kind": "good first issue",
+          "createdAt": "2026-12-03T10:16:57Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
       "repo": "MeshLive/meshlive-android",
       "slug": "meshlive--meshlive-android",
       "lastCommitAt": "2026-11-16T12:13:28Z",
@@ -932,26 +857,6 @@
       ]
     },
     {
-      "repo": "RenzoBeux/Dashboarr",
-      "slug": "renzobeux--dashboarr",
-      "lastCommitAt": "2026-12-07T12:32:01Z",
-      "signals": {
-        "outsidePRsMerged": 1,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 37,
-          "title": "Add: Screenshot in Readme",
-          "url": "https://github.com/RenzoBeux/Dashboarr/issues/37",
-          "kind": "good first issue",
-          "createdAt": "2026-05-08T09:58:28Z",
-          "comments": 1
-        }
-      ]
-    },
-    {
       "repo": "SankarGaneshb/rover-slim",
       "slug": "sankarganeshb--rover-slim",
       "lastCommitAt": "2026-12-06T14:32:32Z",
@@ -976,34 +881,6 @@
           "url": "https://github.com/SankarGaneshb/rover-slim/issues/8",
           "kind": "good first issue",
           "createdAt": "2026-11-08T09:56:41Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "irfansha/Q-Synth",
-      "slug": "irfansha--q-synth",
-      "lastCommitAt": "2026-12-07T12:33:38Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 3,
-      "issues": [
-        {
-          "number": 15,
-          "title": "Enabling qubit permutation for peephole optimization",
-          "url": "https://github.com/irfansha/Q-Synth/issues/15",
-          "kind": "good first issue",
-          "createdAt": "2025-11-25T08:15:17Z",
-          "comments": 1
-        },
-        {
-          "number": 16,
-          "title": "Add qasm3 support",
-          "url": "https://github.com/irfansha/Q-Synth/issues/16",
-          "kind": "good first issue",
-          "createdAt": "2025-11-25T16:41:31Z",
           "comments": 0
         }
       ]
@@ -1039,7 +916,7 @@
     {
       "repo": "KaykCaputo/Whats3DS",
       "slug": "kaykcaputo--whats3ds",
-      "lastCommitAt": "2026-12-04T10:21:00Z",
+      "lastCommitAt": "2026-12-07T01:37:00Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false,
@@ -1053,14 +930,6 @@
           "url": "https://github.com/KaykCaputo/Whats3DS/issues/2",
           "kind": "good first issue",
           "createdAt": "2026-12-01T14:14:05Z",
-          "comments": 0
-        },
-        {
-          "number": 14,
-          "title": "Investigate occasional out-of-memory crashes on the original 3DS",
-          "url": "https://github.com/KaykCaputo/Whats3DS/issues/14",
-          "kind": "help wanted",
-          "createdAt": "2026-12-01T14:14:17Z",
           "comments": 0
         },
         {
@@ -1085,6 +954,14 @@
           "url": "https://github.com/KaykCaputo/Whats3DS/issues/9",
           "kind": "help wanted",
           "createdAt": "2026-12-01T14:14:12Z",
+          "comments": 0
+        },
+        {
+          "number": 3,
+          "title": "Keep a separate draft for each chat",
+          "url": "https://github.com/KaykCaputo/Whats3DS/issues/3",
+          "kind": "help wanted",
+          "createdAt": "2026-12-01T14:14:06Z",
           "comments": 0
         }
       ]
@@ -1140,6 +1017,26 @@
       ]
     },
     {
+      "repo": "cwe88108/free-new-desk-public",
+      "slug": "cwe88108--free-new-desk-public",
+      "lastCommitAt": "2026-12-07T14:01:09Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 1,
+          "title": "这是开发过程中，网上搜索找到的源合并成的兼用性集合文件，导入软件即可用",
+          "url": "https://github.com/cwe88108/free-new-desk-public/issues/1",
+          "kind": "good first issue",
+          "createdAt": "2026-09-05T15:16:02Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
       "repo": "Itqan-community/cms-frontend",
       "slug": "itqan-community--cms-frontend",
       "lastCommitAt": "2026-12-07T10:47:13Z",
@@ -1156,27 +1053,6 @@
           "kind": "help wanted",
           "createdAt": "2026-08-05T04:06:19Z",
           "comments": 5
-        }
-      ]
-    },
-    {
-      "repo": "st3b1t/SatoshiTop",
-      "slug": "st3b1t--satoshitop",
-      "lastCommitAt": "2026-12-07T12:28:38Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false,
-        "approxKloc": 12
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 12,
-          "title": "New module: Bitcoin logs",
-          "url": "https://github.com/st3b1t/SatoshiTop/issues/12",
-          "kind": "good first issue",
-          "createdAt": "2023-07-15T18:25:52Z",
-          "comments": 1
         }
       ]
     }
