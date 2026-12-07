@@ -3287,5 +3287,17 @@
       }
     },
     "communityPick": true
+  },
+  {
+    "repo": "duncan-m/auto-story-map",
+    "slug": "duncan-m--auto-story-map",
+    "postedAt": "2026-12-07T12:44:21.713Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n43eeuuca42b",
+        "postedAt": "2026-12-07T12:44:21.713Z"
+      }
+    },
+    "communityPick": true
   }
 ]
