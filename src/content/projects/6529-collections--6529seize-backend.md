@@ -15,10 +15,10 @@ watchers: 0
 contributors: 11
 recentReleases: 0
 createdAt: "2022-12-16T12:19:28Z"
-lastCommitAt: "2026-12-06T12:07:54Z"
+lastCommitAt: "2026-12-07T12:27:53Z"
 status: "thriving"
 tags: ["hidden_gem", "fork_magnet"]
-healthScore: 97
+healthScore: 98
 undervaluedScore: 93
 maintainers: ["GelatoGenesis", "prxt6529", "punk6529"]
 openGraphImageUrl: "https://opengraph.githubassets.com/7785f66cdf2b1340098f49717862ab45f79b24016f17be6ca17551852fe9d7f7/6529-Collections/6529seize-backend"

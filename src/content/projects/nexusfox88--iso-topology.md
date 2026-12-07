@@ -9,7 +9,7 @@ language: "Go"
 languages: ["Go"]
 languagePcts: [86]
 topics: ["agent", "d2", "diagram", "dsl", "go", "iso", "isometric", "svg", "topology", "yaml"]
-stars: 104
+stars: 107
 forks: 3
 openIssues: 9
 closedIssues: 2
@@ -17,16 +17,17 @@ watchers: 3
 contributors: 2
 recentReleases: 0
 createdAt: "2026-06-09T14:00:17Z"
-lastCommitAt: "2026-12-07T10:33:54Z"
+lastCommitAt: "2026-12-07T11:34:16Z"
 lastReleaseAt: "2026-06-16T23:44:53Z"
 status: "thriving"
 tags: []
 healthScore: 84
 undervaluedScore: 26
-maintainers: ["NexusFox88", "claude"]
-openGraphImageUrl: "https://opengraph.githubassets.com/0516d0db983499f1996212558f25226cfd736dd5c64abe0bf1e611afd7040d0e/NexusFox88/iso-topology"
+maintainers: ["claude", "NexusFox88"]
+openGraphImageUrl: "https://opengraph.githubassets.com/ccaa220dec0264621e385a92198f6629b335fbbfda4f3b0cf5616edc0b6fa5c1/NexusFox88/iso-topology"
 discussionCount: 0
 promoted: true
+postedAt: "2026-12-07T10:46:05.858Z"
 ---
 
 **iso-topology turns D2, YAML and JSON into editable 2.5D architecture diagrams.** Use it for a README, a design review or a walkthrough of how your system works. It runs locally, with a CLI, MCP tools for coding agents, a browser-based Studio editor and a Go library.

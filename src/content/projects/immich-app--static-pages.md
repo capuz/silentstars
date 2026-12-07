@@ -9,18 +9,18 @@ language: "TypeScript"
 languages: ["TypeScript", "Svelte"]
 languagePcts: [49, 48]
 stars: 18
-forks: 91
+forks: 92
 openIssues: 1
 closedIssues: 6
 watchers: 3
-contributors: 118
+contributors: 119
 recentReleases: 0
 createdAt: "2024-07-01T17:38:28Z"
-lastCommitAt: "2026-12-04T12:52:30Z"
+lastCommitAt: "2026-12-07T11:05:14Z"
 lastReleaseAt: "2026-06-15T18:35:17Z"
 status: "thriving"
 tags: ["hidden_gem", "funded", "fork_magnet"]
-healthScore: 95
+healthScore: 96
 undervaluedScore: 79
 maintainers: ["renovate[bot]", "jrasm91", "immich-push-o-matic[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/a306a1243c874f2b2a50e798ce1164ef1739fe6452907a4d8f94980d27ee224c/immich-app/static-pages"

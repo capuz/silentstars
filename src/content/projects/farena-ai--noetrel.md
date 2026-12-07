@@ -17,7 +17,7 @@ watchers: 0
 contributors: 4
 recentReleases: 10
 createdAt: "2026-10-28T03:17:03Z"
-lastCommitAt: "2026-12-07T06:08:20Z"
+lastCommitAt: "2026-12-07T10:46:56Z"
 lastReleaseAt: "2026-10-29T02:48:43Z"
 status: "newborn"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine"]
@@ -36,4 +36,4 @@ Run local models (Ollama, vLLM, llama.cpp), cloud APIs, or the Claude, ChatGPT, 
 git clone https://github.com/farena-ai/noetrel && cd noetrel && sudo docker compose up -d
 ```
 
-> **Status:** 4.5.0, [Artifact preview pane, 1-click theme toggle, Ticker Ask-Sara, durable checkpoints, model scorecard & fleet CLI](https://github.com/farena-ai/noetrel/releases/tag/v4.5.0). Adds an interactive HTML/SVG/code preview pane right beside chat, 1-click Light/Dark toggle in the top bar, "Ask about this" in stock/sports tickers, SQLite durable turn checkpoints, per-model performance scorecard, live workspace git awareness, visual routine templates, and `noetrel fleet` multi-instance CLI commands.
+> **Status:** 4.5.1, [Authenticated Open-in-New-Tab for PDFs/docs, quota weekly targets & rate-limit headers, scorecard/checkpoints/git APIs & Docker guide](https://github.com/farena-ai/noetrel/releases/tag/v4.5.1). Fixes "Sign in first" when opening PDFs and documents in a new tab or external browser, adds personal weekly targets & standard rate-limit header parsing to top-bar quota meters, exposes model scorecard/checkpoints/workspace git APIs, and documents Docker/Podman usage in workspaces.

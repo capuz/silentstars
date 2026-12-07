@@ -1,59 +1,6 @@
 {
-  "collectedAt": "2026-12-07T10:40:04.799Z",
+  "collectedAt": "2026-12-07T12:39:00.300Z",
   "projects": [
-    {
-      "repo": "loophalt/hukix",
-      "slug": "loophalt--hukix",
-      "lastCommitAt": "2026-12-07T10:31:54Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true,
-        "approxKloc": 8
-      },
-      "goodFirstIssueCount": 13,
-      "issues": [
-        {
-          "number": 88,
-          "title": "Lazy MCP startup: connect servers on first use, not at launch",
-          "url": "https://github.com/loophalt/hukix/issues/88",
-          "kind": "good first issue",
-          "createdAt": "2026-12-05T10:24:24Z",
-          "comments": 1
-        },
-        {
-          "number": 99,
-          "title": "Automation run history: log every automation run and its outcome",
-          "url": "https://github.com/loophalt/hukix/issues/99",
-          "kind": "good first issue",
-          "createdAt": "2026-12-05T10:25:10Z",
-          "comments": 0
-        },
-        {
-          "number": 13,
-          "title": "Eval harness: task-success benchmarks beyond the mechanics selftest",
-          "url": "https://github.com/loophalt/hukix/issues/13",
-          "kind": "help wanted",
-          "createdAt": "2026-12-04T18:10:44Z",
-          "comments": 1
-        },
-        {
-          "number": 100,
-          "title": "--review a pull request by number or URL, and optionally post the review",
-          "url": "https://github.com/loophalt/hukix/issues/100",
-          "kind": "help wanted",
-          "createdAt": "2026-12-05T10:25:14Z",
-          "comments": 0
-        },
-        {
-          "number": 98,
-          "title": "Windows support: PowerShell shell tool and path-handling audit",
-          "url": "https://github.com/loophalt/hukix/issues/98",
-          "kind": "help wanted",
-          "createdAt": "2026-12-05T10:25:06Z",
-          "comments": 0
-        }
-      ]
-    },
     {
       "repo": "Code-Society-Lab/matrixpy",
       "slug": "code-society-lab--matrixpy",
@@ -108,53 +55,105 @@
       ]
     },
     {
-      "repo": "lalabase/lalabase",
-      "slug": "lalabase--lalabase",
-      "lastCommitAt": "2026-12-07T09:50:59Z",
+      "repo": "Nixitov/Riptide-Native",
+      "slug": "nixitov--riptide-native",
+      "lastCommitAt": "2026-12-07T12:35:05Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true
       },
-      "goodFirstIssueCount": 7,
+      "goodFirstIssueCount": 9,
       "issues": [
         {
-          "number": 320,
-          "title": "Fix the shadowed exception in SmartFolderRuleFactory",
-          "url": "https://github.com/lalabase/lalabase/issues/320",
+          "number": 932,
+          "title": "docs(plans): add the XNetworking provider spec",
+          "url": "https://github.com/Nixitov/Riptide-Native/issues/932",
           "kind": "good first issue",
-          "createdAt": "2026-12-03T11:42:10Z",
+          "createdAt": "2026-12-05T17:55:15Z",
+          "comments": 1
+        },
+        {
+          "number": 1254,
+          "title": "docs(live-runs): record skipped_views, skipped_draws and copies with the stream counters",
+          "url": "https://github.com/Nixitov/Riptide-Native/issues/1254",
+          "kind": "good first issue",
+          "createdAt": "2026-12-06T17:03:27Z",
           "comments": 0
         },
         {
-          "number": 319,
-          "title": "Give the invitation form its width from the layout",
-          "url": "https://github.com/lalabase/lalabase/issues/319",
+          "number": 1241,
+          "title": "feat(xgamesave): read stored blobs (slot 20)",
+          "url": "https://github.com/Nixitov/Riptide-Native/issues/1241",
           "kind": "good first issue",
-          "createdAt": "2026-12-03T11:42:08Z",
+          "createdAt": "2026-12-06T17:01:57Z",
           "comments": 0
         },
         {
-          "number": 318,
-          "title": "Give the persona form its width from the layout",
-          "url": "https://github.com/lalabase/lalabase/issues/318",
+          "number": 1238,
+          "title": "test(render): cover the duplicate and dword-range user-data errors",
+          "url": "https://github.com/Nixitov/Riptide-Native/issues/1238",
           "kind": "good first issue",
-          "createdAt": "2026-12-03T11:42:06Z",
+          "createdAt": "2026-12-06T17:01:18Z",
           "comments": 0
         },
         {
-          "number": 317,
-          "title": "Show when a repository run finished in the reader's language",
-          "url": "https://github.com/lalabase/lalabase/issues/317",
+          "number": 1235,
+          "title": "test(render): exercise the native_pack_coverage CLI exit contract",
+          "url": "https://github.com/Nixitov/Riptide-Native/issues/1235",
           "kind": "good first issue",
-          "createdAt": "2026-12-03T11:42:05Z",
+          "createdAt": "2026-12-06T17:01:02Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "argyelan-ai/mission-control",
+      "slug": "argyelan-ai--mission-control",
+      "lastCommitAt": "2026-12-07T12:26:03Z",
+      "signals": {
+        "outsidePRsMerged": 30,
+        "outsidePRsCapped": true
+      },
+      "goodFirstIssueCount": 3,
+      "issues": [
+        {
+          "number": 10,
+          "title": "Slim the release image: drop test dependencies from requirements.lock",
+          "url": "https://github.com/argyelan-ai/mission-control/issues/10",
+          "kind": "good first issue",
+          "createdAt": "2026-07-03T12:46:19Z",
           "comments": 0
         },
         {
-          "number": 316,
-          "title": "Show the month in the AI quota history in the reader's language",
-          "url": "https://github.com/lalabase/lalabase/issues/316",
+          "number": 4,
+          "title": "Self-host fonts (next/font/local) — remove Google Fonts fetch from the build",
+          "url": "https://github.com/argyelan-ai/mission-control/issues/4",
           "kind": "good first issue",
-          "createdAt": "2026-12-03T11:42:03Z",
+          "createdAt": "2026-07-03T08:36:25Z",
+          "comments": 0
+        },
+        {
+          "number": 3,
+          "title": "i18n: translate remaining German UI strings",
+          "url": "https://github.com/argyelan-ai/mission-control/issues/3",
+          "kind": "good first issue",
+          "createdAt": "2026-07-03T08:36:04Z",
+          "comments": 0
+        },
+        {
+          "number": 6,
+          "title": "Submit MC to self-hosting app stores (CasaOS, Umbrel, Runtipi)",
+          "url": "https://github.com/argyelan-ai/mission-control/issues/6",
+          "kind": "help wanted",
+          "createdAt": "2026-07-03T08:36:28Z",
+          "comments": 2
+        },
+        {
+          "number": 7,
+          "title": "Windows validation report wanted (WSL2 + native PowerShell path)",
+          "url": "https://github.com/argyelan-ai/mission-control/issues/7",
+          "kind": "help wanted",
+          "createdAt": "2026-07-03T08:36:29Z",
           "comments": 0
         }
       ]
@@ -184,6 +183,50 @@
           "kind": "good first issue",
           "createdAt": "2026-08-30T19:17:03Z",
           "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "eclipse-score/lifecycle",
+      "slug": "eclipse-score--lifecycle",
+      "lastCommitAt": "2026-12-07T11:15:25Z",
+      "signals": {
+        "outsidePRsMerged": 29,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 7,
+      "issues": [
+        {
+          "number": 329,
+          "title": "Mocks for lifecycle",
+          "url": "https://github.com/eclipse-score/lifecycle/issues/329",
+          "kind": "good first issue",
+          "createdAt": "2026-07-16T13:40:10Z",
+          "comments": 1
+        },
+        {
+          "number": 842,
+          "title": "Move all \"Default\" asserts to debug",
+          "url": "https://github.com/eclipse-score/lifecycle/issues/842",
+          "kind": "good first issue",
+          "createdAt": "2026-10-22T12:57:03Z",
+          "comments": 0
+        },
+        {
+          "number": 488,
+          "title": "Make use of static create methods",
+          "url": "https://github.com/eclipse-score/lifecycle/issues/488",
+          "kind": "good first issue",
+          "createdAt": "2026-08-18T10:13:34Z",
+          "comments": 0
+        },
+        {
+          "number": 424,
+          "title": "Update legacy ProcessGroupManager names",
+          "url": "https://github.com/eclipse-score/lifecycle/issues/424",
+          "kind": "good first issue",
+          "createdAt": "2026-08-06T08:31:01Z",
+          "comments": 1
         }
       ]
     },
@@ -240,106 +283,103 @@
       ]
     },
     {
-      "repo": "eclipse-score/lifecycle",
-      "slug": "eclipse-score--lifecycle",
-      "lastCommitAt": "2026-12-07T09:55:25Z",
-      "signals": {
-        "outsidePRsMerged": 28,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 7,
-      "issues": [
-        {
-          "number": 329,
-          "title": "Mocks for lifecycle",
-          "url": "https://github.com/eclipse-score/lifecycle/issues/329",
-          "kind": "good first issue",
-          "createdAt": "2026-07-16T13:40:10Z",
-          "comments": 1
-        },
-        {
-          "number": 842,
-          "title": "Move all \"Default\" asserts to debug",
-          "url": "https://github.com/eclipse-score/lifecycle/issues/842",
-          "kind": "good first issue",
-          "createdAt": "2026-10-22T12:57:03Z",
-          "comments": 0
-        },
-        {
-          "number": 488,
-          "title": "Make use of static create methods",
-          "url": "https://github.com/eclipse-score/lifecycle/issues/488",
-          "kind": "good first issue",
-          "createdAt": "2026-08-18T10:13:34Z",
-          "comments": 0
-        },
-        {
-          "number": 424,
-          "title": "Update legacy ProcessGroupManager names",
-          "url": "https://github.com/eclipse-score/lifecycle/issues/424",
-          "kind": "good first issue",
-          "createdAt": "2026-08-06T08:31:01Z",
-          "comments": 1
-        }
-      ]
-    },
-    {
-      "repo": "oscal-compass/compliance-trestle",
-      "slug": "oscal-compass--compliance-trestle",
-      "lastCommitAt": "2026-12-07T10:29:32Z",
-      "signals": {
-        "outsidePRsMerged": 22,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 1873,
-          "title": "Rules: Property use of field remarks to should be discontinued in favor of field group",
-          "url": "https://github.com/oscal-compass/compliance-trestle/issues/1873",
-          "kind": "help wanted",
-          "createdAt": "2025-05-09T20:29:20Z",
-          "comments": 7
-        }
-      ]
-    },
-    {
-      "repo": "conveyordata/data-product-portal",
-      "slug": "conveyordata--data-product-portal",
-      "lastCommitAt": "2026-12-07T10:31:19Z",
+      "repo": "hivecommons/hive",
+      "slug": "hivecommons--hive",
+      "lastCommitAt": "2026-12-07T10:11:07Z",
       "signals": {
         "outsidePRsMerged": 21,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 3,
-      "issues": [
-        {
-          "number": 2705,
-          "title": "Issues with technical assets form",
-          "url": "https://github.com/conveyordata/data-product-portal/issues/2705",
-          "kind": "good first issue",
-          "createdAt": "2026-02-18T13:25:03Z",
-          "comments": 1
-        }
-      ]
-    },
-    {
-      "repo": "Truman-Duo/Gitgo",
-      "slug": "truman-duo--gitgo",
-      "lastCommitAt": "2026-12-07T10:32:33Z",
-      "signals": {
-        "outsidePRsMerged": 15,
         "outsidePRsCapped": false
       },
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 43,
-          "title": "[P0] 动态完成策略集成场景的模型输入缓存未达90%，需核定共享路径的影响范围",
-          "url": "https://github.com/Truman-Duo/Gitgo/issues/43",
+          "number": 21982,
+          "title": "🐛 Contributor profile keeps a stale model and effort after the relay stops reporting one",
+          "url": "https://github.com/hivecommons/hive/issues/21982",
           "kind": "help wanted",
-          "createdAt": "2026-11-02T17:26:01Z",
+          "createdAt": "2026-12-07T12:33:44Z",
           "comments": 0
+        },
+        {
+          "number": 21974,
+          "title": "✨ plain_text_agent_footer has no Settings control or admin-MCP write, so a hosted hive can't turn it on",
+          "url": "https://github.com/hivecommons/hive/issues/21974",
+          "kind": "help wanted",
+          "createdAt": "2026-12-07T11:50:46Z",
+          "comments": 1
+        },
+        {
+          "number": 21980,
+          "title": "[scanner] ✨ [v6] admin-MCP write for plain_text_agent_footer after forward-merge of #21978",
+          "url": "https://github.com/hivecommons/hive/issues/21980",
+          "kind": "help wanted",
+          "createdAt": "2026-12-07T12:10:42Z",
+          "comments": 2
+        },
+        {
+          "number": 21574,
+          "title": "📝 RFC: Per-repo path ignore list so the hive skips out-of-scope files",
+          "url": "https://github.com/hivecommons/hive/issues/21574",
+          "kind": "help wanted",
+          "createdAt": "2026-12-05T04:20:06Z",
+          "comments": 2
+        },
+        {
+          "number": 21582,
+          "title": "📝 RFC: Native final-review stage before merge admission",
+          "url": "https://github.com/hivecommons/hive/issues/21582",
+          "kind": "help wanted",
+          "createdAt": "2026-12-05T05:06:26Z",
+          "comments": 3
+        }
+      ]
+    },
+    {
+      "repo": "canonical/myna",
+      "slug": "canonical--myna",
+      "lastCommitAt": "2026-12-07T12:30:47Z",
+      "signals": {
+        "outsidePRsMerged": 18,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 17,
+          "title": "Post-processing pipeline",
+          "url": "https://github.com/canonical/myna/issues/17",
+          "kind": "help wanted",
+          "createdAt": "2026-09-07T06:50:54Z",
+          "comments": 4
+        },
+        {
+          "number": 35,
+          "title": "[Chinese] add opencc after recognization result for Simplified/Traditional Chinese",
+          "url": "https://github.com/canonical/myna/issues/35",
+          "kind": "help wanted",
+          "createdAt": "2026-09-24T08:40:18Z",
+          "comments": 2
+        }
+      ]
+    },
+    {
+      "repo": "OWASP/www-project-agent-memory-guard",
+      "slug": "owasp--www-project-agent-memory-guard",
+      "lastCommitAt": "2026-12-07T12:34:52Z",
+      "signals": {
+        "outsidePRsMerged": 17,
+        "outsidePRsCapped": false,
+        "approxKloc": 19
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 5,
+          "title": "Add Redis backend for persistent memory storage",
+          "url": "https://github.com/OWASP/www-project-agent-memory-guard/issues/5",
+          "kind": "help wanted",
+          "createdAt": "2026-05-02T23:42:28Z",
+          "comments": 2
         }
       ]
     },
@@ -365,61 +405,62 @@
       ]
     },
     {
-      "repo": "Lelu-ai/lelu",
-      "slug": "lelu-ai--lelu",
-      "lastCommitAt": "2026-12-07T10:29:00Z",
+      "repo": "lambdaworks/zio-elasticsearch",
+      "slug": "lambdaworks--zio-elasticsearch",
+      "lastCommitAt": "2026-12-07T12:32:38Z",
       "signals": {
-        "outsidePRsMerged": 8,
-        "outsidePRsCapped": false
+        "outsidePRsMerged": 9,
+        "outsidePRsCapped": false,
+        "approxKloc": 42
       },
-      "goodFirstIssueCount": 6,
+      "goodFirstIssueCount": 4,
       "issues": [
         {
-          "number": 154,
-          "title": "Vercel adapter: comment says \"fail open\" but the code fails closed",
-          "url": "https://github.com/Lelu-ai/lelu/issues/154",
+          "number": 930,
+          "title": "Small codebase cleanups",
+          "url": "https://github.com/lambdaworks/zio-elasticsearch/issues/930",
           "kind": "good first issue",
-          "createdAt": "2026-11-26T17:48:06Z",
+          "createdAt": "2026-11-18T13:23:23Z",
           "comments": 0
         },
         {
-          "number": 110,
-          "title": "Document the anonymous and authenticated responses of `GET /healthz`",
-          "url": "https://github.com/Lelu-ai/lelu/issues/110",
+          "number": 907,
+          "title": "Support `match_none` and `parent_id` queries",
+          "url": "https://github.com/lambdaworks/zio-elasticsearch/issues/907",
           "kind": "good first issue",
-          "createdAt": "2026-11-17T17:46:22Z",
+          "createdAt": "2026-11-18T12:47:28Z",
           "comments": 0
         },
         {
-          "number": 109,
-          "title": "Privacy page: do not promise 30-day account deletion until there is a self-serve route",
-          "url": "https://github.com/Lelu-ai/lelu/issues/109",
+          "number": 91,
+          "title": "Implement Query API",
+          "url": "https://github.com/lambdaworks/zio-elasticsearch/issues/91",
           "kind": "good first issue",
-          "createdAt": "2026-11-17T17:46:19Z",
-          "comments": 0
+          "createdAt": "2023-02-08T23:00:21Z",
+          "comments": 4
         },
         {
-          "number": 107,
-          "title": "Remove the unused `LeluClients` and `InfiniteCards` landing components",
-          "url": "https://github.com/Lelu-ai/lelu/issues/107",
+          "number": 118,
+          "title": "Implement Aggregations",
+          "url": "https://github.com/lambdaworks/zio-elasticsearch/issues/118",
           "kind": "good first issue",
-          "createdAt": "2026-11-17T17:46:09Z",
-          "comments": 0
+          "createdAt": "2023-03-17T11:17:11Z",
+          "comments": 5
         },
         {
-          "number": 128,
-          "title": "Bind the actor to the credential: per-agent keys or mandatory workload tokens",
-          "url": "https://github.com/Lelu-ai/lelu/issues/128",
+          "number": 863,
+          "title": "Support missing aggregation parameters",
+          "url": "https://github.com/lambdaworks/zio-elasticsearch/issues/863",
           "kind": "help wanted",
-          "createdAt": "2026-11-17T17:48:42Z",
-          "comments": 1
+          "createdAt": "2026-10-06T20:52:38Z",
+          "comments": 0
         }
       ]
     },
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-07T10:35:37Z",
+      "lastCommitAt": "2026-12-07T12:26:01Z",
       "signals": {
         "outsidePRsMerged": 6,
         "outsidePRsCapped": false
@@ -439,7 +480,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-07T10:35:37Z",
+      "lastCommitAt": "2026-12-07T12:26:01Z",
       "signals": {
         "outsidePRsMerged": 6,
         "outsidePRsCapped": false
@@ -453,42 +494,6 @@
           "kind": "help wanted",
           "createdAt": "2026-06-11T04:05:41Z",
           "comments": 3
-        }
-      ]
-    },
-    {
-      "repo": "MTES-MCT/ecobalyse",
-      "slug": "mtes-mct--ecobalyse",
-      "lastCommitAt": "2026-12-07T09:39:46Z",
-      "signals": {
-        "outsidePRsMerged": 5,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 8,
-      "issues": [
-        {
-          "number": 1049,
-          "title": "Voir les impacts par composants",
-          "url": "https://github.com/MTES-MCT/ecobalyse/issues/1049",
-          "kind": "good first issue",
-          "createdAt": "2025-04-25T08:34:45Z",
-          "comments": 1
-        },
-        {
-          "number": 1457,
-          "title": "Retours mineurs sur l'étape produit \"fin de vie \"",
-          "url": "https://github.com/MTES-MCT/ecobalyse/issues/1457",
-          "kind": "good first issue",
-          "createdAt": "2025-10-20T11:19:00Z",
-          "comments": 0
-        },
-        {
-          "number": 2147,
-          "title": "Rendre plus lisible le tag material type pour le filtre",
-          "url": "https://github.com/MTES-MCT/ecobalyse/issues/2147",
-          "kind": "good first issue",
-          "createdAt": "2026-04-27T08:17:20Z",
-          "comments": 0
         }
       ]
     },
@@ -547,7 +552,7 @@
     {
       "repo": "farena-ai/noetrel",
       "slug": "farena-ai--noetrel",
-      "lastCommitAt": "2026-12-07T06:08:20Z",
+      "lastCommitAt": "2026-12-07T10:46:56Z",
       "signals": {
         "outsidePRsMerged": 4,
         "outsidePRsCapped": false
@@ -597,9 +602,9 @@
       ]
     },
     {
-      "repo": "etiennechabert/cost-goblin",
-      "slug": "etiennechabert--cost-goblin",
-      "lastCommitAt": "2026-12-07T10:35:06Z",
+      "repo": "linx-systems/clamui",
+      "slug": "linx-systems--clamui",
+      "lastCommitAt": "2026-12-07T12:32:26Z",
       "signals": {
         "outsidePRsMerged": 4,
         "outsidePRsCapped": false
@@ -607,47 +612,128 @@
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 532,
-          "title": "Help wanted: a real Azure FOCUS 1.2 export (Azure provider)",
-          "url": "https://github.com/etiennechabert/cost-goblin/issues/532",
+          "number": 195,
+          "title": "Arm64 AppImage",
+          "url": "https://github.com/linx-systems/clamui/issues/195",
           "kind": "help wanted",
-          "createdAt": "2026-08-04T08:09:10Z",
-          "comments": 1
+          "createdAt": "2026-08-15T08:54:09Z",
+          "comments": 0
         }
       ]
     },
     {
-      "repo": "JSONbored/metagraphed",
-      "slug": "jsonbored--metagraphed",
-      "lastCommitAt": "2026-12-07T08:54:57Z",
+      "repo": "ZIZKA-AI-SL/ZizkaDB",
+      "slug": "zizka-ai-sl--zizkadb",
+      "lastCommitAt": "2026-12-07T12:28:48Z",
       "signals": {
         "outsidePRsMerged": 3,
         "outsidePRsCapped": false
       },
+      "goodFirstIssueCount": 11,
+      "issues": [
+        {
+          "number": 380,
+          "title": "Encode remaining URL path parameters in the Python and TypeScript SDKs (follow-up to #373)",
+          "url": "https://github.com/ZIZKA-AI-SL/ZizkaDB/issues/380",
+          "kind": "good first issue",
+          "createdAt": "2026-11-04T14:35:46Z",
+          "comments": 0
+        },
+        {
+          "number": 210,
+          "title": "OSS scope messaging cleanup (README, robots, signup funnel)",
+          "url": "https://github.com/ZIZKA-AI-SL/ZizkaDB/issues/210",
+          "kind": "good first issue",
+          "createdAt": "2026-09-17T13:50:55Z",
+          "comments": 0
+        },
+        {
+          "number": 234,
+          "title": "Prevent embedding worker from recreating events after GDPR forget",
+          "url": "https://github.com/ZIZKA-AI-SL/ZizkaDB/issues/234",
+          "kind": "good first issue",
+          "createdAt": "2026-10-06T19:54:52Z",
+          "comments": 0
+        },
+        {
+          "number": 252,
+          "title": "Follow-ups from the ENV default change: remaining raw ENV checks and a test-order import error",
+          "url": "https://github.com/ZIZKA-AI-SL/ZizkaDB/issues/252",
+          "kind": "good first issue",
+          "createdAt": "2026-10-14T10:25:06Z",
+          "comments": 0
+        },
+        {
+          "number": 114,
+          "title": "A 2 A (Agent to Agent ) Protocol Testing",
+          "url": "https://github.com/ZIZKA-AI-SL/ZizkaDB/issues/114",
+          "kind": "good first issue",
+          "createdAt": "2026-08-02T12:44:32Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "vllm-project/tpu-inference",
+      "slug": "vllm-project--tpu-inference",
+      "lastCommitAt": "2026-12-07T11:55:24Z",
+      "signals": {
+        "outsidePRsMerged": 3,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 5,
+      "issues": [
+        {
+          "number": 957,
+          "title": "[Bug]: Qwen2.5-VL Multimodal - Video",
+          "url": "https://github.com/vllm-project/tpu-inference/issues/957",
+          "kind": "good first issue",
+          "createdAt": "2025-10-27T23:52:19Z",
+          "comments": 3
+        },
+        {
+          "number": 967,
+          "title": "[New Model]: Qwen3-Next Support",
+          "url": "https://github.com/vllm-project/tpu-inference/issues/967",
+          "kind": "good first issue",
+          "createdAt": "2025-10-29T07:30:31Z",
+          "comments": 4
+        }
+      ]
+    },
+    {
+      "repo": "c-w-z/commit-decision-record",
+      "slug": "c-w-z--commit-decision-record",
+      "lastCommitAt": "2026-12-07T12:29:22Z",
+      "signals": {
+        "outsidePRsMerged": 3,
+        "outsidePRsCapped": false,
+        "approxKloc": 2
+      },
       "goodFirstIssueCount": 3,
       "issues": [
         {
-          "number": 13546,
-          "title": "Enrich SN131 Unidroid — add public API endpoint",
-          "url": "https://github.com/JSONbored/metagraphed/issues/13546",
+          "number": 84,
+          "title": "docs: use the gh placeholders {owner} and {repo} in each gh api command",
+          "url": "https://github.com/c-w-z/commit-decision-record/issues/84",
           "kind": "good first issue",
-          "createdAt": "2026-12-03T10:17:01Z",
+          "createdAt": "2026-12-02T06:44:08Z",
           "comments": 0
         },
         {
-          "number": 13545,
-          "title": "Enrich SN129 Microtensor — add public API endpoint + OpenAPI/Swagger spec",
-          "url": "https://github.com/JSONbored/metagraphed/issues/13545",
+          "number": 33,
+          "title": "Reuse GitHub's default labels during template setup",
+          "url": "https://github.com/c-w-z/commit-decision-record/issues/33",
           "kind": "good first issue",
-          "createdAt": "2026-12-03T10:16:58Z",
+          "createdAt": "2026-11-29T03:06:04Z",
           "comments": 0
         },
         {
-          "number": 13544,
-          "title": "Enrich SN132 kitani — add public API endpoint",
-          "url": "https://github.com/JSONbored/metagraphed/issues/13544",
+          "number": 20,
+          "title": "Markdown link check fails in a local repository without a Git remote",
+          "url": "https://github.com/c-w-z/commit-decision-record/issues/20",
           "kind": "good first issue",
-          "createdAt": "2026-12-03T10:16:57Z",
+          "createdAt": "2026-11-28T07:16:33Z",
           "comments": 0
         }
       ]
@@ -676,6 +762,42 @@
           "url": "https://github.com/grelinfo/grelmicro/issues/756",
           "kind": "help wanted",
           "createdAt": "2026-08-16T14:22:14Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "JSONbored/metagraphed",
+      "slug": "jsonbored--metagraphed",
+      "lastCommitAt": "2026-12-07T11:58:13Z",
+      "signals": {
+        "outsidePRsMerged": 2,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 3,
+      "issues": [
+        {
+          "number": 13546,
+          "title": "Enrich SN131 Unidroid — add public API endpoint",
+          "url": "https://github.com/JSONbored/metagraphed/issues/13546",
+          "kind": "good first issue",
+          "createdAt": "2026-12-03T10:17:01Z",
+          "comments": 0
+        },
+        {
+          "number": 13545,
+          "title": "Enrich SN129 Microtensor — add public API endpoint + OpenAPI/Swagger spec",
+          "url": "https://github.com/JSONbored/metagraphed/issues/13545",
+          "kind": "good first issue",
+          "createdAt": "2026-12-03T10:16:58Z",
+          "comments": 0
+        },
+        {
+          "number": 13544,
+          "title": "Enrich SN132 kitani — add public API endpoint",
+          "url": "https://github.com/JSONbored/metagraphed/issues/13544",
+          "kind": "good first issue",
+          "createdAt": "2026-12-03T10:16:57Z",
           "comments": 0
         }
       ]
@@ -810,6 +932,26 @@
       ]
     },
     {
+      "repo": "RenzoBeux/Dashboarr",
+      "slug": "renzobeux--dashboarr",
+      "lastCommitAt": "2026-12-07T12:32:01Z",
+      "signals": {
+        "outsidePRsMerged": 1,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 37,
+          "title": "Add: Screenshot in Readme",
+          "url": "https://github.com/RenzoBeux/Dashboarr/issues/37",
+          "kind": "good first issue",
+          "createdAt": "2026-05-08T09:58:28Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
       "repo": "SankarGaneshb/rover-slim",
       "slug": "sankarganeshb--rover-slim",
       "lastCommitAt": "2026-12-06T14:32:32Z",
@@ -839,38 +981,29 @@
       ]
     },
     {
-      "repo": "nexonic-technologies/nexonic-iptv",
-      "slug": "nexonic-technologies--nexonic-iptv",
-      "lastCommitAt": "2026-12-07T10:31:58Z",
+      "repo": "irfansha/Q-Synth",
+      "slug": "irfansha--q-synth",
+      "lastCommitAt": "2026-12-07T12:33:38Z",
       "signals": {
         "outsidePRsMerged": 0,
-        "outsidePRsCapped": false,
-        "approxKloc": 25
+        "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 2,
+      "goodFirstIssueCount": 3,
       "issues": [
         {
+          "number": 15,
+          "title": "Enabling qubit permutation for peephole optimization",
+          "url": "https://github.com/irfansha/Q-Synth/issues/15",
+          "kind": "good first issue",
+          "createdAt": "2025-11-25T08:15:17Z",
+          "comments": 1
+        },
+        {
           "number": 16,
-          "title": "Manually verify evidence for channels in one country",
-          "url": "https://github.com/nexonic-technologies/nexonic-iptv/issues/16",
+          "title": "Add qasm3 support",
+          "url": "https://github.com/irfansha/Q-Synth/issues/16",
           "kind": "good first issue",
-          "createdAt": "2026-10-29T16:56:17Z",
-          "comments": 0
-        },
-        {
-          "number": 10,
-          "title": "Contributors wanted: help expand Nexonic IPTV with more free live TV channels",
-          "url": "https://github.com/nexonic-technologies/nexonic-iptv/issues/10",
-          "kind": "good first issue",
-          "createdAt": "2026-10-28T00:28:20Z",
-          "comments": 0
-        },
-        {
-          "number": 17,
-          "title": "Add optional EPG URL to M3U playlist headers",
-          "url": "https://github.com/nexonic-technologies/nexonic-iptv/issues/17",
-          "kind": "help wanted",
-          "createdAt": "2026-10-29T16:56:33Z",
+          "createdAt": "2025-11-25T16:41:31Z",
           "comments": 0
         }
       ]
@@ -957,34 +1090,6 @@
       ]
     },
     {
-      "repo": "antiv/mate",
-      "slug": "antiv--mate",
-      "lastCommitAt": "2026-12-07T10:06:15Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 371,
-          "title": "Return type hints on the server's functions",
-          "url": "https://github.com/antiv/mate/issues/371",
-          "kind": "good first issue",
-          "createdAt": "2026-11-16T07:20:37Z",
-          "comments": 5
-        },
-        {
-          "number": 373,
-          "title": "Image editing tool on LiteLLM",
-          "url": "https://github.com/antiv/mate/issues/373",
-          "kind": "help wanted",
-          "createdAt": "2026-11-16T07:20:40Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "RishabhPande/memory-poison-lab",
       "slug": "rishabhpande--memory-poison-lab",
       "lastCommitAt": "2026-11-14T15:17:29Z",
@@ -1035,29 +1140,9 @@
       ]
     },
     {
-      "repo": "eloqdata/lavik",
-      "slug": "eloqdata--lavik",
-      "lastCommitAt": "2026-12-07T10:35:47Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 428,
-          "title": "perf(redis): optimize BITCOUNT interior scanning and boundary handling",
-          "url": "https://github.com/eloqdata/lavik/issues/428",
-          "kind": "good first issue",
-          "createdAt": "2026-11-04T02:52:34Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "Itqan-community/cms-frontend",
       "slug": "itqan-community--cms-frontend",
-      "lastCommitAt": "2026-12-06T15:37:57Z",
+      "lastCommitAt": "2026-12-07T10:47:13Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
@@ -1071,6 +1156,27 @@
           "kind": "help wanted",
           "createdAt": "2026-08-05T04:06:19Z",
           "comments": 5
+        }
+      ]
+    },
+    {
+      "repo": "st3b1t/SatoshiTop",
+      "slug": "st3b1t--satoshitop",
+      "lastCommitAt": "2026-12-07T12:28:38Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false,
+        "approxKloc": 12
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 12,
+          "title": "New module: Bitcoin logs",
+          "url": "https://github.com/st3b1t/SatoshiTop/issues/12",
+          "kind": "good first issue",
+          "createdAt": "2023-07-15T18:25:52Z",
+          "comments": 1
         }
       ]
     }
