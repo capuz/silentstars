@@ -3299,5 +3299,16 @@
       }
     },
     "communityPick": true
+  },
+  {
+    "repo": "ausginer/material-x",
+    "slug": "ausginer--material-x",
+    "postedAt": "2026-12-07T14:13:59.888Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n43jf64c6j23",
+        "postedAt": "2026-12-07T14:13:59.888Z"
+      }
+    }
   }
 ]
