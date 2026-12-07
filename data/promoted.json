@@ -158,5 +158,9 @@
   {
     "repo": "dev-null-sec/bg3-save-workbench",
     "until": "2027-01-04"
+  },
+  {
+    "repo": "NexusFox88/iso-topology",
+    "until": "2027-01-06"
   }
 ]
