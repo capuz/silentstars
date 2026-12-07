@@ -150,5 +150,9 @@
   {
     "repo": "duncan-m/auto-story-map",
     "until": "2027-01-06"
+  },
+  {
+    "repo": "madebyzan/knovum",
+    "until": "2027-01-06"
   }
 ]
