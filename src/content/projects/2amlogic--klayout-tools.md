@@ -7,16 +7,16 @@ url: "https://github.com/2AMLogic/klayout-tools"
 homepage: "https://klayout-tools.org"
 language: "Python"
 languages: ["Python", "Shell"]
-languagePcts: [75, 22]
+languagePcts: [76, 22]
 stars: 6
 forks: 2
 openIssues: 59
-closedIssues: 4507
+closedIssues: 4583
 watchers: 0
 contributors: 3
 recentReleases: 8
 createdAt: "2026-07-28T20:56:04Z"
-lastCommitAt: "2026-12-06T11:51:20Z"
+lastCommitAt: "2026-12-07T09:57:19Z"
 lastReleaseAt: "2026-12-05T04:30:12Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]

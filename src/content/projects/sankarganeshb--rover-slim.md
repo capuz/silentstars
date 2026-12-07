@@ -7,21 +7,21 @@ url: "https://github.com/SankarGaneshb/rover-slim"
 homepage: "https://hub.docker.com/r/bsankarganesh/rover-slim-extension"
 language: "Python"
 languages: ["Python", "TypeScript"]
-languagePcts: [66, 30]
+languagePcts: [63, 33]
 topics: ["container-optimization", "containers", "devops", "devops-tools", "docker", "docker-extension", "docker-extensions", "dockerfile", "dockerfiles", "finops"]
 stars: 0
 forks: 1
-openIssues: 7
-closedIssues: 1
+openIssues: 16
+closedIssues: 2
 watchers: 0
 contributors: 1
 recentReleases: 4
 createdAt: "2026-10-02T19:16:05Z"
-lastCommitAt: "2026-11-10T07:07:58Z"
+lastCommitAt: "2026-12-06T14:32:32Z"
 lastReleaseAt: "2026-10-13T05:47:28Z"
-status: "quiet"
-tags: ["solo_builder", "needs_contributors", "hidden_gem", "funded"]
-healthScore: 60
+status: "thriving"
+tags: ["solo_builder", "needs_contributors", "hidden_gem", "funded", "under_pressure"]
+healthScore: 71
 undervaluedScore: 77
 maintainers: ["SankarGaneshb"]
 openGraphImageUrl: "https://opengraph.githubassets.com/b47182e2a7b5a44001b123a1dc216c7ffeed9f7cbc07403e4f54364c21488c3b/SankarGaneshb/rover-slim"

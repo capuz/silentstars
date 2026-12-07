@@ -18,7 +18,7 @@ watchers: 0
 contributors: 2
 recentReleases: 0
 createdAt: "2026-01-26T02:01:37Z"
-lastCommitAt: "2026-12-06T12:29:01Z"
+lastCommitAt: "2026-12-07T10:33:05Z"
 lastReleaseAt: "2026-09-04T10:31:34Z"
 status: "thriving"
 tags: ["hidden_gem"]
@@ -26,6 +26,7 @@ healthScore: 78
 undervaluedScore: 76
 maintainers: ["cd000242-sudo", "github-actions[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/65d6cd387e9f41026944b34da289ebf6a4db5a45017af713cbfd6e91a17f87a5/cd000242-sudo/naver"
+postedAt: "2026-12-06T12:36:55.514Z"
 ---
 
 # Better Life Naver - Naver Blog Automation

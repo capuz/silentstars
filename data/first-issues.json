@@ -1,6 +1,59 @@
 {
-  "collectedAt": "2026-12-06T12:31:58.960Z",
+  "collectedAt": "2026-12-07T10:40:04.799Z",
   "projects": [
+    {
+      "repo": "loophalt/hukix",
+      "slug": "loophalt--hukix",
+      "lastCommitAt": "2026-12-07T10:31:54Z",
+      "signals": {
+        "outsidePRsMerged": 30,
+        "outsidePRsCapped": true,
+        "approxKloc": 8
+      },
+      "goodFirstIssueCount": 13,
+      "issues": [
+        {
+          "number": 88,
+          "title": "Lazy MCP startup: connect servers on first use, not at launch",
+          "url": "https://github.com/loophalt/hukix/issues/88",
+          "kind": "good first issue",
+          "createdAt": "2026-12-05T10:24:24Z",
+          "comments": 1
+        },
+        {
+          "number": 99,
+          "title": "Automation run history: log every automation run and its outcome",
+          "url": "https://github.com/loophalt/hukix/issues/99",
+          "kind": "good first issue",
+          "createdAt": "2026-12-05T10:25:10Z",
+          "comments": 0
+        },
+        {
+          "number": 13,
+          "title": "Eval harness: task-success benchmarks beyond the mechanics selftest",
+          "url": "https://github.com/loophalt/hukix/issues/13",
+          "kind": "help wanted",
+          "createdAt": "2026-12-04T18:10:44Z",
+          "comments": 1
+        },
+        {
+          "number": 100,
+          "title": "--review a pull request by number or URL, and optionally post the review",
+          "url": "https://github.com/loophalt/hukix/issues/100",
+          "kind": "help wanted",
+          "createdAt": "2026-12-05T10:25:14Z",
+          "comments": 0
+        },
+        {
+          "number": 98,
+          "title": "Windows support: PowerShell shell tool and path-handling audit",
+          "url": "https://github.com/loophalt/hukix/issues/98",
+          "kind": "help wanted",
+          "createdAt": "2026-12-05T10:25:06Z",
+          "comments": 0
+        }
+      ]
+    },
     {
       "repo": "Code-Society-Lab/matrixpy",
       "slug": "code-society-lab--matrixpy",
@@ -55,53 +108,53 @@
       ]
     },
     {
-      "repo": "dutchman-cad/dutchman",
-      "slug": "dutchman-cad--dutchman",
-      "lastCommitAt": "2026-12-06T12:02:27Z",
+      "repo": "lalabase/lalabase",
+      "slug": "lalabase--lalabase",
+      "lastCommitAt": "2026-12-07T09:50:59Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true
       },
-      "goodFirstIssueCount": 8,
+      "goodFirstIssueCount": 7,
       "issues": [
         {
-          "number": 854,
-          "title": "Solid Edge: Fixture Builder recipes",
-          "url": "https://github.com/dutchman-cad/dutchman/issues/854",
+          "number": 320,
+          "title": "Fix the shadowed exception in SmartFolderRuleFactory",
+          "url": "https://github.com/lalabase/lalabase/issues/320",
           "kind": "good first issue",
-          "createdAt": "2026-11-21T14:26:45Z",
+          "createdAt": "2026-12-03T11:42:10Z",
           "comments": 0
         },
         {
-          "number": 866,
-          "title": "SolidWorks support (.sldprt, .sldasm): editable history",
-          "url": "https://github.com/dutchman-cad/dutchman/issues/866",
-          "kind": "help wanted",
-          "createdAt": "2026-11-21T18:59:03Z",
-          "comments": 4
+          "number": 319,
+          "title": "Give the invitation form its width from the layout",
+          "url": "https://github.com/lalabase/lalabase/issues/319",
+          "kind": "good first issue",
+          "createdAt": "2026-12-03T11:42:08Z",
+          "comments": 0
         },
         {
-          "number": 908,
-          "title": "SolidWorks: helix and spiral curves (and the sweeps along them)",
-          "url": "https://github.com/dutchman-cad/dutchman/issues/908",
-          "kind": "help wanted",
-          "createdAt": "2026-11-22T07:02:36Z",
-          "comments": 2
+          "number": 318,
+          "title": "Give the persona form its width from the layout",
+          "url": "https://github.com/lalabase/lalabase/issues/318",
+          "kind": "good first issue",
+          "createdAt": "2026-12-03T11:42:06Z",
+          "comments": 0
         },
         {
-          "number": 891,
-          "title": "Onshape support (.onshape-bundle): editable history",
-          "url": "https://github.com/dutchman-cad/dutchman/issues/891",
-          "kind": "help wanted",
-          "createdAt": "2026-11-22T04:31:14Z",
-          "comments": 2
+          "number": 317,
+          "title": "Show when a repository run finished in the reader's language",
+          "url": "https://github.com/lalabase/lalabase/issues/317",
+          "kind": "good first issue",
+          "createdAt": "2026-12-03T11:42:05Z",
+          "comments": 0
         },
         {
-          "number": 913,
-          "title": "Onshape: modify fillet, move face, split, delete face, circular pattern, and other unmapped features",
-          "url": "https://github.com/dutchman-cad/dutchman/issues/913",
-          "kind": "help wanted",
-          "createdAt": "2026-11-22T09:30:52Z",
+          "number": 316,
+          "title": "Show the month in the AI quota history in the reader's language",
+          "url": "https://github.com/lalabase/lalabase/issues/316",
+          "kind": "good first issue",
+          "createdAt": "2026-12-03T11:42:03Z",
           "comments": 0
         }
       ]
@@ -130,26 +183,6 @@
           "url": "https://github.com/Human-Cognome-Project/human-cognome-project/issues/59",
           "kind": "good first issue",
           "createdAt": "2026-08-30T19:17:03Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "getcommunityone/open-navigator",
-      "slug": "getcommunityone--open-navigator",
-      "lastCommitAt": "2026-12-06T12:26:56Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 373,
-          "title": "feat(learn): a logistic regression example trained on real data, for students",
-          "url": "https://github.com/getcommunityone/open-navigator/issues/373",
-          "kind": "good first issue",
-          "createdAt": "2026-11-15T20:46:21Z",
           "comments": 0
         }
       ]
@@ -209,7 +242,7 @@
     {
       "repo": "eclipse-score/lifecycle",
       "slug": "eclipse-score--lifecycle",
-      "lastCommitAt": "2026-12-04T17:44:27Z",
+      "lastCommitAt": "2026-12-07T09:55:25Z",
       "signals": {
         "outsidePRsMerged": 28,
         "outsidePRsCapped": false
@@ -251,6 +284,66 @@
       ]
     },
     {
+      "repo": "oscal-compass/compliance-trestle",
+      "slug": "oscal-compass--compliance-trestle",
+      "lastCommitAt": "2026-12-07T10:29:32Z",
+      "signals": {
+        "outsidePRsMerged": 22,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 1873,
+          "title": "Rules: Property use of field remarks to should be discontinued in favor of field group",
+          "url": "https://github.com/oscal-compass/compliance-trestle/issues/1873",
+          "kind": "help wanted",
+          "createdAt": "2025-05-09T20:29:20Z",
+          "comments": 7
+        }
+      ]
+    },
+    {
+      "repo": "conveyordata/data-product-portal",
+      "slug": "conveyordata--data-product-portal",
+      "lastCommitAt": "2026-12-07T10:31:19Z",
+      "signals": {
+        "outsidePRsMerged": 21,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 3,
+      "issues": [
+        {
+          "number": 2705,
+          "title": "Issues with technical assets form",
+          "url": "https://github.com/conveyordata/data-product-portal/issues/2705",
+          "kind": "good first issue",
+          "createdAt": "2026-02-18T13:25:03Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
+      "repo": "Truman-Duo/Gitgo",
+      "slug": "truman-duo--gitgo",
+      "lastCommitAt": "2026-12-07T10:32:33Z",
+      "signals": {
+        "outsidePRsMerged": 15,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 43,
+          "title": "[P0] 动态完成策略集成场景的模型输入缓存未达90%，需核定共享路径的影响范围",
+          "url": "https://github.com/Truman-Duo/Gitgo/issues/43",
+          "kind": "help wanted",
+          "createdAt": "2026-11-02T17:26:01Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
       "repo": "GRTLCollaboration/GRTeclyn",
       "slug": "grtlcollaboration--grteclyn",
       "lastCommitAt": "2026-12-03T13:54:38Z",
@@ -272,29 +365,61 @@
       ]
     },
     {
-      "repo": "enyineer/checkstack",
-      "slug": "enyineer--checkstack",
-      "lastCommitAt": "2026-12-06T12:20:37Z",
+      "repo": "Lelu-ai/lelu",
+      "slug": "lelu-ai--lelu",
+      "lastCommitAt": "2026-12-07T10:29:00Z",
       "signals": {
-        "outsidePRsMerged": 7,
+        "outsidePRsMerged": 8,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 1,
+      "goodFirstIssueCount": 6,
       "issues": [
         {
-          "number": 105,
-          "title": "[Feature]: Add Checkstack to TrueNAS Apps Catalog",
-          "url": "https://github.com/enyineer/checkstack/issues/105",
+          "number": 154,
+          "title": "Vercel adapter: comment says \"fail open\" but the code fails closed",
+          "url": "https://github.com/Lelu-ai/lelu/issues/154",
           "kind": "good first issue",
-          "createdAt": "2026-04-18T12:06:02Z",
+          "createdAt": "2026-11-26T17:48:06Z",
           "comments": 0
+        },
+        {
+          "number": 110,
+          "title": "Document the anonymous and authenticated responses of `GET /healthz`",
+          "url": "https://github.com/Lelu-ai/lelu/issues/110",
+          "kind": "good first issue",
+          "createdAt": "2026-11-17T17:46:22Z",
+          "comments": 0
+        },
+        {
+          "number": 109,
+          "title": "Privacy page: do not promise 30-day account deletion until there is a self-serve route",
+          "url": "https://github.com/Lelu-ai/lelu/issues/109",
+          "kind": "good first issue",
+          "createdAt": "2026-11-17T17:46:19Z",
+          "comments": 0
+        },
+        {
+          "number": 107,
+          "title": "Remove the unused `LeluClients` and `InfiniteCards` landing components",
+          "url": "https://github.com/Lelu-ai/lelu/issues/107",
+          "kind": "good first issue",
+          "createdAt": "2026-11-17T17:46:09Z",
+          "comments": 0
+        },
+        {
+          "number": 128,
+          "title": "Bind the actor to the credential: per-agent keys or mandatory workload tokens",
+          "url": "https://github.com/Lelu-ai/lelu/issues/128",
+          "kind": "help wanted",
+          "createdAt": "2026-11-17T17:48:42Z",
+          "comments": 1
         }
       ]
     },
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-06T12:27:12Z",
+      "lastCommitAt": "2026-12-07T10:35:37Z",
       "signals": {
         "outsidePRsMerged": 6,
         "outsidePRsCapped": false
@@ -314,7 +439,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-06T12:27:12Z",
+      "lastCommitAt": "2026-12-07T10:35:37Z",
       "signals": {
         "outsidePRsMerged": 6,
         "outsidePRsCapped": false
@@ -332,34 +457,50 @@
       ]
     },
     {
-      "repo": "discostu105/lox",
-      "slug": "discostu105--lox",
-      "lastCommitAt": "2026-12-06T11:55:58Z",
+      "repo": "MTES-MCT/ecobalyse",
+      "slug": "mtes-mct--ecobalyse",
+      "lastCommitAt": "2026-12-07T09:39:46Z",
       "signals": {
-        "outsidePRsMerged": 6,
+        "outsidePRsMerged": 5,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 0,
+      "goodFirstIssueCount": 8,
       "issues": [
         {
-          "number": 45,
-          "title": "Extended music server control",
-          "url": "https://github.com/discostu105/lox/issues/45",
-          "kind": "help wanted",
-          "createdAt": "2026-03-14T12:04:10Z",
-          "comments": 2
+          "number": 1049,
+          "title": "Voir les impacts par composants",
+          "url": "https://github.com/MTES-MCT/ecobalyse/issues/1049",
+          "kind": "good first issue",
+          "createdAt": "2025-04-25T08:34:45Z",
+          "comments": 1
+        },
+        {
+          "number": 1457,
+          "title": "Retours mineurs sur l'étape produit \"fin de vie \"",
+          "url": "https://github.com/MTES-MCT/ecobalyse/issues/1457",
+          "kind": "good first issue",
+          "createdAt": "2025-10-20T11:19:00Z",
+          "comments": 0
+        },
+        {
+          "number": 2147,
+          "title": "Rendre plus lisible le tag material type pour le filtre",
+          "url": "https://github.com/MTES-MCT/ecobalyse/issues/2147",
+          "kind": "good first issue",
+          "createdAt": "2026-04-27T08:17:20Z",
+          "comments": 0
         }
       ]
     },
     {
       "repo": "baipix/baipix",
       "slug": "baipix--baipix",
-      "lastCommitAt": "2026-12-04T22:17:48Z",
+      "lastCommitAt": "2026-12-06T22:41:47Z",
       "signals": {
         "outsidePRsMerged": 5,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 6,
+      "goodFirstIssueCount": 5,
       "issues": [
         {
           "number": 88,
@@ -404,61 +545,9 @@
       ]
     },
     {
-      "repo": "Awesome-Embedded-Learning-Studio/Tutorial_AwesomeModernCPP",
-      "slug": "awesome-embedded-learning-studio--tutorial-awesomemoderncpp",
-      "lastCommitAt": "2026-12-06T12:25:35Z",
-      "signals": {
-        "outsidePRsMerged": 5,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 350,
-          "title": "[内容提案] feat: RAII之前有朋友share过一些文章！这里打算写一些RAII思考的文章",
-          "url": "https://github.com/Awesome-Embedded-Learning-Studio/Tutorial_AwesomeModernCPP/issues/350",
-          "kind": "help wanted",
-          "createdAt": "2026-12-01T14:14:42Z",
-          "comments": 0
-        },
-        {
-          "number": 359,
-          "title": "[内容提案] 现在C++模块的CMake支持有更新，需要进行同步",
-          "url": "https://github.com/Awesome-Embedded-Learning-Studio/Tutorial_AwesomeModernCPP/issues/359",
-          "kind": "help wanted",
-          "createdAt": "2026-12-05T08:51:37Z",
-          "comments": 0
-        },
-        {
-          "number": 353,
-          "title": "[内容提案] 恢复一下崩溃实验室的进度",
-          "url": "https://github.com/Awesome-Embedded-Learning-Studio/Tutorial_AwesomeModernCPP/issues/353",
-          "kind": "help wanted",
-          "createdAt": "2026-12-03T13:52:24Z",
-          "comments": 0
-        },
-        {
-          "number": 192,
-          "title": "[内容提案] 添加一个小章节，介绍一些好用的项目，顺便介绍一下是如何使用的~",
-          "url": "https://github.com/Awesome-Embedded-Learning-Studio/Tutorial_AwesomeModernCPP/issues/192",
-          "kind": "help wanted",
-          "createdAt": "2026-08-31T14:33:08Z",
-          "comments": 6
-        },
-        {
-          "number": 325,
-          "title": "[内容提案] 严肃的走查一下从卷二末尾依赖的教程，打算细细的打磨一下",
-          "url": "https://github.com/Awesome-Embedded-Learning-Studio/Tutorial_AwesomeModernCPP/issues/325",
-          "kind": "help wanted",
-          "createdAt": "2026-11-13T11:58:53Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "farena-ai/noetrel",
       "slug": "farena-ai--noetrel",
-      "lastCommitAt": "2026-12-06T05:59:46Z",
+      "lastCommitAt": "2026-12-07T06:08:20Z",
       "signals": {
         "outsidePRsMerged": 4,
         "outsidePRsCapped": false
@@ -508,39 +597,31 @@
       ]
     },
     {
-      "repo": "DrunkOnJava/rvt-rs",
-      "slug": "drunkonjava--rvt-rs",
-      "lastCommitAt": "2026-12-06T11:39:44Z",
+      "repo": "etiennechabert/cost-goblin",
+      "slug": "etiennechabert--cost-goblin",
+      "lastCommitAt": "2026-12-07T10:35:06Z",
       "signals": {
-        "outsidePRsMerged": 3,
+        "outsidePRsMerged": 4,
         "outsidePRsCapped": false
       },
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 1197,
-          "title": "Help wanted: outputs only Revit can produce (a DWG export for the second witness edge, API fixtures for extensible storage)",
-          "url": "https://github.com/DrunkOnJava/rvt-rs/issues/1197",
+          "number": 532,
+          "title": "Help wanted: a real Azure FOCUS 1.2 export (Azure provider)",
+          "url": "https://github.com/etiennechabert/cost-goblin/issues/532",
           "kind": "help wanted",
-          "createdAt": "2026-10-30T22:22:13Z",
+          "createdAt": "2026-08-04T08:09:10Z",
           "comments": 1
-        },
-        {
-          "number": 1189,
-          "title": "W3: read family (.rfa) and template (.rte, .rft) files like projects: types, parameters and geometry",
-          "url": "https://github.com/DrunkOnJava/rvt-rs/issues/1189",
-          "kind": "help wanted",
-          "createdAt": "2026-10-30T22:22:00Z",
-          "comments": 0
         }
       ]
     },
     {
       "repo": "JSONbored/metagraphed",
       "slug": "jsonbored--metagraphed",
-      "lastCommitAt": "2026-12-06T05:32:44Z",
+      "lastCommitAt": "2026-12-07T08:54:57Z",
       "signals": {
-        "outsidePRsMerged": 2,
+        "outsidePRsMerged": 3,
         "outsidePRsCapped": false
       },
       "goodFirstIssueCount": 3,
@@ -572,6 +653,34 @@
       ]
     },
     {
+      "repo": "grelinfo/grelmicro",
+      "slug": "grelinfo--grelmicro",
+      "lastCommitAt": "2026-12-07T07:28:07Z",
+      "signals": {
+        "outsidePRsMerged": 3,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 1238,
+          "title": "✨ An SQLite backend for the outbox",
+          "url": "https://github.com/grelinfo/grelmicro/issues/1238",
+          "kind": "help wanted",
+          "createdAt": "2026-11-02T07:19:17Z",
+          "comments": 0
+        },
+        {
+          "number": 756,
+          "title": "🤝 Looking for a co-maintainer, and for contributors",
+          "url": "https://github.com/grelinfo/grelmicro/issues/756",
+          "kind": "help wanted",
+          "createdAt": "2026-08-16T14:22:14Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
       "repo": "oneydef/EarA-linux",
       "slug": "oneydef--eara-linux",
       "lastCommitAt": "2026-11-25T08:12:24Z",
@@ -595,7 +704,7 @@
     {
       "repo": "HuggingMath/theorem-os-harness",
       "slug": "huggingmath--theorem-os-harness",
-      "lastCommitAt": "2026-12-06T10:24:29Z",
+      "lastCommitAt": "2026-12-07T07:09:03Z",
       "signals": {
         "outsidePRsMerged": 1,
         "outsidePRsCapped": false
@@ -631,7 +740,7 @@
     {
       "repo": "HuggingMath/theorem-os-harness",
       "slug": "huggingmath--theorem-os-harness",
-      "lastCommitAt": "2026-12-06T10:24:29Z",
+      "lastCommitAt": "2026-12-07T07:09:03Z",
       "signals": {
         "outsidePRsMerged": 1,
         "outsidePRsCapped": false
@@ -680,7 +789,7 @@
           "url": "https://github.com/MeshLive/meshlive-android/issues/2",
           "kind": "good first issue",
           "createdAt": "2026-10-11T13:40:18Z",
-          "comments": 0
+          "comments": 1
         },
         {
           "number": 1,
@@ -701,93 +810,13 @@
       ]
     },
     {
-      "repo": "grelinfo/grelmicro",
-      "slug": "grelinfo--grelmicro",
-      "lastCommitAt": "2026-12-06T09:35:55Z",
-      "signals": {
-        "outsidePRsMerged": 1,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 1238,
-          "title": "✨ An SQLite backend for the outbox",
-          "url": "https://github.com/grelinfo/grelmicro/issues/1238",
-          "kind": "help wanted",
-          "createdAt": "2026-11-02T07:19:17Z",
-          "comments": 0
-        },
-        {
-          "number": 756,
-          "title": "🤝 Looking for a co-maintainer, and for contributors",
-          "url": "https://github.com/grelinfo/grelmicro/issues/756",
-          "kind": "help wanted",
-          "createdAt": "2026-08-16T14:22:14Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "peal-social/peal",
-      "slug": "peal-social--peal",
-      "lastCommitAt": "2026-12-06T12:16:35Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 8,
-      "issues": [
-        {
-          "number": 297,
-          "title": "Log the Page's id when an erased Instagram channel stays subscribed",
-          "url": "https://github.com/peal-social/peal/issues/297",
-          "kind": "good first issue",
-          "createdAt": "2026-11-17T08:45:56Z",
-          "comments": 0
-        },
-        {
-          "number": 293,
-          "title": "Flaky: the DEV articles test's 30-second timing check",
-          "url": "https://github.com/peal-social/peal/issues/293",
-          "kind": "good first issue",
-          "createdAt": "2026-11-17T08:45:27Z",
-          "comments": 0
-        },
-        {
-          "number": 287,
-          "title": "Say the 100-account ceiling before a first paid invoice on a public page",
-          "url": "https://github.com/peal-social/peal/issues/287",
-          "kind": "good first issue",
-          "createdAt": "2026-11-17T08:44:41Z",
-          "comments": 0
-        },
-        {
-          "number": 262,
-          "title": "The media library's search text travels in traces",
-          "url": "https://github.com/peal-social/peal/issues/262",
-          "kind": "good first issue",
-          "createdAt": "2026-11-17T08:41:32Z",
-          "comments": 0
-        },
-        {
-          "number": 260,
-          "title": "WordPress: test a search answer that spans pages",
-          "url": "https://github.com/peal-social/peal/issues/260",
-          "kind": "good first issue",
-          "createdAt": "2026-11-17T08:41:18Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "SankarGaneshb/rover-slim",
       "slug": "sankarganeshb--rover-slim",
-      "lastCommitAt": "2026-11-10T07:07:58Z",
+      "lastCommitAt": "2026-12-06T14:32:32Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false,
-        "approxKloc": 15
+        "approxKloc": 17
       },
       "goodFirstIssueCount": 4,
       "issues": [
@@ -805,6 +834,43 @@
           "url": "https://github.com/SankarGaneshb/rover-slim/issues/8",
           "kind": "good first issue",
           "createdAt": "2026-11-08T09:56:41Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "nexonic-technologies/nexonic-iptv",
+      "slug": "nexonic-technologies--nexonic-iptv",
+      "lastCommitAt": "2026-12-07T10:31:58Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false,
+        "approxKloc": 25
+      },
+      "goodFirstIssueCount": 2,
+      "issues": [
+        {
+          "number": 16,
+          "title": "Manually verify evidence for channels in one country",
+          "url": "https://github.com/nexonic-technologies/nexonic-iptv/issues/16",
+          "kind": "good first issue",
+          "createdAt": "2026-10-29T16:56:17Z",
+          "comments": 0
+        },
+        {
+          "number": 10,
+          "title": "Contributors wanted: help expand Nexonic IPTV with more free live TV channels",
+          "url": "https://github.com/nexonic-technologies/nexonic-iptv/issues/10",
+          "kind": "good first issue",
+          "createdAt": "2026-10-28T00:28:20Z",
+          "comments": 0
+        },
+        {
+          "number": 17,
+          "title": "Add optional EPG URL to M3U playlist headers",
+          "url": "https://github.com/nexonic-technologies/nexonic-iptv/issues/17",
+          "kind": "help wanted",
+          "createdAt": "2026-10-29T16:56:33Z",
           "comments": 0
         }
       ]
@@ -891,6 +957,34 @@
       ]
     },
     {
+      "repo": "antiv/mate",
+      "slug": "antiv--mate",
+      "lastCommitAt": "2026-12-07T10:06:15Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 371,
+          "title": "Return type hints on the server's functions",
+          "url": "https://github.com/antiv/mate/issues/371",
+          "kind": "good first issue",
+          "createdAt": "2026-11-16T07:20:37Z",
+          "comments": 5
+        },
+        {
+          "number": 373,
+          "title": "Image editing tool on LiteLLM",
+          "url": "https://github.com/antiv/mate/issues/373",
+          "kind": "help wanted",
+          "createdAt": "2026-11-16T07:20:40Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
       "repo": "RishabhPande/memory-poison-lab",
       "slug": "rishabhpande--memory-poison-lab",
       "lastCommitAt": "2026-11-14T15:17:29Z",
@@ -941,9 +1035,29 @@
       ]
     },
     {
+      "repo": "eloqdata/lavik",
+      "slug": "eloqdata--lavik",
+      "lastCommitAt": "2026-12-07T10:35:47Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 428,
+          "title": "perf(redis): optimize BITCOUNT interior scanning and boundary handling",
+          "url": "https://github.com/eloqdata/lavik/issues/428",
+          "kind": "good first issue",
+          "createdAt": "2026-11-04T02:52:34Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
       "repo": "Itqan-community/cms-frontend",
       "slug": "itqan-community--cms-frontend",
-      "lastCommitAt": "2026-12-03T02:27:29Z",
+      "lastCommitAt": "2026-12-06T15:37:57Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
@@ -957,78 +1071,6 @@
           "kind": "help wanted",
           "createdAt": "2026-08-05T04:06:19Z",
           "comments": 5
-        }
-      ]
-    },
-    {
-      "repo": "yrashk/ycxx",
-      "slug": "yrashk--ycxx",
-      "lastCommitAt": "2026-12-06T12:22:09Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 338,
-          "title": "Lambdas outside function bodies: namespace-scope and static member initializers, default member initializers, default arguments",
-          "url": "https://github.com/yrashk/ycxx/issues/338",
-          "kind": "help wanted",
-          "createdAt": "2026-11-19T08:09:26Z",
-          "comments": 8
-        },
-        {
-          "number": 370,
-          "title": "irgen: array initialization and destruction are unrolled per element",
-          "url": "https://github.com/yrashk/ycxx/issues/370",
-          "kind": "help wanted",
-          "createdAt": "2026-11-19T10:28:57Z",
-          "comments": 2
-        },
-        {
-          "number": 1268,
-          "title": "Value-dependent noexcept on a class template's destructor",
-          "url": "https://github.com/yrashk/ycxx/issues/1268",
-          "kind": "help wanted",
-          "createdAt": "2026-11-24T23:58:04Z",
-          "comments": 4
-        },
-        {
-          "number": 292,
-          "title": "`thread_local` variables",
-          "url": "https://github.com/yrashk/ycxx/issues/292",
-          "kind": "help wanted",
-          "createdAt": "2026-11-19T07:21:39Z",
-          "comments": 1
-        },
-        {
-          "number": 351,
-          "title": "Extended floating-point types (std::float16_t, bfloat16_t, f16 suffixes)",
-          "url": "https://github.com/yrashk/ycxx/issues/351",
-          "kind": "help wanted",
-          "createdAt": "2026-11-19T08:47:11Z",
-          "comments": 4
-        }
-      ]
-    },
-    {
-      "repo": "l33tdawg/meshticulum",
-      "slug": "l33tdawg--meshticulum",
-      "lastCommitAt": "2026-12-06T12:27:40Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 43,
-          "title": "Community tester campaign: collect clean 1.0.0-alpha reports",
-          "url": "https://github.com/l33tdawg/meshticulum/issues/43",
-          "kind": "help wanted",
-          "createdAt": "2026-10-22T01:08:14Z",
-          "comments": 4
         }
       ]
     }

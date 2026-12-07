@@ -7,21 +7,21 @@ url: "https://github.com/avatarsd-llc/libtracer"
 homepage: "https://libtracer.avatarsd.com/"
 language: "C++"
 languages: ["C++"]
-languagePcts: [82]
+languagePcts: [83]
 stars: 5
 forks: 0
-openIssues: 176
-closedIssues: 968
+openIssues: 175
+closedIssues: 971
 watchers: 1
 contributors: 2
 recentReleases: 0
 createdAt: "2025-03-03T13:50:36Z"
-lastCommitAt: "2026-12-06T06:06:25Z"
+lastCommitAt: "2026-12-06T22:58:24Z"
 lastReleaseAt: "2026-08-12T17:17:57Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "under_pressure"]
 healthScore: 97
-undervaluedScore: 80
+undervaluedScore: 81
 maintainers: ["AvatarSD"]
 openGraphImageUrl: "https://opengraph.githubassets.com/bc560daec1e9cdf31150f24eacd1f73a906abc27b1078525d52256086a61b4fb/avatarsd-llc/libtracer"
 discussionCount: 0

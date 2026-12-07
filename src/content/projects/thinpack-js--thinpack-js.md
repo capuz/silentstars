@@ -7,18 +7,18 @@ url: "https://github.com/thinpack-js/thinpack.js"
 homepage: "https://thinpack.dev"
 language: "JavaScript"
 languages: ["JavaScript", "Rust"]
-languagePcts: [67, 30]
+languagePcts: [65, 32]
 topics: ["bundler", "executable", "nodejs", "quickjs", "rust", "single-file", "cli", "typescript", "vercel-pkg-alternative"]
 stars: 12
 forks: 3
-openIssues: 6
+openIssues: 7
 closedIssues: 108
 watchers: 1
 contributors: 3
-recentReleases: 6
+recentReleases: 7
 createdAt: "2026-11-17T07:28:20Z"
-lastCommitAt: "2026-12-06T11:20:14Z"
-lastReleaseAt: "2026-12-05T17:55:37Z"
+lastCommitAt: "2026-12-07T08:52:26Z"
+lastReleaseAt: "2026-12-07T06:37:08Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 98
@@ -50,7 +50,7 @@ On Windows x64, extract the [matching release archive](https://github.com/thinpa
 ```
 
 Both print `Hello from Thinpack!`. Replace `hello.js` with your app's entry point. Pack on
-the target OS and architecture, keep the installed runtime files together, and distribute the
+the target OS and architecture, keep Thinpack beside its link kit, and distribute the
 output executable.
 
 A release includes a [link kit](https://github.com/thinpack-js/thinpack.js/blob/HEAD/docs/link-kit.md) for its target and JavaScript engine.

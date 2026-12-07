@@ -9,21 +9,21 @@ language: "HTML"
 languages: ["HTML", "JavaScript"]
 languagePcts: [49, 35]
 topics: ["android-tv", "pwa", "streaming", "anime", "family", "fire-tv", "free", "home-cinema", "iptv", "live-tv"]
-stars: 78
+stars: 80
 forks: 5
 openIssues: 2
 closedIssues: 6
 watchers: 0
-contributors: 2
+contributors: 3
 recentReleases: 10
 createdAt: "2026-10-26T02:25:02Z"
-lastCommitAt: "2026-12-06T09:08:19Z"
+lastCommitAt: "2026-12-07T09:36:36Z"
 lastReleaseAt: "2026-11-08T03:00:10Z"
 status: "newborn"
 tags: ["hidden_gem", "funded", "release_machine"]
 healthScore: 95
 undervaluedScore: 39
-maintainers: ["claude", "itbelikethatbruh"]
+maintainers: ["itbelikethatbruh", "claude", "codebuff-team"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1433815400/6de89e92-1acb-478c-a252-47b9b228ac3a"
 fundingLinks: ["KO_FI:https://ko-fi.com/mkcinema"]
 promoted: true

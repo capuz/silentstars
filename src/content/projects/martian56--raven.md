@@ -11,18 +11,18 @@ languagePcts: [97]
 topics: ["new-programming-language", "programming-language", "compiler", "compiled-language", "concurrency", "cranelift", "garbage-collection", "goroutines", "native-code", "package-manager"]
 stars: 116
 forks: 31
-openIssues: 109
-closedIssues: 458
+openIssues: 73
+closedIssues: 495
 watchers: 2
 contributors: 3
 recentReleases: 0
 createdAt: "2025-04-12T08:49:07Z"
-lastCommitAt: "2026-12-06T12:04:41Z"
+lastCommitAt: "2026-12-06T15:31:01Z"
 lastReleaseAt: "2026-03-31T16:33:14Z"
 status: "thriving"
 tags: ["solo_builder"]
-healthScore: 96
-undervaluedScore: 48
+healthScore: 97
+undervaluedScore: 49
 maintainers: ["martian56", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/44517b977b4601dec1a55fd1da2e0e56c67e74700f0dd345bd67e8cfed125439/martian56/raven"
 discussionCount: 2

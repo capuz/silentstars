@@ -24,7 +24,6 @@ healthScore: 67
 undervaluedScore: 50
 maintainers: ["RishabhPande"]
 openGraphImageUrl: "https://opengraph.githubassets.com/c6a376c85cbfbef02c7b21af275c7414d9121babeb4173f40464bf97a907d126/RishabhPande/memory-poison-lab"
-promoted: true
 postedAt: "2026-11-07T22:58:48.052Z"
 ---
 

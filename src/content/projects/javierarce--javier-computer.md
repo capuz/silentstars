@@ -17,7 +17,7 @@ contributors: 1
 recentReleases: 0
 createdAt: "2021-02-21T22:33:52Z"
 lastCommitAt: "2026-11-22T12:36:52Z"
-status: "thriving"
+status: "quiet"
 tags: ["solo_builder", "legacy_hero"]
 healthScore: 92
 undervaluedScore: 69

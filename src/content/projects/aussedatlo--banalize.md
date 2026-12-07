@@ -6,7 +6,7 @@ readmeQualityOk: true
 url: "https://github.com/aussedatlo/banalize"
 language: "Rust"
 languages: ["Rust", "TypeScript"]
-languagePcts: [53, 45]
+languagePcts: [50, 48]
 stars: 5
 forks: 0
 openIssues: 0
@@ -15,7 +15,7 @@ watchers: 1
 contributors: 5
 recentReleases: 0
 createdAt: "2024-08-31T20:29:49Z"
-lastCommitAt: "2026-12-06T08:03:17Z"
+lastCommitAt: "2026-12-07T10:29:02Z"
 status: "thriving"
 tags: []
 healthScore: 98

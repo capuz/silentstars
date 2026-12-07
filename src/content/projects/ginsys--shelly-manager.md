@@ -15,11 +15,11 @@ watchers: 0
 contributors: 2
 recentReleases: 1
 createdAt: "2025-08-07T16:38:11Z"
-lastCommitAt: "2026-11-30T06:13:06Z"
+lastCommitAt: "2026-12-07T06:04:14Z"
 lastReleaseAt: "2026-11-24T08:28:53Z"
 status: "thriving"
-tags: ["solo_builder", "hidden_gem"]
-healthScore: 97
+tags: ["hidden_gem"]
+healthScore: 99
 undervaluedScore: 78
 maintainers: ["srgvg", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/a2dd7719b33583acf98cec5e2c636c4bb8fd5b2ca198fe2a23841079d78f4067/ginsys/shelly-manager"

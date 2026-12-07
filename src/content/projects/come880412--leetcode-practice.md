@@ -19,7 +19,7 @@ lastCommitAt: "2026-12-02T14:27:40Z"
 status: "thriving"
 tags: ["solo_builder"]
 healthScore: 72
-undervaluedScore: 60
+undervaluedScore: 59
 maintainers: ["come880412"]
 openGraphImageUrl: "https://opengraph.githubassets.com/74f2f9a6592b4563c8502a23fdf4ea873be4946c47fe8ac2e207f727906af194/come880412/Leetcode_practice"
 postedAt: "2026-10-18T08:23:38.923Z"

@@ -16,9 +16,9 @@ watchers: 1
 contributors: 12
 recentReleases: 0
 createdAt: "2025-03-04T08:42:06Z"
-lastCommitAt: "2026-12-06T03:10:26Z"
+lastCommitAt: "2026-12-07T01:57:43Z"
 status: "thriving"
-tags: []
+tags: ["hidden_gem"]
 healthScore: 97
 undervaluedScore: 76
 maintainers: ["michixs", "boddumanohar", "noctarius"]

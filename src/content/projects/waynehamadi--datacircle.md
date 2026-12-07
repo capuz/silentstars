@@ -6,7 +6,7 @@ readmeQualityOk: true
 url: "https://github.com/waynehamadi/datacircle"
 homepage: "https://datacircle.dev"
 topics: ["api-pricing", "linkedin-api", "api-comparison", "gtm", "claude-code-skill", "claude-skills", "agent-skill", "agent-skills", "b2b-data", "api-benchmark"]
-stars: 3
+stars: 4
 forks: 0
 openIssues: 1
 closedIssues: 0
@@ -18,9 +18,9 @@ lastCommitAt: "2026-12-06T06:21:20Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 69
-undervaluedScore: 45
+undervaluedScore: 44
 maintainers: ["waynehamadi", "datacircle-wayne"]
-openGraphImageUrl: "https://opengraph.githubassets.com/bce9d52c112dd147060db8bfe27e1c2f212b9bd3bbc24a29ec7bcdaa5af3d574/waynehamadi/datacircle"
+openGraphImageUrl: "https://opengraph.githubassets.com/c7e8bf7c72558c2b9bab9be453a034dc4834314b2548e22223521fb65f9016f3/waynehamadi/datacircle"
 promoted: true
 postedAt: "2026-11-23T12:33:01.896Z"
 ---

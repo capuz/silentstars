@@ -9,7 +9,7 @@ language: "Rust"
 languages: ["Rust"]
 languagePcts: [92]
 topics: ["browser", "multi-profile", "rust", "webview2", "windows", "wry", "linux", "privacy", "tao", "webkitgtk"]
-stars: 7
+stars: 8
 forks: 0
 openIssues: 0
 closedIssues: 0
@@ -17,24 +17,32 @@ watchers: 0
 contributors: 1
 recentReleases: 10
 createdAt: "2026-12-02T19:19:50Z"
-lastCommitAt: "2026-12-05T19:25:37Z"
+lastCommitAt: "2026-12-06T20:19:29Z"
 lastReleaseAt: "2026-12-04T19:21:17Z"
 status: "newborn"
-tags: ["solo_builder", "hidden_gem", "release_machine"]
+tags: ["hidden_gem", "release_machine"]
 healthScore: 80
-undervaluedScore: 54
+undervaluedScore: 55
 maintainers: ["Daronely"]
-openGraphImageUrl: "https://opengraph.githubassets.com/794a5309195a4a73b96142f633be5b42a237b925795f7370c3fcd70003a89ef2/Daronely/JarBrowser"
+openGraphImageUrl: "https://opengraph.githubassets.com/dab6e901ae2b8952aab06928d061a268d3df8727c38934de11cee9fabaa949c6/Daronely/JarBrowser"
 promoted: true
 postedAt: "2026-12-04T20:39:30.479Z"
 ---
 
 # 🫙 JarBrowser
 
-**One binary. Infinite isolated browsers. A built-in userspace VPN. No install, no admin rights.**
+**One executable, as many isolated browsers as you want, with a VPN built in. No installer, no admin rights.**
 
 `Windows` · `Debian / Ubuntu (.deb)` · `Rust + WebView` · `~3 MB exe` · `no telemetry`
 
-**🆕 v4.9 — the liquid release:** the window is now **frameless with its own min / max / close** sitting level with the tabs (drag it, double-click it, resize it from any edge), tabs show **real site favicons**, the whole UI is **liquid glass**, and the light/dark switch moved into **Settings**. Under the hood: turning the VPN on no longer breaks tab creation (that was the "white page, no new tab" bug), connecting never reloads a page again, keyboard shortcuts work on **Persian / Arabic / Cyrillic** layouts, the dark theme no longer swallows what you type, WireGuard actually retransmits its handshake, and **Linux builds browse again** (WebKitGTK cancels every page load the moment a proxy is configured, so Linux windows go direct — VPN routing stays Windows-only for now). [Full release notes →](https://github.com/Daronely/JarBrowser/blob/HEAD/../../releases/latest)
+**New in v4.15:** the scrollbars are the app's own instead of Windows', a new jar follows your system theme (and Settings has a *Sync with Windows* chip), the toolbar star saves favorites, and a tab that is loading says so. This release also fixes 55 bugs, two of them security holes in how pages are kept away from your vault. [Release notes](https://github.com/Daronely/JarBrowser/blob/HEAD/../../releases/latest)
 
 📞 **+98 999 960 295** · ✈️ Telegram: **[@daronelydev](https://t.me/daronelydev)** — questions, ideas, jars.
+
+**English** · [فارسی](#farsi) · [中文](#chinese) · [Русский](#russian)
+
+---
+
+## What is this?
+
+`JarBrowser.exe` copies itself to make a new browser. Each copy (a *jar*) keeps its own cookies, passwords, history, favorites, icon and color. There is no VM and no container involved, and nothing is installed system-wide: you end up with a folder of exes, each one a separate browser.

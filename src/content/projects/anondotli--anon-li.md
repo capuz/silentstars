@@ -24,7 +24,6 @@ healthScore: 77
 undervaluedScore: 67
 maintainers: ["anondotli"]
 openGraphImageUrl: "https://opengraph.githubassets.com/6e76f933dc206b97c1408b1e888f72f623b252e411ed042645434ef8f9d062de/anondotli/anon.li"
-promoted: true
 postedAt: "2026-11-07T09:38:25.611Z"
 ---
 

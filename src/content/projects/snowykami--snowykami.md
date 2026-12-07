@@ -7,7 +7,7 @@ url: "https://github.com/snowykami/snowykami"
 language: "Python"
 languages: ["Python"]
 languagePcts: [100]
-stars: 5
+stars: 6
 forks: 2
 openIssues: 0
 closedIssues: 0
@@ -19,9 +19,9 @@ lastCommitAt: "2026-12-05T14:56:03Z"
 status: "thriving"
 tags: ["solo_builder"]
 healthScore: 75
-undervaluedScore: 56
+undervaluedScore: 54
 maintainers: ["github-actions[bot]", "snowykami"]
-openGraphImageUrl: "https://opengraph.githubassets.com/49f8f560fc8c8874db1ee8aaefb73a262dfc402ce7180988562eb9ee031cdb31/snowykami/snowykami"
+openGraphImageUrl: "https://opengraph.githubassets.com/cd81a767bec43607f4581c496e35f6bf74c395698509cc2ae994db0c1954ac8c/snowykami/snowykami"
 postedAt: "2026-07-11T06:04:09.099Z"
 ---
 

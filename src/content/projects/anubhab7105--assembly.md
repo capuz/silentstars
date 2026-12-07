@@ -7,22 +7,22 @@ url: "https://github.com/anubhab7105/Assembly"
 homepage: "https://assembly-murex.vercel.app"
 language: "Python"
 languages: ["Python", "TypeScript"]
-languagePcts: [50, 37]
+languagePcts: [49, 38]
 topics: ["multi-agent-ai", "open-source", "python", "ai-agents", "fastapi", "llm-orchestration", "nextjs", "typescript"]
 stars: 9
 forks: 9
-openIssues: 17
-closedIssues: 52
+openIssues: 16
+closedIssues: 53
 watchers: 0
 contributors: 12
 recentReleases: 0
 createdAt: "2026-08-15T21:36:42Z"
-lastCommitAt: "2026-12-05T09:58:08Z"
+lastCommitAt: "2026-12-06T16:47:14Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "fork_magnet"]
-healthScore: 94
+healthScore: 95
 undervaluedScore: 67
-maintainers: ["anubhab7105", "shraoshi-2006", "koyelkar24"]
+maintainers: ["anubhab7105"]
 openGraphImageUrl: "https://opengraph.githubassets.com/d800b24f9122f808a853265721e63c26e062d26d07f90f294c57c4bae2c1e8a9/anubhab7105/Assembly"
 discussionCount: 1
 postedAt: "2026-11-27T13:08:11.077Z"

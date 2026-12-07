@@ -16,11 +16,11 @@ watchers: 2
 contributors: 3
 recentReleases: 0
 createdAt: "2025-08-28T20:32:37Z"
-lastCommitAt: "2026-12-04T07:21:13Z"
+lastCommitAt: "2026-12-07T08:49:21Z"
 lastReleaseAt: "2025-09-25T07:02:34Z"
 status: "thriving"
-tags: ["solo_builder"]
-healthScore: 97
+tags: []
+healthScore: 98
 undervaluedScore: 79
 maintainers: ["dependabot[bot]", "matzegebbe"]
 openGraphImageUrl: "https://opengraph.githubassets.com/d0e64a611cc07ee33b273cd31e38580a27937bd8687805df0b9efaa503928d5c/matzegebbe/k8s-copycat"

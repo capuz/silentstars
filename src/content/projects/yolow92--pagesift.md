@@ -10,7 +10,7 @@ languages: ["Rust"]
 languagePcts: [86]
 topics: ["ai-agents", "browser-automation", "data-extraction", "firecrawl", "html-to-markdown", "markdown", "mcp", "pdf-extraction", "rag", "rust"]
 stars: 322
-forks: 37
+forks: 38
 openIssues: 1
 closedIssues: 2
 watchers: 2
