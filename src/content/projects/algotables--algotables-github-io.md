@@ -20,7 +20,7 @@ createdAt: "2022-05-20T22:00:21Z"
 lastCommitAt: "2026-12-05T00:30:39Z"
 status: "thriving"
 tags: []
-healthScore: 99
+healthScore: 98
 undervaluedScore: 80
 maintainers: ["claude", "algotables"]
 openGraphImageUrl: "https://opengraph.githubassets.com/fda4d2da41b012876ea62211e79acd25ae71db68eaae96eca3a0b4a637cd6fc1/algotables/algotables.github.io"

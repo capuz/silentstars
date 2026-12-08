@@ -12,12 +12,12 @@ topics: ["python", "python-typing", "typeshed", "typing"]
 stars: 15
 forks: 7
 openIssues: 3
-closedIssues: 178
+closedIssues: 179
 watchers: 3
 contributors: 8
 recentReleases: 0
 createdAt: "2022-10-09T23:59:17Z"
-lastCommitAt: "2026-12-07T07:32:38Z"
+lastCommitAt: "2026-12-08T01:45:29Z"
 lastReleaseAt: "2024-06-09T01:15:01Z"
 status: "thriving"
 tags: ["hidden_gem"]

@@ -11,13 +11,13 @@ languagePcts: [49, 38]
 topics: ["multi-agent-ai", "open-source", "python", "ai-agents", "fastapi", "llm-orchestration", "nextjs", "typescript"]
 stars: 9
 forks: 9
-openIssues: 16
-closedIssues: 53
+openIssues: 15
+closedIssues: 54
 watchers: 0
 contributors: 12
 recentReleases: 0
 createdAt: "2026-08-15T21:36:42Z"
-lastCommitAt: "2026-12-06T16:47:14Z"
+lastCommitAt: "2026-12-08T12:30:30Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "fork_magnet"]
 healthScore: 95

@@ -10,7 +10,7 @@ languages: ["TypeScript", "JavaScript"]
 languagePcts: [60, 36]
 topics: ["full-stack", "mongodb", "nodejs", "react", "socket-io", "tailwindcss", "typescript", "campus-portal"]
 stars: 17
-forks: 56
+forks: 57
 openIssues: 46
 closedIssues: 125
 watchers: 1
@@ -20,7 +20,7 @@ createdAt: "2025-03-19T11:46:24Z"
 lastCommitAt: "2026-11-12T03:08:09Z"
 status: "quiet"
 tags: ["hidden_gem", "fork_magnet"]
-healthScore: 65
+healthScore: 64
 undervaluedScore: 79
 maintainers: ["Gaurav-205", "claude", "bhatiakavisha"]
 openGraphImageUrl: "https://opengraph.githubassets.com/23e7606dfa13196e0ce365936d190a21eac37cb075fe2bc8c93535a6b87e72b0/Gaurav-205/KampusKart"

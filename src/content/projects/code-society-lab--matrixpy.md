@@ -10,21 +10,21 @@ languages: ["Python"]
 languagePcts: [100]
 topics: ["bot", "matrix", "matrix-bot", "matrix-org", "python"]
 stars: 17
-forks: 6
-openIssues: 20
-closedIssues: 13
+forks: 7
+openIssues: 19
+closedIssues: 14
 watchers: 1
-contributors: 9
+contributors: 10
 recentReleases: 0
 createdAt: "2025-05-24T22:14:01Z"
-lastCommitAt: "2026-11-12T04:09:56Z"
+lastCommitAt: "2026-12-08T00:21:02Z"
 lastReleaseAt: "2026-04-07T00:45:05Z"
-status: "quiet"
+status: "thriving"
 tags: ["needs_contributors", "hidden_gem"]
-healthScore: 68
-undervaluedScore: 46
+healthScore: 78
+undervaluedScore: 54
 maintainers: ["dependabot[bot]", "PenguinBoi12", "chrisdedman"]
-openGraphImageUrl: "https://opengraph.githubassets.com/461610368754f2d195e59d9e5a53d7a12d774fd4d5df10d99a5966d76af69555/Code-Society-Lab/matrixpy"
+openGraphImageUrl: "https://opengraph.githubassets.com/3b4a07bde8abda5e8422da70202a4a59c28e9ddadee462ecd3d3957a17cd26a9/Code-Society-Lab/matrixpy"
 postedAt: "2026-08-30T01:01:32.547Z"
 ---
 

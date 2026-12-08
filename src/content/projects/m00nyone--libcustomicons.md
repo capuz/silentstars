@@ -9,14 +9,14 @@ language: "Lua"
 languages: ["Lua"]
 languagePcts: [100]
 stars: 9
-forks: 135
+forks: 137
 openIssues: 0
 closedIssues: 2
 watchers: 3
-contributors: 121
+contributors: 122
 recentReleases: 0
 createdAt: "2025-05-05T17:13:44Z"
-lastCommitAt: "2026-12-07T08:15:09Z"
+lastCommitAt: "2026-12-08T12:30:12Z"
 lastReleaseAt: "2025-08-04T13:51:00Z"
 status: "thriving"
 tags: ["fork_magnet"]

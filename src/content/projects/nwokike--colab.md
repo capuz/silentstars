@@ -9,7 +9,7 @@ language: "Python"
 languages: ["Python"]
 languagePcts: [100]
 topics: ["android", "data-science", "developer-tools", "flet", "gpu-computing", "jupyter-notebook", "machine-learning", "mobile-coding", "python", "tpu"]
-stars: 7
+stars: 6
 forks: 2
 openIssues: 0
 closedIssues: 2
@@ -22,7 +22,7 @@ lastReleaseAt: "2026-12-04T18:03:02Z"
 status: "thriving"
 tags: []
 healthScore: 94
-undervaluedScore: 56
+undervaluedScore: 58
 maintainers: ["Nwokike", "GrCOTE7"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1282471700/377e67c7-8435-4bac-90c2-355168fa5a2a"
 promoted: true

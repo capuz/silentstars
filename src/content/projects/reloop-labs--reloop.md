@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-04T08:21:11Z"
 lastReleaseAt: "2026-08-15T08:14:00Z"
 status: "thriving"
 tags: ["funded"]
-healthScore: 94
+healthScore: 93
 undervaluedScore: 43
 maintainers: ["pranavp10", "twinkalp10", "alfarhans"]
 openGraphImageUrl: "https://opengraph.githubassets.com/ef4de14f5a18888cdc9a94c51933c89060b5bfa22487aa31d633554485a7ec5f/reloop-labs/reloop"

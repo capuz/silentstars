@@ -7,9 +7,9 @@ url: "https://github.com/ankit-kumar-khandelwal/tracernest-logger"
 homepage: "https://tracernest.info"
 language: "TypeScript"
 languages: ["TypeScript"]
-languagePcts: [72]
+languagePcts: [70]
 topics: ["backend", "dashboard", "debugging", "developer-tools", "express", "logging", "monitoring", "nodejs", "observability", "open-source"]
-stars: 7
+stars: 8
 forks: 0
 openIssues: 0
 closedIssues: 8
@@ -17,14 +17,14 @@ watchers: 0
 contributors: 2
 recentReleases: 10
 createdAt: "2026-11-17T06:46:04Z"
-lastCommitAt: "2026-12-07T13:38:17Z"
+lastCommitAt: "2026-12-08T13:22:09Z"
 lastReleaseAt: "2026-12-03T15:28:59Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "funded", "release_machine"]
 healthScore: 100
-undervaluedScore: 65
+undervaluedScore: 64
 maintainers: ["ankit-kumar-khandelwal", "vishalnawal", "dependabot[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/d1dfd18a725f8edd85d7c8a1a65033d2171bc9d413a84bc822e8484aee705b03/ankit-kumar-khandelwal/tracernest-logger"
+openGraphImageUrl: "https://opengraph.githubassets.com/90f548275499d502596f48c581ae5ff3ada95890a97c8eb0f4214b17999a4898/ankit-kumar-khandelwal/tracernest-logger"
 fundingLinks: ["GITHUB:https://github.com/ankit-kumar-khandelwal", "PATREON:https://patreon.com/AnkitKhandelwal"]
 discussionCount: 1
 promoted: true

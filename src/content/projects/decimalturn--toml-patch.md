@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-02T04:04:36Z"
 lastReleaseAt: "2026-01-18T04:55:37Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "funded"]
-healthScore: 93
+healthScore: 92
 undervaluedScore: 75
 maintainers: ["DecimalTurn"]
 openGraphImageUrl: "https://opengraph.githubassets.com/1c487d848f5cae5a80bccc87fe87dba89e29535cb7fcdfba52a597a80f2eb13b/DecimalTurn/toml-patch"

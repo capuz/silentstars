@@ -10,19 +10,20 @@ languages: ["TypeScript"]
 languagePcts: [76]
 stars: 5
 forks: 0
-openIssues: 95
-closedIssues: 199
+openIssues: 91
+closedIssues: 209
 watchers: 0
 contributors: 3
 recentReleases: 0
 createdAt: "2025-07-11T16:25:36Z"
-lastCommitAt: "2026-12-07T13:30:03Z"
+lastCommitAt: "2026-12-07T23:13:15Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 93
 undervaluedScore: 80
 maintainers: ["Lodin"]
 openGraphImageUrl: "https://opengraph.githubassets.com/df8e03a01fad6ee4f1a4067dd94245bd1fb58340bf6aeae388686ed1dd35c5ea/ausginer/material-x"
+postedAt: "2026-12-07T14:13:59.888Z"
 ---
 
 # material-x monorepo

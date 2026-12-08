@@ -16,11 +16,11 @@ watchers: 2
 contributors: 10
 recentReleases: 1
 createdAt: "2025-05-10T13:44:11Z"
-lastCommitAt: "2026-12-07T00:07:23Z"
+lastCommitAt: "2026-12-08T12:32:11Z"
 lastReleaseAt: "2026-11-06T16:21:45Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "fork_magnet"]
-healthScore: 100
+healthScore: 97
 undervaluedScore: 85
 maintainers: ["Kisuny", "saeta-hmm", "WhitePhant0m"]
 openGraphImageUrl: "https://opengraph.githubassets.com/47607a62326ad1d1fd762dedbab3f9be7a6b98604f21bec6387e3f843ca593db/MI-Lost-Favor-Team/MI-Lost-Favor"

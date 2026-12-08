@@ -11,17 +11,17 @@ languagePcts: [100]
 topics: ["acroform", "go", "golang", "markdown-to-pdf", "mit-license", "no-cgo", "ocr", "pdf", "pdf-a", "pdf-generation"]
 stars: 6
 forks: 6
-openIssues: 1
-closedIssues: 25
+openIssues: 0
+closedIssues: 26
 watchers: 0
 contributors: 3
 recentReleases: 3
 createdAt: "2026-05-21T09:00:22Z"
-lastCommitAt: "2026-12-03T10:14:51Z"
+lastCommitAt: "2026-12-08T08:09:54Z"
 lastReleaseAt: "2026-09-16T09:18:55Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "fork_magnet"]
-healthScore: 97
+healthScore: 99
 undervaluedScore: 85
 maintainers: ["kaferi"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1245479016/951cc047-39ac-4e79-891e-3843dcf07e27"

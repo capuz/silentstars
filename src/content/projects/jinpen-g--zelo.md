@@ -17,7 +17,7 @@ watchers: 0
 contributors: 3
 recentReleases: 7
 createdAt: "2026-08-12T17:37:46Z"
-lastCommitAt: "2026-12-04T11:27:52Z"
+lastCommitAt: "2026-12-08T02:17:11Z"
 lastReleaseAt: "2026-11-27T16:22:22Z"
 status: "thriving"
 tags: ["needs_contributors", "hidden_gem", "release_machine"]
@@ -32,14 +32,15 @@ postedAt: "2026-11-30T12:50:21.420Z"
 
 # Zelo
 
-**An open-source, multi-tenant Business OS foundation (Zelo OS) for interoperable Business Cores and AI-native applications.**
-
-*面向多 Core 协同与 AI Native 应用的开源多租户业务操作系统（Zelo OS）底座。*
+**Open-source, Agent-first multi-tenant Business OS foundation for autonomous Business Cores.**
 
 **English** | [简体中文](https://github.com/JinPen-G/Zelo/blob/HEAD/README.zh-CN.md)
 
 ---
 
-**Zelo** has one clear goal: **let a single company build and run all of its internal and external business systems on one unified Zelo OS foundation**—internally covering Rental, CRM, TMS, WMS, ERP, and Ticketing, and externally powering branded storefronts, enterprise customer portals, Mini Programs, and governed open APIs.
+Foundation models solve general reasoning; **Zelo** solves how reasoning executes safely inside real enterprise operations.
 
-Each domain plugs in as an autonomous **Core (business package)**. **Employees and users never have to sign out across disconnected tools—they switch workspaces and business domains inside one Zelo shell according to their granted permissions.** The base owns identity, RBAC, canonical object references, reliable events, automation, and optional AI/MCP control planes—**enabling safe cross-Core data interoperability without ever trespassing on any Core's data sovereignty.** The base boots, builds, and exports cleanly with zero Cores installed.
+Zelo provides an industry-agnostic multi-tenant kernel (identity, org RBAC, cross-Core object references, transactional events, Model Gateway, and shared UI shell) onto which vertical domains—Rental, CRM, Multimodal/TMS, Ticketing, or custom packages—mount as isolated **Business Cores**. Every installed Core acts simultaneously as:
+
+1. **A structured capability pack for Agents** — exposing typed `read / simulate / draft / commit` capabilities, mandatory domain checkpoints, and versioned proposal targets under enterprise-governed templates.
+2. **A complete operational GUI for humans** — mounted in the same unified shell beneath the Agent Workbench for supervision, approval, manual takeover, or zero-AI operation without re-login.

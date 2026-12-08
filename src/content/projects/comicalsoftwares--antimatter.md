@@ -17,7 +17,7 @@ watchers: 3
 contributors: 3
 recentReleases: 4
 createdAt: "2026-03-29T20:26:23Z"
-lastCommitAt: "2026-12-06T18:47:06Z"
+lastCommitAt: "2026-12-08T11:53:59Z"
 lastReleaseAt: "2026-11-15T13:26:06Z"
 status: "thriving"
 tags: ["solo_builder"]
@@ -31,22 +31,25 @@ postedAt: "2026-12-04T20:06:58.240Z"
 
 # Antimatter
 
-A modern, fast and responsive Python/Markdown IDE written in **Python and PyQt6**
+[Releases](https://github.com/ComicalSoftwares/Antimatter/releases) · 
+[Flathub](https://flathub.org/en/apps/io.github.comicalsoftwares.antimatter) · 
+[Wiki](https://github.com/ComicalSoftwares/Antimatter/wiki/Quick-Start-Guide) · 
+[Issues](https://github.com/ComicalSoftwares/Antimatter/issues) · 
+[MIT License](https://github.com/ComicalSoftwares/Antimatter/blob/main/LICENSE.md) · 
+[Discord](https://discord.gg/UubHnUNEc7)
+
+A modern, fast, and responsive Python/Markdown IDE built using **Python and PyQt6**.
 
 > **Warning**
 >
-> Antimatter's current development status is in **BETA**. While totally usable as a daily driver, we do not recommend you to uninstall your current IDE yet. You can still switch now, but don't expect it to be perfect.. yet !
+> Antimatter is currently in **BETA**. While absolutely usable as a daily driver, don't uninstall your main IDE just yet, Antimatter is not meant for high enterprise-grade workflow. You can still fully switch over now, but just don't expect perfection... yet!
 
 ## Features
-- Editing and running python scripts
-- Compiling scripts by using build templates.
+- Edit and run Python/Markdown scripts.
+- Compile scripts using easy-to-make build templates.
 - Clean, distraction-free interface.
-- Discord Rich Presence.
-- Complete privacy without any telemetry.
-- Low resources usage.
-- Very snappy UI.
-- Shows issues and suggestions **only when you want to see them**. No annoying popups, just **pure programming experience** to help you focus on what matters most.
-- Simple to understand wiki and documentation.
-
-## Download today !
-Antimatter is free & open-source ! _(Obviously !)_
+- Discord Rich Presence support.
+- Zero telemetry and full privacy.
+- Low memory usage and snappy UI.
+- Diagnostics and suggestions **only when you ask for them**. No more annoying popups getting in your way.
+- Straightforward wiki and documentation.

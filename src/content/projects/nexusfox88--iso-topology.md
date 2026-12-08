@@ -1,15 +1,15 @@
 ---
 repo: "NexusFox88/iso-topology"
 name: "iso-topology"
-description: "Open-source architecture diagrams as code: editable isometric and top-down SVG from D2, YAML or JSON, with local Studio, CLI, Go library and MCP tools."
+description: "Open-source architecture diagrams for coding agents. Describe a system, render locally, refine in Studio, and keep editing the saved project. Isometric and top-down SVG, CLI, MCP and Go."
 readmeQualityOk: true
 url: "https://github.com/NexusFox88/iso-topology"
 homepage: "https://iso-topology.mintlify.site/"
 language: "Go"
 languages: ["Go"]
-languagePcts: [86]
+languagePcts: [85]
 topics: ["agent", "d2", "diagram", "dsl", "go", "iso", "isometric", "svg", "topology", "yaml"]
-stars: 112
+stars: 129
 forks: 3
 openIssues: 9
 closedIssues: 2
@@ -17,14 +17,14 @@ watchers: 3
 contributors: 2
 recentReleases: 0
 createdAt: "2026-06-09T14:00:17Z"
-lastCommitAt: "2026-12-07T13:14:23Z"
+lastCommitAt: "2026-12-08T13:46:49Z"
 lastReleaseAt: "2026-06-16T23:44:53Z"
 status: "thriving"
 tags: []
 healthScore: 84
-undervaluedScore: 26
+undervaluedScore: 25
 maintainers: ["claude", "NexusFox88"]
-openGraphImageUrl: "https://opengraph.githubassets.com/7e4c201f56d377952c1fc2b28139e69e5668119474717e45b2a7f62aa89a82e2/NexusFox88/iso-topology"
+openGraphImageUrl: "https://opengraph.githubassets.com/067ebeba307814003897452d78664d72dbf170bcb838be281eb9e6504fb1d31b/NexusFox88/iso-topology"
 discussionCount: 0
 promoted: true
 postedAt: "2026-12-07T10:46:05.858Z"

@@ -7,20 +7,20 @@ url: "https://github.com/lucca180/itemdb"
 homepage: "https://itemdb.com.br"
 language: "TypeScript"
 languages: ["TypeScript"]
-languagePcts: [97]
+languagePcts: [96]
 topics: ["neopets", "nextjs", "reactjs"]
 stars: 24
-forks: 4
+forks: 5
 openIssues: 0
 closedIssues: 12
 watchers: 1
 contributors: 5
 recentReleases: 0
 createdAt: "2023-02-27T23:11:14Z"
-lastCommitAt: "2026-12-07T05:29:05Z"
+lastCommitAt: "2026-12-08T02:11:44Z"
 status: "thriving"
 tags: ["solo_builder"]
-healthScore: 99
+healthScore: 98
 undervaluedScore: 67
 maintainers: ["lucca180"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/607410224/e73030f0-bca4-4e15-b4ba-2688fd0ceef9"

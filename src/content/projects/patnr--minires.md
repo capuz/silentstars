@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-03T10:17:35Z"
 lastReleaseAt: "2026-12-03T10:18:02Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 83
+healthScore: 82
 undervaluedScore: 75
 maintainers: ["patnr", "KriFos1"]
 openGraphImageUrl: "https://opengraph.githubassets.com/b72f53914fc693aed217b01b02c22421662b5e088b4539085afa8a5d485e8b7f/patnr/MiniRes"

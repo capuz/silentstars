@@ -7,23 +7,24 @@ url: "https://github.com/2AMLogic/klayout-tools"
 homepage: "https://klayout-tools.org"
 language: "Python"
 languages: ["Python", "Shell"]
-languagePcts: [76, 22]
+languagePcts: [76, 21]
+topics: ["asap7", "eda", "gf180mcu", "ic-design", "klayout", "open-silicon", "sg13g2", "sky130"]
 stars: 6
 forks: 2
-openIssues: 61
-closedIssues: 4593
+openIssues: 89
+closedIssues: 4651
 watchers: 0
 contributors: 3
 recentReleases: 8
 createdAt: "2026-07-28T20:56:04Z"
-lastCommitAt: "2026-12-07T13:03:48Z"
+lastCommitAt: "2026-12-08T13:02:27Z"
 lastReleaseAt: "2026-12-05T04:30:12Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 100
 undervaluedScore: 72
-maintainers: ["loom-fleet-dispatch[bot]", "dependabot[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/3fba5a6111546f5c6f46be5f78897c37e87a91c9b7cae7f623d9f4e3ea998d39/2AMLogic/klayout-tools"
+maintainers: ["loom-fleet-dispatch[bot]"]
+openGraphImageUrl: "https://opengraph.githubassets.com/46edc52f8c31ce53c07f741ccbe04218f147afa8cbf1c8a1db783860bef46631/2AMLogic/klayout-tools"
 postedAt: "2026-10-16T08:33:31.631Z"
 ---
 

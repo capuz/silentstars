@@ -20,7 +20,7 @@ lastCommitAt: "2026-12-07T06:46:00Z"
 lastReleaseAt: "2026-12-07T06:46:11Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 87
+healthScore: 86
 undervaluedScore: 43
 maintainers: ["GSX-Eis"]
 openGraphImageUrl: "https://opengraph.githubassets.com/4f6250cc64f70835445db8d6ec95e6b07a742257005544a05504d217bc8cbafa/GSX-Eis/alphakiln"

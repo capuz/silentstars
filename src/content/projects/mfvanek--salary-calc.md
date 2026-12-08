@@ -16,14 +16,14 @@ watchers: 1
 contributors: 3
 recentReleases: 0
 createdAt: "2020-08-31T11:18:26Z"
-lastCommitAt: "2026-12-04T06:11:17Z"
+lastCommitAt: "2026-12-08T09:55:59Z"
 lastReleaseAt: "2025-12-07T17:04:33Z"
-status: "thriving"
+status: "archived"
 tags: ["solo_builder", "hidden_gem", "legacy_hero"]
-healthScore: 94
-undervaluedScore: 74
+healthScore: 95
+undervaluedScore: 75
 maintainers: ["dependabot[bot]", "mfvanek"]
-openGraphImageUrl: "https://opengraph.githubassets.com/d5bab664bc05bbf1baf0355afbf2f871ba81bd648d7971a527e39826566d93a3/mfvanek/salary-calc"
+openGraphImageUrl: "https://opengraph.githubassets.com/061851db0a757b92d6dd062ea24208294319a35286a1bf23f6f334068683c61a/mfvanek/salary-calc"
 postedAt: "2026-11-07T10:43:48.972Z"
 ---
 

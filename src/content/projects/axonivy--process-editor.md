@@ -18,8 +18,8 @@ createdAt: "2021-05-03T12:09:20Z"
 lastCommitAt: "2026-09-22T07:32:54Z"
 status: "at_risk"
 tags: ["hidden_gem", "legacy_hero", "fork_magnet"]
-healthScore: 50
-undervaluedScore: 74
+healthScore: 49
+undervaluedScore: 73
 maintainers: ["ivy-lli", "renovate[bot]", "ivy-team"]
 openGraphImageUrl: "https://opengraph.githubassets.com/d858fcf5f51eb9cc03501dcc8b3d3924ef72b952268eb50f3838cdc45d6ac52e/axonivy/process-editor"
 postedAt: "2026-06-22T08:57:21.717Z"

@@ -17,11 +17,11 @@ watchers: 2
 contributors: 4
 recentReleases: 3
 createdAt: "2026-06-07T05:35:30Z"
-lastCommitAt: "2026-12-05T04:45:09Z"
+lastCommitAt: "2026-12-08T04:51:02Z"
 lastReleaseAt: "2026-10-31T08:53:52Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 81
+healthScore: 82
 undervaluedScore: 38
 maintainers: ["artabramov", "notdepot", "chatsypatsy"]
 openGraphImageUrl: "https://opengraph.githubassets.com/683f49222886f791ce6757c1dd68277c47495021dbf635ae9e546c100e88f61f/artabramov/hidden-s3"

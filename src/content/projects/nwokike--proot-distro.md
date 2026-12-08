@@ -10,19 +10,19 @@ languages: ["Python"]
 languagePcts: [100]
 topics: ["alpine", "android", "containers", "debian", "docker", "flet", "flutter", "linux", "linux-on-android", "oci"]
 stars: 10
-forks: 1
+forks: 2
 openIssues: 0
 closedIssues: 0
 watchers: 1
 contributors: 1
-recentReleases: 6
+recentReleases: 5
 createdAt: "2026-10-16T12:42:47Z"
-lastCommitAt: "2026-12-04T19:34:55Z"
-lastReleaseAt: "2026-12-04T19:36:08Z"
+lastCommitAt: "2026-12-08T07:53:33Z"
+lastReleaseAt: "2026-11-18T11:23:59Z"
 status: "thriving"
 tags: ["solo_builder", "release_machine"]
-healthScore: 77
-undervaluedScore: 46
+healthScore: 78
+undervaluedScore: 47
 maintainers: ["Nwokike"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1422148008/22be78cb-7bcf-445a-8bbe-347f2b38e939"
 promoted: true

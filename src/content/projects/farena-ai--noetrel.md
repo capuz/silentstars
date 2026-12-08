@@ -10,20 +10,20 @@ languages: ["TypeScript", "JavaScript"]
 languagePcts: [68, 22]
 topics: ["ai-assistant", "ai-companion", "chatbot", "coding-agent", "home-assistant", "llm", "local-llm", "mcp", "mcp-server", "nodejs"]
 stars: 6
-forks: 1
-openIssues: 7
-closedIssues: 9
+forks: 2
+openIssues: 6
+closedIssues: 10
 watchers: 0
-contributors: 4
+contributors: 5
 recentReleases: 10
 createdAt: "2026-10-28T03:17:03Z"
-lastCommitAt: "2026-12-07T10:46:56Z"
+lastCommitAt: "2026-12-08T12:40:45Z"
 lastReleaseAt: "2026-10-29T02:48:43Z"
 status: "newborn"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine"]
-healthScore: 91
-undervaluedScore: 62
-maintainers: ["farena-ai"]
+healthScore: 89
+undervaluedScore: 66
+maintainers: ["farena-ai", "Daronely"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1436546177/8a88876e-93f4-4e38-aca3-ae53988c402f"
 discussionCount: 1
 postedAt: "2026-10-31T16:06:55.950Z"
@@ -36,4 +36,4 @@ Run local models (Ollama, vLLM, llama.cpp), cloud APIs, or the Claude, ChatGPT, 
 git clone https://github.com/farena-ai/noetrel && cd noetrel && sudo docker compose up -d
 ```
 
-> **Status:** 4.5.1, [Authenticated Open-in-New-Tab for PDFs/docs, quota weekly targets & rate-limit headers, scorecard/checkpoints/git APIs & Docker guide](https://github.com/farena-ai/noetrel/releases/tag/v4.5.1). Fixes "Sign in first" when opening PDFs and documents in a new tab or external browser, adds personal weekly targets & standard rate-limit header parsing to top-bar quota meters, exposes model scorecard/checkpoints/workspace git APIs, and documents Docker/Podman usage in workspaces.
+> **Status:** 4.8.2, [Live Spaces Theming, Real Glowing Living Memory Graph, Group Chat Model Pickers, Today Tile Visuals & Companion Predictive Text](https://github.com/farena-ai/noetrel/releases/tag/v4.8.2). Makes Spaces immediately transform live theme accents, wires real `app.memory` nodes with labels & click-to-inspect into the Living Memory Graph, populates per-companion Group Chat model pickers via `/api/models/available`, upgrades `#today .td-tile` visual craft, and inherits predictive responses across secondary companions.

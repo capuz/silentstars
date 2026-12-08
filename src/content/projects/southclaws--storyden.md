@@ -11,17 +11,17 @@ languagePcts: [50, 48]
 topics: ["discussion-board", "discussion-forum", "forum", "forum-software", "forums", "forum-application", "forum-site", "agentic-ai", "cms"]
 stars: 354
 forks: 43
-openIssues: 82
-closedIssues: 201
+openIssues: 81
+closedIssues: 202
 watchers: 9
-contributors: 18
+contributors: 19
 recentReleases: 0
 createdAt: "2021-11-15T14:54:54Z"
-lastCommitAt: "2026-11-23T19:57:41Z"
+lastCommitAt: "2026-12-08T03:00:47Z"
 lastReleaseAt: "2025-09-14T16:14:41Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "legacy_hero"]
-healthScore: 87
+healthScore: 91
 undervaluedScore: 38
 maintainers: ["Southclaws", "renovate[bot]", "LEnc95"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/428306249/990802ee-0de3-4610-8281-37705d4245e4"
