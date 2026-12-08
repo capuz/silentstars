@@ -3310,5 +3310,29 @@
         "postedAt": "2026-12-07T14:13:59.888Z"
       }
     }
+  },
+  {
+    "repo": "madebyzan/knovum",
+    "slug": "madebyzan--knovum",
+    "postedAt": "2026-12-08T13:56:01.458Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n45ytx7hzt2z",
+        "postedAt": "2026-12-08T13:56:01.458Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "jeetarc/SimpleDownloader",
+    "slug": "jeetarc--simpledownloader",
+    "postedAt": "2026-12-08T13:56:08.127Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n45yu5mohf2r",
+        "postedAt": "2026-12-08T13:56:08.127Z"
+      }
+    },
+    "communityPick": true
   }
 ]
