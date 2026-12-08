@@ -154,5 +154,9 @@
   {
     "repo": "jeetarc/SimpleDownloader",
     "until": "2027-01-07"
+  },
+  {
+    "repo": "LJMStark/Colab-Tools",
+    "until": "2027-01-07"
   }
 ]
