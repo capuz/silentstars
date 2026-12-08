@@ -154,5 +154,9 @@
   {
     "repo": "madebyzan/knovum",
     "until": "2027-01-06"
+  },
+  {
+    "repo": "jeetarc/SimpleDownloader",
+    "until": "2027-01-07"
   }
 ]
