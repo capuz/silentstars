@@ -160,7 +160,7 @@ query($owner: String!, $name: String!, $since: GitTimestamp!) {
         }
       }
     }
-    releases(last: 10, orderBy: { field: CREATED_AT, direction: DESC }) {
+    releases(first: 10, orderBy: { field: CREATED_AT, direction: DESC }) {
       nodes { publishedAt }
     }
     issues(states: OPEN)   { totalCount }
