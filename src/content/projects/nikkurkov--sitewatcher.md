@@ -10,7 +10,7 @@ languages: ["Python"]
 languagePcts: [79]
 topics: ["rdap", "self-hosted", "ssl-monitoring", "status-page", "uptime-monitoring", "website-monitoring"]
 stars: 6
-forks: 4
+forks: 5
 openIssues: 0
 closedIssues: 0
 watchers: 1
@@ -19,9 +19,9 @@ recentReleases: 0
 createdAt: "2025-08-26T06:47:08Z"
 lastCommitAt: "2026-12-07T23:22:34Z"
 status: "thriving"
-tags: ["solo_builder", "hidden_gem"]
+tags: ["solo_builder", "hidden_gem", "fork_magnet"]
 healthScore: 89
-undervaluedScore: 84
+undervaluedScore: 87
 maintainers: ["NikKurkov", "0xJoba", "rpuls"]
 openGraphImageUrl: "https://opengraph.githubassets.com/99b0cc107938bbc17454e5014dbcc9c93d22181bef1b76abaa38938384c7fbc4/NikKurkov/sitewatcher"
 promoted: true

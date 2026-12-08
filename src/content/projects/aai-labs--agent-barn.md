@@ -10,19 +10,19 @@ languages: ["Python", "TypeScript"]
 languagePcts: [71, 28]
 topics: ["agent", "agent-skills", "agentic-ai", "helm", "helm-charts", "kubernetes", "python", "cli", "cli-tool"]
 stars: 118
-forks: 7
+forks: 8
 openIssues: 8
 closedIssues: 6
 watchers: 0
 contributors: 13
-recentReleases: 1
+recentReleases: 0
 createdAt: "2026-05-05T14:30:13Z"
-lastCommitAt: "2026-12-06T19:17:02Z"
+lastCommitAt: "2026-12-08T17:48:27Z"
 lastReleaseAt: "2026-09-08T16:32:14Z"
 status: "thriving"
 tags: ["solo_builder"]
 healthScore: 88
-undervaluedScore: 32
+undervaluedScore: 31
 maintainers: ["kalibetre", "ddlaurin", "dominykas-aai-labs"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1229946638/86f3e469-7d92-4805-ae95-b4a638387c64"
 discussionCount: 0

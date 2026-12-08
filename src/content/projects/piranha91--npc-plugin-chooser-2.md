@@ -7,11 +7,11 @@ url: "https://github.com/Piranha91/NPC-Plugin-Chooser-2"
 language: "C#"
 languages: ["C#"]
 languagePcts: [95]
-stars: 6
+stars: 7
 forks: 6
 openIssues: 0
 closedIssues: 2
-watchers: 1
+watchers: 2
 contributors: 2
 recentReleases: 0
 createdAt: "2025-04-09T07:53:57Z"
@@ -19,9 +19,9 @@ lastCommitAt: "2026-12-08T05:24:16Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "fork_magnet"]
 healthScore: 99
-undervaluedScore: 93
+undervaluedScore: 88
 maintainers: ["Piranha91"]
-openGraphImageUrl: "https://opengraph.githubassets.com/1e40e726d97c0c0d274082bb995453724bf9f30a657c025bc63ac58a4787017e/Piranha91/NPC-Plugin-Chooser-2"
+openGraphImageUrl: "https://opengraph.githubassets.com/9e5c08be7fecd14a1baeaa5f6557e0b24bf8a29b3e39369aff316c6f43d6b277/Piranha91/NPC-Plugin-Chooser-2"
 postedAt: "2026-10-31T10:02:23.169Z"
 ---
 

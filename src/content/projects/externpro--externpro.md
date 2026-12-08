@@ -10,7 +10,7 @@ languagePcts: [72, 21]
 topics: ["attestation", "build-pipelines", "cmake", "continuous-integration", "cross-platform", "dependency-graphs", "dev-container", "docker", "docker-compose", "extensible"]
 stars: 6
 forks: 6
-openIssues: 79
+openIssues: 81
 closedIssues: 282
 watchers: 5
 contributors: 2

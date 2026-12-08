@@ -11,13 +11,13 @@ languagePcts: [99]
 topics: ["database", "database-migrations", "database-schema", "database-tools", "mariadb", "migration-tool", "mysql", "sqlite", "clickhouse", "schema-migration"]
 stars: 22
 forks: 3
-openIssues: 29
+openIssues: 38
 closedIssues: 1979
 watchers: 0
 contributors: 4
 recentReleases: 4
 createdAt: "2025-06-01T23:22:06Z"
-lastCommitAt: "2026-12-08T12:46:05Z"
+lastCommitAt: "2026-12-08T15:24:58Z"
 lastReleaseAt: "2026-09-22T21:57:50Z"
 status: "thriving"
 tags: ["hidden_gem"]
@@ -45,7 +45,7 @@ schemas, it compares a desired schema with a live database and either writes
 versioned migrations or applies an approved plan directly. For inference state,
 it builds a candidate generation beside the active one, calls an external
 embedding endpoint, verifies the result, and switches consumers with a rollback
-path.
+path. Ptah is pronounced **puh-TAH** (/pəˈtɑː/).
 
 The command-line interface runs without a Go toolchain, and the same planning
 components are available as Go packages.

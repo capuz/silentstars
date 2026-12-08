@@ -16,13 +16,13 @@ watchers: 1
 contributors: 66
 recentReleases: 3
 createdAt: "2025-09-09T09:52:08Z"
-lastCommitAt: "2026-12-08T13:01:11Z"
+lastCommitAt: "2026-12-08T16:46:40Z"
 lastReleaseAt: "2026-10-29T14:05:09Z"
 status: "thriving"
 tags: ["needs_contributors", "hidden_gem", "fork_magnet"]
 healthScore: 92
 undervaluedScore: 94
-maintainers: ["NicolasFussberger", "MilanTripkovic02", "eclipse-score-bot"]
+maintainers: ["NicolasFussberger", "eclipse-score-bot", "MilanTripkovic02"]
 openGraphImageUrl: "https://opengraph.githubassets.com/c63927cbbfa5bb1a8c6fc1eec9932366785b43731cf476207acffde1c07f5295/eclipse-score/lifecycle"
 postedAt: "2026-08-31T10:05:29.134Z"
 ---

@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-08T13:51:07.207Z",
+  "collectedAt": "2026-12-08T18:07:14.133Z",
   "projects": [
     {
       "repo": "Code-Society-Lab/matrixpy",
@@ -55,114 +55,9 @@
       ]
     },
     {
-      "repo": "Huerte/algo-solutions",
-      "slug": "huerte--algo-solutions",
-      "lastCommitAt": "2026-12-08T13:43:31Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true,
-        "approxKloc": 18
-      },
-      "goodFirstIssueCount": 9,
-      "issues": [
-        {
-          "number": 539,
-          "title": "Add a one-line docstring to any Python solution (5 min)",
-          "url": "https://github.com/Huerte/algo-solutions/issues/539",
-          "kind": "good first issue",
-          "createdAt": "2026-12-08T13:43:26Z",
-          "comments": 0
-        },
-        {
-          "number": 537,
-          "title": "Translate an existing Python solution into another language",
-          "url": "https://github.com/Huerte/algo-solutions/issues/537",
-          "kind": "good first issue",
-          "createdAt": "2026-12-08T11:39:09Z",
-          "comments": 0
-        },
-        {
-          "number": 535,
-          "title": "Help document programming problem solutions - no coding required",
-          "url": "https://github.com/Huerte/algo-solutions/issues/535",
-          "kind": "good first issue",
-          "createdAt": "2026-12-08T11:38:50Z",
-          "comments": 0
-        },
-        {
-          "number": 523,
-          "title": "Add missing Difficulty headers to remaining solution files",
-          "url": "https://github.com/Huerte/algo-solutions/issues/523",
-          "kind": "good first issue",
-          "createdAt": "2026-12-04T21:27:09Z",
-          "comments": 0
-        },
-        {
-          "number": 520,
-          "title": "Add difficulty rank for Keypad Phone Simulator (practice122.py)",
-          "url": "https://github.com/Huerte/algo-solutions/issues/520",
-          "kind": "good first issue",
-          "createdAt": "2026-12-04T21:27:02Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "Flurit/applygate",
-      "slug": "flurit--applygate",
-      "lastCommitAt": "2026-12-08T13:43:07Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true
-      },
-      "goodFirstIssueCount": 5,
-      "issues": [
-        {
-          "number": 52,
-          "title": "Add applygate to the aqua registry (aqua and mise installs)",
-          "url": "https://github.com/Flurit/applygate/issues/52",
-          "kind": "good first issue",
-          "createdAt": "2026-10-30T10:50:57Z",
-          "comments": 0
-        },
-        {
-          "number": 51,
-          "title": "docs/ci.md: add an Atlantis custom workflow example",
-          "url": "https://github.com/Flurit/applygate/issues/51",
-          "kind": "good first issue",
-          "createdAt": "2026-10-30T10:50:55Z",
-          "comments": 0
-        },
-        {
-          "number": 50,
-          "title": "docs/ci.md: add a GitLab CI example",
-          "url": "https://github.com/Flurit/applygate/issues/50",
-          "kind": "good first issue",
-          "createdAt": "2026-10-30T10:50:53Z",
-          "comments": 0
-        },
-        {
-          "number": 49,
-          "title": "Recognise Google Cloud and Azure SDKs in Python and Node bodies",
-          "url": "https://github.com/Flurit/applygate/issues/49",
-          "kind": "good first issue",
-          "createdAt": "2026-10-30T10:50:51Z",
-          "comments": 0
-        },
-        {
-          "number": 48,
-          "title": "Add missing AWS stateful resource types to the plan gate",
-          "url": "https://github.com/Flurit/applygate/issues/48",
-          "kind": "good first issue",
-          "createdAt": "2026-10-30T10:50:47Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "Human-Cognome-Project/human-cognome-project",
       "slug": "human-cognome-project--human-cognome-project",
-      "lastCommitAt": "2026-12-01T17:57:12Z",
+      "lastCommitAt": "2026-12-08T17:06:47Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true
@@ -190,7 +85,7 @@
     {
       "repo": "eclipse-score/lifecycle",
       "slug": "eclipse-score--lifecycle",
-      "lastCommitAt": "2026-12-08T13:01:11Z",
+      "lastCommitAt": "2026-12-08T16:46:40Z",
       "signals": {
         "outsidePRsMerged": 29,
         "outsidePRsCapped": false
@@ -284,38 +179,140 @@
       ]
     },
     {
-      "repo": "hivecommons/hive",
-      "slug": "hivecommons--hive",
-      "lastCommitAt": "2026-12-08T13:42:56Z",
+      "repo": "ErBharatMalhotra/open-source-ai-radar",
+      "slug": "erbharatmalhotra--open-source-ai-radar",
+      "lastCommitAt": "2026-12-08T17:59:39Z",
       "signals": {
-        "outsidePRsMerged": 14,
+        "outsidePRsMerged": 28,
+        "outsidePRsCapped": false,
+        "approxKloc": 16
+      },
+      "goodFirstIssueCount": 6,
+      "issues": [
+        {
+          "number": 6,
+          "title": "Add CONTRIBUTING.md with setup and PR guidelines",
+          "url": "https://github.com/ErBharatMalhotra/open-source-ai-radar/issues/6",
+          "kind": "good first issue",
+          "createdAt": "2026-11-02T08:12:50Z",
+          "comments": 0
+        },
+        {
+          "number": 5,
+          "title": "Add FAQ documentation covering common contributor questions",
+          "url": "https://github.com/ErBharatMalhotra/open-source-ai-radar/issues/5",
+          "kind": "good first issue",
+          "createdAt": "2026-11-02T08:12:23Z",
+          "comments": 0
+        },
+        {
+          "number": 4,
+          "title": "Document scoring formula with a real worked example",
+          "url": "https://github.com/ErBharatMalhotra/open-source-ai-radar/issues/4",
+          "kind": "good first issue",
+          "createdAt": "2026-11-02T08:12:16Z",
+          "comments": 0
+        },
+        {
+          "number": 3,
+          "title": "Add velocity-only badge variant generator",
+          "url": "https://github.com/ErBharatMalhotra/open-source-ai-radar/issues/3",
+          "kind": "good first issue",
+          "createdAt": "2026-11-02T08:12:09Z",
+          "comments": 0
+        },
+        {
+          "number": 2,
+          "title": "Improve MCP category keywords and topics in config",
+          "url": "https://github.com/ErBharatMalhotra/open-source-ai-radar/issues/2",
+          "kind": "good first issue",
+          "createdAt": "2026-11-02T08:11:12Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "containerbase/base",
+      "slug": "containerbase--base",
+      "lastCommitAt": "2026-12-08T16:09:30Z",
+      "signals": {
+        "outsidePRsMerged": 26,
+        "outsidePRsCapped": false,
+        "approxKloc": 50
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 1,
+          "title": "OpenShift compatibility",
+          "url": "https://github.com/containerbase/base/issues/1",
+          "kind": "help wanted",
+          "createdAt": "2021-03-22T12:51:02Z",
+          "comments": 2
+        }
+      ]
+    },
+    {
+      "repo": "escoffier-labs/brigadestack",
+      "slug": "escoffier-labs--brigadestack",
+      "lastCommitAt": "2026-12-08T17:47:40Z",
+      "signals": {
+        "outsidePRsMerged": 20,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 9,
+      "issues": [
+        {
+          "number": 3496,
+          "title": "Test JSONL validation line numbers across blank lines",
+          "url": "https://github.com/escoffier-labs/brigadestack/issues/3496",
+          "kind": "good first issue",
+          "createdAt": "2026-12-08T17:44:48Z",
+          "comments": 0
+        },
+        {
+          "number": 3495,
+          "title": "Reject an empty ID when showing a context pack",
+          "url": "https://github.com/escoffier-labs/brigadestack/issues/3495",
+          "kind": "good first issue",
+          "createdAt": "2026-12-08T17:42:50Z",
+          "comments": 0
+        },
+        {
+          "number": 3476,
+          "title": "Show how to find a dismissed import in the local inbox",
+          "url": "https://github.com/escoffier-labs/brigadestack/issues/3476",
+          "kind": "good first issue",
+          "createdAt": "2026-12-08T15:44:07Z",
+          "comments": 0
+        },
+        {
+          "number": 1619,
+          "title": "[P1] docs(evidence): define identity, historical trust and audit acceptance boundaries",
+          "url": "https://github.com/escoffier-labs/brigadestack/issues/1619",
+          "kind": "help wanted",
+          "createdAt": "2026-10-06T23:19:29Z",
+          "comments": 2
+        }
+      ]
+    },
+    {
+      "repo": "itsflownium/mercury-hermes-rust-rewrite",
+      "slug": "itsflownium--mercury-hermes-rust-rewrite",
+      "lastCommitAt": "2026-12-08T18:02:28Z",
+      "signals": {
+        "outsidePRsMerged": 13,
         "outsidePRsCapped": false
       },
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 21298,
-          "title": "📝 RFC: Dashboard overhaul: a mobile-first shell now, and spikes to decide on a component framework",
-          "url": "https://github.com/hivecommons/hive/issues/21298",
+          "number": 103,
+          "title": "Support supervised headless startup and restart",
+          "url": "https://github.com/itsflownium/mercury-hermes-rust-rewrite/issues/103",
           "kind": "help wanted",
-          "createdAt": "2026-12-04T03:51:47Z",
-          "comments": 5
-        },
-        {
-          "number": 21410,
-          "title": "🌱 Betty spike B: on-device Parakeet transcription in the desktop companion (from Meetily)",
-          "url": "https://github.com/hivecommons/hive/issues/21410",
-          "kind": "help wanted",
-          "createdAt": "2026-12-04T19:02:18Z",
-          "comments": 0
-        },
-        {
-          "number": 17091,
-          "title": "📝 RFC: v7 - Hive for teams (shared sessions, org policy, multi-forge, entitlements, audit)",
-          "url": "https://github.com/hivecommons/hive/issues/17091",
-          "kind": "help wanted",
-          "createdAt": "2026-11-07T19:48:28Z",
-          "comments": 0
+          "createdAt": "2026-12-02T06:18:04Z",
+          "comments": 1
         }
       ]
     },
@@ -336,6 +333,70 @@
           "url": "https://github.com/GRTLCollaboration/GRTeclyn/issues/199",
           "kind": "help wanted",
           "createdAt": "2026-08-11T11:30:43Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "emmertex/chromaforge",
+      "slug": "emmertex--chromaforge",
+      "lastCommitAt": "2026-12-08T18:02:21Z",
+      "signals": {
+        "outsidePRsMerged": 9,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 491,
+          "title": "GPU-accelerated ML inference backend",
+          "url": "https://github.com/emmertex/chromaforge/issues/491",
+          "kind": "help wanted",
+          "createdAt": "2026-10-25T04:21:52Z",
+          "comments": 1
+        },
+        {
+          "number": 490,
+          "title": "AI: orientation detection and auto-rotation",
+          "url": "https://github.com/emmertex/chromaforge/issues/490",
+          "kind": "help wanted",
+          "createdAt": "2026-10-25T04:21:50Z",
+          "comments": 1
+        },
+        {
+          "number": 488,
+          "title": "AI: aesthetic quality score",
+          "url": "https://github.com/emmertex/chromaforge/issues/488",
+          "kind": "help wanted",
+          "createdAt": "2026-10-25T04:21:46Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "agent360dev/browser-mcp",
+      "slug": "agent360dev--browser-mcp",
+      "lastCommitAt": "2026-12-08T18:02:01Z",
+      "signals": {
+        "outsidePRsMerged": 8,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 3,
+      "issues": [
+        {
+          "number": 124,
+          "title": "Register with Claude Desktop in `npx @agent360/browser-mcp install`",
+          "url": "https://github.com/agent360dev/browser-mcp/issues/124",
+          "kind": "good first issue",
+          "createdAt": "2026-11-26T00:27:10Z",
+          "comments": 0
+        },
+        {
+          "number": 123,
+          "title": "Add an install page for Claude Desktop",
+          "url": "https://github.com/agent360dev/browser-mcp/issues/123",
+          "kind": "good first issue",
+          "createdAt": "2026-11-26T00:27:03Z",
           "comments": 0
         }
       ]
@@ -395,7 +456,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-08T13:45:44Z",
+      "lastCommitAt": "2026-12-08T17:58:26Z",
       "signals": {
         "outsidePRsMerged": 6,
         "outsidePRsCapped": false
@@ -415,7 +476,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-08T13:45:44Z",
+      "lastCommitAt": "2026-12-08T17:58:26Z",
       "signals": {
         "outsidePRsMerged": 6,
         "outsidePRsCapped": false
@@ -435,7 +496,7 @@
     {
       "repo": "farena-ai/noetrel",
       "slug": "farena-ai--noetrel",
-      "lastCommitAt": "2026-12-08T12:40:45Z",
+      "lastCommitAt": "2026-12-08T14:21:37Z",
       "signals": {
         "outsidePRsMerged": 5,
         "outsidePRsCapped": false
@@ -469,45 +530,94 @@
       ]
     },
     {
-      "repo": "supermhel/fengarde",
-      "slug": "supermhel--fengarde",
-      "lastCommitAt": "2026-12-08T13:45:42Z",
+      "repo": "newmathphys/kern",
+      "slug": "newmathphys--kern",
+      "lastCommitAt": "2026-12-08T18:00:36Z",
       "signals": {
-        "outsidePRsMerged": 4,
+        "outsidePRsMerged": 3,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 1,
+      "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 298,
-          "title": "[parser] HTTP proxy / web-gateway access log (Squid native format first)",
-          "url": "https://github.com/supermhel/fengarde/issues/298",
+          "number": 51,
+          "title": "Help wanted: 5-minute clean-room pilot (T7) — send one log, done",
+          "url": "https://github.com/newmathphys/kern/issues/51",
+          "kind": "help wanted",
+          "createdAt": "2026-11-26T19:17:40Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
+      "repo": "yangheng95/opencorvus",
+      "slug": "yangheng95--opencorvus",
+      "lastCommitAt": "2026-12-08T17:54:52Z",
+      "signals": {
+        "outsidePRsMerged": 3,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 31,
+          "title": "[Help wanted] Validate v0.0.63-beta CLI startup on Linux or macOS",
+          "url": "https://github.com/yangheng95/opencorvus/issues/31",
+          "kind": "help wanted",
+          "createdAt": "2026-09-09T17:12:47Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
+      "repo": "DashDashDesign/Kara",
+      "slug": "dashdashdesign--kara",
+      "lastCommitAt": "2026-12-08T18:03:12Z",
+      "signals": {
+        "outsidePRsMerged": 2,
+        "outsidePRsCapped": false,
+        "approxKloc": 22
+      },
+      "goodFirstIssueCount": 6,
+      "issues": [
+        {
+          "number": 13,
+          "title": "Add more image providers",
+          "url": "https://github.com/DashDashDesign/Kara/issues/13",
           "kind": "good first issue",
-          "createdAt": "2026-12-08T13:45:53Z",
+          "createdAt": "2026-10-31T10:27:28Z",
+          "comments": 2
+        },
+        {
+          "number": 21,
+          "title": "Save the settings inside the downloaded image, and restore them from it",
+          "url": "https://github.com/DashDashDesign/Kara/issues/21",
+          "kind": "good first issue",
+          "createdAt": "2026-11-02T10:51:58Z",
           "comments": 0
         },
         {
-          "number": 301,
-          "title": "[parser] Custom JSON: configurable field mapping (design first)",
-          "url": "https://github.com/supermhel/fengarde/issues/301",
-          "kind": "help wanted",
-          "createdAt": "2026-12-08T13:45:59Z",
+          "number": 12,
+          "title": "Add Krea 2 Turbo",
+          "url": "https://github.com/DashDashDesign/Kara/issues/12",
+          "kind": "good first issue",
+          "createdAt": "2026-10-31T10:27:26Z",
           "comments": 0
         },
         {
-          "number": 300,
-          "title": "[parser] SNMP traps and poll results (mapping proposal first)",
-          "url": "https://github.com/supermhel/fengarde/issues/300",
-          "kind": "help wanted",
-          "createdAt": "2026-12-08T13:45:57Z",
+          "number": 11,
+          "title": "Transparent background for Qwen-Image 2.1",
+          "url": "https://github.com/DashDashDesign/Kara/issues/11",
+          "kind": "good first issue",
+          "createdAt": "2026-10-31T10:27:25Z",
           "comments": 0
         },
         {
-          "number": 299,
-          "title": "[parser] NetFlow / IPFIX flow records",
-          "url": "https://github.com/supermhel/fengarde/issues/299",
-          "kind": "help wanted",
-          "createdAt": "2026-12-08T13:45:55Z",
+          "number": 8,
+          "title": "More translations",
+          "url": "https://github.com/DashDashDesign/Kara/issues/8",
+          "kind": "good first issue",
+          "createdAt": "2026-10-31T10:27:21Z",
           "comments": 0
         }
       ]
@@ -515,7 +625,7 @@
     {
       "repo": "JSONbored/metagraphed",
       "slug": "jsonbored--metagraphed",
-      "lastCommitAt": "2026-12-08T13:26:20Z",
+      "lastCommitAt": "2026-12-08T13:55:09Z",
       "signals": {
         "outsidePRsMerged": 2,
         "outsidePRsCapped": false
@@ -543,7 +653,7 @@
     {
       "repo": "grelinfo/grelmicro",
       "slug": "grelinfo--grelmicro",
-      "lastCommitAt": "2026-12-08T09:57:37Z",
+      "lastCommitAt": "2026-12-08T16:58:47Z",
       "signals": {
         "outsidePRsMerged": 2,
         "outsidePRsCapped": false
@@ -564,58 +674,6 @@
           "url": "https://github.com/grelinfo/grelmicro/issues/756",
           "kind": "help wanted",
           "createdAt": "2026-08-16T14:22:14Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "velocityzen/Plays",
-      "slug": "velocityzen--plays",
-      "lastCommitAt": "2026-12-08T05:08:42Z",
-      "signals": {
-        "outsidePRsMerged": 2,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 7,
-          "title": "Linux: a window sent to a TV keeps its sound instead of playing through the TV",
-          "url": "https://github.com/velocityzen/Plays/issues/7",
-          "kind": "help wanted",
-          "createdAt": "2026-12-05T00:28:59Z",
-          "comments": 0
-        },
-        {
-          "number": 6,
-          "title": "Linux: show HDR brighter than SDR white on Wayland",
-          "url": "https://github.com/velocityzen/Plays/issues/6",
-          "kind": "help wanted",
-          "createdAt": "2026-12-05T00:04:42Z",
-          "comments": 0
-        },
-        {
-          "number": 5,
-          "title": "Linux: draw VA-API decoded frames without copying them back (DMA-BUF)",
-          "url": "https://github.com/velocityzen/Plays/issues/5",
-          "kind": "help wanted",
-          "createdAt": "2026-12-05T00:04:41Z",
-          "comments": 0
-        },
-        {
-          "number": 4,
-          "title": "Linux: blend a cast's subtitles on the GPU (VA-API and NVENC)",
-          "url": "https://github.com/velocityzen/Plays/issues/4",
-          "kind": "help wanted",
-          "createdAt": "2026-12-05T00:04:40Z",
-          "comments": 0
-        },
-        {
-          "number": 3,
-          "title": "Linux: check casting with real devices",
-          "url": "https://github.com/velocityzen/Plays/issues/3",
-          "kind": "help wanted",
-          "createdAt": "2026-12-05T00:04:38Z",
           "comments": 0
         }
       ]
@@ -698,50 +756,6 @@
       ]
     },
     {
-      "repo": "Fangx-AI/geo-doctor",
-      "slug": "fangx-ai--geo-doctor",
-      "lastCommitAt": "2026-12-08T13:43:16Z",
-      "signals": {
-        "outsidePRsMerged": 1,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 2,
-      "issues": [
-        {
-          "number": 28,
-          "title": "实测安装：Claude Code、Codex、Cursor、Kimi Code、TRAE 能不能一句话装好",
-          "url": "https://github.com/Fangx-AI/geo-doctor/issues/28",
-          "kind": "good first issue",
-          "createdAt": "2026-10-19T07:06:06Z",
-          "comments": 1
-        },
-        {
-          "number": 30,
-          "title": "把 GEO 实战手册翻译成英文",
-          "url": "https://github.com/Fangx-AI/geo-doctor/issues/30",
-          "kind": "good first issue",
-          "createdAt": "2026-10-19T07:06:07Z",
-          "comments": 2
-        },
-        {
-          "number": 31,
-          "title": "收集各家 AI 的引用来源实测",
-          "url": "https://github.com/Fangx-AI/geo-doctor/issues/31",
-          "kind": "help wanted",
-          "createdAt": "2026-10-19T07:06:08Z",
-          "comments": 1
-        },
-        {
-          "number": 29,
-          "title": "geo-probe 真实 API 实测：DeepSeek、千问、Kimi、豆包",
-          "url": "https://github.com/Fangx-AI/geo-doctor/issues/29",
-          "kind": "help wanted",
-          "createdAt": "2026-10-19T07:06:06Z",
-          "comments": 1
-        }
-      ]
-    },
-    {
       "repo": "MeshLive/meshlive-android",
       "slug": "meshlive--meshlive-android",
       "lastCommitAt": "2026-11-16T12:13:28Z",
@@ -807,36 +821,8 @@
       ]
     },
     {
-      "repo": "devmogged/moddedMC-rust",
-      "slug": "devmogged--moddedmc-rust",
-      "lastCommitAt": "2026-12-08T13:45:35Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 2,
-      "issues": [
-        {
-          "number": 2607,
-          "title": "Create: correct worn Engineer's Goggles inventory-preview attachment",
-          "url": "https://github.com/devmogged/moddedMC-rust/issues/2607",
-          "kind": "good first issue",
-          "createdAt": "2026-12-08T07:09:38Z",
-          "comments": 0
-        },
-        {
-          "number": 2533,
-          "title": "Fix scenario archive selection overriding explicit ModsDirectory",
-          "url": "https://github.com/devmogged/moddedMC-rust/issues/2533",
-          "kind": "good first issue",
-          "createdAt": "2026-12-07T20:06:16Z",
-          "comments": 1
-        }
-      ]
-    },
-    {
-      "repo": "JinPen-G/Zelo",
-      "slug": "jinpen-g--zelo",
+      "repo": "jenssenc/Zelo",
+      "slug": "jenssenc--zelo",
       "lastCommitAt": "2026-12-08T02:17:11Z",
       "signals": {
         "outsidePRsMerged": 0,
@@ -847,7 +833,7 @@
         {
           "number": 6,
           "title": "[good first issue] Add an English guide for the Tickets admin example / 补充工单后台英文说明",
-          "url": "https://github.com/JinPen-G/Zelo/issues/6",
+          "url": "https://github.com/jenssenc/Zelo/issues/6",
           "kind": "good first issue",
           "createdAt": "2026-11-26T05:50:16Z",
           "comments": 0
@@ -855,7 +841,7 @@
         {
           "number": 5,
           "title": "[good first issue] Clarify zero-Core MySQL setup / 补齐零 Core MySQL 配置说明",
-          "url": "https://github.com/JinPen-G/Zelo/issues/5",
+          "url": "https://github.com/jenssenc/Zelo/issues/5",
           "kind": "good first issue",
           "createdAt": "2026-11-26T05:49:29Z",
           "comments": 0
@@ -986,53 +972,22 @@
       ]
     },
     {
-      "repo": "rubyforgood/awbw",
-      "slug": "rubyforgood--awbw",
-      "lastCommitAt": "2026-12-08T13:34:30Z",
+      "repo": "jiaqing77cn/levogat-ai-api",
+      "slug": "jiaqing77cn--levogat-ai-api",
+      "lastCommitAt": "2026-12-08T17:58:37Z",
       "signals": {
         "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
+        "outsidePRsCapped": false,
+        "approxKloc": 1
       },
-      "goodFirstIssueCount": 0,
+      "goodFirstIssueCount": 1,
       "issues": [
         {
-          "number": 136,
-          "title": "Annual Evaluations Form for actively-affiliated Organizations",
-          "url": "https://github.com/rubyforgood/awbw/issues/136",
-          "kind": "help wanted",
-          "createdAt": "2025-09-13T17:07:49Z",
-          "comments": 2
-        },
-        {
-          "number": 281,
-          "title": "Add superfacilitator role to user so they can create and edit their own Workshops",
-          "url": "https://github.com/rubyforgood/awbw/issues/281",
-          "kind": "help wanted",
-          "createdAt": "2025-10-17T00:39:48Z",
-          "comments": 0
-        },
-        {
-          "number": 347,
-          "title": "Add dynamic selections to Organization form",
-          "url": "https://github.com/rubyforgood/awbw/issues/347",
-          "kind": "help wanted",
-          "createdAt": "2025-11-13T14:50:13Z",
-          "comments": 0
-        },
-        {
-          "number": 528,
-          "title": "Support SMS for notifications",
-          "url": "https://github.com/rubyforgood/awbw/issues/528",
-          "kind": "help wanted",
-          "createdAt": "2025-11-28T15:08:37Z",
-          "comments": 1
-        },
-        {
-          "number": 742,
-          "title": "Re-enable test for Workshops/new in workshops_categories_and_sectors_spec.rb:9",
-          "url": "https://github.com/rubyforgood/awbw/issues/742",
-          "kind": "help wanted",
-          "createdAt": "2026-01-20T15:13:15Z",
+          "number": 3,
+          "title": "📚 文档：添加更多工具接入教程（Cursor/Cline/Roo Code）",
+          "url": "https://github.com/jiaqing77cn/levogat-ai-api/issues/3",
+          "kind": "good first issue",
+          "createdAt": "2026-07-21T03:34:01Z",
           "comments": 0
         }
       ]

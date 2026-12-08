@@ -9,8 +9,8 @@ language: "Rust"
 languages: ["Rust", "TypeScript"]
 languagePcts: [46, 30]
 topics: ["local-first", "tauri", "infinite-canvas", "pkm", "mcp", "note-taking", "notebooklm-alternative", "obsidian-alternative", "heptabase-alternative", "ai-knowledge-base"]
-stars: 170
-forks: 13
+stars: 175
+forks: 14
 openIssues: 2
 closedIssues: 3
 watchers: 1
@@ -21,12 +21,13 @@ lastCommitAt: "2026-12-08T06:59:28Z"
 lastReleaseAt: "2026-11-12T00:00:15Z"
 status: "thriving"
 tags: ["release_machine"]
-healthScore: 91
-undervaluedScore: 33
+healthScore: 90
+undervaluedScore: 32
 maintainers: ["madebyzan", "dependabot[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/09a7f13cde070cef7f675ee2e98d66d86f7b11a0920103752880480e9d52b60c/madebyzan/knovum"
+openGraphImageUrl: "https://opengraph.githubassets.com/071cf5c0900e333aeb849f676054312c5550299b2cb2cb4062fb01c755b03ef5/madebyzan/knovum"
 discussionCount: 0
 promoted: true
+postedAt: "2026-12-08T13:56:01.458Z"
 ---
 
 A local-first AI workspace for research, learning, and creation.

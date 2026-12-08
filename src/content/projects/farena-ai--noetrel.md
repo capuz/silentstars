@@ -17,7 +17,7 @@ watchers: 0
 contributors: 5
 recentReleases: 10
 createdAt: "2026-10-28T03:17:03Z"
-lastCommitAt: "2026-12-08T12:40:45Z"
+lastCommitAt: "2026-12-08T14:21:37Z"
 lastReleaseAt: "2026-10-29T02:48:43Z"
 status: "newborn"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine"]
@@ -36,4 +36,4 @@ Run local models (Ollama, vLLM, llama.cpp), cloud APIs, or the Claude, ChatGPT, 
 git clone https://github.com/farena-ai/noetrel && cd noetrel && sudo docker compose up -d
 ```
 
-> **Status:** 4.8.2, [Live Spaces Theming, Real Glowing Living Memory Graph, Group Chat Model Pickers, Today Tile Visuals & Companion Predictive Text](https://github.com/farena-ai/noetrel/releases/tag/v4.8.2). Makes Spaces immediately transform live theme accents, wires real `app.memory` nodes with labels & click-to-inspect into the Living Memory Graph, populates per-companion Group Chat model pickers via `/api/models/available`, upgrades `#today .td-tile` visual craft, and inherits predictive responses across secondary companions.
+> **Status:** 4.8.4, [Live Spaces Theming, Real Glowing Living Memory Graph, Group Chat Model Pickers, Today Tile Visuals & Companion Predictive Text](https://github.com/farena-ai/noetrel/releases/tag/v4.8.4). Makes Spaces immediately transform live theme accents, wires real `app.memory` nodes with labels & click-to-inspect into the Living Memory Graph, populates per-companion Group Chat model pickers via `/api/models/available`, upgrades `#today .td-tile` visual craft, and inherits predictive responses across secondary companions.
