@@ -17,16 +17,15 @@ watchers: 0
 contributors: 3
 recentReleases: 10
 createdAt: "2026-10-26T02:25:02Z"
-lastCommitAt: "2026-12-08T16:20:50Z"
+lastCommitAt: "2026-12-09T09:22:38Z"
 lastReleaseAt: "2026-11-08T03:00:10Z"
 status: "newborn"
 tags: ["hidden_gem", "funded", "release_machine"]
-healthScore: 95
+healthScore: 94
 undervaluedScore: 39
 maintainers: ["itbelikethatbruh", "claude", "codebuff-team"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1433815400/6de89e92-1acb-478c-a252-47b9b228ac3a"
 fundingLinks: ["KO_FI:https://ko-fi.com/mkcinema"]
-promoted: true
 postedAt: "2026-11-11T17:36:20.558Z"
 ---
 

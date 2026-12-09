@@ -1,10 +1,10 @@
 {
-  "collectedAt": "2026-12-08T18:07:14.133Z",
+  "collectedAt": "2026-12-09T17:18:16.978Z",
   "projects": [
     {
       "repo": "Code-Society-Lab/matrixpy",
       "slug": "code-society-lab--matrixpy",
-      "lastCommitAt": "2026-12-08T00:21:02Z",
+      "lastCommitAt": "2026-12-08T18:14:04Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true,
@@ -29,6 +29,14 @@
           "comments": 1
         },
         {
+          "number": 107,
+          "title": "Check: `can_redact`",
+          "url": "https://github.com/Code-Society-Lab/matrixpy/issues/107",
+          "kind": "good first issue",
+          "createdAt": "2026-07-04T22:18:52Z",
+          "comments": 0
+        },
+        {
           "number": 106,
           "title": "Check: `can_invite`",
           "url": "https://github.com/Code-Society-Lab/matrixpy/issues/106",
@@ -43,13 +51,42 @@
           "kind": "good first issue",
           "createdAt": "2026-07-04T09:03:38Z",
           "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "FreshCode-Org/freshdata",
+      "slug": "freshcode-org--freshdata",
+      "lastCommitAt": "2026-12-09T17:14:58Z",
+      "signals": {
+        "outsidePRsMerged": 30,
+        "outsidePRsCapped": true,
+        "approxKloc": 9
+      },
+      "goodFirstIssueCount": 2,
+      "issues": [
+        {
+          "number": 532,
+          "title": "feat(polars): Wire fused streaming aggregation from polars_engine into PolarsBackend",
+          "url": "https://github.com/FreshCode-Org/freshdata/issues/532",
+          "kind": "good first issue",
+          "createdAt": "2026-11-11T09:10:12Z",
+          "comments": 0
         },
         {
-          "number": 96,
-          "title": "Pre-defined Checks",
-          "url": "https://github.com/Code-Society-Lab/matrixpy/issues/96",
-          "kind": "good first issue",
-          "createdAt": "2026-07-04T07:51:29Z",
+          "number": 534,
+          "title": "fix(core): Track column name identity mapping deterministically across CleanPlan stages",
+          "url": "https://github.com/FreshCode-Org/freshdata/issues/534",
+          "kind": "help wanted",
+          "createdAt": "2026-11-11T09:10:37Z",
+          "comments": 0
+        },
+        {
+          "number": 531,
+          "title": "refactor(core): Unify ActionRecord, CleanPlan, and CleanReport schemas across _core and polars_engine",
+          "url": "https://github.com/FreshCode-Org/freshdata/issues/531",
+          "kind": "help wanted",
+          "createdAt": "2026-11-11T09:09:53Z",
           "comments": 0
         }
       ]
@@ -57,7 +94,7 @@
     {
       "repo": "Human-Cognome-Project/human-cognome-project",
       "slug": "human-cognome-project--human-cognome-project",
-      "lastCommitAt": "2026-12-08T17:06:47Z",
+      "lastCommitAt": "2026-12-08T23:01:37Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true
@@ -83,15 +120,59 @@
       ]
     },
     {
+      "repo": "ldbumble/taskuary",
+      "slug": "ldbumble--taskuary",
+      "lastCommitAt": "2026-12-09T17:15:17Z",
+      "signals": {
+        "outsidePRsMerged": 30,
+        "outsidePRsCapped": true
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 258,
+          "title": "Industry packs: write packs for more industries (legal, construction, accounting, ...)",
+          "url": "https://github.com/ldbumble/taskuary/issues/258",
+          "kind": "help wanted",
+          "createdAt": "2026-10-16T15:57:49Z",
+          "comments": 4
+        },
+        {
+          "number": 267,
+          "title": "Help wanted: new connectors and larger features",
+          "url": "https://github.com/ldbumble/taskuary/issues/267",
+          "kind": "help wanted",
+          "createdAt": "2026-10-21T19:21:18Z",
+          "comments": 0
+        },
+        {
+          "number": 171,
+          "title": "Zulip or Signal as a messaging connector",
+          "url": "https://github.com/ldbumble/taskuary/issues/171",
+          "kind": "help wanted",
+          "createdAt": "2026-10-12T01:58:12Z",
+          "comments": 3
+        }
+      ]
+    },
+    {
       "repo": "eclipse-score/lifecycle",
       "slug": "eclipse-score--lifecycle",
-      "lastCommitAt": "2026-12-08T16:46:40Z",
+      "lastCommitAt": "2026-12-09T13:27:59Z",
       "signals": {
         "outsidePRsMerged": 29,
         "outsidePRsCapped": false
       },
       "goodFirstIssueCount": 7,
       "issues": [
+        {
+          "number": 986,
+          "title": "Rename `pop_event` function to `WaitForActivation` in tests",
+          "url": "https://github.com/eclipse-score/lifecycle/issues/986",
+          "kind": "good first issue",
+          "createdAt": "2026-11-11T14:21:37Z",
+          "comments": 7
+        },
         {
           "number": 329,
           "title": "Mocks for lifecycle",
@@ -179,139 +260,49 @@
       ]
     },
     {
-      "repo": "ErBharatMalhotra/open-source-ai-radar",
-      "slug": "erbharatmalhotra--open-source-ai-radar",
-      "lastCommitAt": "2026-12-08T17:59:39Z",
-      "signals": {
-        "outsidePRsMerged": 28,
-        "outsidePRsCapped": false,
-        "approxKloc": 16
-      },
-      "goodFirstIssueCount": 6,
-      "issues": [
-        {
-          "number": 6,
-          "title": "Add CONTRIBUTING.md with setup and PR guidelines",
-          "url": "https://github.com/ErBharatMalhotra/open-source-ai-radar/issues/6",
-          "kind": "good first issue",
-          "createdAt": "2026-11-02T08:12:50Z",
-          "comments": 0
-        },
-        {
-          "number": 5,
-          "title": "Add FAQ documentation covering common contributor questions",
-          "url": "https://github.com/ErBharatMalhotra/open-source-ai-radar/issues/5",
-          "kind": "good first issue",
-          "createdAt": "2026-11-02T08:12:23Z",
-          "comments": 0
-        },
-        {
-          "number": 4,
-          "title": "Document scoring formula with a real worked example",
-          "url": "https://github.com/ErBharatMalhotra/open-source-ai-radar/issues/4",
-          "kind": "good first issue",
-          "createdAt": "2026-11-02T08:12:16Z",
-          "comments": 0
-        },
-        {
-          "number": 3,
-          "title": "Add velocity-only badge variant generator",
-          "url": "https://github.com/ErBharatMalhotra/open-source-ai-radar/issues/3",
-          "kind": "good first issue",
-          "createdAt": "2026-11-02T08:12:09Z",
-          "comments": 0
-        },
-        {
-          "number": 2,
-          "title": "Improve MCP category keywords and topics in config",
-          "url": "https://github.com/ErBharatMalhotra/open-source-ai-radar/issues/2",
-          "kind": "good first issue",
-          "createdAt": "2026-11-02T08:11:12Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "containerbase/base",
-      "slug": "containerbase--base",
-      "lastCommitAt": "2026-12-08T16:09:30Z",
-      "signals": {
-        "outsidePRsMerged": 26,
-        "outsidePRsCapped": false,
-        "approxKloc": 50
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 1,
-          "title": "OpenShift compatibility",
-          "url": "https://github.com/containerbase/base/issues/1",
-          "kind": "help wanted",
-          "createdAt": "2021-03-22T12:51:02Z",
-          "comments": 2
-        }
-      ]
-    },
-    {
-      "repo": "escoffier-labs/brigadestack",
-      "slug": "escoffier-labs--brigadestack",
-      "lastCommitAt": "2026-12-08T17:47:40Z",
+      "repo": "backstage/community-plugins",
+      "slug": "backstage--community-plugins",
+      "lastCommitAt": "2026-12-09T16:09:08Z",
       "signals": {
         "outsidePRsMerged": 20,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 9,
+      "goodFirstIssueCount": 24,
       "issues": [
         {
-          "number": 3496,
-          "title": "Test JSONL validation line numbers across blank lines",
-          "url": "https://github.com/escoffier-labs/brigadestack/issues/3496",
+          "number": 11740,
+          "title": "🔧 Repository: Plugin-Owner-Maintained Plugin Migration from Material UI (MUI) to Backstage UI (BUI)",
+          "url": "https://github.com/backstage/community-plugins/issues/11740",
           "kind": "good first issue",
-          "createdAt": "2026-12-08T17:44:48Z",
-          "comments": 0
+          "createdAt": "2026-10-27T14:58:36Z",
+          "comments": 5
         },
         {
-          "number": 3495,
-          "title": "Reject an empty ID when showing a context pack",
-          "url": "https://github.com/escoffier-labs/brigadestack/issues/3495",
-          "kind": "good first issue",
-          "createdAt": "2026-12-08T17:42:50Z",
-          "comments": 0
-        },
-        {
-          "number": 3476,
-          "title": "Show how to find a dismissed import in the local inbox",
-          "url": "https://github.com/escoffier-labs/brigadestack/issues/3476",
-          "kind": "good first issue",
-          "createdAt": "2026-12-08T15:44:07Z",
-          "comments": 0
-        },
-        {
-          "number": 1619,
-          "title": "[P1] docs(evidence): define identity, historical trust and audit acceptance boundaries",
-          "url": "https://github.com/escoffier-labs/brigadestack/issues/1619",
+          "number": 12108,
+          "title": "🚀 linguist: Scale the backend task to large catalogs without blocking the event loop",
+          "url": "https://github.com/backstage/community-plugins/issues/12108",
           "kind": "help wanted",
-          "createdAt": "2026-10-06T23:19:29Z",
-          "comments": 2
+          "createdAt": "2026-11-18T06:18:29Z",
+          "comments": 4
         }
       ]
     },
     {
-      "repo": "itsflownium/mercury-hermes-rust-rewrite",
-      "slug": "itsflownium--mercury-hermes-rust-rewrite",
-      "lastCommitAt": "2026-12-08T18:02:28Z",
+      "repo": "gpuweb/cts",
+      "slug": "gpuweb--cts",
+      "lastCommitAt": "2026-12-09T17:12:31Z",
       "signals": {
-        "outsidePRsMerged": 13,
+        "outsidePRsMerged": 19,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 0,
+      "goodFirstIssueCount": 1,
       "issues": [
         {
-          "number": 103,
-          "title": "Support supervised headless startup and restart",
-          "url": "https://github.com/itsflownium/mercury-hermes-rust-rewrite/issues/103",
-          "kind": "help wanted",
-          "createdAt": "2026-12-02T06:18:04Z",
+          "number": 3971,
+          "title": "Add coverage for `GPUShaderModuleDescriptor.compilationHints`",
+          "url": "https://github.com/gpuweb/cts/issues/3971",
+          "kind": "good first issue",
+          "createdAt": "2024-09-27T00:14:55Z",
           "comments": 1
         }
       ]
@@ -333,70 +324,6 @@
           "url": "https://github.com/GRTLCollaboration/GRTeclyn/issues/199",
           "kind": "help wanted",
           "createdAt": "2026-08-11T11:30:43Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "emmertex/chromaforge",
-      "slug": "emmertex--chromaforge",
-      "lastCommitAt": "2026-12-08T18:02:21Z",
-      "signals": {
-        "outsidePRsMerged": 9,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 491,
-          "title": "GPU-accelerated ML inference backend",
-          "url": "https://github.com/emmertex/chromaforge/issues/491",
-          "kind": "help wanted",
-          "createdAt": "2026-10-25T04:21:52Z",
-          "comments": 1
-        },
-        {
-          "number": 490,
-          "title": "AI: orientation detection and auto-rotation",
-          "url": "https://github.com/emmertex/chromaforge/issues/490",
-          "kind": "help wanted",
-          "createdAt": "2026-10-25T04:21:50Z",
-          "comments": 1
-        },
-        {
-          "number": 488,
-          "title": "AI: aesthetic quality score",
-          "url": "https://github.com/emmertex/chromaforge/issues/488",
-          "kind": "help wanted",
-          "createdAt": "2026-10-25T04:21:46Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "agent360dev/browser-mcp",
-      "slug": "agent360dev--browser-mcp",
-      "lastCommitAt": "2026-12-08T18:02:01Z",
-      "signals": {
-        "outsidePRsMerged": 8,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 3,
-      "issues": [
-        {
-          "number": 124,
-          "title": "Register with Claude Desktop in `npx @agent360/browser-mcp install`",
-          "url": "https://github.com/agent360dev/browser-mcp/issues/124",
-          "kind": "good first issue",
-          "createdAt": "2026-11-26T00:27:10Z",
-          "comments": 0
-        },
-        {
-          "number": 123,
-          "title": "Add an install page for Claude Desktop",
-          "url": "https://github.com/agent360dev/browser-mcp/issues/123",
-          "kind": "good first issue",
-          "createdAt": "2026-11-26T00:27:03Z",
           "comments": 0
         }
       ]
@@ -454,9 +381,30 @@
       ]
     },
     {
+      "repo": "masondelan/selvedge",
+      "slug": "masondelan--selvedge",
+      "lastCommitAt": "2026-12-05T21:57:02Z",
+      "signals": {
+        "outsidePRsMerged": 7,
+        "outsidePRsCapped": false,
+        "approxKloc": 44
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 99,
+          "title": "Make Decision Lab results easier to report",
+          "url": "https://github.com/masondelan/selvedge/issues/99",
+          "kind": "good first issue",
+          "createdAt": "2026-12-09T03:44:32Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-08T17:58:26Z",
+      "lastCommitAt": "2026-12-09T14:04:29Z",
       "signals": {
         "outsidePRsMerged": 6,
         "outsidePRsCapped": false
@@ -476,7 +424,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-08T17:58:26Z",
+      "lastCommitAt": "2026-12-09T14:04:29Z",
       "signals": {
         "outsidePRsMerged": 6,
         "outsidePRsCapped": false
@@ -496,13 +444,21 @@
     {
       "repo": "farena-ai/noetrel",
       "slug": "farena-ai--noetrel",
-      "lastCommitAt": "2026-12-08T14:21:37Z",
+      "lastCommitAt": "2026-12-09T11:07:37Z",
       "signals": {
         "outsidePRsMerged": 5,
         "outsidePRsCapped": false
       },
       "goodFirstIssueCount": 4,
       "issues": [
+        {
+          "number": 4,
+          "title": "Receipt check: one more language",
+          "url": "https://github.com/farena-ai/noetrel/issues/4",
+          "kind": "good first issue",
+          "createdAt": "2026-10-28T03:19:38Z",
+          "comments": 1
+        },
         {
           "number": 8,
           "title": "Translate the gallery pitches and tags",
@@ -530,150 +486,37 @@
       ]
     },
     {
-      "repo": "newmathphys/kern",
-      "slug": "newmathphys--kern",
-      "lastCommitAt": "2026-12-08T18:00:36Z",
+      "repo": "MeshLive/meshlive-android",
+      "slug": "meshlive--meshlive-android",
+      "lastCommitAt": "2026-12-09T17:00:25Z",
       "signals": {
-        "outsidePRsMerged": 3,
+        "outsidePRsMerged": 2,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 0,
+      "goodFirstIssueCount": 2,
       "issues": [
         {
-          "number": 51,
-          "title": "Help wanted: 5-minute clean-room pilot (T7) — send one log, done",
-          "url": "https://github.com/newmathphys/kern/issues/51",
-          "kind": "help wanted",
-          "createdAt": "2026-11-26T19:17:40Z",
+          "number": 2,
+          "title": "Translate the app into your language",
+          "url": "https://github.com/MeshLive/meshlive-android/issues/2",
+          "kind": "good first issue",
+          "createdAt": "2026-10-11T13:40:18Z",
           "comments": 1
-        }
-      ]
-    },
-    {
-      "repo": "yangheng95/opencorvus",
-      "slug": "yangheng95--opencorvus",
-      "lastCommitAt": "2026-12-08T17:54:52Z",
-      "signals": {
-        "outsidePRsMerged": 3,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
+        },
         {
-          "number": 31,
-          "title": "[Help wanted] Validate v0.0.63-beta CLI startup on Linux or macOS",
-          "url": "https://github.com/yangheng95/opencorvus/issues/31",
+          "number": 1,
+          "title": "Add your phone to the device compatibility table",
+          "url": "https://github.com/MeshLive/meshlive-android/issues/1",
+          "kind": "good first issue",
+          "createdAt": "2026-10-11T13:40:13Z",
+          "comments": 0
+        },
+        {
+          "number": 3,
+          "title": "Review the main screens with TalkBack and report what is unclear or unreachable",
+          "url": "https://github.com/MeshLive/meshlive-android/issues/3",
           "kind": "help wanted",
-          "createdAt": "2026-09-09T17:12:47Z",
-          "comments": 1
-        }
-      ]
-    },
-    {
-      "repo": "DashDashDesign/Kara",
-      "slug": "dashdashdesign--kara",
-      "lastCommitAt": "2026-12-08T18:03:12Z",
-      "signals": {
-        "outsidePRsMerged": 2,
-        "outsidePRsCapped": false,
-        "approxKloc": 22
-      },
-      "goodFirstIssueCount": 6,
-      "issues": [
-        {
-          "number": 13,
-          "title": "Add more image providers",
-          "url": "https://github.com/DashDashDesign/Kara/issues/13",
-          "kind": "good first issue",
-          "createdAt": "2026-10-31T10:27:28Z",
-          "comments": 2
-        },
-        {
-          "number": 21,
-          "title": "Save the settings inside the downloaded image, and restore them from it",
-          "url": "https://github.com/DashDashDesign/Kara/issues/21",
-          "kind": "good first issue",
-          "createdAt": "2026-11-02T10:51:58Z",
-          "comments": 0
-        },
-        {
-          "number": 12,
-          "title": "Add Krea 2 Turbo",
-          "url": "https://github.com/DashDashDesign/Kara/issues/12",
-          "kind": "good first issue",
-          "createdAt": "2026-10-31T10:27:26Z",
-          "comments": 0
-        },
-        {
-          "number": 11,
-          "title": "Transparent background for Qwen-Image 2.1",
-          "url": "https://github.com/DashDashDesign/Kara/issues/11",
-          "kind": "good first issue",
-          "createdAt": "2026-10-31T10:27:25Z",
-          "comments": 0
-        },
-        {
-          "number": 8,
-          "title": "More translations",
-          "url": "https://github.com/DashDashDesign/Kara/issues/8",
-          "kind": "good first issue",
-          "createdAt": "2026-10-31T10:27:21Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "JSONbored/metagraphed",
-      "slug": "jsonbored--metagraphed",
-      "lastCommitAt": "2026-12-08T13:55:09Z",
-      "signals": {
-        "outsidePRsMerged": 2,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 3,
-      "issues": [
-        {
-          "number": 13546,
-          "title": "Enrich SN131 Unidroid — add public API endpoint",
-          "url": "https://github.com/JSONbored/metagraphed/issues/13546",
-          "kind": "good first issue",
-          "createdAt": "2026-12-03T10:17:01Z",
-          "comments": 0
-        },
-        {
-          "number": 13545,
-          "title": "Enrich SN129 Microtensor — add public API endpoint + OpenAPI/Swagger spec",
-          "url": "https://github.com/JSONbored/metagraphed/issues/13545",
-          "kind": "good first issue",
-          "createdAt": "2026-12-03T10:16:58Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "grelinfo/grelmicro",
-      "slug": "grelinfo--grelmicro",
-      "lastCommitAt": "2026-12-08T16:58:47Z",
-      "signals": {
-        "outsidePRsMerged": 2,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 1238,
-          "title": "✨ An SQLite backend for the outbox",
-          "url": "https://github.com/grelinfo/grelmicro/issues/1238",
-          "kind": "help wanted",
-          "createdAt": "2026-11-02T07:19:17Z",
-          "comments": 0
-        },
-        {
-          "number": 756,
-          "title": "🤝 Looking for a co-maintainer, and for contributors",
-          "url": "https://github.com/grelinfo/grelmicro/issues/756",
-          "kind": "help wanted",
-          "createdAt": "2026-08-16T14:22:14Z",
+          "createdAt": "2026-10-11T13:40:21Z",
           "comments": 0
         }
       ]
@@ -702,7 +545,7 @@
     {
       "repo": "HuggingMath/theorem-os-harness",
       "slug": "huggingmath--theorem-os-harness",
-      "lastCommitAt": "2026-12-07T07:09:03Z",
+      "lastCommitAt": "2026-12-09T14:45:32Z",
       "signals": {
         "outsidePRsMerged": 1,
         "outsidePRsCapped": false
@@ -730,7 +573,7 @@
     {
       "repo": "HuggingMath/theorem-os-harness",
       "slug": "huggingmath--theorem-os-harness",
-      "lastCommitAt": "2026-12-07T07:09:03Z",
+      "lastCommitAt": "2026-12-09T14:45:32Z",
       "signals": {
         "outsidePRsMerged": 1,
         "outsidePRsCapped": false
@@ -756,37 +599,102 @@
       ]
     },
     {
-      "repo": "MeshLive/meshlive-android",
-      "slug": "meshlive--meshlive-android",
-      "lastCommitAt": "2026-11-16T12:13:28Z",
+      "repo": "JSONbored/metagraphed",
+      "slug": "jsonbored--metagraphed",
+      "lastCommitAt": "2026-12-09T16:25:51Z",
       "signals": {
         "outsidePRsMerged": 1,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 2,
+      "goodFirstIssueCount": 3,
       "issues": [
         {
-          "number": 2,
-          "title": "Translate the app into your language",
-          "url": "https://github.com/MeshLive/meshlive-android/issues/2",
+          "number": 13546,
+          "title": "Enrich SN131 Unidroid — add public API endpoint",
+          "url": "https://github.com/JSONbored/metagraphed/issues/13546",
           "kind": "good first issue",
-          "createdAt": "2026-10-11T13:40:18Z",
-          "comments": 1
-        },
-        {
-          "number": 1,
-          "title": "Add your phone to the device compatibility table",
-          "url": "https://github.com/MeshLive/meshlive-android/issues/1",
-          "kind": "good first issue",
-          "createdAt": "2026-10-11T13:40:13Z",
+          "createdAt": "2026-12-03T10:17:01Z",
           "comments": 0
         },
         {
-          "number": 3,
-          "title": "Review the main screens with TalkBack and report what is unclear or unreachable",
-          "url": "https://github.com/MeshLive/meshlive-android/issues/3",
+          "number": 13545,
+          "title": "Enrich SN129 Microtensor — add public API endpoint + OpenAPI/Swagger spec",
+          "url": "https://github.com/JSONbored/metagraphed/issues/13545",
+          "kind": "good first issue",
+          "createdAt": "2026-12-03T10:16:58Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "nemith/netconf",
+      "slug": "nemith--netconf",
+      "lastCommitAt": "2026-12-09T17:13:41Z",
+      "signals": {
+        "outsidePRsMerged": 1,
+        "outsidePRsCapped": false,
+        "approxKloc": 4
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 146,
+          "title": "Document how to create a Callhome Server",
+          "url": "https://github.com/nemith/netconf/issues/146",
+          "kind": "good first issue",
+          "createdAt": "2026-06-02T11:38:20Z",
+          "comments": 5
+        }
+      ]
+    },
+    {
+      "repo": "openwave-studio/opendj",
+      "slug": "openwave-studio--opendj",
+      "lastCommitAt": "2026-12-09T17:04:31Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 4,
+      "issues": [
+        {
+          "number": 1481,
+          "title": "Add an app to the open-source apps directory on opendj.app",
+          "url": "https://github.com/openwave-studio/opendj/issues/1481",
+          "kind": "good first issue",
+          "createdAt": "2026-12-08T06:25:37Z",
+          "comments": 0
+        },
+        {
+          "number": 1483,
+          "title": "Move opendj-plugins' rekordbox dates off chrono",
+          "url": "https://github.com/openwave-studio/opendj/issues/1483",
+          "kind": "good first issue",
+          "createdAt": "2026-12-08T06:25:39Z",
+          "comments": 0
+        },
+        {
+          "number": 1482,
+          "title": "Move opendj-export off chrono",
+          "url": "https://github.com/openwave-studio/opendj/issues/1482",
+          "kind": "good first issue",
+          "createdAt": "2026-12-08T06:25:38Z",
+          "comments": 0
+        },
+        {
+          "number": 1485,
+          "title": "Controller testers wanted",
+          "url": "https://github.com/openwave-studio/opendj/issues/1485",
           "kind": "help wanted",
-          "createdAt": "2026-10-11T13:40:21Z",
+          "createdAt": "2026-12-08T06:26:38Z",
+          "comments": 0
+        },
+        {
+          "number": 981,
+          "title": "User manual: short, task-first pages with marked-up screenshots",
+          "url": "https://github.com/openwave-studio/opendj/issues/981",
+          "kind": "help wanted",
+          "createdAt": "2026-11-21T16:57:03Z",
           "comments": 0
         }
       ]
@@ -821,6 +729,88 @@
       ]
     },
     {
+      "repo": "Sheikh566/gallium",
+      "slug": "sheikh566--gallium",
+      "lastCommitAt": "2026-12-09T17:15:32Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false,
+        "approxKloc": 22
+      },
+      "goodFirstIssueCount": 3,
+      "issues": [
+        {
+          "number": 4,
+          "title": "CI: move GitHub Actions to the Node 24 versions",
+          "url": "https://github.com/Sheikh566/gallium/issues/4",
+          "kind": "good first issue",
+          "createdAt": "2026-12-09T07:08:12Z",
+          "comments": 0
+        },
+        {
+          "number": 3,
+          "title": "Progress: fill from the right in right-to-left",
+          "url": "https://github.com/Sheikh566/gallium/issues/3",
+          "kind": "good first issue",
+          "createdAt": "2026-12-09T07:08:10Z",
+          "comments": 0
+        },
+        {
+          "number": 2,
+          "title": "Slider: mirror the thumb, fill and marks in right-to-left",
+          "url": "https://github.com/Sheikh566/gallium/issues/2",
+          "kind": "good first issue",
+          "createdAt": "2026-12-09T07:08:08Z",
+          "comments": 0
+        },
+        {
+          "number": 6,
+          "title": "Menu: submenus",
+          "url": "https://github.com/Sheikh566/gallium/issues/6",
+          "kind": "help wanted",
+          "createdAt": "2026-12-09T07:08:16Z",
+          "comments": 0
+        },
+        {
+          "number": 5,
+          "title": "Slider: a vertical orientation",
+          "url": "https://github.com/Sheikh566/gallium/issues/5",
+          "kind": "help wanted",
+          "createdAt": "2026-12-09T07:08:14Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "vietIT2002/enterprise-admin-ui",
+      "slug": "vietit2002--enterprise-admin-ui",
+      "lastCommitAt": "2026-12-09T17:11:45Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false,
+        "approxKloc": 20
+      },
+      "goodFirstIssueCount": 3,
+      "issues": [
+        {
+          "number": 24,
+          "title": "Try the skill in Cursor or GitHub Copilot and report what works",
+          "url": "https://github.com/vietIT2002/enterprise-admin-ui/issues/24",
+          "kind": "good first issue",
+          "createdAt": "2026-12-09T15:01:41Z",
+          "comments": 0
+        },
+        {
+          "number": 23,
+          "title": "Add a clean fixture for an audit false positive",
+          "url": "https://github.com/vietIT2002/enterprise-admin-ui/issues/23",
+          "kind": "good first issue",
+          "createdAt": "2026-12-09T15:00:56Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
       "repo": "jenssenc/Zelo",
       "slug": "jenssenc--zelo",
       "lastCommitAt": "2026-12-08T02:17:11Z",
@@ -845,6 +835,62 @@
           "kind": "good first issue",
           "createdAt": "2026-11-26T05:49:29Z",
           "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "jenssenc/Zelo",
+      "slug": "jenssenc--zelo",
+      "lastCommitAt": "2026-12-08T02:17:11Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 2,
+      "issues": [
+        {
+          "number": 6,
+          "title": "[good first issue] Add an English guide for the Tickets admin example / 补充工单后台英文说明",
+          "url": "https://github.com/jenssenc/Zelo/issues/6",
+          "kind": "good first issue",
+          "createdAt": "2026-11-26T05:50:16Z",
+          "comments": 0
+        },
+        {
+          "number": 5,
+          "title": "[good first issue] Clarify zero-Core MySQL setup / 补齐零 Core MySQL 配置说明",
+          "url": "https://github.com/jenssenc/Zelo/issues/5",
+          "kind": "good first issue",
+          "createdAt": "2026-11-26T05:49:29Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "maiychrus25/OpenCoop-DX-OS",
+      "slug": "maiychrus25--opencoop-dx-os",
+      "lastCommitAt": "2026-12-09T17:09:11Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 2,
+      "issues": [
+        {
+          "number": 220,
+          "title": "docker-compose.demo.yml comment says \"ten demo accounts\" but the realm has 20",
+          "url": "https://github.com/maiychrus25/OpenCoop-DX-OS/issues/220",
+          "kind": "good first issue",
+          "createdAt": "2026-12-03T01:03:07Z",
+          "comments": 1
+        },
+        {
+          "number": 226,
+          "title": "Make the \"%\" unit spacing the same in the web and in A10",
+          "url": "https://github.com/maiychrus25/OpenCoop-DX-OS/issues/226",
+          "kind": "good first issue",
+          "createdAt": "2026-12-03T01:29:43Z",
+          "comments": 1
         }
       ]
     },
@@ -897,6 +943,34 @@
           "url": "https://github.com/KaykCaputo/Whats3DS/issues/3",
           "kind": "help wanted",
           "createdAt": "2026-12-01T14:14:06Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "grelinfo/grelmicro",
+      "slug": "grelinfo--grelmicro",
+      "lastCommitAt": "2026-12-09T15:55:21Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 1238,
+          "title": "✨ An SQLite backend for the outbox",
+          "url": "https://github.com/grelinfo/grelmicro/issues/1238",
+          "kind": "help wanted",
+          "createdAt": "2026-11-02T07:19:17Z",
+          "comments": 0
+        },
+        {
+          "number": 756,
+          "title": "🤝 Looking for a co-maintainer, and for contributors",
+          "url": "https://github.com/grelinfo/grelmicro/issues/756",
+          "kind": "help wanted",
+          "createdAt": "2026-08-16T14:22:14Z",
           "comments": 0
         }
       ]
@@ -968,27 +1042,6 @@
           "kind": "help wanted",
           "createdAt": "2026-08-05T04:06:19Z",
           "comments": 5
-        }
-      ]
-    },
-    {
-      "repo": "jiaqing77cn/levogat-ai-api",
-      "slug": "jiaqing77cn--levogat-ai-api",
-      "lastCommitAt": "2026-12-08T17:58:37Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false,
-        "approxKloc": 1
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 3,
-          "title": "📚 文档：添加更多工具接入教程（Cursor/Cline/Roo Code）",
-          "url": "https://github.com/jiaqing77cn/levogat-ai-api/issues/3",
-          "kind": "good first issue",
-          "createdAt": "2026-07-21T03:34:01Z",
-          "comments": 0
         }
       ]
     }

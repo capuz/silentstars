@@ -17,10 +17,10 @@ watchers: 1
 contributors: 2
 recentReleases: 9
 createdAt: "2025-05-22T01:30:55Z"
-lastCommitAt: "2026-12-08T17:19:07Z"
+lastCommitAt: "2026-12-09T15:14:44Z"
 lastReleaseAt: "2026-12-05T10:58:13Z"
 status: "thriving"
-tags: ["funded", "release_machine"]
+tags: ["solo_builder", "funded", "release_machine"]
 healthScore: 90
 undervaluedScore: 80
 maintainers: ["ssnfts24"]

@@ -8,7 +8,7 @@ homepage: "https://www.curseforge.com/minecraft/modpacks/milf"
 language: "JavaScript"
 languages: ["JavaScript"]
 languagePcts: [98]
-stars: 12
+stars: 14
 forks: 8
 openIssues: 0
 closedIssues: 4
@@ -16,14 +16,14 @@ watchers: 2
 contributors: 10
 recentReleases: 1
 createdAt: "2025-05-10T13:44:11Z"
-lastCommitAt: "2026-12-08T16:57:02Z"
+lastCommitAt: "2026-12-09T01:26:57Z"
 lastReleaseAt: "2026-11-06T16:21:45Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "fork_magnet"]
 healthScore: 97
-undervaluedScore: 85
+undervaluedScore: 81
 maintainers: ["Kisuny", "saeta-hmm", "WhitePhant0m"]
-openGraphImageUrl: "https://opengraph.githubassets.com/47607a62326ad1d1fd762dedbab3f9be7a6b98604f21bec6387e3f843ca593db/MI-Lost-Favor-Team/MI-Lost-Favor"
+openGraphImageUrl: "https://opengraph.githubassets.com/1b0bef64579f17bd395e89b911db6ce4ec7b3f423cd7c90656705c1dcb1451d5/MI-Lost-Favor-Team/MI-Lost-Favor"
 postedAt: "2026-11-28T12:22:33.458Z"
 ---
 

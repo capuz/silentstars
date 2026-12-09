@@ -6,16 +6,16 @@ readmeQualityOk: true
 url: "https://github.com/Human-Cognome-Project/human-cognome-project"
 language: "C++"
 languages: ["C++", "Python"]
-languagePcts: [64, 26]
+languagePcts: [65, 26]
 stars: 7
 forks: 4
-openIssues: 39
-closedIssues: 73
+openIssues: 38
+closedIssues: 74
 watchers: 3
 contributors: 3
 recentReleases: 0
 createdAt: "2026-01-18T19:12:01Z"
-lastCommitAt: "2026-12-08T17:06:47Z"
+lastCommitAt: "2026-12-08T23:01:37Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem"]
 healthScore: 92

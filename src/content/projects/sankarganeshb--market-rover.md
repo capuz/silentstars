@@ -23,7 +23,7 @@ tags: ["solo_builder", "funded"]
 healthScore: 70
 undervaluedScore: 78
 maintainers: ["SankarGaneshb"]
-openGraphImageUrl: "https://opengraph.githubassets.com/69bf301816599ca31c06ef41dc7135a7f9c2d84931ae967f60a64ddeaf20aef4/SankarGaneshb/Market-Rover"
+openGraphImageUrl: "https://opengraph.githubassets.com/6fed66884b7c7da5adaedd9bd2c009087f774279e56dbe352f4adced08b13a69/SankarGaneshb/Market-Rover"
 fundingLinks: ["GITHUB:https://github.com/SankarGaneshb"]
 discussionCount: 1
 postedAt: "2026-09-24T08:50:00.142Z"

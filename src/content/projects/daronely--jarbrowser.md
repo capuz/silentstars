@@ -17,11 +17,11 @@ watchers: 0
 contributors: 1
 recentReleases: 10
 createdAt: "2026-12-02T19:19:50Z"
-lastCommitAt: "2026-12-06T20:19:29Z"
+lastCommitAt: "2026-12-09T15:59:43Z"
 lastReleaseAt: "2026-12-04T19:21:17Z"
 status: "newborn"
 tags: ["hidden_gem", "release_machine"]
-healthScore: 79
+healthScore: 80
 undervaluedScore: 55
 maintainers: ["Daronely"]
 openGraphImageUrl: "https://opengraph.githubassets.com/dab6e901ae2b8952aab06928d061a268d3df8727c38934de11cee9fabaa949c6/Daronely/JarBrowser"
@@ -37,7 +37,7 @@ postedAt: "2026-12-04T20:39:30.479Z"
 
 **New in v4.15:** the scrollbars are the app's own instead of Windows', a new jar follows your system theme (and Settings has a *Sync with Windows* chip), the toolbar star saves favorites, and a tab that is loading says so. This release also fixes 55 bugs, two of them security holes in how pages are kept away from your vault. [Release notes](https://github.com/Daronely/JarBrowser/blob/HEAD/../../releases/latest)
 
-📞 **+98 999 960 295** · ✈️ Telegram: **[@daronelydev](https://t.me/daronelydev)** — questions, ideas, jars.
+📞 **+98 999 996 0295** · ✈️ Telegram: **[@daronelydev](https://t.me/daronelydev)** — questions, ideas, jars.
 
 **English** · [فارسی](#farsi) · [中文](#chinese) · [Русский](#russian)
 

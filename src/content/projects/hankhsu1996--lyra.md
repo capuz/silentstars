@@ -8,21 +8,21 @@ language: "C++"
 languages: ["C++", "SystemVerilog"]
 languagePcts: [74, 22]
 topics: ["compiler", "simulation", "simulator", "systemverilog", "verilog", "eda", "hdl", "llvm", "verification"]
-stars: 7
+stars: 8
 forks: 1
-openIssues: 475
-closedIssues: 241
+openIssues: 479
+closedIssues: 251
 watchers: 1
 contributors: 4
 recentReleases: 0
 createdAt: "2025-04-22T05:42:03Z"
-lastCommitAt: "2026-12-08T09:22:29Z"
+lastCommitAt: "2026-12-09T08:27:59Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 86
-undervaluedScore: 67
+undervaluedScore: 66
 maintainers: ["hankhsu1996"]
-openGraphImageUrl: "https://opengraph.githubassets.com/4acfdcd679cd55d87d3e7ef719746d5b6067b62002083436dd2b61dd02a3a80b/hankhsu1996/lyra"
+openGraphImageUrl: "https://opengraph.githubassets.com/bd4be5908c77615d7ee36b1adcff652db2a0727754ecbe437cd3ccdac29ed291/hankhsu1996/lyra"
 discussionCount: 0
 postedAt: "2026-10-09T10:56:38.881Z"
 ---

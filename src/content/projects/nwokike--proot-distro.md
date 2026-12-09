@@ -17,7 +17,7 @@ watchers: 1
 contributors: 1
 recentReleases: 5
 createdAt: "2026-10-16T12:42:47Z"
-lastCommitAt: "2026-12-08T15:13:29Z"
+lastCommitAt: "2026-12-09T13:28:37Z"
 lastReleaseAt: "2026-11-18T11:23:59Z"
 status: "thriving"
 tags: ["solo_builder", "release_machine"]
@@ -51,6 +51,9 @@ Android 8.0 and newer, ARM64 or x86_64.
 ## Linux containers on Android, no root and no Termux
 
 Install any Docker image: Debian, Ubuntu, Alpine, Fedora, Arch Linux, Kali, openSUSE
-or any public reference. Open a shell, or run a command on its own display. No root,
-no system modification, no separate terminal app. Full references, custom container
-names, target architectures and insecure registries are all supported.
+or any public reference. Tapping a container opens its desktop; with no desktop,
+the main action installs XFCE or LXQt, the terminal icon opens a shell, and App
+window runs one app or command. No root, no system modification, no separate
+terminal app. Full
+references, custom container names, target architectures and insecure registries
+are all supported.

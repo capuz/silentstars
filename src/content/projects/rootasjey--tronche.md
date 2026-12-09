@@ -21,7 +21,7 @@ lastCommitAt: "2026-10-26T10:25:06Z"
 lastReleaseAt: "2026-07-20T14:43:05Z"
 status: "quiet"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 57
+healthScore: 56
 undervaluedScore: 24
 maintainers: ["rootasjey", "semantic-release-bot"]
 openGraphImageUrl: "https://opengraph.githubassets.com/827800a49a61594be1c91653d517c8eb2640cbc896566d7b19586089451fbabd/rootasjey/tronche"

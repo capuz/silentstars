@@ -15,7 +15,7 @@ watchers: 1
 contributors: 1
 recentReleases: 0
 createdAt: "2026-06-05T01:26:54Z"
-lastCommitAt: "2026-12-08T07:11:35Z"
+lastCommitAt: "2026-12-09T00:10:15Z"
 lastReleaseAt: "2026-08-25T23:07:54Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
@@ -23,7 +23,6 @@ healthScore: 80
 undervaluedScore: 48
 maintainers: ["github-actions[bot]", "DRA3V50"]
 openGraphImageUrl: "https://opengraph.githubassets.com/8ba9750768ef3c47dd9fa883053c2653d27a39ab5aaa01a8e21fbefe926fd599/DRA3V50/BioDefense-Intelligence-Division"
-promoted: true
 postedAt: "2026-11-09T03:37:22.051Z"
 ---
 

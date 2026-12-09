@@ -11,17 +11,17 @@ languagePcts: [65, 32]
 topics: ["bundler", "executable", "nodejs", "quickjs", "rust", "single-file", "cli", "typescript", "vercel-pkg-alternative"]
 stars: 13
 forks: 3
-openIssues: 7
-closedIssues: 108
+openIssues: 8
+closedIssues: 109
 watchers: 1
 contributors: 3
 recentReleases: 7
 createdAt: "2026-11-17T07:28:20Z"
-lastCommitAt: "2026-12-08T09:46:30Z"
+lastCommitAt: "2026-12-09T13:29:45Z"
 lastReleaseAt: "2026-12-07T06:37:08Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 98
+healthScore: 97
 undervaluedScore: 60
 maintainers: ["0x5457", "dependabot[bot]", "buttercannfly"]
 openGraphImageUrl: "https://opengraph.githubassets.com/92f720c4ae54f63e63d4f2193047ba629460421e5efa446edf89f2d26c8ab154/thinpack-js/thinpack.js"

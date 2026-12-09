@@ -7,16 +7,16 @@ url: "https://github.com/eclipse-score/lifecycle"
 homepage: "https://eclipse-score.github.io/lifecycle"
 language: "C++"
 languages: ["C++"]
-languagePcts: [74]
+languagePcts: [73]
 stars: 9
 forks: 42
-openIssues: 175
-closedIssues: 317
+openIssues: 178
+closedIssues: 318
 watchers: 1
-contributors: 66
+contributors: 67
 recentReleases: 3
 createdAt: "2025-09-09T09:52:08Z"
-lastCommitAt: "2026-12-08T16:46:40Z"
+lastCommitAt: "2026-12-09T13:27:59Z"
 lastReleaseAt: "2026-10-29T14:05:09Z"
 status: "thriving"
 tags: ["needs_contributors", "hidden_gem", "fork_magnet"]

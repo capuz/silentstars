@@ -9,7 +9,7 @@ language: "TypeScript"
 languages: ["TypeScript", "JavaScript"]
 languagePcts: [68, 22]
 topics: ["ai-assistant", "ai-companion", "chatbot", "coding-agent", "home-assistant", "llm", "local-llm", "mcp", "mcp-server", "nodejs"]
-stars: 6
+stars: 7
 forks: 2
 openIssues: 6
 closedIssues: 10
@@ -17,12 +17,12 @@ watchers: 0
 contributors: 5
 recentReleases: 10
 createdAt: "2026-10-28T03:17:03Z"
-lastCommitAt: "2026-12-08T14:21:37Z"
+lastCommitAt: "2026-12-09T11:07:37Z"
 lastReleaseAt: "2026-10-29T02:48:43Z"
 status: "newborn"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine"]
-healthScore: 89
-undervaluedScore: 66
+healthScore: 92
+undervaluedScore: 64
 maintainers: ["farena-ai", "Daronely"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1436546177/8a88876e-93f4-4e38-aca3-ae53988c402f"
 discussionCount: 1
@@ -36,4 +36,4 @@ Run local models (Ollama, vLLM, llama.cpp), cloud APIs, or the Claude, ChatGPT, 
 git clone https://github.com/farena-ai/noetrel && cd noetrel && sudo docker compose up -d
 ```
 
-> **Status:** 4.8.4, [Live Spaces Theming, Real Glowing Living Memory Graph, Group Chat Model Pickers, Today Tile Visuals & Companion Predictive Text](https://github.com/farena-ai/noetrel/releases/tag/v4.8.4). Makes Spaces immediately transform live theme accents, wires real `app.memory` nodes with labels & click-to-inspect into the Living Memory Graph, populates per-companion Group Chat model pickers via `/api/models/available`, upgrades `#today .td-tile` visual craft, and inherits predictive responses across secondary companions.
+> **Status:** 4.9.2, [Live Spaces Theming, Real Glowing Living Memory Graph, Group Chat Model Pickers, Today Tile Visuals & Companion Predictive Text](https://github.com/farena-ai/noetrel/releases/tag/v4.9.2). Makes Spaces immediately transform live theme accents, wires real `app.memory` nodes with labels & click-to-inspect into the Living Memory Graph, populates per-companion Group Chat model pickers via `/api/models/available`, upgrades `#today .td-tile` visual craft, and inherits predictive responses across secondary companions.

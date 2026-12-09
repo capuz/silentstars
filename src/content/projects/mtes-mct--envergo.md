@@ -14,12 +14,12 @@ openIssues: 0
 closedIssues: 2
 watchers: 1
 contributors: 20
-recentReleases: 4
+recentReleases: 5
 createdAt: "2021-07-05T07:55:49Z"
-lastCommitAt: "2026-12-08T09:21:13Z"
-lastReleaseAt: "2026-12-08T10:41:17Z"
+lastCommitAt: "2026-12-09T12:30:13Z"
+lastReleaseAt: "2026-12-09T12:32:26Z"
 status: "thriving"
-tags: ["hidden_gem", "legacy_hero", "fork_magnet"]
+tags: ["hidden_gem", "legacy_hero", "release_machine", "fork_magnet"]
 healthScore: 99
 undervaluedScore: 100
 maintainers: ["thibault", "pyDez", "tut-tuuut"]

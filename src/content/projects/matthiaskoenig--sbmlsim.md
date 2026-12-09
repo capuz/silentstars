@@ -7,17 +7,17 @@ url: "https://github.com/matthiaskoenig/sbmlsim"
 homepage: "https://matthiaskoenig.github.io/sbmlsim/"
 language: "Python"
 languages: ["Python"]
-languagePcts: [99]
+languagePcts: [98]
 topics: ["sbml", "sbml-simulation"]
 stars: 15
 forks: 8
-openIssues: 6
-closedIssues: 282
+openIssues: 7
+closedIssues: 283
 watchers: 1
 contributors: 6
 recentReleases: 0
 createdAt: "2019-10-02T11:24:50Z"
-lastCommitAt: "2026-12-07T21:10:10Z"
+lastCommitAt: "2026-12-09T13:33:33Z"
 lastReleaseAt: "2020-11-11T22:00:57Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "legacy_hero", "fork_magnet"]

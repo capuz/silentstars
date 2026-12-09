@@ -26,7 +26,6 @@ undervaluedScore: 37
 maintainers: ["jenssenc"]
 openGraphImageUrl: "https://opengraph.githubassets.com/01a6102ea5aa150e257f64609e2aabea6527a71ede08f023684db0bb7a19264f/jenssenc/Zelo"
 discussionCount: 3
-promoted: true
 postedAt: "2026-11-30T12:50:21.420Z"
 ---
 

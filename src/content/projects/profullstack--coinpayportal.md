@@ -11,8 +11,8 @@ languagePcts: [86]
 topics: ["api", "blockchain", "cryptocurrency", "payments", "webhooks"]
 stars: 22
 forks: 26
-openIssues: 1
-closedIssues: 94
+openIssues: 0
+closedIssues: 95
 watchers: 0
 contributors: 22
 recentReleases: 0

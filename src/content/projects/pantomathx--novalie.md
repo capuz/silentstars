@@ -20,7 +20,7 @@ lastCommitAt: "2026-11-03T13:45:42Z"
 lastReleaseAt: "2026-10-31T11:05:39Z"
 status: "quiet"
 tags: []
-healthScore: 76
+healthScore: 75
 undervaluedScore: 14
 maintainers: ["PantomathX", "Pantoget", "Pantomath01"]
 openGraphImageUrl: "https://opengraph.githubassets.com/aa4ae582d0659edd8859bccdb9af3220a4a11a3688a22698db3c77e41afc8a78/PantomathX/Novalie"

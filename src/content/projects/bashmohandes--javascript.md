@@ -21,7 +21,7 @@ lastReleaseAt: "2026-09-12T04:56:28Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "legacy_hero"]
 healthScore: 97
-undervaluedScore: 72
+undervaluedScore: 71
 maintainers: ["bashmohandes", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/24e4d4c04f5d31bbbe1c55fa957c682eebf958495afe7ab90547920d11bdacb2/bashmohandes/Javascript"
 postedAt: "2026-08-12T05:19:16.661Z"
