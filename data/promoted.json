@@ -146,5 +146,9 @@
   {
     "repo": "LJMStark/Colab-Tools",
     "until": "2027-01-07"
+  },
+  {
+    "repo": "buntatoes/h-lang",
+    "until": "2027-01-08"
   }
 ]
