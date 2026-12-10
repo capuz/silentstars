@@ -17,9 +17,9 @@ watchers: 1
 contributors: 3
 recentReleases: 0
 createdAt: "2022-05-20T22:00:21Z"
-lastCommitAt: "2026-12-09T17:13:53Z"
+lastCommitAt: "2026-12-10T12:03:49Z"
 status: "thriving"
-tags: []
+tags: ["solo_builder"]
 healthScore: 100
 undervaluedScore: 80
 maintainers: ["claude", "algotables"]

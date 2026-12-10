@@ -17,7 +17,7 @@ watchers: 3
 contributors: 2
 recentReleases: 0
 createdAt: "2026-06-09T14:00:17Z"
-lastCommitAt: "2026-12-09T04:09:25Z"
+lastCommitAt: "2026-12-10T11:01:44Z"
 lastReleaseAt: "2026-06-16T23:44:53Z"
 status: "thriving"
 tags: []
@@ -34,6 +34,15 @@ postedAt: "2026-12-07T10:46:05.858Z"
 
 Your agent authors the diagram. The local engine renders it. You can refine it through conversation or open Studio to adjust it yourself.
 
-## Let your agent draw
+## Give your agent a diagramming skill
 
-Open your coding agent in a local project folder and paste this. It needs terminal and file access; you do not need to write diagram source.
+`draw-iso-diagram` teaches your agent to create, inspect and continuously edit 2.5D isometric architecture diagrams. Paste this into your existing coding agent:
+
+```text
+Install the draw-iso-diagram skill and its complete references from:
+https://github.com/NexusFox88/iso-topology/tree/main/skills/draw-iso-diagram
+Use it to draw a 2.5D document Q&A system: import documents, chunk and
+index them; retrieve passages and generate answers with citations.
+Inspect the drawing. Save an SVG and an editable project in this folder,
+and give me links to both plus the command to open the project in Studio.
+```

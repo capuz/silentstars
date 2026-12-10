@@ -9,19 +9,19 @@ languages: ["JavaScript"]
 languagePcts: [90]
 stars: 8
 forks: 52
-openIssues: 53
-closedIssues: 136
+openIssues: 54
+closedIssues: 137
 watchers: 9
 contributors: 290
 recentReleases: 10
 createdAt: "2025-02-20T23:58:56Z"
-lastCommitAt: "2026-12-09T16:36:07Z"
+lastCommitAt: "2026-12-10T13:35:54Z"
 lastReleaseAt: "2026-10-06T21:34:48Z"
 status: "thriving"
 tags: ["hidden_gem", "release_machine", "fork_magnet"]
 healthScore: 92
 undervaluedScore: 83
-maintainers: ["semantic-release-bot", "hannessolo", "sharanyavinod"]
+maintainers: ["semantic-release-bot", "dicagno", "hannessolo"]
 openGraphImageUrl: "https://opengraph.githubassets.com/5aae36c876c3ba9afc5dd120be8c0c2a960b4b1a0bafad6ba98757589ba3e52b/adobe/da-nx"
 postedAt: "2026-10-27T09:24:29.168Z"
 ---

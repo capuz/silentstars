@@ -23,7 +23,7 @@ tags: ["solo_builder", "hidden_gem", "fork_magnet"]
 healthScore: 95
 undervaluedScore: 67
 maintainers: ["anubhab7105", "github-actions[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/d800b24f9122f808a853265721e63c26e062d26d07f90f294c57c4bae2c1e8a9/anubhab7105/Assembly"
+openGraphImageUrl: "https://opengraph.githubassets.com/889db83ee49ba2441648d2b69af1f94d5cdaf4f136e0f54d4d8a15f0f0840513/anubhab7105/Assembly"
 discussionCount: 1
 postedAt: "2026-11-27T13:08:11.077Z"
 ---

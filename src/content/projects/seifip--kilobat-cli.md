@@ -17,11 +17,11 @@ watchers: 0
 contributors: 2
 recentReleases: 10
 createdAt: "2026-10-27T22:53:53Z"
-lastCommitAt: "2026-12-05T17:24:35Z"
+lastCommitAt: "2026-12-10T10:49:01Z"
 lastReleaseAt: "2026-10-31T15:03:30Z"
 status: "newborn"
 tags: ["hidden_gem", "release_machine"]
-healthScore: 87
+healthScore: 88
 undervaluedScore: 56
 maintainers: ["seifip"]
 openGraphImageUrl: "https://opengraph.githubassets.com/b57ca852b036c26bc791f676e01dcc92cbd79b89a47d1085465cb5a0b2986350/seifip/kilobat-cli"

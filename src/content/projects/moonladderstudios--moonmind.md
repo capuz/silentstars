@@ -9,16 +9,16 @@ languages: ["Python"]
 languagePcts: [89]
 stars: 13
 forks: 5
-openIssues: 8
+openIssues: 9
 closedIssues: 790
 watchers: 2
 contributors: 11
 recentReleases: 0
 createdAt: "2025-01-14T18:54:41Z"
-lastCommitAt: "2026-12-09T16:53:31Z"
+lastCommitAt: "2026-12-10T09:11:17Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 100
+healthScore: 99
 undervaluedScore: 73
 maintainers: ["nsticco", "dependabot[bot]"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/916785816/183489af-83d3-4d80-b5af-5a5a1c39656b"

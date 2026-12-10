@@ -7,24 +7,24 @@ url: "https://github.com/Orkas-AI/Orkas"
 homepage: "https://orkas.ai?source=gh-orkas"
 language: "JavaScript"
 languages: ["JavaScript", "TypeScript"]
-languagePcts: [60, 38]
+languagePcts: [58, 40]
 topics: ["agent-collaboration", "agent-orchestration", "agent-team", "ai-assistant", "ai-team", "ai-workflow", "autonomous-agents", "local-first", "multi-agent", "multi-agent-system"]
-stars: 7713
-forks: 510
+stars: 7719
+forks: 512
 openIssues: 15
 closedIssues: 10
-watchers: 175
+watchers: 176
 contributors: 20
 recentReleases: 0
 createdAt: "2026-04-29T12:19:08Z"
-lastCommitAt: "2026-12-08T22:59:58Z"
+lastCommitAt: "2026-12-10T14:26:53Z"
 lastReleaseAt: "2026-07-09T13:38:36Z"
 status: "thriving"
 tags: []
 healthScore: 87
 undervaluedScore: 17
-maintainers: ["vaintwyt", "Orkas-AI", "CloudTianTian"]
-openGraphImageUrl: "https://opengraph.githubassets.com/c171eee8fd9351b7233e9b1de6125e33e2301e6bb11a459c65e4aab2f423af4c/Orkas-AI/Orkas"
+maintainers: ["vaintwyt", "Orkas-AI", "IgnoreMeBut"]
+openGraphImageUrl: "https://opengraph.githubassets.com/4b4e073a101d43274f5523cd8a2519f3c5aa0b77f73a03e23920c1b010ec995a/Orkas-AI/Orkas"
 postedAt: "2026-10-21T21:20:39.948Z"
 ---
 

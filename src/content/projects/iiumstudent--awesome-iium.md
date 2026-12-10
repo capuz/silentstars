@@ -10,7 +10,7 @@ languages: ["TypeScript", "Astro"]
 languagePcts: [45, 34]
 topics: ["awesome-list", "iium", "awesome", "education", "malaysia", "resources", "university"]
 stars: 8
-forks: 1
+forks: 0
 openIssues: 2
 closedIssues: 1
 watchers: 0
@@ -21,7 +21,7 @@ lastCommitAt: "2026-11-14T01:59:55Z"
 status: "quiet"
 tags: []
 healthScore: 72
-undervaluedScore: 71
+undervaluedScore: 69
 maintainers: ["github-actions[bot]", "claude", "2217441"]
 openGraphImageUrl: "https://opengraph.githubassets.com/66d35c47f6c338545ba4d59c9a597004bcd23198650d508dfedc006e0bf11792/IIUMstudent/Awesome-IIUM"
 discussionCount: 2

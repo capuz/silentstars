@@ -19,7 +19,7 @@ createdAt: "2021-02-21T22:33:52Z"
 lastCommitAt: "2026-11-22T12:36:52Z"
 status: "quiet"
 tags: ["solo_builder", "legacy_hero"]
-healthScore: 91
+healthScore: 90
 undervaluedScore: 69
 maintainers: ["javierarce"]
 openGraphImageUrl: "https://opengraph.githubassets.com/7fb4beaaf20fde02341ae99ab44b054169aa04b2d0f758533c349765ffef3b6e/javierarce/javier.computer"

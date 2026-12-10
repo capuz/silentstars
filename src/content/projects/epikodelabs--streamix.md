@@ -7,21 +7,21 @@ url: "https://github.com/epikodelabs/streamix"
 homepage: "https://epikodelabs.github.io/streamix"
 language: "TypeScript"
 languages: ["TypeScript"]
-languagePcts: [92]
+languagePcts: [91]
 topics: ["async-iterators", "javascript", "observables", "reactive-programming", "streamix", "typescript", "rxjs-alternative"]
 stars: 4
 forks: 0
-openIssues: 37
-closedIssues: 221
+openIssues: 36
+closedIssues: 222
 watchers: 0
 contributors: 2
 recentReleases: 1
 createdAt: "2026-06-02T16:48:08Z"
-lastCommitAt: "2026-12-09T15:47:35Z"
+lastCommitAt: "2026-12-10T05:20:16Z"
 lastReleaseAt: "2026-11-08T08:59:09Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "funded", "under_pressure", "community_hub"]
-healthScore: 97
+healthScore: 95
 undervaluedScore: 63
 maintainers: ["oleksii-shepel", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/f1900e0022bcdef8004d5a21855c80121469873e7f422f70fcfa6c626a9a8902/epikodelabs/streamix"

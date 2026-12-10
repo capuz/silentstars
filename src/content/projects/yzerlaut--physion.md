@@ -8,7 +8,7 @@ language: "Python"
 languages: ["Python", "Jupyter Notebook"]
 languagePcts: [67, 33]
 topics: ["electrophysiology", "imaging", "neuroscience", "vision"]
-stars: 6
+stars: 7
 forks: 12
 openIssues: 1
 closedIssues: 2
@@ -16,11 +16,11 @@ watchers: 3
 contributors: 7
 recentReleases: 0
 createdAt: "2022-10-18T08:41:57Z"
-lastCommitAt: "2026-12-09T11:06:20Z"
+lastCommitAt: "2026-12-10T11:11:51Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "fork_magnet"]
 healthScore: 89
-undervaluedScore: 85
+undervaluedScore: 83
 maintainers: ["yzerlaut", "claude"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/553456112/31a0f3db-e676-4770-af95-098239c21eea"
 postedAt: "2026-09-25T09:10:20.328Z"

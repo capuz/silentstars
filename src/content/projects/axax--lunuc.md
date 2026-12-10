@@ -7,7 +7,7 @@ url: "https://github.com/axax/lunuc"
 homepage: "https://www.lunuc.com/"
 language: "JavaScript"
 languages: ["JavaScript"]
-languagePcts: [95]
+languagePcts: [96]
 topics: ["react", "redux", "boilerplate", "starter-kit", "framework"]
 stars: 6
 forks: 0
@@ -17,7 +17,7 @@ watchers: 0
 contributors: 2
 recentReleases: 0
 createdAt: "2017-04-04T20:13:45Z"
-lastCommitAt: "2026-12-09T12:13:23Z"
+lastCommitAt: "2026-12-10T07:30:40Z"
 status: "thriving"
 tags: ["hidden_gem", "legacy_hero"]
 healthScore: 90

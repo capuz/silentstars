@@ -8,14 +8,14 @@ language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [100]
 stars: 15
-forks: 37
+forks: 38
 openIssues: 0
 closedIssues: 0
 watchers: 16
 contributors: 39
 recentReleases: 0
 createdAt: "2023-12-28T15:24:52Z"
-lastCommitAt: "2026-12-09T17:07:46Z"
+lastCommitAt: "2026-12-10T15:35:00Z"
 status: "thriving"
 tags: ["solo_builder", "community_watch", "fork_magnet"]
 healthScore: 90

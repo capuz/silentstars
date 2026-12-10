@@ -7,17 +7,17 @@ url: "https://github.com/MovieHolic-Plex/OpenRPGMaker"
 homepage: "https://openrpgmaker.com"
 language: "Python"
 languages: ["Python", "TypeScript"]
-languagePcts: [50, 37]
+languagePcts: [51, 36]
 topics: ["ai", "ai-assistant", "electron", "game-development", "game-engine", "gamedev", "jrpg", "level-editor", "phaser", "pixel-art"]
 stars: 12
 forks: 3
-openIssues: 29
+openIssues: 30
 closedIssues: 9
 watchers: 0
 contributors: 7
 recentReleases: 9
 createdAt: "2026-06-22T19:14:44Z"
-lastCommitAt: "2026-12-09T14:20:33Z"
+lastCommitAt: "2026-12-10T14:43:24Z"
 lastReleaseAt: "2026-09-24T01:00:10Z"
 status: "thriving"
 tags: ["release_machine"]

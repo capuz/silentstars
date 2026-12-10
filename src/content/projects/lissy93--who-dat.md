@@ -9,7 +9,7 @@ language: "Go"
 languages: ["Go"]
 languagePcts: [85]
 topics: ["api", "go", "public-api", "rdap", "whois", "self-hosted"]
-stars: 334
+stars: 335
 forks: 67
 openIssues: 0
 closedIssues: 8
@@ -19,7 +19,7 @@ recentReleases: 0
 createdAt: "2024-01-05T15:53:18Z"
 lastCommitAt: "2026-11-26T14:32:55Z"
 lastReleaseAt: "2026-07-05T19:15:26Z"
-status: "thriving"
+status: "quiet"
 tags: ["funded"]
 healthScore: 91
 undervaluedScore: 40

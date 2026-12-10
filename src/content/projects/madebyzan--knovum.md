@@ -9,22 +9,22 @@ language: "Rust"
 languages: ["Rust", "TypeScript"]
 languagePcts: [46, 30]
 topics: ["local-first", "tauri", "infinite-canvas", "pkm", "mcp", "note-taking", "notebooklm-alternative", "obsidian-alternative", "heptabase-alternative", "ai-knowledge-base"]
-stars: 188
-forks: 15
-openIssues: 1
+stars: 197
+forks: 16
+openIssues: 2
 closedIssues: 4
 watchers: 1
 contributors: 2
 recentReleases: 10
 createdAt: "2026-09-09T08:37:54Z"
-lastCommitAt: "2026-12-09T15:50:36Z"
+lastCommitAt: "2026-12-10T14:21:47Z"
 lastReleaseAt: "2026-11-12T00:00:15Z"
 status: "thriving"
 tags: ["release_machine"]
-healthScore: 95
-undervaluedScore: 34
+healthScore: 92
+undervaluedScore: 32
 maintainers: ["madebyzan", "dependabot[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/25b9aaba38542774a10f0478eb9b56b90c69a808879efe879340bb93b8421802/madebyzan/knovum"
+openGraphImageUrl: "https://opengraph.githubassets.com/de4ca94191d2fa109251611ed0753ee8411e903f3652ec092cef11f13d5a320a/madebyzan/knovum"
 discussionCount: 0
 promoted: true
 postedAt: "2026-12-08T13:56:01.458Z"

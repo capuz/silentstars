@@ -14,12 +14,12 @@ openIssues: 0
 closedIssues: 2
 watchers: 0
 contributors: 2
-recentReleases: 5
+recentReleases: 4
 createdAt: "2026-07-24T14:05:36Z"
 lastCommitAt: "2026-11-14T15:19:54Z"
 lastReleaseAt: "2026-09-15T09:31:09Z"
 status: "quiet"
-tags: ["solo_builder", "hidden_gem", "release_machine"]
+tags: ["solo_builder", "hidden_gem"]
 healthScore: 89
 undervaluedScore: 59
 maintainers: ["fabledruns", "claude", "Copilot"]

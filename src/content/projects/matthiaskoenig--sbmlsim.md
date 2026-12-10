@@ -11,13 +11,13 @@ languagePcts: [98]
 topics: ["sbml", "sbml-simulation"]
 stars: 15
 forks: 8
-openIssues: 7
-closedIssues: 283
+openIssues: 4
+closedIssues: 287
 watchers: 1
 contributors: 6
 recentReleases: 0
 createdAt: "2019-10-02T11:24:50Z"
-lastCommitAt: "2026-12-09T13:33:33Z"
+lastCommitAt: "2026-12-10T15:08:55Z"
 lastReleaseAt: "2020-11-11T22:00:57Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "legacy_hero", "fork_magnet"]

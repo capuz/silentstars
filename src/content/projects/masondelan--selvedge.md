@@ -17,11 +17,11 @@ watchers: 0
 contributors: 4
 recentReleases: 0
 createdAt: "2026-04-22T03:34:11Z"
-lastCommitAt: "2026-12-05T21:57:02Z"
+lastCommitAt: "2026-12-09T23:12:21Z"
 lastReleaseAt: "2026-06-17T03:54:28Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem"]
-healthScore: 92
+healthScore: 93
 undervaluedScore: 47
 maintainers: ["masondelan", "dependabot[bot]", "maintainer"]
 openGraphImageUrl: "https://opengraph.githubassets.com/b40f7da1abb9616e67e83a05681acff855e9fddb25deaa2ec1a284a7c574ba45/masondelan/selvedge"
@@ -54,7 +54,3 @@ One decision. Two local MCP server processes.
 […]
 PASS · rejected · confidence: exact
 ```
-
-**Try a changed decision.** The [Decision Lab](https://github.com/masondelan/selvedge/blob/HEAD/examples/decision-lab) lets you
-check whether a changed export requirement is implemented without breaking
-existing behavior. The basic exercise runs offline.

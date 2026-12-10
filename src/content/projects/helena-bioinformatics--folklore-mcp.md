@@ -14,14 +14,14 @@ openIssues: 1
 closedIssues: 0
 watchers: 0
 contributors: 1
-recentReleases: 4
+recentReleases: 2
 createdAt: "2026-08-12T00:09:12Z"
 lastCommitAt: "2026-11-06T11:40:50Z"
 lastReleaseAt: "2026-10-30T19:59:37Z"
 status: "quiet"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 63
-undervaluedScore: 65
+healthScore: 62
+undervaluedScore: 58
 maintainers: ["vladimir-mitev"]
 openGraphImageUrl: "https://opengraph.githubassets.com/3e1984821d6f59d077bd9b32f53a0e3811e7e8f620f2c8eabfa14ad129b32545/helena-bioinformatics/folklore-mcp"
 postedAt: "2026-11-05T08:13:37.322Z"

@@ -4,8 +4,8 @@ name: "awesome-s3"
 description: "A curated list of projects, tools, and resources related to S3-compatible object storage"
 readmeQualityOk: true
 url: "https://github.com/artabramov/awesome-s3"
-stars: 1
-forks: 0
+stars: 2
+forks: 1
 openIssues: 0
 closedIssues: 0
 watchers: 0
@@ -15,10 +15,10 @@ createdAt: "2026-11-07T14:27:15Z"
 lastCommitAt: "2026-11-08T04:51:17Z"
 status: "quiet"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 68
-undervaluedScore: 15
+healthScore: 57
+undervaluedScore: 23
 maintainers: ["artabramov"]
-openGraphImageUrl: "https://opengraph.githubassets.com/b262abe945c9402d6f15cc27ab37142f202eddf33259cbb975f58cf6d5a90786/artabramov/awesome-s3"
+openGraphImageUrl: "https://opengraph.githubassets.com/85e0618b3832e7afe6cab97613e7ef3cecb4c83cc8e614cd10e9d843ba6916fe/artabramov/awesome-s3"
 postedAt: "2026-11-07T16:20:05.395Z"
 ---
 

@@ -20,7 +20,7 @@ lastCommitAt: "2026-11-23T12:15:40Z"
 lastReleaseAt: "2026-12-03T17:58:36Z"
 status: "quiet"
 tags: ["hidden_gem"]
-healthScore: 79
+healthScore: 78
 undervaluedScore: 46
 maintainers: ["tecjosezuniga-arch", "Codificadito"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1298503003/5f3665f2-1895-49e7-bcca-230ac924b1cc"
