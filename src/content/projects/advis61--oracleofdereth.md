@@ -20,7 +20,7 @@ lastReleaseAt: "2025-09-08T00:01:56Z"
 status: "quiet"
 tags: ["solo_builder"]
 healthScore: 73
-undervaluedScore: 79
+undervaluedScore: 78
 maintainers: ["advis61"]
 openGraphImageUrl: "https://opengraph.githubassets.com/89a225d4b603084dcaa3eff43d3352b0e810d1f53cb7f6a4dc6e93981376d451/advis61/OracleOfDereth"
 postedAt: "2026-08-16T04:13:25.726Z"

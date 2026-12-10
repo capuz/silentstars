@@ -9,13 +9,13 @@ languages: ["Python"]
 languagePcts: [72]
 stars: 5
 forks: 0
-openIssues: 24
+openIssues: 25
 closedIssues: 114
 watchers: 1
 contributors: 2
 recentReleases: 0
 createdAt: "2021-05-17T22:00:40Z"
-lastCommitAt: "2026-12-10T15:14:17Z"
+lastCommitAt: "2026-12-10T18:13:48Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "legacy_hero", "funded", "under_pressure"]
 healthScore: 96

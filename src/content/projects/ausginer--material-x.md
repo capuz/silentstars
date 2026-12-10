@@ -10,17 +10,17 @@ languages: ["TypeScript"]
 languagePcts: [76]
 stars: 5
 forks: 0
-openIssues: 89
-closedIssues: 235
+openIssues: 86
+closedIssues: 238
 watchers: 0
 contributors: 3
 recentReleases: 0
 createdAt: "2025-07-11T16:25:36Z"
-lastCommitAt: "2026-12-10T15:33:25Z"
+lastCommitAt: "2026-12-10T16:56:39Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 94
-undervaluedScore: 80
+undervaluedScore: 81
 maintainers: ["Lodin"]
 openGraphImageUrl: "https://opengraph.githubassets.com/df8e03a01fad6ee4f1a4067dd94245bd1fb58340bf6aeae388686ed1dd35c5ea/ausginer/material-x"
 postedAt: "2026-12-07T14:13:59.888Z"

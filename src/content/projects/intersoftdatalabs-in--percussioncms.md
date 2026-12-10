@@ -12,18 +12,18 @@ topics: ["cm1", "cmsystem", "content-creation", "content-generation", "content-m
 stars: 10
 forks: 1
 openIssues: 30
-closedIssues: 3527
+closedIssues: 3529
 watchers: 0
 contributors: 16
 recentReleases: 1
 createdAt: "2023-09-27T14:06:28Z"
-lastCommitAt: "2026-12-10T15:12:29Z"
+lastCommitAt: "2026-12-10T17:55:20Z"
 lastReleaseAt: "2026-11-30T19:43:52Z"
 status: "thriving"
 tags: ["solo_builder"]
 healthScore: 100
 undervaluedScore: 81
-maintainers: ["natechadwick-intsof"]
+maintainers: ["natechadwick-intsof", "mayank-intsof"]
 openGraphImageUrl: "https://opengraph.githubassets.com/37d8caca8bffbfc2adcf81b4bba5f2d1e16c692e2335f8c426197cd0e4faecb4/intersoftdatalabs-in/percussioncms"
 discussionCount: 2
 postedAt: "2026-08-15T04:08:55.111Z"
