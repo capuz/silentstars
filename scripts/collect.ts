@@ -24,6 +24,7 @@ import { applyRenames, absorbAliasPages } from './posted-renames.ts';
 import { isExcludedRepo, isExcludedOwner } from './discovery-filter.ts';
 import { rewriteRelativeLinks, rewriteRelativeImages } from './readme-links.ts';
 import { cardDescription } from './post-pitch.ts';
+import { postGraphQL } from './github-graphql.ts';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
@@ -195,45 +196,26 @@ query($owner: String!, $name: String!, $since: GitTimestamp!) {
   }
 }`;
 
+// A transient failure (5xx, rate limit, HTML instead of JSON) after every retry: the
+// repo is kept as it was last night instead of being dropped or aborting the run.
+const TRANSIENT = Symbol('transient');
+
 async function queryGitHub(
   token: string,
   owner: string,
   name: string,
   since: string,
-  retries = 3
-): Promise<GraphQLRepo | null> {
-  for (let attempt = 0; attempt <= retries; attempt++) {
-    try {
-      const res = await fetch('https://api.github.com/graphql', {
-        method: 'POST',
-        headers: {
-          Authorization: `bearer ${token}`,
-          'Content-Type': 'application/json',
-          'User-Agent': 'silentstars-collector',
-        },
-        body: JSON.stringify({ query: REPO_QUERY, variables: { owner, name, since } }),
-      });
-
-      if (res.status === 429 || res.status === 503 || res.status === 403) {
-        const retryAfter = Number(res.headers.get('retry-after'));
-        const wait = retryAfter > 0 ? retryAfter * 1000 : Math.pow(2, attempt) * 2000;
-        console.warn(`  Rate limited (${res.status}), waiting ${wait / 1000}s…`);
-        await new Promise(r => setTimeout(r, wait));
-        continue;
-      }
-
-      const json = (await res.json()) as { data?: { repository: GraphQLRepo }; errors?: unknown[] };
-      if (json.errors) {
-        console.error(`  GraphQL errors for ${owner}/${name}:`, json.errors);
-        return null;
-      }
-      return json.data?.repository ?? null;
-    } catch (err) {
-      if (attempt === retries) throw err;
-      await new Promise(r => setTimeout(r, 1000 * (attempt + 1)));
-    }
+): Promise<GraphQLRepo | null | typeof TRANSIENT> {
+  const r = await postGraphQL<{ repository: GraphQLRepo | null }>({
+    token, query: REPO_QUERY, variables: { owner, name, since },
+  });
+  if (r.kind === 'ok') return r.data?.repository ?? null;
+  if (r.kind === 'error') {
+    console.error(`  GraphQL errors for ${owner}/${name}:`, r.errors);
+    return null;
   }
-  return null;
+  console.warn(`  ⚠  GitHub ${r.status || 'network'} for ${owner}/${name} after retries: ${r.detail}`);
+  return TRANSIENT;
 }
 
 // ──────────────────────────────────────────────────────────────────────────────
@@ -622,6 +604,10 @@ async function main() {
   // Non-English pages wait here and are translated together after the loop.
   const pendingTranslation: Array<{ repoStr: string; data: RepoData; slug: string; mdPath: string; cleanedReadme: string }> = [];
   const BATCH_SIZE = 10;
+  // Repos GitHub failed to answer after every retry. A few are kept from last night;
+  // past MAX_TRANSIENT_FAILURES it's an outage, and the run aborts before writing.
+  const transientFailures: string[] = [];
+  const MAX_TRANSIENT_FAILURES = 20;
   const firstIssueCandidates: FirstIssueProject[] = [];
 
   for (let i = 0; i < repos.length; i += BATCH_SIZE) {
@@ -646,7 +632,18 @@ async function main() {
       }
 
       console.log(`  → ${owner}/${name}`);
-      const raw = raws[j] ?? null;
+      const fetched = raws[j] ?? null;
+      if (fetched === TRANSIENT) {
+        // GitHub was down for this repo, not the repo gone: keep last night's page and data.
+        transientFailures.push(repoStr);
+        const slug = slugify(repoStr);
+        if (existsSync(resolve(ROOT, `src/content/projects/${slug}.md`))) writtenSlugs.add(slug);
+        const prev = prevMap.get(repoStr);
+        if (prev) results.push(prev);
+        console.warn(`    kept previous data for ${repoStr}`);
+        continue;
+      }
+      const raw = fetched;
       if (raw?.isFork) {
         console.log(`    skip (fork)`);
         continue;
@@ -814,6 +811,13 @@ async function main() {
       writeProjectPage(mdPath, data, cleanedReadme);
       writtenSlugs.add(slug);
     }
+  }
+
+  if (transientFailures.length > MAX_TRANSIENT_FAILURES) {
+    throw new Error(`GitHub failed for ${transientFailures.length} repos (max ${MAX_TRANSIENT_FAILURES}): looks like an outage, not writing data`);
+  }
+  if (transientFailures.length) {
+    console.warn(`⚠  Kept previous data for ${transientFailures.length} repo(s) GitHub didn't answer: ${transientFailures.join(', ')}`);
   }
 
   const translations = await translator.translateAll(
