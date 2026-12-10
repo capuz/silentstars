@@ -58,5 +58,11 @@
     "issue": 140,
     "since": "2026-11-27",
     "until": "2027-02-25"
+  },
+  {
+    "repo": "celery-pub/celery-agent",
+    "issue": 159,
+    "since": "2026-12-10",
+    "until": "2027-03-10"
   }
 ]
