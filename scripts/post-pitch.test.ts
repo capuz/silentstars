@@ -242,3 +242,20 @@ test('cardDescription falls back to the README lead only for an accepted submiss
 test('cardDescription is empty when neither the description nor the README says anything', () => {
   assert.equal(cardDescription({ description: '', name: 'x', readme: '# x\n\n## Usage\n', promoted: true }), '');
 });
+
+test('cardDescription drops a trailing fragment cut off mid-markdown (issue #158)', () => {
+  const desc = 'A hybrid high-level and low-level language for x86_64 and ARM. Built to scale up or down as you need it. **Early';
+  assert.equal(
+    cardDescription({ description: desc, name: 'h-lang', readme: '', promoted: true }),
+    'A hybrid high-level and low-level language for x86_64 and ARM. Built to scale up or down as you need it.',
+  );
+});
+
+test('cardDescription strips an unclosed marker when there is no earlier sentence to cut at', () => {
+  assert.equal(cardDescription({ description: 'A tiny **fast parser', name: 'p', readme: '', promoted: true }), 'A tiny fast parser');
+});
+
+test('cardDescription leaves balanced markdown and plain text alone', () => {
+  assert.equal(cardDescription({ description: 'A **fast** parser for `toml`.', name: 'p', readme: '', promoted: false }), 'A **fast** parser for `toml`.');
+  assert.equal(cardDescription({ description: 'snake_case linter for my_project', name: 'p', readme: '', promoted: false }), 'snake_case linter for my_project');
+});

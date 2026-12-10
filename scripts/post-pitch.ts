@@ -79,9 +79,25 @@ export function readmeLead(readme: string): string {
 export function cardDescription(
   { description, name, readme, promoted }: { description: string; name: string; readme: string; promoted: boolean },
 ): string {
-  const desc = description.trim();
+  const desc = trimDanglingMarkdown(description.trim());
   if (desc && desc.toLowerCase() !== name.toLowerCase()) return desc;
   return promoted ? readmeLead(readme) : '';
+}
+
+// GitHub caps descriptions, so one can end mid-markdown ("… as you need it. **Early",
+// issue #158). An unclosed marker means a cut-off tail: drop it back to the last full
+// sentence, or just drop the stray markers when there is no sentence to fall back to.
+const MD_MARKERS = ['**', '__', '`'];
+
+function trimDanglingMarkdown(desc: string): string {
+  const unclosed = MD_MARKERS.filter(m => desc.split(m).length % 2 === 0);
+  if (unclosed.length === 0) return desc;
+  const firstStray = Math.min(...unclosed.map(m => desc.lastIndexOf(m)));
+  // Last ".", "!" or "?" that ends a sentence (followed by space), before the stray marker.
+  const ends = [...desc.slice(0, firstStray).matchAll(/[.!?](?=\s)/g)];
+  const lastEnd = ends.at(-1)?.index;
+  if (lastEnd !== undefined) return desc.slice(0, lastEnd + 1).trim();
+  return unclosed.reduce((s, m) => s.split(m).join(''), desc).replace(/\s+/g, ' ').trim();
 }
 
 export function buildPitch({ description, readme }: { description: string; readme: string }): string {
