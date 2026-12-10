@@ -64,5 +64,11 @@
     "issue": 159,
     "since": "2026-12-10",
     "until": "2027-03-10"
+  },
+  {
+    "repo": "buntatoes/vodka",
+    "issue": 161,
+    "since": "2026-12-10",
+    "until": "2027-03-10"
   }
 ]
