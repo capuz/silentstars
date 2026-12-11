@@ -3371,5 +3371,17 @@
         "postedAt": "2026-12-10T18:56:50.078Z"
       }
     }
+  },
+  {
+    "repo": "buntatoes/h-lang",
+    "slug": "buntatoes--h-lang",
+    "postedAt": "2026-12-11T02:38:24.581Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4eef23fxi24",
+        "postedAt": "2026-12-11T02:38:24.581Z"
+      }
+    },
+    "communityPick": true
   }
 ]
