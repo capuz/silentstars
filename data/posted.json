@@ -3386,5 +3386,16 @@
       }
     },
     "communityPick": true
+  },
+  {
+    "repo": "vexxhost/sunrise",
+    "slug": "vexxhost--sunrise",
+    "postedAt": "2026-12-11T20:08:28.512Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4g72pd3us23",
+        "postedAt": "2026-12-11T20:08:28.512Z"
+      }
+    }
   }
 ]
