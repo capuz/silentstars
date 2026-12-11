@@ -9,7 +9,7 @@ language: "Python"
 languages: ["Python"]
 languagePcts: [98]
 topics: ["abaqus", "ai-agents", "ai-native", "cae", "cast3m", "dolfinx", "fem", "fenicsx", "finite-element-method", "mpi"]
-stars: 45
+stars: 46
 forks: 4
 openIssues: 0
 closedIssues: 0
@@ -24,7 +24,7 @@ tags: ["solo_builder", "hidden_gem"]
 healthScore: 87
 undervaluedScore: 35
 maintainers: ["haoming-luo"]
-openGraphImageUrl: "https://opengraph.githubassets.com/133f9d558763e02d61337289964d4fd32cadecb8e803f20f4994374939d785fc/haoming-luo/agentfem"
+openGraphImageUrl: "https://opengraph.githubassets.com/874a7f03aa7038e42fce1f4907038abdef03c0d28605f6664a2d2b65f6f27f66/haoming-luo/agentfem"
 discussionCount: 10
 postedAt: "2026-10-26T21:15:22.508Z"
 ---

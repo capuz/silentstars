@@ -8,22 +8,22 @@ homepage: "https://sokosumi.com"
 language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [94]
-stars: 13
-forks: 8
+stars: 14
+forks: 9
 openIssues: 33
 closedIssues: 103
 watchers: 1
 contributors: 15
 recentReleases: 10
 createdAt: "2025-02-03T12:40:15Z"
-lastCommitAt: "2026-12-10T17:27:55Z"
+lastCommitAt: "2026-12-11T19:10:03Z"
 lastReleaseAt: "2026-12-01T19:48:53Z"
 status: "thriving"
 tags: ["hidden_gem", "release_machine", "fork_magnet"]
 healthScore: 95
-undervaluedScore: 85
-maintainers: ["mrosberghaus", "PatrickTobler", "schaier-io"]
-openGraphImageUrl: "https://opengraph.githubassets.com/5e9c2e88b9d4edf89fd45eac9011c54c8c5211609bb1392d87a898fa209760ff/masumi-network/sokosumi"
+undervaluedScore: 84
+maintainers: ["PatrickTobler", "schaier-io", "mrosberghaus"]
+openGraphImageUrl: "https://opengraph.githubassets.com/b844f188bdcbd15c6ad55dd30fd53dd48628d01dbcc7575bcf3ccf1c45c0842f/masumi-network/sokosumi"
 postedAt: "2026-09-06T08:08:53.944Z"
 ---
 

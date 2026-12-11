@@ -18,14 +18,14 @@ watchers: 0
 contributors: 2
 recentReleases: 0
 createdAt: "2026-01-26T02:01:37Z"
-lastCommitAt: "2026-12-10T18:24:18Z"
+lastCommitAt: "2026-12-11T20:00:39Z"
 lastReleaseAt: "2026-09-04T10:31:34Z"
 status: "thriving"
 tags: ["hidden_gem"]
 healthScore: 81
 undervaluedScore: 77
 maintainers: ["cd000242-sudo", "github-actions[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/65d6cd387e9f41026944b34da289ebf6a4db5a45017af713cbfd6e91a17f87a5/cd000242-sudo/naver"
+openGraphImageUrl: "https://opengraph.githubassets.com/c6d83ffceff366ca0b3d233ce1b66553ba27619471fdb8053d3188e911744986/cd000242-sudo/naver"
 postedAt: "2026-12-06T12:36:55.514Z"
 ---
 

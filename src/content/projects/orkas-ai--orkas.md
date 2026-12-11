@@ -9,22 +9,22 @@ language: "JavaScript"
 languages: ["JavaScript", "TypeScript"]
 languagePcts: [58, 40]
 topics: ["agent-collaboration", "agent-orchestration", "agent-team", "ai-assistant", "ai-team", "ai-workflow", "autonomous-agents", "local-first", "multi-agent", "multi-agent-system"]
-stars: 7721
-forks: 512
+stars: 7725
+forks: 513
 openIssues: 15
 closedIssues: 10
 watchers: 176
-contributors: 20
+contributors: 21
 recentReleases: 0
 createdAt: "2026-04-29T12:19:08Z"
-lastCommitAt: "2026-12-10T14:26:53Z"
+lastCommitAt: "2026-12-11T07:39:42Z"
 lastReleaseAt: "2026-07-09T13:38:36Z"
 status: "thriving"
 tags: []
 healthScore: 87
 undervaluedScore: 17
-maintainers: ["vaintwyt", "Orkas-AI", "IgnoreMeBut"]
-openGraphImageUrl: "https://opengraph.githubassets.com/e4b5af60f11944f842108853f1543f86dc5dcd0ac20db8b2df00a0eee0b193ee/Orkas-AI/Orkas"
+maintainers: ["vaintwyt", "Orkas-AI", "VarIntCheck"]
+openGraphImageUrl: "https://opengraph.githubassets.com/a980889d807f8c751495103f8f7b611857809b15d11d6263f84f916b3a178754/Orkas-AI/Orkas"
 postedAt: "2026-10-21T21:20:39.948Z"
 ---
 
@@ -33,5 +33,3 @@ postedAt: "2026-10-21T21:20:39.948Z"
 **An open-source team of AI agents on your desktop — it turns your goals into finished work and keeps it moving.**
 
 Orkas is an open-source (MIT), local-first multi-agent desktop app — an AI assistant that works as a team. Tell the **Commander** what you need: it finishes many tasks on its own, and for bigger work it plans the steps and brings in specialist agents along with the coding and personal agents you already use — **Claude Code, Codex, OpenCode, OpenClaw and Hermes-Agent** — to work on it together.
-
-Orkas is built to keep a project moving, not just answer one prompt. A **project** holds the goal, rules, memory and files, so every new conversation picks up where the last one left off. **To-dos** split the work between people and agents, **Auto-advance** lets the team take on the next to-do by itself, and **scheduled automations** repeat routine work hourly, daily, weekly or monthly. All your data stays on your computer, and finished work comes back for your review — so you can trust Orkas with the ongoing work of your business.

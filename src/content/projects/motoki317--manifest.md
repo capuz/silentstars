@@ -6,7 +6,7 @@ readmeQualityOk: true
 url: "https://github.com/motoki317/manifest"
 language: "Shell"
 languages: ["Shell"]
-languagePcts: [67]
+languagePcts: [68]
 topics: ["k8s-at-home", "homelab"]
 stars: 8
 forks: 1
@@ -16,7 +16,7 @@ watchers: 0
 contributors: 4
 recentReleases: 0
 createdAt: "2023-04-07T10:50:06Z"
-lastCommitAt: "2026-12-10T09:13:28Z"
+lastCommitAt: "2026-12-11T15:07:53Z"
 status: "thriving"
 tags: []
 healthScore: 98
@@ -28,8 +28,4 @@ postedAt: "2026-08-04T06:15:28.702Z"
 
 # manifest
 
-A GitOps manifest repository with ArgoCD and validation on GitHub Actions.
-
-See README of [manifest-template](https://github.com/gmo-media/manifest-template) for setup and best practices.
-
-See also: [infra-template](https://github.com/gmo-media/infra-template), [toki317.dev](https://github.com/motoki317/toki317.dev)
+Argo CD deploys services under [toki317.dev](https://github.com/motoki317/toki317.dev) from `main`. To render an app locally, follow the [quick start](https://github.com/motoki317/manifest/blob/HEAD/.github/guides/local.md). See the [command reference](https://github.com/motoki317/manifest/blob/HEAD/.github/guides/commands.md) for validation and diffs.

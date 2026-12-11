@@ -13,10 +13,10 @@ forks: 20
 openIssues: 191
 closedIssues: 517
 watchers: 7
-contributors: 56
+contributors: 57
 recentReleases: 0
 createdAt: "2024-10-21T02:01:43Z"
-lastCommitAt: "2026-12-09T11:54:17Z"
+lastCommitAt: "2026-12-10T19:56:50Z"
 status: "thriving"
 tags: ["needs_contributors", "fork_magnet"]
 healthScore: 90

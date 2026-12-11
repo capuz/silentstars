@@ -20,7 +20,7 @@ lastCommitAt: "2026-12-07T01:37:00Z"
 lastReleaseAt: "2026-12-07T13:16:48Z"
 status: "newborn"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine", "under_pressure"]
-healthScore: 73
+healthScore: 72
 undervaluedScore: 33
 maintainers: ["KaykCaputo"]
 openGraphImageUrl: "https://opengraph.githubassets.com/1cfef1639a6fecfd41c29525fa7f284a6e90cad980d498690a7e056d2a5f1ac0/KaykCaputo/Whats3DS"

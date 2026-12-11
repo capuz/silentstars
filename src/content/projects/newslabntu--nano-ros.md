@@ -7,24 +7,24 @@ url: "https://github.com/NEWSLabNTU/nano-ros"
 homepage: "https://newslabntu.github.io/nano-ros-book/"
 language: "Rust"
 languages: ["Rust"]
-languagePcts: [56]
+languagePcts: [57]
 topics: ["cortex-m", "cyclonedds", "dds", "embedded", "esp32", "freertos", "micro-ros", "microcontroller", "middleware", "no-std"]
-stars: 19
+stars: 20
 forks: 3
-openIssues: 411
-closedIssues: 134
+openIssues: 401
+closedIssues: 212
 watchers: 1
 contributors: 4
 recentReleases: 10
 createdAt: "2026-01-17T09:32:50Z"
-lastCommitAt: "2026-12-10T18:04:46Z"
+lastCommitAt: "2026-12-11T19:24:09Z"
 lastReleaseAt: "2026-11-07T04:08:20Z"
 status: "thriving"
 tags: ["solo_builder", "release_machine"]
-healthScore: 85
-undervaluedScore: 60
+healthScore: 87
+undervaluedScore: 61
 maintainers: ["jerry73204"]
-openGraphImageUrl: "https://opengraph.githubassets.com/1997e1c9458dc0cf5cd74e0069bc2198f86fd14399ff302e479fa774005bb737/NEWSLabNTU/nano-ros"
+openGraphImageUrl: "https://opengraph.githubassets.com/533fde060c85a18f697da95b481876d82eb7743c1a46131448ec849cee05b281/NEWSLabNTU/nano-ros"
 postedAt: "2026-11-26T13:11:12.893Z"
 ---
 

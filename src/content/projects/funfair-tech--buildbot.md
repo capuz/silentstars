@@ -16,13 +16,13 @@ watchers: 5
 contributors: 12
 recentReleases: 0
 createdAt: "2017-08-08T10:07:18Z"
-lastCommitAt: "2026-12-10T13:59:32Z"
+lastCommitAt: "2026-12-11T19:55:31Z"
 lastReleaseAt: "2023-06-22T19:19:27Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "legacy_hero"]
 healthScore: 96
 undervaluedScore: 72
-maintainers: ["credfeto", "dnyw4l3n13", "steward-warden"]
+maintainers: ["credfeto", "steward-warden", "dnyw4l3n13"]
 openGraphImageUrl: "https://opengraph.githubassets.com/0ebf4a8cbf2101771af217b52971e1cda9115c0b2f6afca89c14793856c775c1/funfair-tech/BuildBot"
 postedAt: "2026-09-01T08:56:05.310Z"
 ---

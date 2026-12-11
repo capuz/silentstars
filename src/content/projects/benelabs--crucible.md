@@ -8,7 +8,7 @@ language: "Rust"
 languages: ["Rust"]
 languagePcts: [66]
 stars: 17
-forks: 145
+forks: 144
 openIssues: 94
 closedIssues: 905
 watchers: 0
@@ -17,7 +17,7 @@ recentReleases: 0
 createdAt: "2026-03-15T23:40:02Z"
 lastCommitAt: "2026-11-26T20:05:38Z"
 lastReleaseAt: "2026-08-29T19:57:01Z"
-status: "thriving"
+status: "quiet"
 tags: ["needs_contributors", "hidden_gem", "fork_magnet"]
 healthScore: 90
 undervaluedScore: 67

@@ -7,24 +7,24 @@ url: "https://github.com/matthiaskoenig/sbmlsim"
 homepage: "https://matthiaskoenig.github.io/sbmlsim/"
 language: "Python"
 languages: ["Python"]
-languagePcts: [98]
+languagePcts: [99]
 topics: ["sbml", "sbml-simulation"]
-stars: 15
+stars: 16
 forks: 8
-openIssues: 4
-closedIssues: 287
+openIssues: 5
+closedIssues: 295
 watchers: 1
 contributors: 6
 recentReleases: 0
 createdAt: "2019-10-02T11:24:50Z"
-lastCommitAt: "2026-12-10T15:08:55Z"
+lastCommitAt: "2026-12-11T16:05:50Z"
 lastReleaseAt: "2020-11-11T22:00:57Z"
 status: "thriving"
-tags: ["solo_builder", "hidden_gem", "legacy_hero", "fork_magnet"]
+tags: ["solo_builder", "hidden_gem", "legacy_hero"]
 healthScore: 99
-undervaluedScore: 78
+undervaluedScore: 77
 maintainers: ["matthiaskoenig", "dependabot[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/d4afdd8691db47b547b1ef9a86415fb58c70a3005cf7580a24b88f34554066bb/matthiaskoenig/sbmlsim"
+openGraphImageUrl: "https://opengraph.githubassets.com/a37844270dcda856fc926f4d6a337df217cdbfc4aef5c31f903fa89766efd85a/matthiaskoenig/sbmlsim"
 postedAt: "2026-11-16T12:05:24.686Z"
 ---
 

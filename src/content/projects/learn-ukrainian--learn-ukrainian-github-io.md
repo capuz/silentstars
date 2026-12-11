@@ -11,13 +11,13 @@ languagePcts: [64, 28]
 topics: ["cefr", "education", "language-learning", "open-source", "ukrainian", "ukrainian-state-standard-2024"]
 stars: 12
 forks: 5
-openIssues: 199
+openIssues: 203
 closedIssues: 4575
 watchers: 0
 contributors: 6
 recentReleases: 3
 createdAt: "2025-12-21T16:34:27Z"
-lastCommitAt: "2026-12-10T15:09:22Z"
+lastCommitAt: "2026-12-11T13:10:25Z"
 lastReleaseAt: "2026-10-20T12:59:47Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]

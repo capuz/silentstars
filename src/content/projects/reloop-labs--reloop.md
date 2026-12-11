@@ -7,9 +7,9 @@ url: "https://github.com/reloop-labs/reloop"
 homepage: "https://reloop.sh"
 language: "TypeScript"
 languages: ["TypeScript"]
-languagePcts: [83]
+languagePcts: [67]
 topics: ["mailchimp-alternative", "resend-alternative", "self-hosted", "sendgrid-alternative", "smtp", "transactional-email", "bun", "developer-tools", "docker", "email-api"]
-stars: 218
+stars: 219
 forks: 42
 openIssues: 7
 closedIssues: 38
@@ -17,14 +17,14 @@ watchers: 1
 contributors: 11
 recentReleases: 0
 createdAt: "2025-07-23T17:12:45Z"
-lastCommitAt: "2026-12-10T12:56:34Z"
+lastCommitAt: "2026-12-11T09:09:18Z"
 lastReleaseAt: "2026-08-15T08:14:00Z"
 status: "thriving"
-tags: ["funded"]
+tags: ["solo_builder", "funded"]
 healthScore: 95
 undervaluedScore: 43
-maintainers: ["pranavp10", "twinkalp10", "alfarhans"]
-openGraphImageUrl: "https://opengraph.githubassets.com/33159f52b7cdd72517b687aaa19a4ab86f704783e6a1474e325b3f4e80f34841/reloop-labs/reloop"
+maintainers: ["twinkalp10", "pranavp10", "alfarhans"]
+openGraphImageUrl: "https://opengraph.githubassets.com/5f83e9c45ef9f9e5ae8564cb8b2f44d2c22755e3cd43b8e1188c0c932b2ffde4/reloop-labs/reloop"
 fundingLinks: ["BUY_ME_A_COFFEE:https://buymeacoffee.com/reloop"]
 discussionCount: 0
 postedAt: "2026-07-21T06:19:24.167Z"

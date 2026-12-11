@@ -7,22 +7,22 @@ url: "https://github.com/adobe/da-nx"
 language: "JavaScript"
 languages: ["JavaScript"]
 languagePcts: [90]
-stars: 8
-forks: 52
-openIssues: 54
+stars: 9
+forks: 54
+openIssues: 55
 closedIssues: 137
 watchers: 9
-contributors: 290
+contributors: 291
 recentReleases: 10
 createdAt: "2025-02-20T23:58:56Z"
-lastCommitAt: "2026-12-10T13:35:54Z"
+lastCommitAt: "2026-12-11T19:08:57Z"
 lastReleaseAt: "2026-10-06T21:34:48Z"
 status: "thriving"
 tags: ["hidden_gem", "release_machine", "fork_magnet"]
 healthScore: 92
-undervaluedScore: 83
-maintainers: ["semantic-release-bot", "dicagno", "hannessolo"]
-openGraphImageUrl: "https://opengraph.githubassets.com/5aae36c876c3ba9afc5dd120be8c0c2a960b4b1a0bafad6ba98757589ba3e52b/adobe/da-nx"
+undervaluedScore: 82
+maintainers: ["semantic-release-bot", "hannessolo", "dicagno"]
+openGraphImageUrl: "https://opengraph.githubassets.com/0a9f4776a4a531bcd3e428c024b6a290d86712d0ac10d81147c046a945a6c413/adobe/da-nx"
 postedAt: "2026-10-27T09:24:29.168Z"
 ---
 

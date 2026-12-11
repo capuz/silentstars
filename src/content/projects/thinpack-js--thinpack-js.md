@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-10T00:55:26Z"
 lastReleaseAt: "2026-12-07T06:37:08Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 97
+healthScore: 96
 undervaluedScore: 60
 maintainers: ["0x5457", "dependabot[bot]", "buttercannfly"]
 openGraphImageUrl: "https://opengraph.githubassets.com/92f720c4ae54f63e63d4f2193047ba629460421e5efa446edf89f2d26c8ab154/thinpack-js/thinpack.js"

@@ -9,7 +9,7 @@ language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [93]
 topics: ["cv", "docker", "react", "resume-builder", "resume-template", "self-hosted", "typescript"]
-stars: 24
+stars: 25
 forks: 2
 openIssues: 1
 closedIssues: 1
@@ -24,7 +24,7 @@ tags: ["solo_builder", "hidden_gem"]
 healthScore: 55
 undervaluedScore: 22
 maintainers: ["AniChikage"]
-openGraphImageUrl: "https://opengraph.githubassets.com/c42e7ad81b072a7136b8cf7778b870d20344d04716e47cf902ac6e19085fb112/AniChikage/open-resume"
+openGraphImageUrl: "https://opengraph.githubassets.com/c46e5a537c758772b14598d78ed4d182a598047a177759fe83f1562c990ef27c/AniChikage/open-resume"
 postedAt: "2026-10-25T02:53:35.126Z"
 ---
 

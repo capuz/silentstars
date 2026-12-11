@@ -11,12 +11,12 @@ languagePcts: [99]
 stars: 7
 forks: 1
 openIssues: 21
-closedIssues: 1880
+closedIssues: 1888
 watchers: 0
 contributors: 5
 recentReleases: 0
 createdAt: "2025-12-29T19:05:37Z"
-lastCommitAt: "2026-12-10T14:59:11Z"
+lastCommitAt: "2026-12-11T17:07:54Z"
 lastReleaseAt: "2026-06-13T03:34:21Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]

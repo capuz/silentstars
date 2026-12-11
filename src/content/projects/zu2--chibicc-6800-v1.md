@@ -17,11 +17,11 @@ watchers: 2
 contributors: 2
 recentReleases: 0
 createdAt: "2024-12-31T19:32:54Z"
-lastCommitAt: "2026-12-10T10:44:55Z"
+lastCommitAt: "2026-12-11T15:51:52Z"
 lastReleaseAt: "2025-06-06T02:32:11Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem"]
-healthScore: 95
+healthScore: 99
 undervaluedScore: 75
 maintainers: ["zu2"]
 openGraphImageUrl: "https://opengraph.githubassets.com/deeb6203e2575bef37a2dbb2b08b044e849adc921dc123a877946313c25ec3f0/zu2/chibicc-6800-v1"

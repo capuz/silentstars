@@ -8,7 +8,7 @@ language: "Java"
 languages: ["Java"]
 languagePcts: [94]
 topics: ["android-downloader", "database", "downloader", "scoped-storage", "android", "simpledownloader", "kotlin", "modan", "java", "android-library"]
-stars: 5
+stars: 6
 forks: 0
 openIssues: 0
 closedIssues: 1
@@ -21,9 +21,9 @@ lastReleaseAt: "2026-12-07T13:34:38Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 86
-undervaluedScore: 67
+undervaluedScore: 66
 maintainers: ["jeet-012"]
-openGraphImageUrl: "https://opengraph.githubassets.com/7a340aa888bd05dbf47567d3c9bb3a2fa58027b1f751749f6223274067857b4c/jeetarc/SimpleDownloader"
+openGraphImageUrl: "https://opengraph.githubassets.com/122befc782c7fcb7859134a9c21973970a94763c5e3a1aaf9932b2d99b77be62/jeetarc/SimpleDownloader"
 discussionCount: 9
 promoted: true
 postedAt: "2026-12-08T13:56:08.127Z"

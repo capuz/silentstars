@@ -16,13 +16,13 @@ watchers: 4
 contributors: 31
 recentReleases: 10
 createdAt: "2017-05-15T11:56:04Z"
-lastCommitAt: "2026-12-10T18:14:55Z"
+lastCommitAt: "2026-12-11T19:09:55Z"
 lastReleaseAt: "2026-10-22T15:04:26Z"
 status: "thriving"
 tags: ["legacy_hero", "release_machine", "fork_magnet"]
 healthScore: 98
 undervaluedScore: 74
-maintainers: ["livenson", "DarinaKulyk", "Emil60"]
+maintainers: ["livenson", "DarinaKulyk", "RobinJuul"]
 openGraphImageUrl: "https://opengraph.githubassets.com/60913fb7427e1a0bcaac62785eacc4992d7e83e7062755278ab30f6ff0ee6d02/waldur/waldur-homeport"
 postedAt: "2026-11-03T11:22:36.120Z"
 ---

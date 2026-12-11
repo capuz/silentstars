@@ -11,13 +11,13 @@ languagePcts: [100]
 topics: ["acroform", "go", "golang", "markdown-to-pdf", "mit-license", "no-cgo", "ocr", "pdf", "pdf-a", "pdf-generation"]
 stars: 7
 forks: 6
-openIssues: 1
-closedIssues: 27
+openIssues: 0
+closedIssues: 28
 watchers: 0
 contributors: 3
 recentReleases: 1
 createdAt: "2026-05-21T09:00:22Z"
-lastCommitAt: "2026-12-10T12:49:48Z"
+lastCommitAt: "2026-12-11T08:39:47Z"
 lastReleaseAt: "2026-09-16T09:18:55Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "fork_magnet"]

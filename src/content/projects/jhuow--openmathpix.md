@@ -20,10 +20,10 @@ lastCommitAt: "2026-12-03T11:16:04Z"
 lastReleaseAt: "2026-12-03T11:03:28Z"
 status: "thriving"
 tags: ["solo_builder", "release_machine"]
-healthScore: 80
+healthScore: 79
 undervaluedScore: 28
 maintainers: ["JhuoW"]
-openGraphImageUrl: "https://opengraph.githubassets.com/1e83a0774995dd855198d088f6dbdb97dc5a0b3aeba9848e42c0eea9845a3325/JhuoW/OpenMathpix"
+openGraphImageUrl: "https://opengraph.githubassets.com/d6dc89d30f5d030afc1d98a89abddc611c895f9c6095cf73f7420d4d8e4818d0/JhuoW/OpenMathpix"
 postedAt: "2026-11-05T14:14:14.691Z"
 ---
 

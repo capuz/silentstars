@@ -7,7 +7,7 @@ url: "https://github.com/lucca180/itemdb"
 homepage: "https://itemdb.com.br"
 language: "TypeScript"
 languages: ["TypeScript"]
-languagePcts: [96]
+languagePcts: [97]
 topics: ["neopets", "nextjs", "reactjs"]
 stars: 24
 forks: 5
@@ -17,7 +17,7 @@ watchers: 1
 contributors: 5
 recentReleases: 0
 createdAt: "2023-02-27T23:11:14Z"
-lastCommitAt: "2026-12-10T18:33:00Z"
+lastCommitAt: "2026-12-11T17:34:47Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 100

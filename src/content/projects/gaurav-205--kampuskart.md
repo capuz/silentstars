@@ -20,9 +20,9 @@ createdAt: "2025-03-19T11:46:24Z"
 lastCommitAt: "2026-11-12T03:08:09Z"
 status: "quiet"
 tags: ["hidden_gem", "fork_magnet"]
-healthScore: 63
+healthScore: 59
 undervaluedScore: 79
-maintainers: ["Gaurav-205", "claude", "bhatiakavisha"]
+maintainers: ["Gaurav-205", "claude"]
 openGraphImageUrl: "https://opengraph.githubassets.com/23e7606dfa13196e0ce365936d190a21eac37cb075fe2bc8c93535a6b87e72b0/Gaurav-205/KampusKart"
 discussionCount: 1
 postedAt: "2026-11-01T10:52:16.373Z"

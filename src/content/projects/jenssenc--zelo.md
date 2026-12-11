@@ -9,7 +9,7 @@ language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [74]
 topics: ["ai-agents", "mcp", "multi-tenant", "nestjs", "plugin-system", "react", "saas", "typescript", "admin-dashboard", "ai-native"]
-stars: 43
+stars: 44
 forks: 11
 openIssues: 3
 closedIssues: 0
@@ -21,10 +21,10 @@ lastCommitAt: "2026-12-08T02:17:11Z"
 lastReleaseAt: "2026-11-27T16:22:22Z"
 status: "thriving"
 tags: ["needs_contributors", "hidden_gem", "release_machine"]
-healthScore: 71
+healthScore: 70
 undervaluedScore: 38
 maintainers: ["jenssenc"]
-openGraphImageUrl: "https://opengraph.githubassets.com/01a6102ea5aa150e257f64609e2aabea6527a71ede08f023684db0bb7a19264f/jenssenc/Zelo"
+openGraphImageUrl: "https://opengraph.githubassets.com/845a0a9482d7d5447c14d302be3baba3700dbd151e2801d40fca11412a15d721/jenssenc/Zelo"
 discussionCount: 3
 postedAt: "2026-11-30T12:50:21.420Z"
 ---

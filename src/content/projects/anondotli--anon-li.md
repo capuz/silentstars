@@ -20,7 +20,7 @@ createdAt: "2025-12-23T16:14:25Z"
 lastCommitAt: "2026-12-09T16:58:05Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 78
+healthScore: 77
 undervaluedScore: 67
 maintainers: ["anondotli"]
 openGraphImageUrl: "https://opengraph.githubassets.com/6e76f933dc206b97c1408b1e888f72f623b252e411ed042645434ef8f9d062de/anondotli/anon.li"

@@ -8,9 +8,9 @@ language: "PHP"
 languages: ["PHP"]
 languagePcts: [78]
 topics: ["decentralized", "logistics", "solid-pods", "solid-protocol"]
-stars: 6
-forks: 5
-openIssues: 0
+stars: 7
+forks: 6
+openIssues: 1
 closedIssues: 0
 watchers: 1
 contributors: 2
@@ -20,10 +20,10 @@ lastCommitAt: "2026-12-06T11:30:12Z"
 lastReleaseAt: "2026-12-06T11:30:37Z"
 status: "thriving"
 tags: ["solo_builder", "fork_magnet"]
-healthScore: 80
-undervaluedScore: 79
+healthScore: 70
+undervaluedScore: 70
 maintainers: ["roncodes"]
-openGraphImageUrl: "https://opengraph.githubassets.com/412d82fd211df4c99dd40da66750c211459f9f6aab54d41b1cc94fbefc79bb91/fleetbase/solid"
+openGraphImageUrl: "https://opengraph.githubassets.com/affa3652fc42b98bcd585c91b29a74d5ad5b33906358d784e49035c248f312c8/fleetbase/solid"
 postedAt: "2026-12-04T04:51:51.142Z"
 ---
 

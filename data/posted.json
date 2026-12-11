@@ -2185,15 +2185,18 @@
     }
   },
   {
-    "repo": "seifip/kilobat-cli",
-    "slug": "seifip--kilobat-cli",
+    "repo": "72-Hands/kilobat-cli",
+    "slug": "72-hands--kilobat-cli",
     "postedAt": "2026-10-30T11:11:14.626Z",
     "platforms": {
       "bsky": {
         "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3mz3nhfixlp2z",
         "postedAt": "2026-10-30T11:11:14.626Z"
       }
-    }
+    },
+    "previousSlugs": [
+      "seifip--kilobat-cli"
+    ]
   },
   {
     "repo": "YOLOW92/pagesift",

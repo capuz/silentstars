@@ -18,9 +18,9 @@ recentReleases: 1
 createdAt: "2023-01-22T23:38:03Z"
 lastCommitAt: "2026-11-27T04:40:08Z"
 lastReleaseAt: "2026-10-22T22:27:29Z"
-status: "thriving"
+status: "quiet"
 tags: ["solo_builder", "funded", "fork_magnet"]
-healthScore: 73
+healthScore: 72
 undervaluedScore: 81
 maintainers: ["xsrazy"]
 openGraphImageUrl: "https://opengraph.githubassets.com/99444432852d104b2a73aa514e9047a2d869182ae0e348613fa70e02806a769c/xsrazy/Discord-Bot"

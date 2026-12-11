@@ -21,7 +21,7 @@ lastCommitAt: "2026-11-17T16:25:33Z"
 lastReleaseAt: "2026-11-17T17:15:00Z"
 status: "quiet"
 tags: ["hidden_gem"]
-healthScore: 71
+healthScore: 70
 undervaluedScore: 17
 maintainers: ["Daronely"]
 openGraphImageUrl: "https://opengraph.githubassets.com/cba3971d5cc72a19020b0fb223ba4bc12bf7c086142223033d85d066e70fd906/Daronely/metora-tempmail"

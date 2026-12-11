@@ -7,21 +7,21 @@ url: "https://github.com/camunda/camunda-distributions"
 homepage: "https://docs.camunda.io/docs/self-managed/about-self-managed"
 language: "TypeScript"
 languages: ["TypeScript"]
-languagePcts: [90]
+languagePcts: [92]
 topics: ["camunda", "camunda-8", "hacktoberfest", "hacktoberfest2024", "team-smx"]
 stars: 30
 forks: 23
-openIssues: 3
+openIssues: 4
 closedIssues: 79
 watchers: 5
 contributors: 59
-recentReleases: 3
+recentReleases: 5
 createdAt: "2024-09-12T15:02:30Z"
-lastCommitAt: "2026-12-10T17:50:56Z"
-lastReleaseAt: "2026-12-03T12:19:52Z"
+lastCommitAt: "2026-12-11T08:28:00Z"
+lastReleaseAt: "2026-12-10T17:51:32Z"
 status: "thriving"
-tags: ["solo_builder", "hidden_gem", "fork_magnet"]
-healthScore: 99
+tags: ["solo_builder", "hidden_gem", "release_machine", "fork_magnet"]
+healthScore: 98
 undervaluedScore: 75
 maintainers: ["renovate[bot]", "bkenez", "hisImminence"]
 openGraphImageUrl: "https://opengraph.githubassets.com/5c05fa12c49164bc69f26a43ada3bde96f8860d82e36712978420ba8ac743ccc/camunda/camunda-distributions"

@@ -6,17 +6,17 @@ readmeQualityOk: true
 url: "https://github.com/externpro/externpro"
 language: "CMake"
 languages: ["CMake", "Shell"]
-languagePcts: [68, 21]
+languagePcts: [69, 20]
 topics: ["attestation", "build-pipelines", "cmake", "continuous-integration", "cross-platform", "dependency-graphs", "dev-container", "docker", "docker-compose", "extensible"]
 stars: 6
 forks: 6
-openIssues: 83
-closedIssues: 284
+openIssues: 82
+closedIssues: 285
 watchers: 5
 contributors: 2
 recentReleases: 0
 createdAt: "2024-01-18T22:02:49Z"
-lastCommitAt: "2026-12-10T18:18:27Z"
+lastCommitAt: "2026-12-11T07:24:58Z"
 lastReleaseAt: "2025-07-19T05:13:41Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "under_pressure", "fork_magnet"]

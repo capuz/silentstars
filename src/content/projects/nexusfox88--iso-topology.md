@@ -1,7 +1,7 @@
 ---
 repo: "NexusFox88/iso-topology"
 name: "iso-topology"
-description: "Open-source architecture diagrams for coding agents. Describe a system, render locally, refine in Studio, and keep editing the saved project. Isometric and top-down SVG, CLI, MCP and Go."
+description: "Create, inspect and continuously edit beautiful 2.5D isometric architecture diagrams with coding agents. Official Skill, local CLI, MCP server and Studio editor. Open source, Apache-2.0."
 readmeQualityOk: true
 url: "https://github.com/NexusFox88/iso-topology"
 homepage: "https://iso-topology.mintlify.site/"
@@ -17,14 +17,14 @@ watchers: 3
 contributors: 2
 recentReleases: 0
 createdAt: "2026-06-09T14:00:17Z"
-lastCommitAt: "2026-12-10T11:01:44Z"
+lastCommitAt: "2026-12-11T03:49:09Z"
 lastReleaseAt: "2026-06-16T23:44:53Z"
 status: "thriving"
 tags: []
 healthScore: 83
 undervaluedScore: 25
 maintainers: ["claude", "NexusFox88"]
-openGraphImageUrl: "https://opengraph.githubassets.com/067ebeba307814003897452d78664d72dbf170bcb838be281eb9e6504fb1d31b/NexusFox88/iso-topology"
+openGraphImageUrl: "https://opengraph.githubassets.com/c3c324f0c82d968be52074603067a6b7e84d839dae2fa5b2e367afbefa24093f/NexusFox88/iso-topology"
 discussionCount: 0
 promoted: true
 postedAt: "2026-12-07T10:46:05.858Z"
@@ -40,7 +40,7 @@ Your agent authors the diagram. The local engine renders it. You can refine it t
 
 ```text
 Install the draw-iso-diagram skill and its complete references from:
-https://github.com/NexusFox88/iso-topology/tree/main/skills/draw-iso-diagram
+https://github.com/NexusFox88/iso-topology-skills/tree/main/skills/draw-iso-diagram
 Use it to draw a 2.5D document Q&A system: import documents, chunk and
 index them; retrieve passages and generate answers with citations.
 Inspect the drawing. Save an SVG and an editable project in this folder,
