@@ -76,5 +76,11 @@
     "issue": 162,
     "since": "2026-12-11",
     "until": "2027-03-11"
+  },
+  {
+    "repo": "lyzh205/WheelBudget",
+    "issue": 164,
+    "since": "2026-12-12",
+    "until": "2027-03-12"
   }
 ]
