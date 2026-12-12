@@ -17,7 +17,7 @@ watchers: 0
 contributors: 5
 recentReleases: 10
 createdAt: "2026-10-28T03:17:03Z"
-lastCommitAt: "2026-12-11T14:18:06Z"
+lastCommitAt: "2026-12-12T18:58:01Z"
 lastReleaseAt: "2026-10-29T02:48:43Z"
 status: "newborn"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine"]
@@ -32,8 +32,16 @@ postedAt: "2026-10-31T16:06:55.950Z"
 Run local models (Ollama, vLLM, llama.cpp), cloud APIs, or the Claude, ChatGPT, and Grok plans you already pay for — with <b>open budgets by default</b>, <b>sandboxed tool approvals</b>, <b>durable checkpoints</b>, and an optional companion personality you can tune or switch off in one click.
 
 ```sh
-# Try Noetrel in 60 seconds with Docker (amd64 & arm64):
+# Try Noetrel with Docker (amd64 & arm64):
 git clone https://github.com/farena-ai/noetrel && cd noetrel && sudo docker compose up -d
 ```
 
-> **Status:** 6.0.0, [Live Spaces Theming, Real Glowing Living Memory Graph, Group Chat Model Pickers, Today Tile Visuals & Companion Predictive Text](https://github.com/farena-ai/noetrel/releases/tag/v6.0.0). Makes Spaces immediately transform live theme accents, wires real `app.memory` nodes with labels & click-to-inspect into the Living Memory Graph, populates per-companion Group Chat model pickers via `/api/models/available`, upgrades `#today .td-tile` visual craft, and inherits predictive responses across secondary companions.
+> **Status:** 6.1.0 — **Coding workspace** · Review the diff, recorded checks and previews in one task. [See what changed](#whats-new)
+>
+> See the [latest release](https://github.com/farena-ai/noetrel/releases/latest) for available installers and signing details. [Android](https://play.google.com/store/apps/details?id=com.backstagecoding.sara) · [iPhone](https://github.com/farena-ai/noetrel/blob/HEAD/docs/PHONE.md).
+
+---
+
+## Why Engineers & Power Users Pick Noetrel
+
+Give a coding task its own conversation and workspace. See which files changed, inspect the commands that ran, and decide when to approve the next action. Use the same server for projects, reminders, documents and personal conversations.

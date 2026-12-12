@@ -27,6 +27,7 @@ undervaluedScore: 70
 maintainers: ["WER-CORE", "kotykua", "dependabot[bot]"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1124913990/7ae635fd-c9db-4c73-95c6-4554cf888731"
 fundingLinks: ["KO_FI:https://ko-fi.com/wercore", "CUSTOM:https://www.privat24.ua/send/cg081", "CUSTOM:https://send.monobank.ua/jar/APZdKjTvuT"]
+postedAt: "2026-12-12T18:57:41.848Z"
 ---
 
 # Clegendary Launcher
