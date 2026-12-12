@@ -10,7 +10,7 @@ languages: ["YAML"]
 languagePcts: [67]
 topics: ["flux", "gitops", "home-operations", "k8s", "k8s-at-home", "kubernetes", "renovate", "mise", "justfile", "ansible"]
 stars: 9
-forks: 2
+forks: 1
 openIssues: 1
 closedIssues: 3
 watchers: 0
@@ -20,8 +20,8 @@ createdAt: "2025-06-09T15:23:13Z"
 lastCommitAt: "2026-12-11T15:31:02Z"
 status: "thriving"
 tags: ["hidden_gem"]
-healthScore: 95
-undervaluedScore: 78
+healthScore: 94
+undervaluedScore: 76
 maintainers: ["bykaj", "bykaj-assistant[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/d9c4f7ddf1c7db3a2425c32be6a775c9aeab4a6d564d1adb708f00cea1f72911/bykaj/home-ops"
 postedAt: "2026-07-19T06:19:37.500Z"

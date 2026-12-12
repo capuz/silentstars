@@ -9,7 +9,7 @@ language: "Python"
 languages: ["Python"]
 languagePcts: [85]
 topics: ["asr", "dictation", "gnome", "ibus", "linux", "offline", "parakeet", "privacy", "python", "speech-to-text"]
-stars: 38
+stars: 39
 forks: 6
 openIssues: 0
 closedIssues: 11
@@ -22,9 +22,9 @@ lastReleaseAt: "2026-04-08T20:44:43Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 99
-undervaluedScore: 52
+undervaluedScore: 51
 maintainers: ["Hugo0", "abalinda", "ackalker"]
-openGraphImageUrl: "https://opengraph.githubassets.com/7380271e7737b945eb9daa22e23af9f0d2c3f76eec6191e3385c2de5cf9007b3/Hugo0/voiceio"
+openGraphImageUrl: "https://opengraph.githubassets.com/fb10669d3c53872aeea0b4224ccb9c27f6787a4b4c84a544b3a17f630c61cf6b/Hugo0/voiceio"
 discussionCount: 1
 promoted: true
 postedAt: "2026-11-15T08:37:20.001Z"

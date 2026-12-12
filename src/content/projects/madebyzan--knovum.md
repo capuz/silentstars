@@ -7,24 +7,24 @@ url: "https://github.com/madebyzan/knovum"
 homepage: "https://madebyzan.github.io/knovum/"
 language: "Rust"
 languages: ["Rust", "TypeScript"]
-languagePcts: [46, 30]
+languagePcts: [46, 31]
 topics: ["local-first", "tauri", "infinite-canvas", "pkm", "mcp", "note-taking", "notebooklm-alternative", "obsidian-alternative", "heptabase-alternative", "ai-knowledge-base"]
-stars: 200
+stars: 203
 forks: 16
-openIssues: 7
-closedIssues: 4
+openIssues: 5
+closedIssues: 7
 watchers: 1
 contributors: 3
 recentReleases: 10
 createdAt: "2026-09-09T08:37:54Z"
-lastCommitAt: "2026-12-11T15:46:58Z"
+lastCommitAt: "2026-12-12T16:42:41Z"
 lastReleaseAt: "2026-11-12T00:00:15Z"
 status: "thriving"
 tags: ["release_machine"]
-healthScore: 87
-undervaluedScore: 30
+healthScore: 91
+undervaluedScore: 31
 maintainers: ["madebyzan", "dependabot[bot]", "ahmedrowaihi"]
-openGraphImageUrl: "https://opengraph.githubassets.com/8a84af7ea1efaa0a7489335efddcaa79769c1cd0280978a078df6cfe22643c9c/madebyzan/knovum"
+openGraphImageUrl: "https://opengraph.githubassets.com/1f12a5b0e85835aa73c8e02672bd89146baf2b87aaa108ae5968c87b07e1da21/madebyzan/knovum"
 discussionCount: 0
 promoted: true
 postedAt: "2026-12-08T13:56:01.458Z"

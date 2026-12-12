@@ -9,11 +9,11 @@ language: "Kotlin"
 languages: ["Kotlin", "Python"]
 languagePcts: [78, 20]
 topics: ["android", "bluetooth", "censorship-resistance", "live-streaming", "mesh-network", "off-grid", "bluetooth-low-energy", "privacy", "video-calling", "android-app"]
-stars: 380
-forks: 56
+stars: 382
+forks: 57
 openIssues: 3
-closedIssues: 1
-watchers: 7
+closedIssues: 2
+watchers: 6
 contributors: 3
 recentReleases: 10
 createdAt: "2026-10-10T05:25:21Z"
@@ -21,8 +21,8 @@ lastCommitAt: "2026-12-09T19:53:25Z"
 lastReleaseAt: "2026-11-02T08:09:13Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "release_machine"]
-healthScore: 67
-undervaluedScore: 26
+healthScore: 68
+undervaluedScore: 27
 maintainers: ["gautamgpt1", "Aaqibhafeezkhan", "ABCD3210"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1412791111/ed3319e9-b779-427d-b481-41e0e1f29f63"
 discussionCount: 1

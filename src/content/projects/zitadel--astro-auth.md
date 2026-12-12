@@ -23,7 +23,7 @@ status: "at_risk"
 tags: []
 healthScore: 41
 undervaluedScore: 37
-maintainers: ["semantic-release-bot", "mridang", "dependabot[bot]"]
+maintainers: ["semantic-release-bot", "dependabot[bot]", "mridang"]
 openGraphImageUrl: "https://opengraph.githubassets.com/fa60668889d37d3f3218b4b636d983683875d642854883423e6d17ede2eb8414/zitadel/astro-auth"
 postedAt: "2026-06-20T23:46:36.407Z"
 ---

@@ -17,11 +17,11 @@ watchers: 0
 contributors: 3
 recentReleases: 10
 createdAt: "2026-10-27T22:53:53Z"
-lastCommitAt: "2026-12-10T10:49:01Z"
+lastCommitAt: "2026-12-12T13:47:27Z"
 lastReleaseAt: "2026-10-31T15:03:30Z"
 status: "newborn"
 tags: ["hidden_gem", "release_machine"]
-healthScore: 88
+healthScore: 85
 undervaluedScore: 56
 maintainers: ["seifip"]
 openGraphImageUrl: "https://opengraph.githubassets.com/b2e32aeac06e6911abac78088bf865fa2bb8b2498c2ed9fc0b8bcc1561e0ee68/72-Hands/kilobat-cli"

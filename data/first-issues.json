@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-11T20:02:19.802Z",
+  "collectedAt": "2026-12-12T18:52:52.850Z",
   "projects": [
     {
       "repo": "Code-Society-Lab/matrixpy",
@@ -55,71 +55,6 @@
       ]
     },
     {
-      "repo": "bodo-ai/PyDough",
-      "slug": "bodo-ai--pydough",
-      "lastCommitAt": "2026-12-11T19:38:12Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true
-      },
-      "goodFirstIssueCount": 4,
-      "issues": [
-        {
-          "number": 229,
-          "title": "Add support for other SQLGlot-supported databases in PyDough",
-          "url": "https://github.com/bodo-ai/PyDough/issues/229",
-          "kind": "help wanted",
-          "createdAt": "2025-01-21T23:24:48Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "loophalt/hukix",
-      "slug": "loophalt--hukix",
-      "lastCommitAt": "2026-12-11T19:57:47Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true,
-        "approxKloc": 34
-      },
-      "goodFirstIssueCount": 3,
-      "issues": [
-        {
-          "number": 281,
-          "title": "[Parity]: /commit command — draft a commit message from the session diff",
-          "url": "https://github.com/loophalt/hukix/issues/281",
-          "kind": "help wanted",
-          "createdAt": "2026-12-11T11:36:46Z",
-          "comments": 0
-        },
-        {
-          "number": 278,
-          "title": "[Builder]: Vite + React SPA scaffold template",
-          "url": "https://github.com/loophalt/hukix/issues/278",
-          "kind": "help wanted",
-          "createdAt": "2026-12-11T11:36:35Z",
-          "comments": 0
-        },
-        {
-          "number": 276,
-          "title": "[Feature]: LSP hover and rename actions in the lsp tool",
-          "url": "https://github.com/loophalt/hukix/issues/276",
-          "kind": "help wanted",
-          "createdAt": "2026-12-11T11:36:27Z",
-          "comments": 0
-        },
-        {
-          "number": 95,
-          "title": "Preview server step: serve the built site and report the URL",
-          "url": "https://github.com/loophalt/hukix/issues/95",
-          "kind": "help wanted",
-          "createdAt": "2026-12-05T10:24:53Z",
-          "comments": 1
-        }
-      ]
-    },
-    {
       "repo": "Human-Cognome-Project/human-cognome-project",
       "slug": "human-cognome-project--human-cognome-project",
       "lastCommitAt": "2026-12-11T13:18:26Z",
@@ -148,9 +83,9 @@
       ]
     },
     {
-      "repo": "openwop/openwop",
-      "slug": "openwop--openwop",
-      "lastCommitAt": "2026-12-11T19:55:41Z",
+      "repo": "TauCetiProject/TauCeti",
+      "slug": "taucetiproject--tauceti",
+      "lastCommitAt": "2026-12-12T15:57:41Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true
@@ -158,12 +93,36 @@
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 1609,
-          "title": "Call for reviewers: RFC 0156 §B retrospective cross-organization review (94 RFCs provisional)",
-          "url": "https://github.com/openwop/openwop/issues/1609",
+          "number": 803,
+          "title": "CompletelyMonotone: final assembly of Bernstein's theorem",
+          "url": "https://github.com/TauCetiProject/TauCeti/issues/803",
           "kind": "help wanted",
-          "createdAt": "2026-09-26T14:33:17Z",
-          "comments": 0
+          "createdAt": "2026-07-08T09:21:29Z",
+          "comments": 1
+        },
+        {
+          "number": 804,
+          "title": "Analysis/Contour: make the on-curve winding-number layer real (HW Prop 2.2 and regularity-condition witnesses)",
+          "url": "https://github.com/TauCetiProject/TauCeti/issues/804",
+          "kind": "help wanted",
+          "createdAt": "2026-07-08T09:21:30Z",
+          "comments": 2
+        },
+        {
+          "number": 805,
+          "title": "Analysis/Complex/Conformal: prove the Schwarz reflection crossing theorem",
+          "url": "https://github.com/TauCetiProject/TauCeti/issues/805",
+          "kind": "help wanted",
+          "createdAt": "2026-07-08T09:21:31Z",
+          "comments": 1
+        },
+        {
+          "number": 802,
+          "title": "KnotTheory/Grid: prove the square of the fully blocked grid differential is zero",
+          "url": "https://github.com/TauCetiProject/TauCeti/issues/802",
+          "kind": "help wanted",
+          "createdAt": "2026-07-08T09:21:28Z",
+          "comments": 1
         }
       ]
     },
@@ -272,121 +231,177 @@
       ]
     },
     {
-      "repo": "beamzorg/beamz",
-      "slug": "beamzorg--beamz",
-      "lastCommitAt": "2026-12-11T19:59:11Z",
+      "repo": "tayfunerbilen/servera",
+      "slug": "tayfunerbilen--servera",
+      "lastCommitAt": "2026-12-12T18:43:05Z",
       "signals": {
         "outsidePRsMerged": 28,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 2,
+      "goodFirstIssueCount": 6,
       "issues": [
         {
-          "number": 304,
-          "title": "[Integration]: Create a BeamZ plugin for Blender to make field visualizations and simulations, fast, simple, and interactive",
-          "url": "https://github.com/beamzorg/beamz/issues/304",
-          "kind": "help wanted",
-          "createdAt": "2026-10-01T14:57:08Z",
+          "number": 38,
+          "title": "Template: Stirling-PDF",
+          "url": "https://github.com/tayfunerbilen/servera/issues/38",
+          "kind": "good first issue",
+          "createdAt": "2026-12-11T19:13:20Z",
           "comments": 0
         },
         {
-          "number": 104,
-          "title": "[Validation]: Replicate six passive silicon-photonic benchmark devices",
-          "url": "https://github.com/beamzorg/beamz/issues/104",
-          "kind": "help wanted",
-          "createdAt": "2026-04-16T19:20:31Z",
-          "comments": 1
+          "number": 35,
+          "title": "Template: Actual Budget",
+          "url": "https://github.com/tayfunerbilen/servera/issues/35",
+          "kind": "good first issue",
+          "createdAt": "2026-12-11T19:13:14Z",
+          "comments": 0
         },
         {
-          "number": 10,
-          "title": "[Feature Request]: Nonlinear & Maxwell–Bloch FDTD modules",
-          "url": "https://github.com/beamzorg/beamz/issues/10",
+          "number": 34,
+          "title": "Template: HedgeDoc",
+          "url": "https://github.com/tayfunerbilen/servera/issues/34",
+          "kind": "good first issue",
+          "createdAt": "2026-12-11T19:13:12Z",
+          "comments": 0
+        },
+        {
+          "number": 31,
+          "title": "Template: Mealie",
+          "url": "https://github.com/tayfunerbilen/servera/issues/31",
+          "kind": "good first issue",
+          "createdAt": "2026-12-11T19:13:06Z",
+          "comments": 0
+        },
+        {
+          "number": 30,
+          "title": "Template: BookStack",
+          "url": "https://github.com/tayfunerbilen/servera/issues/30",
+          "kind": "good first issue",
+          "createdAt": "2026-12-11T19:13:05Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "MakD/AFinity",
+      "slug": "makd--afinity",
+      "lastCommitAt": "2026-12-12T18:46:18Z",
+      "signals": {
+        "outsidePRsMerged": 28,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 157,
+          "title": "brightness/volume slider becomes invisible.",
+          "url": "https://github.com/MakD/AFinity/issues/157",
           "kind": "help wanted",
-          "createdAt": "2025-09-14T18:02:55Z",
+          "createdAt": "2026-06-13T08:34:45Z",
           "comments": 4
         }
       ]
     },
     {
-      "repo": "bibek200620/omux",
-      "slug": "bibek200620--omux",
-      "lastCommitAt": "2026-12-11T18:29:45Z",
+      "repo": "testcontainers/testcontainers-rs-modules-community",
+      "slug": "testcontainers--testcontainers-rs-modules-community",
+      "lastCommitAt": "2026-12-12T18:48:22Z",
       "signals": {
-        "outsidePRsMerged": 10,
+        "outsidePRsMerged": 17,
         "outsidePRsCapped": false,
-        "approxKloc": 24
+        "approxKloc": 9
       },
-      "goodFirstIssueCount": 9,
+      "goodFirstIssueCount": 3,
       "issues": [
         {
-          "number": 80,
-          "title": "Review installation and the first ten minutes on macOS",
-          "url": "https://github.com/bibek200620/omux/issues/80",
+          "number": 470,
+          "title": "Add s3mock container",
+          "url": "https://github.com/testcontainers/testcontainers-rs-modules-community/issues/470",
           "kind": "good first issue",
-          "createdAt": "2026-12-08T03:21:00Z",
-          "comments": 0
+          "createdAt": "2026-04-26T16:24:12Z",
+          "comments": 2
         },
         {
-          "number": 81,
-          "title": "Record a VoiceOver baseline for a split workspace",
-          "url": "https://github.com/bibek200620/omux/issues/81",
+          "number": 465,
+          "title": "[localstack] LocalStack image requires authentication from March 23, 2026",
+          "url": "https://github.com/testcontainers/testcontainers-rs-modules-community/issues/465",
           "kind": "good first issue",
-          "createdAt": "2026-12-08T03:21:33Z",
-          "comments": 0
-        },
-        {
-          "number": 84,
-          "title": "Update the README to match the current CI checks",
-          "url": "https://github.com/bibek200620/omux/issues/84",
-          "kind": "good first issue",
-          "createdAt": "2026-12-08T03:22:36Z",
-          "comments": 0
-        },
-        {
-          "number": 93,
-          "title": "Add a walkthrough for closing, reopening, and ending a terminal",
-          "url": "https://github.com/bibek200620/omux/issues/93",
-          "kind": "good first issue",
-          "createdAt": "2026-12-08T21:21:27Z",
-          "comments": 0
-        },
-        {
-          "number": 18,
-          "title": "Add an iPhone simulator build check",
-          "url": "https://github.com/bibek200620/omux/issues/18",
-          "kind": "help wanted",
-          "createdAt": "2026-12-03T20:26:16Z",
-          "comments": 0
+          "createdAt": "2026-03-17T16:09:33Z",
+          "comments": 6
         }
       ]
     },
     {
-      "repo": "GRTLCollaboration/GRTeclyn",
-      "slug": "grtlcollaboration--grteclyn",
-      "lastCommitAt": "2026-12-03T13:54:38Z",
+      "repo": "Nemo-Illusionist/claude-code-account-switcher",
+      "slug": "nemo-illusionist--claude-code-account-switcher",
+      "lastCommitAt": "2026-12-12T18:50:41Z",
       "signals": {
-        "outsidePRsMerged": 10,
+        "outsidePRsMerged": 16,
         "outsidePRsCapped": false,
-        "approxKloc": 21
+        "approxKloc": 29
       },
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 199,
-          "title": "Create tool for GRChombo to GRTeclyn checkpoint conversion",
-          "url": "https://github.com/GRTLCollaboration/GRTeclyn/issues/199",
+          "number": 94,
+          "title": "desktop: Microsoft Store installs can't run separate profiles",
+          "url": "https://github.com/Nemo-Illusionist/claude-code-account-switcher/issues/94",
           "kind": "help wanted",
-          "createdAt": "2026-08-11T11:30:43Z",
+          "createdAt": "2026-08-26T13:48:58Z",
           "comments": 0
+        },
+        {
+          "number": 93,
+          "title": "Verify the Windows Cowork claim we documented but never tested",
+          "url": "https://github.com/Nemo-Illusionist/claude-code-account-switcher/issues/93",
+          "kind": "help wanted",
+          "createdAt": "2026-08-26T13:47:42Z",
+          "comments": 0
+        },
+        {
+          "number": 19,
+          "title": "`claude-acc doctor` on Linux / Windows — needed?",
+          "url": "https://github.com/Nemo-Illusionist/claude-code-account-switcher/issues/19",
+          "kind": "help wanted",
+          "createdAt": "2026-05-05T11:50:59Z",
+          "comments": 1
+        },
+        {
+          "number": 18,
+          "title": "IDE wrapper integration on Windows — needed?",
+          "url": "https://github.com/Nemo-Illusionist/claude-code-account-switcher/issues/18",
+          "kind": "help wanted",
+          "createdAt": "2026-05-05T11:50:38Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
+      "repo": "ClaudeCodeUsage/ClaudeCodeUsage",
+      "slug": "claudecodeusage--claudecodeusage",
+      "lastCommitAt": "2026-12-12T18:46:54Z",
+      "signals": {
+        "outsidePRsMerged": 14,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 150,
+          "title": "[Question]: Help needed: reliable per-account Codex weekly quota estimates and usage reconciliation",
+          "url": "https://github.com/ClaudeCodeUsage/ClaudeCodeUsage/issues/150",
+          "kind": "help wanted",
+          "createdAt": "2026-11-08T11:48:20Z",
+          "comments": 1
         }
       ]
     },
     {
       "repo": "baipix/baipix",
       "slug": "baipix--baipix",
-      "lastCommitAt": "2026-12-10T21:01:37Z",
+      "lastCommitAt": "2026-12-12T07:41:02Z",
       "signals": {
-        "outsidePRsMerged": 8,
+        "outsidePRsMerged": 10,
         "outsidePRsCapped": false
       },
       "goodFirstIssueCount": 4,
@@ -416,20 +431,61 @@
           "comments": 0
         },
         {
-          "number": 561,
-          "title": "German translation",
-          "url": "https://github.com/baipix/baipix/issues/561",
-          "kind": "good first issue",
-          "createdAt": "2026-10-26T07:54:27Z",
-          "comments": 0
-        },
-        {
           "number": 742,
           "title": "Website: get found by search engines and AI tools (SEO, GEO)",
           "url": "https://github.com/baipix/baipix/issues/742",
           "kind": "help wanted",
           "createdAt": "2026-11-06T22:24:48Z",
           "comments": 5
+        },
+        {
+          "number": 90,
+          "title": "Figma plugin: draw in Baipix inside Figma",
+          "url": "https://github.com/baipix/baipix/issues/90",
+          "kind": "help wanted",
+          "createdAt": "2026-09-27T19:15:03Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "GRTLCollaboration/GRTeclyn",
+      "slug": "grtlcollaboration--grteclyn",
+      "lastCommitAt": "2026-12-03T13:54:38Z",
+      "signals": {
+        "outsidePRsMerged": 10,
+        "outsidePRsCapped": false,
+        "approxKloc": 21
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 199,
+          "title": "Create tool for GRChombo to GRTeclyn checkpoint conversion",
+          "url": "https://github.com/GRTLCollaboration/GRTeclyn/issues/199",
+          "kind": "help wanted",
+          "createdAt": "2026-08-11T11:30:43Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "laBioSynCare/laBioSynCare.github.io",
+      "slug": "labiosyncare--labiosyncare-github-io",
+      "lastCommitAt": "2026-12-12T18:49:02Z",
+      "signals": {
+        "outsidePRsMerged": 10,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 15,
+          "title": "Native review of Italian, Portuguese and Spanish SSTIM vocabulary labels",
+          "url": "https://github.com/laBioSynCare/laBioSynCare.github.io/issues/15",
+          "kind": "help wanted",
+          "createdAt": "2026-08-18T12:17:28Z",
+          "comments": 2
         }
       ]
     },
@@ -455,54 +511,30 @@
       ]
     },
     {
-      "repo": "lemonade-sdk/lemonnetes",
-      "slug": "lemonade-sdk--lemonnetes",
-      "lastCommitAt": "2026-12-11T19:56:54Z",
+      "repo": "Ursa-Minor-Beta/agent-factory",
+      "slug": "ursa-minor-beta--agent-factory",
+      "lastCommitAt": "2026-12-12T18:44:03Z",
       "signals": {
         "outsidePRsMerged": 6,
         "outsidePRsCapped": false,
-        "approxKloc": 32
+        "approxKloc": 27
       },
-      "goodFirstIssueCount": 13,
+      "goodFirstIssueCount": 2,
       "issues": [
         {
-          "number": 78,
-          "title": "Let hosts of more than one CPU architecture serve together",
-          "url": "https://github.com/lemonade-sdk/lemonnetes/issues/78",
+          "number": 9,
+          "title": "Admin cannot see Run details belonging to a user",
+          "url": "https://github.com/Ursa-Minor-Beta/agent-factory/issues/9",
           "kind": "good first issue",
-          "createdAt": "2026-12-04T00:43:29Z",
-          "comments": 0
+          "createdAt": "2026-10-21T10:40:47Z",
+          "comments": 4
         },
         {
-          "number": 76,
-          "title": "Serve `vllm` models across hosts",
-          "url": "https://github.com/lemonade-sdk/lemonnetes/issues/76",
+          "number": 8,
+          "title": "Design & Develop Tool Management System",
+          "url": "https://github.com/Ursa-Minor-Beta/agent-factory/issues/8",
           "kind": "good first issue",
-          "createdAt": "2026-12-04T00:40:05Z",
-          "comments": 0
-        },
-        {
-          "number": 75,
-          "title": "Serve `llamacpp-hrx` models across hosts",
-          "url": "https://github.com/lemonade-sdk/lemonnetes/issues/75",
-          "kind": "good first issue",
-          "createdAt": "2026-12-04T00:38:55Z",
-          "comments": 0
-        },
-        {
-          "number": 73,
-          "title": "Give the playbook's shell-only commands a PowerShell form",
-          "url": "https://github.com/lemonade-sdk/lemonnetes/issues/73",
-          "kind": "good first issue",
-          "createdAt": "2026-12-04T00:26:57Z",
-          "comments": 0
-        },
-        {
-          "number": 71,
-          "title": "Show on the dashboard how long the gateway's certificate has left",
-          "url": "https://github.com/lemonade-sdk/lemonnetes/issues/71",
-          "kind": "good first issue",
-          "createdAt": "2026-12-04T00:23:44Z",
+          "createdAt": "2026-10-21T10:27:44Z",
           "comments": 0
         }
       ]
@@ -510,7 +542,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-11T19:59:11Z",
+      "lastCommitAt": "2026-12-12T18:48:46Z",
       "signals": {
         "outsidePRsMerged": 6,
         "outsidePRsCapped": false
@@ -530,7 +562,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-11T19:59:11Z",
+      "lastCommitAt": "2026-12-12T18:48:46Z",
       "signals": {
         "outsidePRsMerged": 6,
         "outsidePRsCapped": false
@@ -592,42 +624,6 @@
       ]
     },
     {
-      "repo": "Big-Dao/dsh-plugin-wsl-env",
-      "slug": "big-dao--dsh-plugin-wsl-env",
-      "lastCommitAt": "2026-12-11T19:57:27Z",
-      "signals": {
-        "outsidePRsMerged": 4,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 3,
-      "issues": [
-        {
-          "number": 145,
-          "title": "COMPATIBILITY：补一行非 Ubuntu 发行版的实测结论",
-          "url": "https://github.com/Big-Dao/dsh-plugin-wsl-env/issues/145",
-          "kind": "good first issue",
-          "createdAt": "2026-12-08T10:22:50Z",
-          "comments": 0
-        },
-        {
-          "number": 144,
-          "title": "QUICKSTART：补一份经过实测的 Python 配方（pyenv + uv）",
-          "url": "https://github.com/Big-Dao/dsh-plugin-wsl-env/issues/144",
-          "kind": "good first issue",
-          "createdAt": "2026-12-08T10:22:48Z",
-          "comments": 0
-        },
-        {
-          "number": 143,
-          "title": "QUICKSTART：补一份经过实测的 Node.js 配方（nvm + corepack pnpm）",
-          "url": "https://github.com/Big-Dao/dsh-plugin-wsl-env/issues/143",
-          "kind": "good first issue",
-          "createdAt": "2026-12-08T10:22:46Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "MeshLive/meshlive-android",
       "slug": "meshlive--meshlive-android",
       "lastCommitAt": "2026-12-09T19:53:25Z",
@@ -643,7 +639,7 @@
           "url": "https://github.com/MeshLive/meshlive-android/issues/2",
           "kind": "good first issue",
           "createdAt": "2026-10-11T13:40:18Z",
-          "comments": 2
+          "comments": 4
         },
         {
           "number": 1,
@@ -770,42 +766,6 @@
       ]
     },
     {
-      "repo": "RandyNorthrup/ost",
-      "slug": "randynorthrup--ost",
-      "lastCommitAt": "2026-12-11T18:59:43Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 3,
-      "issues": [
-        {
-          "number": 323,
-          "title": "Test the desktop entry writing of launcher_badge::register_desktop_entry",
-          "url": "https://github.com/RandyNorthrup/ost/issues/323",
-          "kind": "good first issue",
-          "createdAt": "2026-12-09T03:00:58Z",
-          "comments": 0
-        },
-        {
-          "number": 322,
-          "title": "Make the Sign language model download testable and test it (sign_detection::fetch)",
-          "url": "https://github.com/RandyNorthrup/ost/issues/322",
-          "kind": "good first issue",
-          "createdAt": "2026-12-09T03:00:57Z",
-          "comments": 0
-        },
-        {
-          "number": 321,
-          "title": "Test the Voice isolation model download (voice_isolation::download)",
-          "url": "https://github.com/RandyNorthrup/ost/issues/321",
-          "kind": "good first issue",
-          "createdAt": "2026-12-09T03:00:55Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "jenssenc/Zelo",
       "slug": "jenssenc--zelo",
       "lastCommitAt": "2026-12-08T02:17:11Z",
@@ -857,6 +817,34 @@
           "url": "https://github.com/jenssenc/Zelo/issues/5",
           "kind": "good first issue",
           "createdAt": "2026-11-26T05:49:29Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "robert-sjoblom/pg-migration-lint",
+      "slug": "robert-sjoblom--pg-migration-lint",
+      "lastCommitAt": "2026-12-12T18:43:31Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 2,
+      "issues": [
+        {
+          "number": 369,
+          "title": "Remove TableScope::AnyPreExisting once nothing uses it",
+          "url": "https://github.com/robert-sjoblom/pg-migration-lint/issues/369",
+          "kind": "good first issue",
+          "createdAt": "2026-12-07T07:18:01Z",
+          "comments": 0
+        },
+        {
+          "number": 273,
+          "title": "PGM023: add tests for RENAME TABLE and RENAME COLUMN breaking a chain",
+          "url": "https://github.com/robert-sjoblom/pg-migration-lint/issues/273",
+          "kind": "good first issue",
+          "createdAt": "2026-11-18T10:04:15Z",
           "comments": 0
         }
       ]
@@ -915,9 +903,45 @@
       ]
     },
     {
+      "repo": "stephenbuildsstuff/spectral",
+      "slug": "stephenbuildsstuff--spectral",
+      "lastCommitAt": "2026-12-12T18:42:01Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 1,
+          "title": "Remotes: the status line still says \"nothing here transmits\"",
+          "url": "https://github.com/stephenbuildsstuff/spectral/issues/1",
+          "kind": "good first issue",
+          "createdAt": "2026-12-09T08:42:38Z",
+          "comments": 0
+        },
+        {
+          "number": 3,
+          "title": "Try the package on a uConsole (Rex's Debian 13 image, CM4 or CM5)",
+          "url": "https://github.com/stephenbuildsstuff/spectral/issues/3",
+          "kind": "help wanted",
+          "createdAt": "2026-12-09T08:42:41Z",
+          "comments": 0
+        },
+        {
+          "number": 2,
+          "title": "Man pages for the package's commands",
+          "url": "https://github.com/stephenbuildsstuff/spectral/issues/2",
+          "kind": "help wanted",
+          "createdAt": "2026-12-09T08:42:39Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
       "repo": "grelinfo/grelmicro",
       "slug": "grelinfo--grelmicro",
-      "lastCommitAt": "2026-12-11T19:53:54Z",
+      "lastCommitAt": "2026-12-12T10:59:23Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
@@ -993,6 +1017,26 @@
       ]
     },
     {
+      "repo": "dmthepm/mainbranch",
+      "slug": "dmthepm--mainbranch",
+      "lastCommitAt": "2026-12-12T18:44:40Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 979,
+          "title": "mb spine declare: print a next step after a successful declare",
+          "url": "https://github.com/dmthepm/mainbranch/issues/979",
+          "kind": "good first issue",
+          "createdAt": "2026-10-01T21:16:47Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
       "repo": "Itqan-community/cms-frontend",
       "slug": "itqan-community--cms-frontend",
       "lastCommitAt": "2026-12-09T17:26:23Z",
@@ -1013,29 +1057,9 @@
       ]
     },
     {
-      "repo": "mizchi/zust",
-      "slug": "mizchi--zust",
-      "lastCommitAt": "2026-12-11T19:58:59Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 245,
-          "title": "E0080 in constants: remaining placement gaps after #238",
-          "url": "https://github.com/mizchi/zust/issues/245",
-          "kind": "good first issue",
-          "createdAt": "2026-11-26T11:32:54Z",
-          "comments": 1
-        }
-      ]
-    },
-    {
-      "repo": "hanzoai/engine",
-      "slug": "hanzoai--engine",
-      "lastCommitAt": "2026-12-11T19:24:40Z",
+      "repo": "zrack/gex-terminal",
+      "slug": "zrack--gex-terminal",
+      "lastCommitAt": "2026-12-12T18:42:00Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
@@ -1043,48 +1067,11 @@
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 71,
-          "title": "Decentralized edge and mobile inference providers",
-          "url": "https://github.com/hanzoai/engine/issues/71",
+          "number": 4,
+          "title": "Validate Tradovate option-chain payload shape",
+          "url": "https://github.com/zrack/gex-terminal/issues/4",
           "kind": "help wanted",
-          "createdAt": "2026-11-16T05:00:44Z",
-          "comments": 2
-        },
-        {
-          "number": 67,
-          "title": "Optimistic AI execution and fraud-proof games",
-          "url": "https://github.com/hanzoai/engine/issues/67",
-          "kind": "help wanted",
-          "createdAt": "2026-11-16T05:00:38Z",
-          "comments": 0
-        },
-        {
-          "number": 69,
-          "title": "Confidential GPU inference and remote attestation client",
-          "url": "https://github.com/hanzoai/engine/issues/69",
-          "kind": "help wanted",
-          "createdAt": "2026-11-16T05:00:41Z",
-          "comments": 1
-        }
-      ]
-    },
-    {
-      "repo": "itdevwu/xprobe",
-      "slug": "itdevwu--xprobe",
-      "lastCommitAt": "2026-12-11T19:56:12Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false,
-        "approxKloc": 49
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 55,
-          "title": "Scope Linux aarch64 support and live validation",
-          "url": "https://github.com/itdevwu/xprobe/issues/55",
-          "kind": "help wanted",
-          "createdAt": "2026-11-21T15:17:24Z",
+          "createdAt": "2026-06-12T17:21:40Z",
           "comments": 1
         }
       ]

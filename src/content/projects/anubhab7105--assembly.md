@@ -4,26 +4,26 @@ name: "Assembly"
 description: "Assembly is a local-first multi-agent AI workspace where specialized agents independently investigate problems, develop solutions, and challenge ideas through structured disagreement. Their perspectives are synthesized into comprehensive results, while users retain control over AI providers, API keys, and local execution."
 readmeQualityOk: true
 url: "https://github.com/anubhab7105/Assembly"
-homepage: "https://assembly-murex.vercel.app"
+homepage: "https://getassembly.vercel.app"
 language: "Python"
 languages: ["Python", "TypeScript"]
 languagePcts: [50, 38]
 topics: ["multi-agent-ai", "open-source", "python", "ai-agents", "fastapi", "llm-orchestration", "nextjs", "typescript"]
 stars: 9
 forks: 9
-openIssues: 15
-closedIssues: 56
+openIssues: 11
+closedIssues: 60
 watchers: 0
-contributors: 12
+contributors: 13
 recentReleases: 0
 createdAt: "2026-08-15T21:36:42Z"
-lastCommitAt: "2026-12-08T21:05:46Z"
+lastCommitAt: "2026-12-12T16:46:51Z"
 status: "thriving"
-tags: ["solo_builder", "hidden_gem", "fork_magnet"]
-healthScore: 93
-undervaluedScore: 67
-maintainers: ["anubhab7105", "github-actions[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/889db83ee49ba2441648d2b69af1f94d5cdaf4f136e0f54d4d8a15f0f0840513/anubhab7105/Assembly"
+tags: ["hidden_gem", "fork_magnet"]
+healthScore: 96
+undervaluedScore: 68
+maintainers: ["anubhab7105", "piyushbaruadebug", "github-actions[bot]"]
+openGraphImageUrl: "https://opengraph.githubassets.com/bb979e0ce5b1ffcefa0edc839c5ff9f89aeb63268997517c3f94a209821f987d/anubhab7105/Assembly"
 discussionCount: 1
 postedAt: "2026-11-27T13:08:11.077Z"
 ---

@@ -8,7 +8,7 @@ language: "C#"
 languages: ["C#"]
 languagePcts: [95]
 stars: 7
-forks: 6
+forks: 7
 openIssues: 0
 closedIssues: 2
 watchers: 2
@@ -18,8 +18,8 @@ createdAt: "2025-04-09T07:53:57Z"
 lastCommitAt: "2026-12-10T17:24:08Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "fork_magnet"]
-healthScore: 99
-undervaluedScore: 88
+healthScore: 83
+undervaluedScore: 90
 maintainers: ["Piranha91"]
 openGraphImageUrl: "https://opengraph.githubassets.com/9e5c08be7fecd14a1baeaa5f6557e0b24bf8a29b3e39369aff316c6f43d6b277/Piranha91/NPC-Plugin-Chooser-2"
 postedAt: "2026-10-31T10:02:23.169Z"

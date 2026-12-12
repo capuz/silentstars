@@ -19,7 +19,7 @@ lastCommitAt: "2026-11-10T09:13:09Z"
 lastReleaseAt: "2026-10-14T00:58:43Z"
 status: "quiet"
 tags: ["solo_builder", "hidden_gem", "fork_magnet"]
-healthScore: 67
+healthScore: 66
 undervaluedScore: 54
 maintainers: ["kromate"]
 openGraphImageUrl: "https://opengraph.githubassets.com/a304a4d1404d3dde79964bc55a98b34cd062ac556752f7f400bdc492c0604b80/kromate/joinallworld"

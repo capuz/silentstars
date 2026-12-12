@@ -17,13 +17,13 @@ watchers: 1
 contributors: 11
 recentReleases: 0
 createdAt: "2022-12-24T11:40:44Z"
-lastCommitAt: "2026-12-11T13:37:08Z"
+lastCommitAt: "2026-12-12T12:41:45Z"
 lastReleaseAt: "2026-07-30T13:10:13Z"
 status: "thriving"
 tags: ["community_hub"]
 healthScore: 99
 undervaluedScore: 76
-maintainers: ["PaulRBerg", "github-actions[bot]"]
+maintainers: ["github-actions[bot]", "PaulRBerg"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/581801142/00017717-05a6-4534-9660-06e5d3422c1b"
 discussionCount: 28
 postedAt: "2026-06-24T00:29:57.102Z"

@@ -12,7 +12,7 @@ topics: ["awesome-list", "iium", "awesome", "education", "malaysia", "resources"
 stars: 8
 forks: 0
 openIssues: 0
-closedIssues: 3
+closedIssues: 4
 watchers: 0
 contributors: 3
 recentReleases: 0

@@ -7,9 +7,9 @@ url: "https://github.com/buntatoes/h-lang"
 homepage: "https://h-lang.dev"
 language: "Ruby"
 languages: ["Ruby"]
-languagePcts: [71]
+languagePcts: [70]
 topics: ["compiler", "linux", "llvm", "programming-language", "self-hosted", "systems-programming", "windows"]
-stars: 2
+stars: 3
 forks: 0
 openIssues: 0
 closedIssues: 0
@@ -17,14 +17,14 @@ watchers: 0
 contributors: 1
 recentReleases: 6
 createdAt: "2026-12-01T02:56:35Z"
-lastCommitAt: "2026-12-10T23:57:19Z"
+lastCommitAt: "2026-12-12T08:41:52Z"
 lastReleaseAt: "2026-12-11T00:06:02Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 80
-undervaluedScore: 64
+undervaluedScore: 63
 maintainers: ["buntatoes"]
-openGraphImageUrl: "https://opengraph.githubassets.com/e87ffad08d94a4867cd9e234a52061a6ffa718106e4b6817e82991c390b8a28d/buntatoes/h-lang"
+openGraphImageUrl: "https://opengraph.githubassets.com/9c6715649b7ee9a214b30800367b70d7506b1eed4a5fe4615dd4b36cd5fa25e5/buntatoes/h-lang"
 promoted: true
 postedAt: "2026-12-11T02:38:24.581Z"
 ---

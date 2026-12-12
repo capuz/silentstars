@@ -17,11 +17,11 @@ watchers: 0
 contributors: 3
 recentReleases: 10
 createdAt: "2026-10-26T02:25:02Z"
-lastCommitAt: "2026-12-11T05:03:43Z"
+lastCommitAt: "2026-12-12T02:20:47Z"
 lastReleaseAt: "2026-11-08T03:00:10Z"
 status: "newborn"
 tags: ["hidden_gem", "funded", "release_machine"]
-healthScore: 95
+healthScore: 94
 undervaluedScore: 39
 maintainers: ["claude", "itbelikethatbruh", "dependabot[bot]"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1433815400/6de89e92-1acb-478c-a252-47b9b228ac3a"

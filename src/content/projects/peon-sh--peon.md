@@ -9,7 +9,7 @@ language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [99]
 topics: ["ai", "coolify", "coolify-alternative", "coolify-compatible", "deplo", "docker", "docker-compose", "dokploy-alternative", "open", "paas"]
-stars: 106
+stars: 105
 forks: 24
 openIssues: 1
 closedIssues: 8
@@ -21,10 +21,10 @@ lastCommitAt: "2026-12-10T13:11:26Z"
 lastReleaseAt: "2026-08-25T16:05:59Z"
 status: "thriving"
 tags: []
-healthScore: 97
+healthScore: 96
 undervaluedScore: 35
 maintainers: ["arpit-advant", "parth-advant019", "hironate"]
-openGraphImageUrl: "https://opengraph.githubassets.com/93eae817a79744f87e1f2d6f1ca968e77a0cb664aa6908d86212eb66b849771f/Peon-sh/Peon"
+openGraphImageUrl: "https://opengraph.githubassets.com/11f9553201f4f3f3b40e268138709c91faf4afd19cf939012381df1c87ab39e1/Peon-sh/Peon"
 postedAt: "2026-09-29T08:20:14.976Z"
 ---
 

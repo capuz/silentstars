@@ -17,7 +17,7 @@ watchers: 1
 contributors: 3
 recentReleases: 0
 createdAt: "2022-05-20T22:00:21Z"
-lastCommitAt: "2026-12-11T11:30:53Z"
+lastCommitAt: "2026-12-12T07:04:28Z"
 status: "thriving"
 tags: ["solo_builder"]
 healthScore: 100
@@ -29,18 +29,18 @@ postedAt: "2026-09-02T08:09:50.581Z"
 
 # ALGO Tables
 
-Independent tables built straight from the Algorand chain, live at https://algotables.github.io.
+Independent, open tables built straight from the Algorand chain, live at https://algotables.github.io.
 
+No accounts, no ads, no tracking beyond basic analytics. Every number is computed from chain data, and each page has a Method section saying exactly how.
+
+## What's on the site
+
+- **Quantum**: Falcon-signed transactions and accounts, over several time windows.
 - **Security Budget**: who pays Algorand's validators, how much fees cover, and how long the FeeSink lasts.
-- **Stake**: every account that proposed a block in the last 90 days, with its blocks against what its stake predicts.
-
-Each page explains how its numbers are made, and every table downloads as CSV or JSON from `/data` (see `/data/manifest.json` for freshness).
-
-## How it works
-
-`collect/` is a Node 22 collector with no dependencies. A GitHub Actions job (`.github/workflows/collect.yml`) runs it about every 15 minutes:
-
-1. Read new block headers, online stake, the FeeSink balance, proposer accounts and NFD names from Nodely's free API, NFD and CoinGecko.
-2. Spend whatever budget is left filling in history back to January 2025.
-3. Check that every round is counted exactly once; if anything fails, nothing is published.
-4. Render static pages plus CSV and JSON, push the output and the collector's state to the `site` branch, and deploy it to GitHub Pages.
+- **Stake**: every account that proposed a block, with its blocks against what its stake predicts, plus staking pools and liquid staking.
+- **Tokens** and **Apps**: activity per asset and per project, with daily charts and window tables.
+- **Accounts**: look up any address for balances, tokens, block proposals, Folks Finance loans and Haystack staking, read live in your browser.
+- **Flows**: where ALGO and USDC moved, by window.
+- **Movers**, **Markets**, **Technicals**: price changes, live prices and long-range charts for ALGO against the top coins.
+- **Lending** and **Liquidations**: Folks Finance pools and at-risk loans.
+- **Bonfire**: burn pools and burn lists.

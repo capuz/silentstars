@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-10T00:16:25Z"
 lastReleaseAt: "2026-04-07T00:45:05Z"
 status: "thriving"
 tags: ["needs_contributors", "hidden_gem"]
-healthScore: 79
+healthScore: 78
 undervaluedScore: 51
 maintainers: ["dependabot[bot]", "PenguinBoi12", "chrisdedman"]
 openGraphImageUrl: "https://opengraph.githubassets.com/3b4a07bde8abda5e8422da70202a4a59c28e9ddadee462ecd3d3957a17cd26a9/Code-Society-Lab/matrixpy"

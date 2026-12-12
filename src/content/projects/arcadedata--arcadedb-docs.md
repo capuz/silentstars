@@ -15,12 +15,12 @@ watchers: 4
 contributors: 33
 recentReleases: 0
 createdAt: "2021-07-06T16:18:56Z"
-lastCommitAt: "2026-12-11T09:34:57Z"
+lastCommitAt: "2026-12-12T15:53:07Z"
 status: "thriving"
-tags: ["hidden_gem", "legacy_hero", "fork_magnet"]
-healthScore: 96
+tags: ["solo_builder", "hidden_gem", "legacy_hero", "fork_magnet"]
+healthScore: 98
 undervaluedScore: 82
-maintainers: ["robfrank", "lvca", "github-actions[bot]"]
+maintainers: ["lvca", "robfrank", "github-actions[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/0bd57e3249a1a14274e32854029a8859f16810fd6cc5fa64117dd5d82a24d6da/ArcadeData/arcadedb-docs"
 postedAt: "2026-09-07T08:39:00.385Z"
 ---

@@ -9,7 +9,7 @@ languages: ["Shell", "Python"]
 languagePcts: [73, 23]
 stars: 10
 forks: 9
-openIssues: 34
+openIssues: 35
 closedIssues: 64
 watchers: 0
 contributors: 17

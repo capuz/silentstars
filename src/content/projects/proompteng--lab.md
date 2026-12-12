@@ -15,7 +15,7 @@ watchers: 1
 contributors: 4
 recentReleases: 0
 createdAt: "2024-03-23T00:07:38Z"
-lastCommitAt: "2026-12-11T18:33:51Z"
+lastCommitAt: "2026-12-12T17:28:46Z"
 lastReleaseAt: "2024-08-25T04:14:58Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
@@ -43,7 +43,7 @@ The repository centers on:
 ### Apps
 
 - `apps/` mixes browser apps, desktop apps, runtime services, and a few templates/config-only directories
-- `apps/landing`: Next.js marketing site backed by the shared Convex project in `packages/backend`
+- `apps/landing`: Next.js site, Tengri desktop and workspace administration
 - `apps/app`: TanStack Start control-plane UI
 - `apps/cms`: Payload CMS for landing content
 - `apps/docs`: Fumadocs-based documentation app

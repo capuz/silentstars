@@ -12,16 +12,16 @@ topics: ["sbml", "sbml-simulation"]
 stars: 16
 forks: 8
 openIssues: 5
-closedIssues: 295
+closedIssues: 300
 watchers: 1
 contributors: 6
 recentReleases: 0
 createdAt: "2019-10-02T11:24:50Z"
-lastCommitAt: "2026-12-11T16:05:50Z"
+lastCommitAt: "2026-12-12T17:25:36Z"
 lastReleaseAt: "2020-11-11T22:00:57Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "legacy_hero"]
-healthScore: 99
+healthScore: 100
 undervaluedScore: 77
 maintainers: ["matthiaskoenig", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/a37844270dcda856fc926f4d6a337df217cdbfc4aef5c31f903fa89766efd85a/matthiaskoenig/sbmlsim"

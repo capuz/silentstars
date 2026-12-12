@@ -9,7 +9,7 @@ language: "Rust"
 languages: ["Rust"]
 languagePcts: [86]
 topics: ["ai-agents", "browser-automation", "data-extraction", "firecrawl", "html-to-markdown", "markdown", "mcp", "pdf-extraction", "rag", "rust"]
-stars: 323
+stars: 324
 forks: 40
 openIssues: 1
 closedIssues: 2
@@ -24,7 +24,7 @@ tags: ["solo_builder", "release_machine"]
 healthScore: 90
 undervaluedScore: 30
 maintainers: ["YOLOW92"]
-openGraphImageUrl: "https://opengraph.githubassets.com/832df794f6d51e7e40d42a1c4e89669390b2eabbfc44f7714e5a111f5d2d23dc/YOLOW92/pagesift"
+openGraphImageUrl: "https://opengraph.githubassets.com/c203272b3abd5f5c64162d73c6c9600f2b2f7764e021d525b18ed08ead5003f0/YOLOW92/pagesift"
 discussionCount: 1
 postedAt: "2026-10-31T02:07:17.829Z"
 ---
