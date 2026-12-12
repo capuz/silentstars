@@ -146,5 +146,9 @@
   {
     "repo": "sTUNTOW/openhalal",
     "until": "2027-01-11"
+  },
+  {
+    "repo": "oscova/oscova-agents",
+    "until": "2027-01-11"
   }
 ]
