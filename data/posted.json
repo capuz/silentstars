@@ -3420,5 +3420,17 @@
       }
     },
     "communityPick": true
+  },
+  {
+    "repo": "oscova/oscova-agents",
+    "slug": "oscova--oscova-agents",
+    "postedAt": "2026-12-12T21:37:43.808Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4iuja6feo2z",
+        "postedAt": "2026-12-12T21:37:43.808Z"
+      }
+    },
+    "communityPick": true
   }
 ]
