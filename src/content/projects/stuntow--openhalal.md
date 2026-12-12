@@ -26,6 +26,7 @@ undervaluedScore: 75
 maintainers: ["sTUNTOW", "Aziz0346", "bugs0000"]
 openGraphImageUrl: "https://opengraph.githubassets.com/20552059ea11c8b307292e8569e965620f7bb3f23c5baf7b1c8c195f982e91fc/sTUNTOW/openhalal"
 promoted: true
+postedAt: "2026-12-12T19:07:19.383Z"
 ---
 
 # OpenHalal

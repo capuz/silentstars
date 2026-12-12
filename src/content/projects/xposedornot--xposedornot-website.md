@@ -8,7 +8,7 @@ homepage: "https://XposedOrNot.com"
 language: "HTML"
 languages: ["HTML"]
 languagePcts: [96]
-stars: 10
+stars: 11
 forks: 3
 openIssues: 0
 closedIssues: 12
@@ -20,9 +20,9 @@ lastCommitAt: "2026-12-11T10:30:33Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 98
-undervaluedScore: 80
+undervaluedScore: 79
 maintainers: ["DevaOnBreaches"]
-openGraphImageUrl: "https://opengraph.githubassets.com/a8382b165e230a4ab8fa33ec3e19aaedfb7c150ad9cd3e93080bb53d5bdc0361/XposedOrNot/XposedOrNot-Website"
+openGraphImageUrl: "https://opengraph.githubassets.com/d76cee314f01c6a9a85d3e16d0ddac3b0a32f0d5fbd3753ddeaa1cc210bea9ad/XposedOrNot/XposedOrNot-Website"
 postedAt: "2026-07-08T05:49:30.374Z"
 ---
 

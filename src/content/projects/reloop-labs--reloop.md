@@ -11,7 +11,7 @@ languagePcts: [67]
 topics: ["mailchimp-alternative", "resend-alternative", "self-hosted", "sendgrid-alternative", "smtp", "transactional-email", "bun", "developer-tools", "docker", "email-api"]
 stars: 219
 forks: 42
-openIssues: 7
+openIssues: 8
 closedIssues: 38
 watchers: 1
 contributors: 11
@@ -22,7 +22,7 @@ lastReleaseAt: "2026-08-15T08:14:00Z"
 status: "thriving"
 tags: ["solo_builder", "funded"]
 healthScore: 94
-undervaluedScore: 43
+undervaluedScore: 42
 maintainers: ["twinkalp10", "pranavp10", "alfarhans"]
 openGraphImageUrl: "https://opengraph.githubassets.com/5f83e9c45ef9f9e5ae8564cb8b2f44d2c22755e3cd43b8e1188c0c932b2ffde4/reloop-labs/reloop"
 fundingLinks: ["BUY_ME_A_COFFEE:https://buymeacoffee.com/reloop"]

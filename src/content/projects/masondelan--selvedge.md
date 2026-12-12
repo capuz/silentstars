@@ -10,7 +10,7 @@ languages: ["Python"]
 languagePcts: [98]
 topics: ["agent-memory", "agent-trace", "ai-agent-reasoning", "ai-agents", "ai-code-provenance", "ai-codebase-memory", "ai-coding", "codebase-change-tracking", "decision-memory", "developer-tools"]
 stars: 28
-forks: 1
+forks: 2
 openIssues: 3
 closedIssues: 11
 watchers: 0

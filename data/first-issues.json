@@ -1,58 +1,6 @@
 {
-  "collectedAt": "2026-12-12T19:01:17.305Z",
+  "collectedAt": "2026-12-12T21:33:51.550Z",
   "projects": [
-    {
-      "repo": "taskdeskdev/taskdesk",
-      "slug": "taskdeskdev--taskdesk",
-      "lastCommitAt": "2026-12-12T18:53:11Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true
-      },
-      "goodFirstIssueCount": 15,
-      "issues": [
-        {
-          "number": 610,
-          "title": "Run shellcheck in CI on every shell script, not only scripts/*.sh",
-          "url": "https://github.com/taskdeskdev/taskdesk/issues/610",
-          "kind": "good first issue",
-          "createdAt": "2026-12-08T16:21:15Z",
-          "comments": 3
-        },
-        {
-          "number": 256,
-          "title": "Export a task chat as Markdown",
-          "url": "https://github.com/taskdeskdev/taskdesk/issues/256",
-          "kind": "good first issue",
-          "createdAt": "2026-12-07T10:20:51Z",
-          "comments": 8
-        },
-        {
-          "number": 600,
-          "title": "One shared \"N min ago\" helper instead of three private copies",
-          "url": "https://github.com/taskdeskdev/taskdesk/issues/600",
-          "kind": "good first issue",
-          "createdAt": "2026-12-08T16:20:57Z",
-          "comments": 1
-        },
-        {
-          "number": 257,
-          "title": "Accessibility pass: pause control for the website animation, keyboard and screen reader check of the cards",
-          "url": "https://github.com/taskdeskdev/taskdesk/issues/257",
-          "kind": "good first issue",
-          "createdAt": "2026-12-07T10:20:52Z",
-          "comments": 2
-        },
-        {
-          "number": 1332,
-          "title": "Server setup: watch page says \"The user data for DigitalOcean\" when Hetzner was picked",
-          "url": "https://github.com/taskdeskdev/taskdesk/issues/1332",
-          "kind": "help wanted",
-          "createdAt": "2026-12-11T01:05:23Z",
-          "comments": 2
-        }
-      ]
-    },
     {
       "repo": "Code-Society-Lab/matrixpy",
       "slug": "code-society-lab--matrixpy",
@@ -107,54 +55,31 @@
       ]
     },
     {
-      "repo": "Stellenbosch-Technologies/rhebok",
-      "slug": "stellenbosch-technologies--rhebok",
-      "lastCommitAt": "2026-12-12T18:51:44Z",
+      "repo": "loophalt/hukix",
+      "slug": "loophalt--hukix",
+      "lastCommitAt": "2026-12-12T21:28:50Z",
       "signals": {
         "outsidePRsMerged": 30,
-        "outsidePRsCapped": true
+        "outsidePRsCapped": true,
+        "approxKloc": 36
       },
-      "goodFirstIssueCount": 7,
+      "goodFirstIssueCount": 5,
       "issues": [
         {
-          "number": 45,
-          "title": "Codex and Gemini CLI sessions get rhebok's session-start hook, so they refresh the index and see saved lessons",
-          "url": "https://github.com/Stellenbosch-Technologies/rhebok/issues/45",
-          "kind": "help wanted",
-          "createdAt": "2026-11-18T20:37:22Z",
+          "number": 311,
+          "title": "[Bug]: README selftest count (777) no longer matches tests/selftest.py (779)",
+          "url": "https://github.com/loophalt/hukix/issues/311",
+          "kind": "good first issue",
+          "createdAt": "2026-12-12T11:36:15Z",
           "comments": 0
         },
         {
-          "number": 44,
-          "title": "Folding usage logs cannot drop records a running MCP server appends mid-fold",
-          "url": "https://github.com/Stellenbosch-Technologies/rhebok/issues/44",
-          "kind": "help wanted",
-          "createdAt": "2026-11-18T20:37:19Z",
-          "comments": 0
-        },
-        {
-          "number": 43,
-          "title": "S3 backups document and support S3-compatible stores such as MinIO, Cloudflare R2 and Backblaze B2",
-          "url": "https://github.com/Stellenbosch-Technologies/rhebok/issues/43",
-          "kind": "help wanted",
-          "createdAt": "2026-11-18T20:37:16Z",
-          "comments": 0
-        },
-        {
-          "number": 40,
-          "title": "rhebok builds and ships for Intel Macs",
-          "url": "https://github.com/Stellenbosch-Technologies/rhebok/issues/40",
-          "kind": "help wanted",
-          "createdAt": "2026-11-18T20:37:06Z",
-          "comments": 0
-        },
-        {
-          "number": 39,
-          "title": "Linux release builds run on glibc older than 2.39 (Ubuntu 22.04, Debian 12, RHEL 9)",
-          "url": "https://github.com/Stellenbosch-Technologies/rhebok/issues/39",
-          "kind": "help wanted",
-          "createdAt": "2026-11-18T20:37:03Z",
-          "comments": 0
+          "number": 300,
+          "title": "[Feature]: repo_digest remote mode — digest a GitHub repo by URL",
+          "url": "https://github.com/loophalt/hukix/issues/300",
+          "kind": "good first issue",
+          "createdAt": "2026-12-12T00:22:44Z",
+          "comments": 1
         }
       ]
     },
@@ -183,26 +108,6 @@
           "kind": "good first issue",
           "createdAt": "2026-08-30T19:17:03Z",
           "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "Community-Access/quill",
-      "slug": "community-access--quill",
-      "lastCommitAt": "2026-12-12T18:46:44Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 1693,
-          "title": "Give unlabelled controls a spoken name once wxPython exposes SetAccessibleName (upstream blocker)",
-          "url": "https://github.com/Community-Access/quill/issues/1693",
-          "kind": "help wanted",
-          "createdAt": "2026-10-28T21:43:00Z",
-          "comments": 2
         }
       ]
     },
@@ -259,26 +164,6 @@
       ]
     },
     {
-      "repo": "AlphaPrism-dev/prism-research",
-      "slug": "alphaprism-dev--prism-research",
-      "lastCommitAt": "2026-12-12T18:58:02Z",
-      "signals": {
-        "outsidePRsMerged": 29,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 2,
-          "title": "Improve ZV-E10 overlay plan and devno namespace checks (offline only)",
-          "url": "https://github.com/AlphaPrism-dev/prism-research/issues/2",
-          "kind": "good first issue",
-          "createdAt": "2026-11-11T09:32:21Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "benelabs/crucible",
       "slug": "benelabs--crucible",
       "lastCommitAt": "2026-11-26T20:05:38Z",
@@ -331,150 +216,171 @@
       ]
     },
     {
-      "repo": "jianghailong-xy/orbit",
-      "slug": "jianghailong-xy--orbit",
-      "lastCommitAt": "2026-12-12T17:56:30Z",
+      "repo": "martin-francois/symphony-trello",
+      "slug": "martin-francois--symphony-trello",
+      "lastCommitAt": "2026-12-12T21:29:14Z",
       "signals": {
-        "outsidePRsMerged": 18,
+        "outsidePRsMerged": 24,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 5,
+      "goodFirstIssueCount": 15,
       "issues": [
         {
-          "number": 161,
-          "title": "docs: add a deployment secret-rotation runbook",
-          "url": "https://github.com/jianghailong-xy/orbit/issues/161",
+          "number": 1351,
+          "title": "docs: keep the PostHog infrastructure tested versions in step with the pins",
+          "url": "https://github.com/martin-francois/symphony-trello/issues/1351",
           "kind": "good first issue",
-          "createdAt": "2026-11-13T15:57:36Z",
-          "comments": 1
-        },
-        {
-          "number": 164,
-          "title": "docs: add a runner error-message index",
-          "url": "https://github.com/jianghailong-xy/orbit/issues/164",
-          "kind": "good first issue",
-          "createdAt": "2026-11-13T15:57:46Z",
+          "createdAt": "2026-11-12T03:22:47Z",
           "comments": 0
         },
         {
-          "number": 163,
-          "title": "docs: add an end-to-end first-contribution walkthrough",
-          "url": "https://github.com/jianghailong-xy/orbit/issues/163",
+          "number": 1196,
+          "title": "refactor(test): use PlatformEnvironment.isWindows in test Windows checks",
+          "url": "https://github.com/martin-francois/symphony-trello/issues/1196",
           "kind": "good first issue",
-          "createdAt": "2026-11-13T15:57:43Z",
+          "createdAt": "2026-10-31T07:49:09Z",
           "comments": 0
         },
         {
-          "number": 160,
-          "title": "docs: add a glossary of Orbit terms",
-          "url": "https://github.com/jianghailong-xy/orbit/issues/160",
-          "kind": "good first issue",
-          "createdAt": "2026-11-13T15:57:33Z",
+          "number": 1486,
+          "title": "bug: investigate Windows manifest symlink traversal in GeneratedWorkflowStoreTest",
+          "url": "https://github.com/martin-francois/symphony-trello/issues/1486",
+          "kind": "help wanted",
+          "createdAt": "2026-12-12T21:27:06Z",
+          "comments": 0
+        },
+        {
+          "number": 1018,
+          "title": "Setup and smoke test port helpers release a port before something binds it",
+          "url": "https://github.com/martin-francois/symphony-trello/issues/1018",
+          "kind": "help wanted",
+          "createdAt": "2026-10-24T21:24:00Z",
+          "comments": 3
+        },
+        {
+          "number": 1278,
+          "title": "bug: establish an empty startup fetch before testing periodic polling",
+          "url": "https://github.com/martin-francois/symphony-trello/issues/1278",
+          "kind": "help wanted",
+          "createdAt": "2026-11-03T00:22:55Z",
           "comments": 0
         }
       ]
     },
     {
-      "repo": "GiroCrab/GiroCrab",
-      "slug": "girocrab--girocrab",
-      "lastCommitAt": "2026-12-12T18:51:38Z",
+      "repo": "Slatebox/slatebox",
+      "slug": "slatebox--slatebox",
+      "lastCommitAt": "2026-12-12T21:16:17Z",
+      "signals": {
+        "outsidePRsMerged": 21,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 3,
+      "issues": [
+        {
+          "number": 71,
+          "title": "Docs cross-check still expects 'own AI key' in the READMEs",
+          "url": "https://github.com/Slatebox/slatebox/issues/71",
+          "kind": "good first issue",
+          "createdAt": "2026-12-01T19:50:44Z",
+          "comments": 0
+        },
+        {
+          "number": 70,
+          "title": "Docs: remove the unused retype.yml",
+          "url": "https://github.com/Slatebox/slatebox/issues/70",
+          "kind": "good first issue",
+          "createdAt": "2026-12-01T19:50:42Z",
+          "comments": 0
+        },
+        {
+          "number": 68,
+          "title": "Remove commented-out console.log lines from the app",
+          "url": "https://github.com/Slatebox/slatebox/issues/68",
+          "kind": "good first issue",
+          "createdAt": "2026-12-01T19:50:38Z",
+          "comments": 0
+        },
+        {
+          "number": 69,
+          "title": "saveSlate.js: settle the userId TODO and drop dead code",
+          "url": "https://github.com/Slatebox/slatebox/issues/69",
+          "kind": "help wanted",
+          "createdAt": "2026-12-01T19:50:40Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "ModAVD/ModAVD",
+      "slug": "modavd--modavd",
+      "lastCommitAt": "2026-12-12T21:26:37Z",
       "signals": {
         "outsidePRsMerged": 15,
-        "outsidePRsCapped": false
+        "outsidePRsCapped": false,
+        "approxKloc": 45
       },
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 1665,
-          "title": "Smartbroker+ von der Baader Bank",
-          "url": "https://github.com/GiroCrab/GiroCrab/issues/1665",
+          "number": 30,
+          "title": "macOS：包的签名和公证",
+          "url": "https://github.com/ModAVD/ModAVD/issues/30",
           "kind": "help wanted",
-          "createdAt": "2026-11-22T13:46:27Z",
+          "createdAt": "2026-10-31T21:55:56Z",
           "comments": 2
-        },
-        {
-          "number": 287,
-          "title": "[Bank] Zürcher Kantonalbank (ZKB)",
-          "url": "https://github.com/GiroCrab/GiroCrab/issues/287",
-          "kind": "help wanted",
-          "createdAt": "2026-11-13T20:28:02Z",
-          "comments": 3
-        },
-        {
-          "number": 303,
-          "title": "[Bank] Cembra Money Switzerland",
-          "url": "https://github.com/GiroCrab/GiroCrab/issues/303",
-          "kind": "help wanted",
-          "createdAt": "2026-11-13T22:32:35Z",
-          "comments": 2
-        },
-        {
-          "number": 416,
-          "title": "[Bank] Saxo Bank",
-          "url": "https://github.com/GiroCrab/GiroCrab/issues/416",
-          "kind": "help wanted",
-          "createdAt": "2026-11-14T20:34:23Z",
-          "comments": 0
-        },
-        {
-          "number": 1562,
-          "title": "[Bank] Allianz Parkdepot",
-          "url": "https://github.com/GiroCrab/GiroCrab/issues/1562",
-          "kind": "help wanted",
-          "createdAt": "2026-11-21T14:04:08Z",
-          "comments": 1
         }
       ]
     },
     {
-      "repo": "manta-plan/manta",
-      "slug": "manta-plan--manta",
-      "lastCommitAt": "2026-12-12T18:57:48Z",
+      "repo": "silentsuite-io/silentsuite",
+      "slug": "silentsuite-io--silentsuite",
+      "lastCommitAt": "2026-12-12T21:23:53Z",
       "signals": {
         "outsidePRsMerged": 14,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 14,
+      "goodFirstIssueCount": 2,
       "issues": [
         {
-          "number": 740,
-          "title": "Rename a run",
-          "url": "https://github.com/manta-plan/manta/issues/740",
+          "number": 1168,
+          "title": "Docs: add the example `.env` to the GitHub copy of the configuration guide",
+          "url": "https://github.com/silentsuite-io/silentsuite/issues/1168",
           "kind": "good first issue",
-          "createdAt": "2026-12-11T17:09:27Z",
+          "createdAt": "2026-11-23T14:42:09Z",
           "comments": 0
         },
         {
-          "number": 725,
-          "title": "Graph view: the call to action overlaps the graph and node names are clipped",
-          "url": "https://github.com/manta-plan/manta/issues/725",
+          "number": 1172,
+          "title": "Docs: add the \"Server Takes a Long Time to Start\" entry to the GitHub troubleshooting guide",
+          "url": "https://github.com/silentsuite-io/silentsuite/issues/1172",
           "kind": "good first issue",
-          "createdAt": "2026-12-11T17:08:27Z",
+          "createdAt": "2026-11-23T14:42:15Z",
           "comments": 0
         },
         {
-          "number": 733,
-          "title": "Runs show a UUID prominently, and run names differ between the Run and Inspect tabs",
-          "url": "https://github.com/manta-plan/manta/issues/733",
-          "kind": "good first issue",
-          "createdAt": "2026-12-11T17:09:01Z",
-          "comments": 0
+          "number": 50,
+          "title": "Contacts world map — visualise where contacts are located",
+          "url": "https://github.com/silentsuite-io/silentsuite/issues/50",
+          "kind": "help wanted",
+          "createdAt": "2026-04-30T10:25:49Z",
+          "comments": 1
         },
         {
-          "number": 737,
-          "title": "KPI cards stay highlighted as if hovered",
-          "url": "https://github.com/manta-plan/manta/issues/737",
-          "kind": "good first issue",
-          "createdAt": "2026-12-11T17:09:18Z",
-          "comments": 0
+          "number": 51,
+          "title": "Link notes / tasks / events to contacts (relations across collections)",
+          "url": "https://github.com/silentsuite-io/silentsuite/issues/51",
+          "kind": "help wanted",
+          "createdAt": "2026-04-30T10:25:59Z",
+          "comments": 1
         },
         {
-          "number": 744,
-          "title": "Resizable table columns",
-          "url": "https://github.com/manta-plan/manta/issues/744",
-          "kind": "good first issue",
-          "createdAt": "2026-12-11T17:09:44Z",
-          "comments": 0
+          "number": 498,
+          "title": "Bridge: support macOS Apple Accounts DAV principal discovery",
+          "url": "https://github.com/silentsuite-io/silentsuite/issues/498",
+          "kind": "help wanted",
+          "createdAt": "2026-07-09T09:13:46Z",
+          "comments": 6
         }
       ]
     },
@@ -494,14 +400,6 @@
           "url": "https://github.com/baipix/baipix/issues/88",
           "kind": "good first issue",
           "createdAt": "2026-09-27T19:14:59Z",
-          "comments": 0
-        },
-        {
-          "number": 660,
-          "title": "More onion skin options",
-          "url": "https://github.com/baipix/baipix/issues/660",
-          "kind": "good first issue",
-          "createdAt": "2026-11-01T20:37:36Z",
           "comments": 0
         },
         {
@@ -552,30 +450,29 @@
       ]
     },
     {
-      "repo": "masondelan/selvedge",
-      "slug": "masondelan--selvedge",
-      "lastCommitAt": "2026-12-09T23:12:21Z",
+      "repo": "swk-tools/threebot",
+      "slug": "swk-tools--threebot",
+      "lastCommitAt": "2026-12-12T21:32:30Z",
       "signals": {
-        "outsidePRsMerged": 7,
-        "outsidePRsCapped": false,
-        "approxKloc": 44
+        "outsidePRsMerged": 10,
+        "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 1,
+      "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 99,
-          "title": "Make Decision Lab results easier to report",
-          "url": "https://github.com/masondelan/selvedge/issues/99",
-          "kind": "good first issue",
-          "createdAt": "2026-12-09T03:44:32Z",
-          "comments": 0
+          "number": 335,
+          "title": "Add a per-Bot overview with task status, skills, memory and MCP scope",
+          "url": "https://github.com/swk-tools/threebot/issues/335",
+          "kind": "help wanted",
+          "createdAt": "2026-12-12T06:46:10Z",
+          "comments": 1
         }
       ]
     },
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-12T18:58:29Z",
+      "lastCommitAt": "2026-12-12T21:30:57Z",
       "signals": {
         "outsidePRsMerged": 6,
         "outsidePRsCapped": false
@@ -595,7 +492,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-12T18:58:29Z",
+      "lastCommitAt": "2026-12-12T21:30:57Z",
       "signals": {
         "outsidePRsMerged": 6,
         "outsidePRsCapped": false
@@ -710,39 +607,64 @@
       ]
     },
     {
-      "repo": "KoukeNeko/Project-Key",
-      "slug": "koukeneko--project-key",
-      "lastCommitAt": "2026-12-12T18:55:47Z",
+      "repo": "blowhorn-ai/tells",
+      "slug": "blowhorn-ai--tells",
+      "lastCommitAt": "2026-12-12T21:30:40Z",
       "signals": {
         "outsidePRsMerged": 4,
-        "outsidePRsCapped": false
+        "outsidePRsCapped": false,
+        "approxKloc": 29
       },
-      "goodFirstIssueCount": 3,
+      "goodFirstIssueCount": 8,
       "issues": [
         {
-          "number": 34,
-          "title": "自訂語音辨識hotkey",
-          "url": "https://github.com/KoukeNeko/Project-Key/issues/34",
+          "number": 82,
+          "title": "Capture Tells output in Social Browser",
+          "url": "https://github.com/blowhorn-ai/tells/issues/82",
           "kind": "good first issue",
-          "createdAt": "2026-12-12T02:37:14Z",
-          "comments": 1
+          "createdAt": "2026-11-17T21:43:45Z",
+          "comments": 5
         },
         {
-          "number": 26,
-          "title": "設定彈窗也許不必佔滿螢幕高度",
-          "url": "https://github.com/KoukeNeko/Project-Key/issues/26",
+          "number": 156,
+          "title": "Dependabot security update for undici fails, lockfile pins wrangler 4.151.3",
+          "url": "https://github.com/blowhorn-ai/tells/issues/156",
           "kind": "good first issue",
-          "createdAt": "2026-12-11T06:46:15Z",
-          "comments": 1
+          "createdAt": "2026-12-08T22:11:09Z",
+          "comments": 0
+        },
+        {
+          "number": 124,
+          "title": "Calibrate interaction-check thresholds from collected human runs",
+          "url": "https://github.com/blowhorn-ai/tells/issues/124",
+          "kind": "help wanted",
+          "createdAt": "2026-11-27T19:02:36Z",
+          "comments": 2
+        },
+        {
+          "number": 121,
+          "title": "Model touch and mobile behavior instead of mouse-only thresholds",
+          "url": "https://github.com/blowhorn-ai/tells/issues/121",
+          "kind": "help wanted",
+          "createdAt": "2026-11-27T19:02:32Z",
+          "comments": 2
+        },
+        {
+          "number": 120,
+          "title": "Add an inconclusive state: separate checked and clean from not checkable",
+          "url": "https://github.com/blowhorn-ai/tells/issues/120",
+          "kind": "help wanted",
+          "createdAt": "2026-11-27T19:02:31Z",
+          "comments": 2
         }
       ]
     },
     {
       "repo": "MeshLive/meshlive-android",
       "slug": "meshlive--meshlive-android",
-      "lastCommitAt": "2026-12-09T19:53:25Z",
+      "lastCommitAt": "2026-12-12T21:10:45Z",
       "signals": {
-        "outsidePRsMerged": 2,
+        "outsidePRsMerged": 4,
         "outsidePRsCapped": false
       },
       "goodFirstIssueCount": 2,
@@ -851,54 +773,54 @@
       ]
     },
     {
-      "repo": "SalamLang/Salam",
-      "slug": "salamlang--salam",
-      "lastCommitAt": "2026-12-12T18:56:24Z",
+      "repo": "VictoryX-dev/Revive",
+      "slug": "victoryx-dev--revive",
+      "lastCommitAt": "2026-12-12T20:50:13Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 16,
+      "goodFirstIssueCount": 5,
       "issues": [
         {
-          "number": 2792,
-          "title": "🚀 Special Opportunity for Programming, AI, and Technology Instructors! (Community Reward)",
-          "url": "https://github.com/SalamLang/Salam/issues/2792",
+          "number": 15,
+          "title": "Expand benchmarking guide with worked log-field examples and offline summary helper",
+          "url": "https://github.com/VictoryX-dev/Revive/issues/15",
           "kind": "good first issue",
-          "createdAt": "2026-11-07T07:46:36Z",
-          "comments": 4
+          "createdAt": "2026-12-03T02:57:39Z",
+          "comments": 0
         },
         {
-          "number": 1190,
-          "title": "Refactor GitHub labeler \"labels\" to match new system design",
-          "url": "https://github.com/SalamLang/Salam/issues/1190",
+          "number": 14,
+          "title": "Expand pure-Rust unit test coverage for switches, placement, pacing, and launcher",
+          "url": "https://github.com/VictoryX-dev/Revive/issues/14",
           "kind": "good first issue",
-          "createdAt": "2026-06-26T12:31:01Z",
-          "comments": 2
-        },
-        {
-          "number": 10,
-          "title": "What are the best websites where you can learn written Persian ?",
-          "url": "https://github.com/SalamLang/Salam/issues/10",
-          "kind": "good first issue",
-          "createdAt": "2024-03-01T21:26:44Z",
-          "comments": 4
+          "createdAt": "2026-12-03T02:57:37Z",
+          "comments": 0
         },
         {
           "number": 13,
-          "title": "Translate documentation into Arabic",
-          "url": "https://github.com/SalamLang/Salam/issues/13",
+          "title": "Tighten temporarily allowed Clippy lints in runtime/Cargo.toml",
+          "url": "https://github.com/VictoryX-dev/Revive/issues/13",
           "kind": "good first issue",
-          "createdAt": "2024-03-01T21:30:16Z",
-          "comments": 8
+          "createdAt": "2026-12-03T02:57:34Z",
+          "comments": 0
         },
         {
-          "number": 1400,
-          "title": "MyST Executable Markdown Files. Define Jupyter metadata to make Markdown files executable",
-          "url": "https://github.com/SalamLang/Salam/issues/1400",
-          "kind": "help wanted",
-          "createdAt": "2026-07-05T18:23:48Z",
-          "comments": 5
+          "number": 12,
+          "title": "Audit and clean up Clippy, dead-code, and unused warnings in runtime crates",
+          "url": "https://github.com/VictoryX-dev/Revive/issues/12",
+          "kind": "good first issue",
+          "createdAt": "2026-12-03T02:57:33Z",
+          "comments": 0
+        },
+        {
+          "number": 11,
+          "title": "Document remaining unsafe blocks in vx-gpu and re-enable undocumented_unsafe_blocks",
+          "url": "https://github.com/VictoryX-dev/Revive/issues/11",
+          "kind": "good first issue",
+          "createdAt": "2026-12-03T02:57:31Z",
+          "comments": 0
         }
       ]
     },
@@ -983,6 +905,34 @@
           "url": "https://github.com/jenssenc/Zelo/issues/5",
           "kind": "good first issue",
           "createdAt": "2026-11-26T05:49:29Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "robert-sjoblom/pg-migration-lint",
+      "slug": "robert-sjoblom--pg-migration-lint",
+      "lastCommitAt": "2026-12-12T21:31:45Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 2,
+      "issues": [
+        {
+          "number": 369,
+          "title": "Remove TableScope::AnyPreExisting once nothing uses it",
+          "url": "https://github.com/robert-sjoblom/pg-migration-lint/issues/369",
+          "kind": "good first issue",
+          "createdAt": "2026-12-07T07:18:01Z",
+          "comments": 0
+        },
+        {
+          "number": 273,
+          "title": "PGM023: add tests for RENAME TABLE and RENAME COLUMN breaking a chain",
+          "url": "https://github.com/robert-sjoblom/pg-migration-lint/issues/273",
+          "kind": "good first issue",
+          "createdAt": "2026-11-18T10:04:15Z",
           "comments": 0
         }
       ]
@@ -1135,6 +1085,76 @@
           "kind": "help wanted",
           "createdAt": "2026-08-05T04:06:19Z",
           "comments": 5
+        }
+      ]
+    },
+    {
+      "repo": "antonioprosperi2-svg/BeeEngine-V2.5.0",
+      "slug": "antonioprosperi2-svg--beeengine-v2-5-0",
+      "lastCommitAt": "2026-12-12T21:18:27Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false,
+        "approxKloc": 18
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 5,
+          "title": "Plugin: BeePreload part 2/2 – BeeEngine logo above the progress bar",
+          "url": "https://github.com/antonioprosperi2-svg/BeeEngine-V2.5.0/issues/5",
+          "kind": "help wanted",
+          "createdAt": "2026-12-08T08:20:14Z",
+          "comments": 0
+        },
+        {
+          "number": 4,
+          "title": "Plugin: BeePreload part 1/2 – loading progress bar",
+          "url": "https://github.com/antonioprosperi2-svg/BeeEngine-V2.5.0/issues/4",
+          "kind": "help wanted",
+          "createdAt": "2026-12-08T07:07:44Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "BenjaminBenetti/fleet-man",
+      "slug": "benjaminbenetti--fleet-man",
+      "lastCommitAt": "2026-12-12T21:30:19Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 241,
+          "title": "macOS: intermittent 'bind source path does not exist' for freshly recreated workspace dirs (Docker Desktop VirtioFS race)",
+          "url": "https://github.com/BenjaminBenetti/fleet-man/issues/241",
+          "kind": "help wanted",
+          "createdAt": "2026-07-21T18:36:48Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "SamuelTallet/ZPix",
+      "slug": "samueltallet--zpix",
+      "lastCommitAt": "2026-12-12T19:54:22Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false,
+        "approxKloc": 14
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 21,
+          "title": "AMD support",
+          "url": "https://github.com/SamuelTallet/ZPix/issues/21",
+          "kind": "help wanted",
+          "createdAt": "2026-09-30T21:20:29Z",
+          "comments": 1
         }
       ]
     }

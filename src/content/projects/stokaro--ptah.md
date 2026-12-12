@@ -11,7 +11,7 @@ languagePcts: [99]
 topics: ["database", "database-migrations", "database-schema", "database-tools", "mariadb", "migration-tool", "mysql", "sqlite", "clickhouse", "schema-migration"]
 stars: 22
 forks: 3
-openIssues: 68
+openIssues: 75
 closedIssues: 2101
 watchers: 0
 contributors: 4
