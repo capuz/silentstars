@@ -3397,5 +3397,16 @@
         "postedAt": "2026-12-11T20:08:28.512Z"
       }
     }
+  },
+  {
+    "repo": "WER-CORE/CL-OpenSource",
+    "slug": "wer-core--cl-opensource",
+    "postedAt": "2026-12-12T18:57:41.848Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4ill2y5cp24",
+        "postedAt": "2026-12-12T18:57:41.848Z"
+      }
+    }
   }
 ]
