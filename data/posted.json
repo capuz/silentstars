@@ -3408,5 +3408,17 @@
         "postedAt": "2026-12-12T18:57:41.848Z"
       }
     }
+  },
+  {
+    "repo": "sTUNTOW/openhalal",
+    "slug": "stuntow--openhalal",
+    "postedAt": "2026-12-12T19:07:19.383Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4im4bq6o225",
+        "postedAt": "2026-12-12T19:07:19.383Z"
+      }
+    },
+    "communityPick": true
   }
 ]
