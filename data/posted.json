@@ -3443,5 +3443,17 @@
         "postedAt": "2026-12-13T18:26:48.919Z"
       }
     }
+  },
+  {
+    "repo": "rlibre/x4",
+    "slug": "rlibre--x4",
+    "postedAt": "2026-12-13T19:41:36.587Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4l6ij4nzs2i",
+        "postedAt": "2026-12-13T19:41:36.587Z"
+      }
+    },
+    "communityPick": true
   }
 ]
