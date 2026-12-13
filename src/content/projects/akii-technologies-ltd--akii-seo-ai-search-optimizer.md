@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-03T00:33:15Z"
 lastReleaseAt: "2026-05-26T08:58:41Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 90
+healthScore: 89
 undervaluedScore: 21
 maintainers: ["akii-technologies"]
 openGraphImageUrl: "https://opengraph.githubassets.com/8c58cd114ef55c04faed487123694406407a2dbe43983066192c7b41284b7a63/akii-technologies-ltd/akii-seo-ai-search-optimizer"

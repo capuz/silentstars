@@ -11,18 +11,18 @@ languagePcts: [87]
 topics: ["comment-preserving", "toml", "toml-config", "toml-parser", "toml-parsing", "toml-edit", "toml-patch", "comments", "toml-format", "toml-formatter"]
 stars: 10
 forks: 2
-openIssues: 6
-closedIssues: 19
+openIssues: 5
+closedIssues: 20
 watchers: 1
 contributors: 4
 recentReleases: 0
 createdAt: "2025-03-24T20:46:33Z"
-lastCommitAt: "2026-12-12T05:48:33Z"
+lastCommitAt: "2026-12-13T17:58:49Z"
 lastReleaseAt: "2026-01-18T04:55:37Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "funded"]
-healthScore: 94
-undervaluedScore: 75
+healthScore: 95
+undervaluedScore: 76
 maintainers: ["DecimalTurn", "renovate[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/1c487d848f5cae5a80bccc87fe87dba89e29535cb7fcdfba52a597a80f2eb13b/DecimalTurn/toml-patch"
 fundingLinks: ["GITHUB:https://github.com/DecimalTurn"]

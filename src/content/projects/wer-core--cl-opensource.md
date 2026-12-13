@@ -22,7 +22,7 @@ createdAt: "2025-12-29T20:53:37Z"
 lastCommitAt: "2026-12-12T18:45:33Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "funded"]
-healthScore: 99
+healthScore: 98
 undervaluedScore: 70
 maintainers: ["WER-CORE", "kotykua", "dependabot[bot]"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1124913990/7ae635fd-c9db-4c73-95c6-4554cf888731"

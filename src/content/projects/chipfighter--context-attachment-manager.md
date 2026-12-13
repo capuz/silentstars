@@ -1,22 +1,22 @@
 ---
 repo: "chipfighter/context-attachment-manager"
 name: "context-attachment-manager"
-description: "Keep long, image-heavy chats fast in Codex, Claude Code, Google Antigravity App, WorkBuddy, Gemini CLI, DeepSeek Harness, Hermes Agent and more. CAM replaces earlier images with short IDs and fetches originals on demand, even after compaction. Local, cache-friendly, MIT."
+description: "Keep long chats fast in Codex, Claude Code, Google Antigravity App, WorkBuddy, Gemini CLI, DeepSeek Harness, Hermes Agent and more. CAM replaces earlier images with short IDs and fetches originals on demand, even after compaction. In Antigravity it also skips repeated MP4 and MP3 uploads. Local, cache-friendly, MIT."
 readmeQualityOk: true
 url: "https://github.com/chipfighter/context-attachment-manager"
 language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [90]
 topics: ["codex", "codex-plugin", "context-management", "mcp", "claude-code", "claude-code-plugin", "ai-agents", "multimodal", "codex-cli", "coding-agent"]
-stars: 850
+stars: 851
 forks: 86
 openIssues: 1
-closedIssues: 16
+closedIssues: 17
 watchers: 1
 contributors: 8
 recentReleases: 10
 createdAt: "2026-09-24T05:00:09Z"
-lastCommitAt: "2026-12-12T16:02:55Z"
+lastCommitAt: "2026-12-13T09:31:24Z"
 lastReleaseAt: "2026-10-21T13:07:33Z"
 status: "thriving"
 tags: ["solo_builder", "release_machine"]
@@ -36,7 +36,7 @@ postedAt: "2026-10-24T08:14:50.030Z"
 Install Context Attachment Manager for me, following https://github.com/chipfighter/context-attachment-manager/blob/main/INSTALL.md
 ```
 
-Then restart the agent. In Claude Desktop, start a new Code session. In **[Google Antigravity App](https://github.com/chipfighter/context-attachment-manager/blob/HEAD/INSTALL.md#google-antigravity-app)**, quit the app completely and use the launch command CAM prints. Sign in with your Google account as usual.
+Then restart the agent. In Claude Desktop, start a new Code session. For **[Google Antigravity App](https://github.com/chipfighter/context-attachment-manager/blob/HEAD/INSTALL.md#google-antigravity-app)**, quit the app completely and reopen it with **Antigravity (CAM)** on macOS or the commands CAM prints on Windows and Linux. Sign in with your Google account as usual.
 
 For manual setup, see [installation, updates and uninstall](https://github.com/chipfighter/context-attachment-manager/blob/HEAD/INSTALL.md). In Codex and Claude Code, updates install in the background and take effect the next time the agent starts.
 

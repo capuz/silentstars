@@ -17,11 +17,11 @@ watchers: 1
 contributors: 6
 recentReleases: 0
 createdAt: "2019-10-02T11:24:50Z"
-lastCommitAt: "2026-12-12T21:08:12Z"
+lastCommitAt: "2026-12-13T14:57:04Z"
 lastReleaseAt: "2020-11-11T22:00:57Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "legacy_hero"]
-healthScore: 100
+healthScore: 99
 undervaluedScore: 77
 maintainers: ["matthiaskoenig", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/a37844270dcda856fc926f4d6a337df217cdbfc4aef5c31f903fa89766efd85a/matthiaskoenig/sbmlsim"

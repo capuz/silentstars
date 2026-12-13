@@ -7,7 +7,7 @@ url: "https://github.com/algotables/algotables.github.io"
 homepage: "https://algotables.github.io"
 language: "JavaScript"
 languages: ["JavaScript"]
-languagePcts: [97]
+languagePcts: [95]
 topics: ["algorand", "blockchain", "defi"]
 stars: 8
 forks: 1
@@ -17,7 +17,7 @@ watchers: 1
 contributors: 3
 recentReleases: 0
 createdAt: "2022-05-20T22:00:21Z"
-lastCommitAt: "2026-12-12T07:04:28Z"
+lastCommitAt: "2026-12-13T12:40:03Z"
 status: "thriving"
 tags: ["solo_builder"]
 healthScore: 100
@@ -36,11 +36,9 @@ No accounts, no ads, no tracking beyond basic analytics. Every number is compute
 ## What's on the site
 
 - **Quantum**: Falcon-signed transactions and accounts, over several time windows.
-- **Security Budget**: who pays Algorand's validators, how much fees cover, and how long the FeeSink lasts.
+- **Validation**: what Algorand pays the validators who secure it, block by block.
 - **Stake**: every account that proposed a block, with its blocks against what its stake predicts, plus staking pools and liquid staking.
 - **Tokens** and **Apps**: activity per asset and per project, with daily charts and window tables.
 - **Accounts**: look up any address for balances, tokens, block proposals, Folks Finance loans and Haystack staking, read live in your browser.
 - **Flows**: where ALGO and USDC moved, by window.
-- **Movers**, **Markets**, **Technicals**: price changes, live prices and long-range charts for ALGO against the top coins.
-- **Lending** and **Liquidations**: Folks Finance pools and at-risk loans.
-- **Bonfire**: burn pools and burn lists.
+- **Compare**: post-quantum status, cost and time to final on Algorand next to Bitcoin, Ethereum and Solana, and what banks and apps charge to send money abroad.

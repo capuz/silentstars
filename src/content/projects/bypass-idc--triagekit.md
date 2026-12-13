@@ -24,7 +24,6 @@ undervaluedScore: 15
 maintainers: ["alidexter001"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1454848083/994ae37e-238f-42a5-ad4b-218189c0ffac"
 fundingLinks: ["KO_FI:https://ko-fi.com/smartkey001"]
-promoted: true
 postedAt: "2026-11-13T05:52:15.279Z"
 ---
 

@@ -15,11 +15,11 @@ watchers: 1
 contributors: 88
 recentReleases: 0
 createdAt: "2024-04-17T00:08:11Z"
-lastCommitAt: "2026-12-03T10:06:42Z"
+lastCommitAt: "2026-12-13T16:24:58Z"
 lastReleaseAt: "2026-04-30T22:07:51Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "fork_magnet"]
-healthScore: 90
+healthScore: 93
 undervaluedScore: 86
 maintainers: ["metis-sprock", "thesprockee"]
 openGraphImageUrl: "https://opengraph.githubassets.com/d6f02cd426899dd1fd1ce196b377ebe2cf9cb1a54560ebb9b86b9bdfbbff0e46/EchoTools/nakama"

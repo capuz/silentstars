@@ -9,13 +9,13 @@ languages: ["Python", "TypeScript"]
 languagePcts: [72, 25]
 stars: 5
 forks: 8
-openIssues: 22
+openIssues: 23
 closedIssues: 289
 watchers: 3
 contributors: 2
 recentReleases: 0
 createdAt: "2019-10-31T18:44:44Z"
-lastCommitAt: "2026-12-12T12:56:20Z"
+lastCommitAt: "2026-12-13T11:00:27Z"
 lastReleaseAt: "2025-02-07T00:01:32Z"
 status: "thriving"
 tags: ["solo_builder", "legacy_hero", "under_pressure", "fork_magnet"]

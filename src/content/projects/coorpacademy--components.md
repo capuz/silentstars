@@ -13,14 +13,14 @@ forks: 6
 openIssues: 7
 closedIssues: 158
 watchers: 13
-contributors: 55
+contributors: 54
 recentReleases: 0
 createdAt: "2015-11-27T14:48:12Z"
 lastCommitAt: "2026-12-11T08:10:43Z"
 lastReleaseAt: "2016-08-25T14:59:08Z"
 status: "watched"
 tags: ["solo_builder", "legacy_hero", "community_watch", "fork_magnet"]
-healthScore: 98
+healthScore: 97
 undervaluedScore: 81
 maintainers: ["esa-coorp", "silouone"]
 openGraphImageUrl: "https://opengraph.githubassets.com/f87159e77b02fc80a333f059a300c4b09419d8e18c7500c30590afd119adcc1c/CoorpAcademy/components"

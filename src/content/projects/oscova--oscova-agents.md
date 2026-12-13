@@ -17,7 +17,7 @@ watchers: 0
 contributors: 7
 recentReleases: 8
 createdAt: "2026-09-03T17:14:25Z"
-lastCommitAt: "2026-12-11T14:10:58Z"
+lastCommitAt: "2026-12-13T00:54:53Z"
 lastReleaseAt: "2026-12-11T14:11:25Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
@@ -27,15 +27,10 @@ maintainers: ["Leslie-Timmy"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1356234358/2948d238-40ac-4095-a7b1-4e0c45f60fb0"
 discussionCount: 0
 promoted: true
+postedAt: "2026-12-12T21:37:43.808Z"
 ---
 
 For home and office, on hardware you own.
-
-> ⭐ **Star and watch Oscova so you never miss what's new:**
-> - **New avatars** for the Oscova Avatar Engine, the free 3D avatar app that gives your agent, or your own app, a face
-> - **New plugins** for channels, tools, speech and models
-> - **Framework changes** that plugin builders need to know about
-> - **Regular updates** to the agent OS itself
 
 https://github.com/user-attachments/assets/aa69fee6-bbf9-42dd-b272-fce347194f89
 

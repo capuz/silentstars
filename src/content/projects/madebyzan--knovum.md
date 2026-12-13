@@ -4,27 +4,27 @@ name: "knovum"
 description: "A local-first AI knowledge workspace that turns scattered notes, PDFs and recordings into connected knowledge, cited answers and finished work."
 readmeQualityOk: true
 url: "https://github.com/madebyzan/knovum"
-homepage: "https://madebyzan.github.io/knovum/"
+homepage: "https://knovum.app"
 language: "Rust"
 languages: ["Rust", "TypeScript"]
-languagePcts: [46, 31]
+languagePcts: [49, 32]
 topics: ["local-first", "tauri", "infinite-canvas", "pkm", "mcp", "note-taking", "notebooklm-alternative", "obsidian-alternative", "heptabase-alternative", "ai-knowledge-base"]
-stars: 203
+stars: 206
 forks: 16
-openIssues: 5
-closedIssues: 7
+openIssues: 4
+closedIssues: 8
 watchers: 1
 contributors: 3
 recentReleases: 10
 createdAt: "2026-09-09T08:37:54Z"
-lastCommitAt: "2026-12-12T16:42:41Z"
+lastCommitAt: "2026-12-13T15:29:36Z"
 lastReleaseAt: "2026-11-12T00:00:15Z"
 status: "thriving"
 tags: ["release_machine"]
-healthScore: 91
-undervaluedScore: 31
+healthScore: 92
+undervaluedScore: 32
 maintainers: ["madebyzan", "dependabot[bot]", "ahmedrowaihi"]
-openGraphImageUrl: "https://opengraph.githubassets.com/1f12a5b0e85835aa73c8e02672bd89146baf2b87aaa108ae5968c87b07e1da21/madebyzan/knovum"
+openGraphImageUrl: "https://opengraph.githubassets.com/09f19423c96f1eca47f58a8107a9ebe9ab4e4f0125902b0bd6f0fb776873b5fc/madebyzan/knovum"
 discussionCount: 0
 promoted: true
 postedAt: "2026-12-08T13:56:01.458Z"

@@ -13,7 +13,7 @@ stars: 324
 forks: 40
 openIssues: 1
 closedIssues: 2
-watchers: 2
+watchers: 1
 contributors: 2
 recentReleases: 10
 createdAt: "2026-10-20T17:30:59Z"
@@ -21,10 +21,10 @@ lastCommitAt: "2026-12-06T09:02:15Z"
 lastReleaseAt: "2026-10-26T08:07:54Z"
 status: "newborn"
 tags: ["solo_builder", "release_machine"]
-healthScore: 90
+healthScore: 89
 undervaluedScore: 30
 maintainers: ["YOLOW92"]
-openGraphImageUrl: "https://opengraph.githubassets.com/c203272b3abd5f5c64162d73c6c9600f2b2f7764e021d525b18ed08ead5003f0/YOLOW92/pagesift"
+openGraphImageUrl: "https://opengraph.githubassets.com/2168120c6421fe639bc21f11829021dd15e82d84d68877c6ea205b9454524745/YOLOW92/pagesift"
 discussionCount: 1
 postedAt: "2026-10-31T02:07:17.829Z"
 ---

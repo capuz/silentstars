@@ -10,7 +10,7 @@ languages: ["Go"]
 languagePcts: [94]
 topics: ["claude-code", "google-colab", "gpu", "macos", "golang", "comfyui", "video-generation", "windows", "wsl2", "ai-video"]
 stars: 60
-forks: 3
+forks: 4
 openIssues: 6
 closedIssues: 0
 watchers: 0

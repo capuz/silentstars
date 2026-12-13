@@ -20,7 +20,7 @@ lastCommitAt: "2026-12-11T17:27:17Z"
 lastReleaseAt: "2026-10-29T14:05:09Z"
 status: "thriving"
 tags: ["needs_contributors", "hidden_gem", "fork_magnet"]
-healthScore: 91
+healthScore: 90
 undervaluedScore: 94
 maintainers: ["NicolasFussberger", "eclipse-score-bot", "MilanTripkovic02"]
 openGraphImageUrl: "https://opengraph.githubassets.com/c63927cbbfa5bb1a8c6fc1eec9932366785b43731cf476207acffde1c07f5295/eclipse-score/lifecycle"

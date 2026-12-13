@@ -8,23 +8,23 @@ homepage: "https://h-lang.dev"
 language: "Ruby"
 languages: ["Ruby"]
 languagePcts: [70]
-topics: ["compiler", "linux", "llvm", "programming-language", "self-hosted", "systems-programming", "windows"]
-stars: 3
+topics: ["compiler", "linux", "llvm", "programming-language", "self-hosted", "systems-programming", "windows", "freebsd", "macos"]
+stars: 4
 forks: 0
 openIssues: 0
 closedIssues: 0
 watchers: 0
 contributors: 1
-recentReleases: 6
+recentReleases: 7
 createdAt: "2026-12-01T02:56:35Z"
-lastCommitAt: "2026-12-12T20:31:47Z"
-lastReleaseAt: "2026-12-11T00:06:02Z"
+lastCommitAt: "2026-12-13T07:51:30Z"
+lastReleaseAt: "2026-12-13T07:44:57Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 80
-undervaluedScore: 63
+undervaluedScore: 61
 maintainers: ["buntatoes"]
-openGraphImageUrl: "https://opengraph.githubassets.com/9c6715649b7ee9a214b30800367b70d7506b1eed4a5fe4615dd4b36cd5fa25e5/buntatoes/h-lang"
+openGraphImageUrl: "https://opengraph.githubassets.com/012e7a0feacb1f0e893593284f2df308c6bf64b18c732fe78bf7b8d866781f1a/buntatoes/h-lang"
 promoted: true
 postedAt: "2026-12-11T02:38:24.581Z"
 ---
@@ -39,4 +39,4 @@ H was originally built for use in my own projects as a **Hybrid** compiled langu
 
 > **Note**
 >
-> **Developer's Note:** Syntax of the "H" Language will be frozen after update 0.4.0, nothing will change from the actual grammar for a very long time going forward. Also, please note that AI has been used in this Project.
+> **Developer's Note:** Syntax of the "H" Language will be frozen after update 0.4.0, nothing will change from the actual grammar for a very long time going forward. AI was used throughout this project for coding/development.

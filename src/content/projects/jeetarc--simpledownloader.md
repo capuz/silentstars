@@ -16,11 +16,11 @@ watchers: 0
 contributors: 1
 recentReleases: 3
 createdAt: "2026-05-17T17:14:05Z"
-lastCommitAt: "2026-12-08T18:42:34Z"
+lastCommitAt: "2026-12-13T13:34:53Z"
 lastReleaseAt: "2026-12-07T13:34:38Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 85
+healthScore: 87
 undervaluedScore: 66
 maintainers: ["jeet-012"]
 openGraphImageUrl: "https://opengraph.githubassets.com/122befc782c7fcb7859134a9c21973970a94763c5e3a1aaf9932b2d99b77be62/jeetarc/SimpleDownloader"
@@ -31,7 +31,7 @@ postedAt: "2026-12-08T13:56:08.127Z"
 
 # SimpleDownloader
 
-SimpleDownloader is an Android file downloader library. It handles the parts that usually make downloading difficult: queues, concurrent downloads, pause and resume, unstable networks, scoped storage, task persistence, foreground, notifications, progress updates, etc.
+SimpleDownloader is an all-in-one Android file downloader library. It handles the parts that usually make downloading difficult: queues, concurrent downloads, pause and resume, unstable networks, scoped storage, task persistence, foreground, notifications, progress updates, etc.
 
 **A simple API:**
 

@@ -7,7 +7,7 @@ url: "https://github.com/ssnfts24/scroll-of-fire"
 homepage: "https://ssnfts24.github.io/scroll-of-fire/"
 language: "JavaScript"
 languages: ["JavaScript"]
-languagePcts: [96]
+languagePcts: [97]
 topics: ["consciousness", "frequency", "github-pages", "html-css", "living-code", "living-codex", "resonance", "sacred-geometry", "codex-of-reality", "harmonic-physics"]
 stars: 7
 forks: 0
@@ -17,11 +17,11 @@ watchers: 1
 contributors: 2
 recentReleases: 9
 createdAt: "2025-05-22T01:30:55Z"
-lastCommitAt: "2026-12-12T20:35:49Z"
+lastCommitAt: "2026-12-13T15:15:42Z"
 lastReleaseAt: "2026-12-05T10:58:13Z"
 status: "thriving"
-tags: ["solo_builder", "funded", "release_machine"]
-healthScore: 89
+tags: ["funded", "release_machine"]
+healthScore: 90
 undervaluedScore: 80
 maintainers: ["ssnfts24"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/988049260/be0a9b0f-0fc1-488a-a2ac-e861d539217c"

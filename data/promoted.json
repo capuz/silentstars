@@ -1,13 +1,5 @@
 [
   {
-    "repo": "BYPASS-IDC/triagekit",
-    "until": "2026-12-13"
-  },
-  {
-    "repo": "unorouter/unorouter",
-    "until": "2026-12-13"
-  },
-  {
     "repo": "masondelan/selvedge",
     "until": "2026-12-14"
   },
