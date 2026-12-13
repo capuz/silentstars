@@ -142,5 +142,9 @@
   {
     "repo": "oscova/oscova-agents",
     "until": "2027-01-11"
+  },
+  {
+    "repo": "rlibre/x4",
+    "until": "2027-01-12"
   }
 ]
