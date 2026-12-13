@@ -6,7 +6,7 @@ readmeQualityOk: true
 url: "https://github.com/proompteng/lab"
 language: "TypeScript"
 languages: ["TypeScript", "Python"]
-languagePcts: [56, 35]
+languagePcts: [57, 35]
 stars: 7
 forks: 1
 openIssues: 0

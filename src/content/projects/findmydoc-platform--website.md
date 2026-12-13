@@ -11,13 +11,13 @@ languagePcts: [98]
 topics: ["payloadcms", "portal", "react", "typescript", "website"]
 stars: 7
 forks: 0
-openIssues: 30
-closedIssues: 955
+openIssues: 28
+closedIssues: 958
 watchers: 0
 contributors: 4
 recentReleases: 0
 createdAt: "2025-02-14T21:56:07Z"
-lastCommitAt: "2026-12-13T16:13:58Z"
+lastCommitAt: "2026-12-13T19:13:46Z"
 lastReleaseAt: "2025-07-04T06:43:15Z"
 status: "thriving"
 tags: ["solo_builder"]
@@ -38,13 +38,3 @@ The findmydoc portal is a PayloadCMS‑powered platform that helps international
 This repository is proprietary and source-available. The source code may be visible, but the project is not open source and no permission is given to use, copy, modify, publish, distribute, redistribute, sublicense, or create derivative works from any part of this repository.
 
 All rights are reserved by findmydoc. See [LICENSE.md](https://github.com/findmydoc-platform/website/blob/HEAD/LICENSE.md) for the full license terms and [CONTRIBUTING.md](https://github.com/findmydoc-platform/website/blob/HEAD/CONTRIBUTING.md) for contribution terms.
-
-## Quick Start
-
-1. git clone https://github.com/findmydoc-platform/website.git
-2. cp .env.example .env
-3. pnpm install
-4. start development:
-   a. `docker compose up` or
-   b. `docker compose run --rm postgres` & `pnpm run dev`
-5. Open http://localhost:3000

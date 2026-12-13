@@ -17,7 +17,7 @@ watchers: 1
 contributors: 5
 recentReleases: 0
 createdAt: "2023-02-27T23:11:14Z"
-lastCommitAt: "2026-12-13T04:11:28Z"
+lastCommitAt: "2026-12-13T19:21:47Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 100
@@ -29,53 +29,16 @@ postedAt: "2026-08-09T04:51:00.476Z"
 
 # itemdb - Neopets Open-Source item database
 
-[itemdb](https://itemdb.com.br/) is a database of information about Neopets items. It is built using **Next.js**, **MySQL** and **[Prisma](https://www.prisma.io/docs)**
+[itemdb](https://itemdb.com.br/) is an open-source database of Neopets items, prices, lists, and tools.
 
-## Running Locally
+## Tech Stack
 
-### Prerequisites
+- **Framework:** [Next.js 16](https://nextjs.org/) (React 19, TypeScript)
+- **UI:** [Chakra UI v3](https://chakra-ui.com/)
+- **Database & ORM:** [MariaDB 11](https://mariadb.org/) with [Prisma 7](https://www.prisma.io/docs)
+- **Cache & Rate Limiting:** [Redis](https://redis.io/)
+- **Edge & Storage:** [Cloudflare](https://www.cloudflare.com/) (CDN & R2)
 
-- [Docker](https://docs.docker.com/get-docker/) (for the database)
-- Node.js 22+
-- Yarn
+## Infrastructure
 
-### First-time setup
-
-**1. Clone the repo and install dependencies**
-
-```bash
-git clone https://github.com/lucca180/itemdb.git
-cd itemdb
-yarn
-npx prisma generate
-```
-
-**2. Configure environment variables**
-
-```bash
-cp .env.default .env.local
-```
-
-The defaults in `.env.local` work out of the box with the Docker database. No changes are needed for a basic local setup. See [.env.default](https://github.com/lucca180/itemdb/blob/HEAD/.env.default) for optional features (image uploads, Redis, email, etc.).
-
-**3. Start the database**
-
-```bash
-docker compose up -d
-```
-
-This starts a MariaDB 11 container (`itemdb-db`) on `localhost:3306`.
-
-**4. Run database migrations**
-
-```bash
-npx prisma migrate dev
-```
-
-**5. Seed the database**
-
-The seed script creates two local test users and optionally imports item data dumps.
-
-```bash
-npx prisma db seed
-```
+itemdb runs behind Cloudflare (proxy, CDN, and R2 object storage) across two VPS instances — an **App VPS** running Nginx, Redis, and a blue/green PM2 cluster of Next.js workers, and a **Database VPS** hosting MariaDB 11 and Umami analytics.

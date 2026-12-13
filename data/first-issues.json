@@ -1,58 +1,6 @@
 {
-  "collectedAt": "2026-12-13T18:21:53.910Z",
+  "collectedAt": "2026-12-13T19:26:58.253Z",
   "projects": [
-    {
-      "repo": "uttrflow/uttrflow-swift",
-      "slug": "uttrflow--uttrflow-swift",
-      "lastCommitAt": "2026-12-13T18:14:47Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true
-      },
-      "goodFirstIssueCount": 48,
-      "issues": [
-        {
-          "number": 3335,
-          "title": "Docs/cleanup.md lists SpelledInitialismPass as a piece pass and leaves out several passes the clean-up pipeline runs",
-          "url": "https://github.com/uttrflow/uttrflow-swift/issues/3335",
-          "kind": "good first issue",
-          "createdAt": "2026-10-02T07:11:36Z",
-          "comments": 2
-        },
-        {
-          "number": 8451,
-          "title": "Docs/cleanup.md says \"three gigabytes\" and \"minus five degrees\" become numerals; in prose both stay words",
-          "url": "https://github.com/uttrflow/uttrflow-swift/issues/8451",
-          "kind": "good first issue",
-          "createdAt": "2026-12-11T13:43:01Z",
-          "comments": 0
-        },
-        {
-          "number": 8450,
-          "title": "VoiceOver tells people to open History from the Uttrflow menu after a failed or cancelled dictation; neither menu has a History item",
-          "url": "https://github.com/uttrflow/uttrflow-swift/issues/8450",
-          "kind": "good first issue",
-          "createdAt": "2026-12-11T05:45:40Z",
-          "comments": 0
-        },
-        {
-          "number": 8449,
-          "title": "Docs/cleanup.md says a spelled \"A as in Alpha\" loses its capital; FirstWordPass keeps it, and no test pins that",
-          "url": "https://github.com/uttrflow/uttrflow-swift/issues/8449",
-          "kind": "good first issue",
-          "createdAt": "2026-12-10T13:54:00Z",
-          "comments": 0
-        },
-        {
-          "number": 8443,
-          "title": "Docs/app-dock.md and two dock comments cite dragging the floating button to another corner; the button cannot be dragged",
-          "url": "https://github.com/uttrflow/uttrflow-swift/issues/8443",
-          "kind": "good first issue",
-          "createdAt": "2026-12-07T07:07:12Z",
-          "comments": 0
-        }
-      ]
-    },
     {
       "repo": "Code-Society-Lab/matrixpy",
       "slug": "code-society-lab--matrixpy",
@@ -107,58 +55,6 @@
       ]
     },
     {
-      "repo": "argyelan-ai/mission-control",
-      "slug": "argyelan-ai--mission-control",
-      "lastCommitAt": "2026-12-13T17:34:11Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true
-      },
-      "goodFirstIssueCount": 3,
-      "issues": [
-        {
-          "number": 10,
-          "title": "Slim the release image: drop test dependencies from requirements.lock",
-          "url": "https://github.com/argyelan-ai/mission-control/issues/10",
-          "kind": "good first issue",
-          "createdAt": "2026-07-03T12:46:19Z",
-          "comments": 0
-        },
-        {
-          "number": 4,
-          "title": "Self-host fonts (next/font/local) — remove Google Fonts fetch from the build",
-          "url": "https://github.com/argyelan-ai/mission-control/issues/4",
-          "kind": "good first issue",
-          "createdAt": "2026-07-03T08:36:25Z",
-          "comments": 0
-        },
-        {
-          "number": 3,
-          "title": "i18n: translate remaining German UI strings",
-          "url": "https://github.com/argyelan-ai/mission-control/issues/3",
-          "kind": "good first issue",
-          "createdAt": "2026-07-03T08:36:04Z",
-          "comments": 0
-        },
-        {
-          "number": 6,
-          "title": "Submit MC to self-hosting app stores (CasaOS, Umbrel, Runtipi)",
-          "url": "https://github.com/argyelan-ai/mission-control/issues/6",
-          "kind": "help wanted",
-          "createdAt": "2026-07-03T08:36:28Z",
-          "comments": 2
-        },
-        {
-          "number": 7,
-          "title": "Windows validation report wanted (WSL2 + native PowerShell path)",
-          "url": "https://github.com/argyelan-ai/mission-control/issues/7",
-          "kind": "help wanted",
-          "createdAt": "2026-07-03T08:36:29Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "Human-Cognome-Project/human-cognome-project",
       "slug": "human-cognome-project--human-cognome-project",
       "lastCommitAt": "2026-12-11T13:18:26Z",
@@ -183,6 +79,79 @@
           "kind": "good first issue",
           "createdAt": "2026-08-30T19:17:03Z",
           "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "erkamyaman/angular-anything",
+      "slug": "erkamyaman--angular-anything",
+      "lastCommitAt": "2026-12-13T19:21:20Z",
+      "signals": {
+        "outsidePRsMerged": 30,
+        "outsidePRsCapped": true,
+        "approxKloc": 26
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 12,
+          "title": "Tape EventSource streams like fetch, so gate needs no live backend for server-sent events",
+          "url": "https://github.com/erkamyaman/angular-anything/issues/12",
+          "kind": "help wanted",
+          "createdAt": "2026-11-30T07:18:13Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "akash-gupta343/Ai_Mentor",
+      "slug": "akash-gupta343--ai-mentor",
+      "lastCommitAt": "2026-12-13T19:25:11Z",
+      "signals": {
+        "outsidePRsMerged": 29,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 13,
+      "issues": [
+        {
+          "number": 921,
+          "title": "Document shared FastAPI API error conventions",
+          "url": "https://github.com/akash-gupta343/Ai_Mentor/issues/921",
+          "kind": "good first issue",
+          "createdAt": "2026-12-04T02:39:32Z",
+          "comments": 1
+        },
+        {
+          "number": 918,
+          "title": "Document FastAPI RAG ingestion and removal endpoints",
+          "url": "https://github.com/akash-gupta343/Ai_Mentor/issues/918",
+          "kind": "good first issue",
+          "createdAt": "2026-12-04T02:33:27Z",
+          "comments": 1
+        },
+        {
+          "number": 913,
+          "title": "Document syllabus, quiz, and flashcard FastAPI endpoints",
+          "url": "https://github.com/akash-gupta343/Ai_Mentor/issues/913",
+          "kind": "good first issue",
+          "createdAt": "2026-12-04T02:19:41Z",
+          "comments": 1
+        },
+        {
+          "number": 914,
+          "title": "Document the FastAPI code-explanation endpoint",
+          "url": "https://github.com/akash-gupta343/Ai_Mentor/issues/914",
+          "kind": "good first issue",
+          "createdAt": "2026-12-04T02:20:56Z",
+          "comments": 1
+        },
+        {
+          "number": 911,
+          "title": "[TASK] Document AI lesson-generation FastAPI endpoints",
+          "url": "https://github.com/akash-gupta343/Ai_Mentor/issues/911",
+          "kind": "good first issue",
+          "createdAt": "2026-12-04T02:13:19Z",
+          "comments": 1
         }
       ]
     },
@@ -291,27 +260,6 @@
       ]
     },
     {
-      "repo": "speedyk-005/yasbd-lib",
-      "slug": "speedyk-005--yasbd-lib",
-      "lastCommitAt": "2026-12-13T18:14:36Z",
-      "signals": {
-        "outsidePRsMerged": 24,
-        "outsidePRsCapped": false,
-        "approxKloc": 10
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 374,
-          "title": "🚀  Showcase: what are you building with yasbd?",
-          "url": "https://github.com/speedyk-005/yasbd-lib/issues/374",
-          "kind": "good first issue",
-          "createdAt": "2026-10-07T03:49:49Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "sTUNTOW/openhalal",
       "slug": "stuntow--openhalal",
       "lastCommitAt": "2026-12-13T12:26:10Z",
@@ -365,38 +313,54 @@
       ]
     },
     {
-      "repo": "dnns01/boty",
-      "slug": "dnns01--boty",
-      "lastCommitAt": "2026-12-13T18:18:53Z",
+      "repo": "ch-bas/rocketbox-threejs",
+      "slug": "ch-bas--rocketbox-threejs",
+      "lastCommitAt": "2026-12-13T19:14:02Z",
       "signals": {
-        "outsidePRsMerged": 11,
+        "outsidePRsMerged": 10,
         "outsidePRsCapped": false,
-        "approxKloc": 3
+        "approxKloc": 6
       },
-      "goodFirstIssueCount": 8,
+      "goodFirstIssueCount": 21,
       "issues": [
         {
-          "number": 258,
-          "title": "LaTeX Bot kann in den privaten Lerngruppen nicht automatisch mitlesen / -schreiben",
-          "url": "https://github.com/dnns01/boty/issues/258",
+          "number": 106,
+          "title": "npm page and repository housekeeping",
+          "url": "https://github.com/ch-bas/rocketbox-threejs/issues/106",
           "kind": "good first issue",
-          "createdAt": "2025-09-28T15:27:19Z",
+          "createdAt": "2026-12-13T11:35:21Z",
           "comments": 0
         },
         {
-          "number": 256,
-          "title": "Feierliche Ankündigung von Emote-Änderungen",
-          "url": "https://github.com/dnns01/boty/issues/256",
+          "number": 99,
+          "title": "A command that fetches the avatar files an example needs",
+          "url": "https://github.com/ch-bas/rocketbox-threejs/issues/99",
           "kind": "good first issue",
-          "createdAt": "2025-09-09T21:12:48Z",
-          "comments": 1
+          "createdAt": "2026-12-13T11:34:59Z",
+          "comments": 0
         },
         {
-          "number": 255,
-          "title": "Nachricht beim Fluchtversuch der LG-Orgaperson noch schlauer machen",
-          "url": "https://github.com/dnns01/boty/issues/255",
+          "number": 98,
+          "title": "React Three Fiber example: silent load failure, cut off on phones",
+          "url": "https://github.com/ch-bas/rocketbox-threejs/issues/98",
           "kind": "good first issue",
-          "createdAt": "2025-09-09T21:01:26Z",
+          "createdAt": "2026-12-13T11:34:56Z",
+          "comments": 0
+        },
+        {
+          "number": 90,
+          "title": "Forced colours hide the selected level, clip and pressed buttons",
+          "url": "https://github.com/ch-bas/rocketbox-threejs/issues/90",
+          "kind": "good first issue",
+          "createdAt": "2026-12-13T11:34:29Z",
+          "comments": 0
+        },
+        {
+          "number": 85,
+          "title": "A face weight in the address is applied unclamped",
+          "url": "https://github.com/ch-bas/rocketbox-threejs/issues/85",
+          "kind": "good first issue",
+          "createdAt": "2026-12-13T11:34:12Z",
           "comments": 0
         }
       ]
@@ -467,6 +431,47 @@
       ]
     },
     {
+      "repo": "yatuk/itu-mcp",
+      "slug": "yatuk--itu-mcp",
+      "lastCommitAt": "2026-12-13T19:19:55Z",
+      "signals": {
+        "outsidePRsMerged": 9,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 13,
+          "title": "[Öneri] Kimya ve matematik havuz sitelerine öğrenci girişi",
+          "url": "https://github.com/yatuk/itu-mcp/issues/13",
+          "kind": "good first issue",
+          "createdAt": "2026-12-13T19:17:18Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "Ziems/tracepress",
+      "slug": "ziems--tracepress",
+      "lastCommitAt": "2026-12-13T19:20:23Z",
+      "signals": {
+        "outsidePRsMerged": 9,
+        "outsidePRsCapped": false,
+        "approxKloc": 11
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 5,
+          "title": "DSPy Integration",
+          "url": "https://github.com/Ziems/tracepress/issues/5",
+          "kind": "good first issue",
+          "createdAt": "2026-10-25T00:42:39Z",
+          "comments": 3
+        }
+      ]
+    },
+    {
       "repo": "anubhab7105/Assembly",
       "slug": "anubhab7105--assembly",
       "lastCommitAt": "2026-12-13T17:27:37Z",
@@ -519,61 +524,9 @@
       ]
     },
     {
-      "repo": "Crokily/pi-durable-bot",
-      "slug": "crokily--pi-durable-bot",
-      "lastCommitAt": "2026-12-13T18:15:34Z",
-      "signals": {
-        "outsidePRsMerged": 6,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 217,
-          "title": "Review the formal models and the development infrastructure across the project",
-          "url": "https://github.com/Crokily/pi-durable-bot/issues/217",
-          "kind": "help wanted",
-          "createdAt": "2026-12-13T09:46:34Z",
-          "comments": 1
-        },
-        {
-          "number": 201,
-          "title": "Help test WhatsApp delivery with a verified business number",
-          "url": "https://github.com/Crokily/pi-durable-bot/issues/201",
-          "kind": "help wanted",
-          "createdAt": "2026-12-13T09:46:08Z",
-          "comments": 0
-        },
-        {
-          "number": 200,
-          "title": "Help test the Feishu channel in a mainland China tenant",
-          "url": "https://github.com/Crokily/pi-durable-bot/issues/200",
-          "kind": "help wanted",
-          "createdAt": "2026-12-13T09:46:06Z",
-          "comments": 0
-        },
-        {
-          "number": 199,
-          "title": "Help test the Teams channel in a real Microsoft 365 organisation",
-          "url": "https://github.com/Crokily/pi-durable-bot/issues/199",
-          "kind": "help wanted",
-          "createdAt": "2026-12-13T09:46:05Z",
-          "comments": 0
-        },
-        {
-          "number": 196,
-          "title": "WeCom (WeChat Work) channel",
-          "url": "https://github.com/Crokily/pi-durable-bot/issues/196",
-          "kind": "help wanted",
-          "createdAt": "2026-12-13T09:46:00Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-13T18:17:47Z",
+      "lastCommitAt": "2026-12-13T19:14:23Z",
       "signals": {
         "outsidePRsMerged": 6,
         "outsidePRsCapped": false
@@ -593,7 +546,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-13T18:17:47Z",
+      "lastCommitAt": "2026-12-13T19:14:23Z",
       "signals": {
         "outsidePRsMerged": 6,
         "outsidePRsCapped": false
@@ -655,26 +608,6 @@
       ]
     },
     {
-      "repo": "chalkos-dev/chalkos",
-      "slug": "chalkos-dev--chalkos",
-      "lastCommitAt": "2026-12-13T18:16:43Z",
-      "signals": {
-        "outsidePRsMerged": 5,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 322,
-          "title": "Carry the kernel modules of every NetDev kind",
-          "url": "https://github.com/chalkos-dev/chalkos/issues/322",
-          "kind": "good first issue",
-          "createdAt": "2026-12-07T17:14:07Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "MeshLive/meshlive-android",
       "slug": "meshlive--meshlive-android",
       "lastCommitAt": "2026-12-12T21:10:45Z",
@@ -711,78 +644,6 @@
       ]
     },
     {
-      "repo": "MasihMoafi/Elpis",
-      "slug": "masihmoafi--elpis",
-      "lastCommitAt": "2026-12-13T17:01:24Z",
-      "signals": {
-        "outsidePRsMerged": 4,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 114,
-          "title": "Use Elpis on your own project and report what breaks",
-          "url": "https://github.com/MasihMoafi/Elpis/issues/114",
-          "kind": "good first issue",
-          "createdAt": "2026-11-12T10:54:18Z",
-          "comments": 0
-        },
-        {
-          "number": 115,
-          "title": "Make the terminal app faster or lighter",
-          "url": "https://github.com/MasihMoafi/Elpis/issues/115",
-          "kind": "help wanted",
-          "createdAt": "2026-11-12T10:54:22Z",
-          "comments": 1
-        },
-        {
-          "number": 113,
-          "title": "Publish and maintain the elpis-bin package on the AUR",
-          "url": "https://github.com/MasihMoafi/Elpis/issues/113",
-          "kind": "help wanted",
-          "createdAt": "2026-11-12T10:54:13Z",
-          "comments": 0
-        },
-        {
-          "number": 104,
-          "title": "Help benchmark Elpis across models on Terminal-Bench",
-          "url": "https://github.com/MasihMoafi/Elpis/issues/104",
-          "kind": "help wanted",
-          "createdAt": "2026-08-11T15:30:25Z",
-          "comments": 1
-        }
-      ]
-    },
-    {
-      "repo": "LootJunkieAzza/NVForever",
-      "slug": "lootjunkieazza--nvforever",
-      "lastCommitAt": "2026-12-13T17:40:30Z",
-      "signals": {
-        "outsidePRsMerged": 4,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 6750,
-          "title": "Art wanted: a background for the Mojave amber launcher theme",
-          "url": "https://github.com/LootJunkieAzza/NVForever/issues/6750",
-          "kind": "help wanted",
-          "createdAt": "2026-12-08T04:16:48Z",
-          "comments": 0
-        },
-        {
-          "number": 6751,
-          "title": "Art wanted: a background for the Phosphor green launcher theme",
-          "url": "https://github.com/LootJunkieAzza/NVForever/issues/6751",
-          "kind": "help wanted",
-          "createdAt": "2026-12-08T04:16:49Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "oneydef/EarA-linux",
       "slug": "oneydef--eara-linux",
       "lastCommitAt": "2026-11-25T08:12:24Z",
@@ -804,162 +665,6 @@
       ]
     },
     {
-      "repo": "hffgzktbcc-blip/ounce-core",
-      "slug": "hffgzktbcc-blip--ounce-core",
-      "lastCommitAt": "2026-12-13T18:19:24Z",
-      "signals": {
-        "outsidePRsMerged": 1,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 50,
-      "issues": [
-        {
-          "number": 901,
-          "title": "docs: add a troubleshooting section to docs/ACTION.md",
-          "url": "https://github.com/hffgzktbcc-blip/ounce-core/issues/901",
-          "kind": "good first issue",
-          "createdAt": "2026-12-07T11:31:04Z",
-          "comments": 0
-        },
-        {
-          "number": 902,
-          "title": "Add an examples/ folder with a hello-world you can run",
-          "url": "https://github.com/hffgzktbcc-blip/ounce-core/issues/902",
-          "kind": "good first issue",
-          "createdAt": "2026-12-07T11:31:06Z",
-          "comments": 0
-        },
-        {
-          "number": 903,
-          "title": "README: add badges for the new workflows",
-          "url": "https://github.com/hffgzktbcc-blip/ounce-core/issues/903",
-          "kind": "good first issue",
-          "createdAt": "2026-12-07T11:31:08Z",
-          "comments": 0
-        },
-        {
-          "number": 904,
-          "title": "docs: walk through posting a reproducibility receipt",
-          "url": "https://github.com/hffgzktbcc-blip/ounce-core/issues/904",
-          "kind": "good first issue",
-          "createdAt": "2026-12-07T11:31:10Z",
-          "comments": 0
-        },
-        {
-          "number": 940,
-          "title": "docs: malware advisory has no repo link and contradicts official binaries",
-          "url": "https://github.com/hffgzktbcc-blip/ounce-core/issues/940",
-          "kind": "good first issue",
-          "createdAt": "2026-12-07T18:25:47Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "kornia/kornia-slam",
-      "slug": "kornia--kornia-slam",
-      "lastCommitAt": "2026-12-13T18:09:57Z",
-      "signals": {
-        "outsidePRsMerged": 1,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 6,
-      "issues": [
-        {
-          "number": 335,
-          "title": "kornia-slam-app: document the app's modules and public items",
-          "url": "https://github.com/kornia/kornia-slam/issues/335",
-          "kind": "good first issue",
-          "createdAt": "2026-12-08T08:33:54Z",
-          "comments": 0
-        },
-        {
-          "number": 334,
-          "title": "kornia-factors: document fields and variants, add a crate example",
-          "url": "https://github.com/kornia/kornia-slam/issues/334",
-          "kind": "good first issue",
-          "createdAt": "2026-12-08T08:33:53Z",
-          "comments": 0
-        },
-        {
-          "number": 333,
-          "title": "kornia-sensors: document the public API and add crate docs",
-          "url": "https://github.com/kornia/kornia-slam/issues/333",
-          "kind": "good first issue",
-          "createdAt": "2026-12-08T08:33:51Z",
-          "comments": 0
-        },
-        {
-          "number": 318,
-          "title": "Failed source startup truncates an existing --session-out file",
-          "url": "https://github.com/kornia/kornia-slam/issues/318",
-          "kind": "good first issue",
-          "createdAt": "2026-12-07T16:11:59Z",
-          "comments": 1
-        },
-        {
-          "number": 279,
-          "title": "Keep code comments generic: no dataset, sequence or run specifics",
-          "url": "https://github.com/kornia/kornia-slam/issues/279",
-          "kind": "good first issue",
-          "createdAt": "2026-12-05T15:46:15Z",
-          "comments": 1
-        }
-      ]
-    },
-    {
-      "repo": "ClickHouse/loom",
-      "slug": "clickhouse--loom",
-      "lastCommitAt": "2026-12-13T18:19:54Z",
-      "signals": {
-        "outsidePRsMerged": 1,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 3,
-      "issues": [
-        {
-          "number": 2608,
-          "title": "Repository jobs cannot reach a git server or package registry on a private address; operators need a way to list such hosts",
-          "url": "https://github.com/ClickHouse/loom/issues/2608",
-          "kind": "help wanted",
-          "createdAt": "2026-12-08T11:51:42Z",
-          "comments": 2
-        },
-        {
-          "number": 3247,
-          "title": "Let a writer mark a fact to recheck by a date without expiring it",
-          "url": "https://github.com/ClickHouse/loom/issues/3247",
-          "kind": "help wanted",
-          "createdAt": "2026-12-11T05:29:10Z",
-          "comments": 5
-        },
-        {
-          "number": 1961,
-          "title": "TypeScript member passes index more members than a change needs, and one failing member fails all",
-          "url": "https://github.com/ClickHouse/loom/issues/1961",
-          "kind": "help wanted",
-          "createdAt": "2026-12-01T22:12:39Z",
-          "comments": 5
-        },
-        {
-          "number": 2606,
-          "title": "Per-repository, per-language compiler-tier mode: off, on demand, interval or external",
-          "url": "https://github.com/ClickHouse/loom/issues/2606",
-          "kind": "help wanted",
-          "createdAt": "2026-12-08T11:51:38Z",
-          "comments": 2
-        },
-        {
-          "number": 2605,
-          "title": "Runtime settings in two scopes, server-global and per repository, each marked live or restart-scoped",
-          "url": "https://github.com/ClickHouse/loom/issues/2605",
-          "kind": "help wanted",
-          "createdAt": "2026-12-08T11:51:36Z",
-          "comments": 1
-        }
-      ]
-    },
-    {
       "repo": "HuggingMath/theorem-os-harness",
       "slug": "huggingmath--theorem-os-harness",
       "lastCommitAt": "2026-12-10T13:08:21Z",
@@ -1016,134 +721,42 @@
       ]
     },
     {
-      "repo": "dirtydishes/gh-forgejo-shim",
-      "slug": "dirtydishes--gh-forgejo-shim",
-      "lastCommitAt": "2026-12-13T18:14:35Z",
+      "repo": "ZKNoxHQ/ETHFALCON",
+      "slug": "zknoxhq--ethfalcon",
+      "lastCommitAt": "2026-12-13T19:22:10Z",
       "signals": {
         "outsidePRsMerged": 1,
         "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 24,
+          "title": "Include python tests in the CI",
+          "url": "https://github.com/ZKNoxHQ/ETHFALCON/issues/24",
+          "kind": "good first issue",
+          "createdAt": "2025-03-05T09:55:30Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
+      "repo": "Developer1010x/open-play",
+      "slug": "developer1010x--open-play",
+      "lastCommitAt": "2026-12-13T19:18:33Z",
+      "signals": {
+        "outsidePRsMerged": 1,
+        "outsidePRsCapped": false,
+        "approxKloc": 39
       },
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 271,
-          "title": "Help wanted: tell us how the shim works in your app",
-          "url": "https://github.com/dirtydishes/gh-forgejo-shim/issues/271",
+          "number": 66,
+          "title": "AirPlay mirroring after pairing: send video over the encrypted channel, and confirm on a FairPlay-free receiver",
+          "url": "https://github.com/Developer1010x/open-play/issues/66",
           "kind": "help wanted",
-          "createdAt": "2026-11-08T20:15:19Z",
-          "comments": 0
-        },
-        {
-          "number": 246,
-          "title": "Trust CA certificates installed in the system store",
-          "url": "https://github.com/dirtydishes/gh-forgejo-shim/issues/246",
-          "kind": "help wanted",
-          "createdAt": "2026-11-05T03:24:09Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "zamansheikh/smolflock",
-      "slug": "zamansheikh--smolflock",
-      "lastCommitAt": "2026-12-13T18:18:41Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false,
-        "approxKloc": 13
-      },
-      "goodFirstIssueCount": 8,
-      "issues": [
-        {
-          "number": 12,
-          "title": "Translate the README into your language",
-          "url": "https://github.com/zamansheikh/smolflock/issues/12",
-          "kind": "good first issue",
-          "createdAt": "2026-12-13T08:43:52Z",
-          "comments": 1
-        },
-        {
-          "number": 16,
-          "title": "New skill: correct spelling and grammar",
-          "url": "https://github.com/zamansheikh/smolflock/issues/16",
-          "kind": "good first issue",
-          "createdAt": "2026-12-13T08:44:00Z",
-          "comments": 0
-        },
-        {
-          "number": 15,
-          "title": "New skill: explain a text in simple words",
-          "url": "https://github.com/zamansheikh/smolflock/issues/15",
-          "kind": "good first issue",
-          "createdAt": "2026-12-13T08:43:59Z",
-          "comments": 0
-        },
-        {
-          "number": 11,
-          "title": "Save the results of Work to a file",
-          "url": "https://github.com/zamansheikh/smolflock/issues/11",
-          "kind": "good first issue",
-          "createdAt": "2026-12-13T08:43:51Z",
-          "comments": 0
-        },
-        {
-          "number": 10,
-          "title": "Rename a chat",
-          "url": "https://github.com/zamansheikh/smolflock/issues/10",
-          "kind": "good first issue",
-          "createdAt": "2026-12-13T08:43:49Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "ChazY11/medradar",
-      "slug": "chazy11--medradar",
-      "lastCommitAt": "2026-12-13T18:19:18Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 7,
-      "issues": [
-        {
-          "number": 200,
-          "title": "[research] Reproduce the calibration on your machine and report the drift",
-          "url": "https://github.com/ChazY11/medradar/issues/200",
-          "kind": "good first issue",
-          "createdAt": "2026-12-05T19:30:18Z",
-          "comments": 0
-        },
-        {
-          "number": 198,
-          "title": "[docs] Document one modelling assumption you disagree with",
-          "url": "https://github.com/ChazY11/medradar/issues/198",
-          "kind": "good first issue",
-          "createdAt": "2026-12-05T19:30:15Z",
-          "comments": 0
-        },
-        {
-          "number": 197,
-          "title": "[tests] Add a regression test for a bug you found",
-          "url": "https://github.com/ChazY11/medradar/issues/197",
-          "kind": "good first issue",
-          "createdAt": "2026-12-05T19:30:13Z",
-          "comments": 0
-        },
-        {
-          "number": 195,
-          "title": "[data] Fix an obviously wrong product-family mapping",
-          "url": "https://github.com/ChazY11/medradar/issues/195",
-          "kind": "good first issue",
-          "createdAt": "2026-12-05T19:30:10Z",
-          "comments": 0
-        },
-        {
-          "number": 194,
-          "title": "[data] Correct a company alias that hides a subsidiary",
-          "url": "https://github.com/ChazY11/medradar/issues/194",
-          "kind": "good first issue",
-          "createdAt": "2026-12-05T19:30:08Z",
+          "createdAt": "2026-12-12T19:32:09Z",
           "comments": 0
         }
       ]
@@ -1178,6 +791,58 @@
       ]
     },
     {
+      "repo": "Raaif-Yousuf/Wingman",
+      "slug": "raaif-yousuf--wingman",
+      "lastCommitAt": "2026-12-13T19:22:36Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 2,
+      "issues": [
+        {
+          "number": 318,
+          "title": "Start here: how to contribute to Wingman, and the best first issues",
+          "url": "https://github.com/Raaif-Yousuf/Wingman/issues/318",
+          "kind": "good first issue",
+          "createdAt": "2026-09-24T13:29:14Z",
+          "comments": 0
+        },
+        {
+          "number": 367,
+          "title": "ARM64 build for Snapdragon Copilot+ PCs",
+          "url": "https://github.com/Raaif-Yousuf/Wingman/issues/367",
+          "kind": "help wanted",
+          "createdAt": "2026-09-24T14:19:04Z",
+          "comments": 1
+        },
+        {
+          "number": 364,
+          "title": "UI pass: make every surface feel native to Windows 11",
+          "url": "https://github.com/Raaif-Yousuf/Wingman/issues/364",
+          "kind": "help wanted",
+          "createdAt": "2026-09-24T14:01:13Z",
+          "comments": 1
+        },
+        {
+          "number": 42,
+          "title": "hotkeys.primary_action, double-press repeat, per-action hotkeys",
+          "url": "https://github.com/Raaif-Yousuf/Wingman/issues/42",
+          "kind": "help wanted",
+          "createdAt": "2026-09-17T03:06:41Z",
+          "comments": 2
+        },
+        {
+          "number": 377,
+          "title": "Phase 6: Reach and community, where Wingman goes after launch",
+          "url": "https://github.com/Raaif-Yousuf/Wingman/issues/377",
+          "kind": "help wanted",
+          "createdAt": "2026-09-24T14:20:07Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
       "repo": "jenssenc/Zelo",
       "slug": "jenssenc--zelo",
       "lastCommitAt": "2026-12-08T02:17:11Z",
@@ -1230,47 +895,6 @@
           "kind": "good first issue",
           "createdAt": "2026-11-26T05:49:29Z",
           "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "FabLrc/dq9-rust",
-      "slug": "fablrc--dq9-rust",
-      "lastCommitAt": "2026-12-13T18:14:17Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 2,
-      "issues": [
-        {
-          "number": 1,
-          "title": "docs: verify the quick start on Linux and macOS",
-          "url": "https://github.com/FabLrc/dq9-rust/issues/1",
-          "kind": "good first issue",
-          "createdAt": "2026-12-13T13:49:27Z",
-          "comments": 1
-        }
-      ]
-    },
-    {
-      "repo": "opencog/atomspace-rocks",
-      "slug": "opencog--atomspace-rocks",
-      "lastCommitAt": "2026-12-13T18:12:13Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false,
-        "approxKloc": 8
-      },
-      "goodFirstIssueCount": 2,
-      "issues": [
-        {
-          "number": 18,
-          "title": "Provide query \"is this Atom being held in this DB?\"",
-          "url": "https://github.com/opencog/atomspace-rocks/issues/18",
-          "kind": "good first issue",
-          "createdAt": "2023-02-27T22:54:43Z",
-          "comments": 1
         }
       ]
     },
@@ -1406,6 +1030,26 @@
       ]
     },
     {
+      "repo": "daniel-ospina/tortoise",
+      "slug": "daniel-ospina--tortoise",
+      "lastCommitAt": "2026-12-13T19:16:14Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 3657,
+          "title": "Verify the Tortoise connector in a real Claude/Cursor UI (the one human step in the MCP connect path)",
+          "url": "https://github.com/daniel-ospina/tortoise/issues/3657",
+          "kind": "good first issue",
+          "createdAt": "2026-09-16T18:37:35Z",
+          "comments": 4
+        }
+      ]
+    },
+    {
       "repo": "Itqan-community/cms-frontend",
       "slug": "itqan-community--cms-frontend",
       "lastCommitAt": "2026-12-09T17:26:23Z",
@@ -1426,23 +1070,91 @@
       ]
     },
     {
-      "repo": "BHFock/git-cl",
-      "slug": "bhfock--git-cl",
-      "lastCommitAt": "2026-12-13T18:12:45Z",
+      "repo": "jsboige/CoursIA",
+      "slug": "jsboige--coursia",
+      "lastCommitAt": "2026-12-13T19:01:41Z",
       "signals": {
         "outsidePRsMerged": 0,
-        "outsidePRsCapped": false,
-        "approxKloc": 14
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 31964,
+          "title": "NLP: réordonner HMM-Viterbi (05) avant CRF (03) — ordre pédagogique de Viterbi",
+          "url": "https://github.com/jsboige/CoursIA/issues/31964",
+          "kind": "good first issue",
+          "createdAt": "2026-12-13T14:10:24Z",
+          "comments": 3
+        }
+      ]
+    },
+    {
+      "repo": "wasdhjklxyz/lbtvg",
+      "slug": "wasdhjklxyz--lbtvg",
+      "lastCommitAt": "2026-12-13T19:20:45Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 17,
+          "title": "src: Backdrop_piece (0x657e60) already matches; mark it FUNCTION",
+          "url": "https://github.com/wasdhjklxyz/lbtvg/issues/17",
+          "kind": "good first issue",
+          "createdAt": "2026-12-13T07:21:26Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "IHUI-INF-AI/IHUI-AI",
+      "slug": "ihui-inf-ai--ihui-ai",
+      "lastCommitAt": "2026-12-13T19:22:20Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
       },
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 119,
-          "title": "Windows: feedback on installing and using git-cl wanted",
-          "url": "https://github.com/BHFock/git-cl/issues/119",
+          "number": 22,
+          "title": "🌟 Welcome new contributors! 5 good-first-issues ready",
+          "url": "https://github.com/IHUI-INF-AI/IHUI-AI/issues/22",
           "kind": "help wanted",
-          "createdAt": "2026-12-03T03:36:24Z",
+          "createdAt": "2026-07-27T11:34:04Z",
+          "comments": 2
+        },
+        {
+          "number": 31,
+          "title": "help wanted: 寻求 v2.0 AI 操作系统愿景的社区反馈",
+          "url": "https://github.com/IHUI-INF-AI/IHUI-AI/issues/31",
+          "kind": "help wanted",
+          "createdAt": "2026-08-01T05:44:49Z",
           "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "kleju13/camless",
+      "slug": "kleju13--camless",
+      "lastCommitAt": "2026-12-13T19:22:13Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false,
+        "approxKloc": 44
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 62,
+          "title": "Kraken Z3: web on the LCD (needs a CAM capture)",
+          "url": "https://github.com/kleju13/camless/issues/62",
+          "kind": "help wanted",
+          "createdAt": "2026-11-01T01:32:52Z",
+          "comments": 2
         }
       ]
     }
