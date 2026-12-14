@@ -3467,5 +3467,17 @@
       }
     },
     "communityPick": true
+  },
+  {
+    "repo": "uniqueopensource/permissionproof",
+    "slug": "uniqueopensource--permissionproof",
+    "postedAt": "2026-12-14T10:04:48.326Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4mopzjnnr2i",
+        "postedAt": "2026-12-14T10:04:48.326Z"
+      }
+    },
+    "communityPick": true
   }
 ]
