@@ -9,7 +9,7 @@ languages: ["C++", "Python"]
 languagePcts: [65, 25]
 stars: 7
 forks: 4
-openIssues: 39
+openIssues: 40
 closedIssues: 74
 watchers: 3
 contributors: 3

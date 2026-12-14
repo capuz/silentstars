@@ -7,7 +7,7 @@ url: "https://github.com/kromate/joinallworld"
 language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [96]
-stars: 6
+stars: 7
 forks: 5
 openIssues: 2
 closedIssues: 0
@@ -19,10 +19,10 @@ lastCommitAt: "2026-11-10T09:13:09Z"
 lastReleaseAt: "2026-10-14T00:58:43Z"
 status: "quiet"
 tags: ["solo_builder", "hidden_gem", "fork_magnet"]
-healthScore: 66
-undervaluedScore: 54
+healthScore: 65
+undervaluedScore: 51
 maintainers: ["kromate"]
-openGraphImageUrl: "https://opengraph.githubassets.com/a304a4d1404d3dde79964bc55a98b34cd062ac556752f7f400bdc492c0604b80/kromate/joinallworld"
+openGraphImageUrl: "https://opengraph.githubassets.com/f95dc9aa3e5f7898439b67a706fc05b151049d09ee6241fb7851298578c7a13d/kromate/joinallworld"
 postedAt: "2026-10-21T23:41:38.422Z"
 ---
 

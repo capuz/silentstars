@@ -19,12 +19,12 @@ watchers: 1
 contributors: 3
 recentReleases: 0
 createdAt: "2025-12-29T20:53:37Z"
-lastCommitAt: "2026-12-12T18:45:33Z"
+lastCommitAt: "2026-12-14T11:06:04Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "funded"]
-healthScore: 98
+healthScore: 99
 undervaluedScore: 70
-maintainers: ["WER-CORE", "kotykua", "dependabot[bot]"]
+maintainers: ["WER-CORE", "dependabot[bot]", "kotykua"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1124913990/7ae635fd-c9db-4c73-95c6-4554cf888731"
 fundingLinks: ["KO_FI:https://ko-fi.com/wercore", "CUSTOM:https://www.privat24.ua/send/cg081", "CUSTOM:https://send.monobank.ua/jar/APZdKjTvuT"]
 postedAt: "2026-12-12T18:57:41.848Z"

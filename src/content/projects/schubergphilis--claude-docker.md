@@ -9,13 +9,13 @@ languages: ["Shell", "Python"]
 languagePcts: [74, 22]
 stars: 10
 forks: 9
-openIssues: 35
-closedIssues: 65
+openIssues: 34
+closedIssues: 66
 watchers: 0
 contributors: 17
 recentReleases: 10
 createdAt: "2026-07-13T11:55:02Z"
-lastCommitAt: "2026-12-14T08:08:02Z"
+lastCommitAt: "2026-12-14T18:51:55Z"
 lastReleaseAt: "2026-10-08T16:53:24Z"
 status: "thriving"
 tags: ["hidden_gem", "release_machine", "fork_magnet"]

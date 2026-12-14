@@ -11,7 +11,7 @@ languagePcts: [67]
 topics: ["mailchimp-alternative", "resend-alternative", "self-hosted", "sendgrid-alternative", "smtp", "transactional-email", "bun", "developer-tools", "docker", "email-api"]
 stars: 219
 forks: 45
-openIssues: 10
+openIssues: 11
 closedIssues: 38
 watchers: 1
 contributors: 11

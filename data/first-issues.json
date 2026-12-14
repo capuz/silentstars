@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-14T10:09:34.619Z",
+  "collectedAt": "2026-12-14T19:58:27.197Z",
   "projects": [
     {
       "repo": "Code-Society-Lab/matrixpy",
@@ -55,9 +55,9 @@
       ]
     },
     {
-      "repo": "dutchman-cad/dutchman",
-      "slug": "dutchman-cad--dutchman",
-      "lastCommitAt": "2026-12-14T08:51:50Z",
+      "repo": "Altinn/altinn-studio",
+      "slug": "altinn--altinn-studio",
+      "lastCommitAt": "2026-12-14T19:31:34Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true
@@ -65,89 +65,20 @@
       "goodFirstIssueCount": 7,
       "issues": [
         {
-          "number": 844,
-          "title": "Solid Edge: report synchronous-mode parts plainly",
-          "url": "https://github.com/dutchman-cad/dutchman/issues/844",
+          "number": 14230,
+          "title": "Move WebStorage out of pure-functions",
+          "url": "https://github.com/Altinn/altinn-studio/issues/14230",
           "kind": "good first issue",
-          "createdAt": "2026-11-21T14:26:34Z",
-          "comments": 1
+          "createdAt": "2024-12-05T13:06:18Z",
+          "comments": 3
         },
         {
-          "number": 843,
-          "title": "Solid Edge: part units and template settings",
-          "url": "https://github.com/dutchman-cad/dutchman/issues/843",
+          "number": 11859,
+          "title": "Descriptions in settings modal \"oppsett\"",
+          "url": "https://github.com/Altinn/altinn-studio/issues/11859",
           "kind": "good first issue",
-          "createdAt": "2026-11-21T14:26:33Z",
-          "comments": 1
-        },
-        {
-          "number": 1570,
-          "title": "Open SketchUp .skp files (tracking; work happens in dutchman-cad/skp)",
-          "url": "https://github.com/dutchman-cad/dutchman/issues/1570",
-          "kind": "help wanted",
-          "createdAt": "2026-12-09T15:29:33Z",
-          "comments": 0
-        },
-        {
-          "number": 866,
-          "title": "SolidWorks support (.sldprt, .sldasm): editable history",
-          "url": "https://github.com/dutchman-cad/dutchman/issues/866",
-          "kind": "help wanted",
-          "createdAt": "2026-11-21T18:59:03Z",
-          "comments": 4
-        },
-        {
-          "number": 893,
-          "title": "Onshape: read .onshape-bundle through cadmpeg and remove Dutchman's in-tree reader",
-          "url": "https://github.com/dutchman-cad/dutchman/issues/893",
-          "kind": "help wanted",
-          "createdAt": "2026-11-22T04:31:16Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "trailhq/coffeehouse",
-      "slug": "trailhq--coffeehouse",
-      "lastCommitAt": "2026-12-14T10:01:37Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true,
-        "approxKloc": 46
-      },
-      "goodFirstIssueCount": 6,
-      "issues": [
-        {
-          "number": 176,
-          "title": "The member secret is kept on disk indefinitely after leaving",
-          "url": "https://github.com/trailhq/coffeehouse/issues/176",
-          "kind": "good first issue",
-          "createdAt": "2026-12-12T21:12:24Z",
-          "comments": 0
-        },
-        {
-          "number": 175,
-          "title": "Leaving: no timeout on the relay call, and offline errors read \"fetch failed\"",
-          "url": "https://github.com/trailhq/coffeehouse/issues/175",
-          "kind": "good first issue",
-          "createdAt": "2026-12-12T21:12:23Z",
-          "comments": 0
-        },
-        {
-          "number": 174,
-          "title": "The leave message is wrong in some cases",
-          "url": "https://github.com/trailhq/coffeehouse/issues/174",
-          "kind": "good first issue",
-          "createdAt": "2026-12-12T21:12:21Z",
-          "comments": 0
-        },
-        {
-          "number": 172,
-          "title": "A freed name inherits the previous holder's rooms",
-          "url": "https://github.com/trailhq/coffeehouse/issues/172",
-          "kind": "good first issue",
-          "createdAt": "2026-12-12T21:12:19Z",
-          "comments": 0
+          "createdAt": "2023-12-14T13:18:48Z",
+          "comments": 3
         }
       ]
     },
@@ -180,58 +111,6 @@
       ]
     },
     {
-      "repo": "tensorpass/aiconnect",
-      "slug": "tensorpass--aiconnect",
-      "lastCommitAt": "2026-12-14T10:01:55Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 322,
-          "title": "WebMCP 1: register a ToolSource's tools through document.modelContext",
-          "url": "https://github.com/tensorpass/aiconnect/issues/322",
-          "kind": "help wanted",
-          "createdAt": "2026-12-12T16:56:30Z",
-          "comments": 2
-        },
-        {
-          "number": 314,
-          "title": "Tool approval 2: the approval policy and its pure decision order",
-          "url": "https://github.com/tensorpass/aiconnect/issues/314",
-          "kind": "help wanted",
-          "createdAt": "2026-12-12T16:56:07Z",
-          "comments": 3
-        },
-        {
-          "number": 315,
-          "title": "Tool approval 3: the approval gate in the conversation loop",
-          "url": "https://github.com/tensorpass/aiconnect/issues/315",
-          "kind": "help wanted",
-          "createdAt": "2026-12-12T16:56:09Z",
-          "comments": 1
-        },
-        {
-          "number": 325,
-          "title": "WebMCP 4: demo, end to end test and docs",
-          "url": "https://github.com/tensorpass/aiconnect/issues/325",
-          "kind": "help wanted",
-          "createdAt": "2026-12-12T16:56:38Z",
-          "comments": 0
-        },
-        {
-          "number": 324,
-          "title": "WebMCP 3: the webmcp prop on the modules and attribute on the elements",
-          "url": "https://github.com/tensorpass/aiconnect/issues/324",
-          "kind": "help wanted",
-          "createdAt": "2026-12-12T16:56:35Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "eclipse-score/lifecycle",
       "slug": "eclipse-score--lifecycle",
       "lastCommitAt": "2026-12-11T17:27:17Z",
@@ -241,14 +120,6 @@
       },
       "goodFirstIssueCount": 7,
       "issues": [
-        {
-          "number": 986,
-          "title": "Rename `pop_event` function to `WaitForActivation` in tests",
-          "url": "https://github.com/eclipse-score/lifecycle/issues/986",
-          "kind": "good first issue",
-          "createdAt": "2026-11-11T14:21:37Z",
-          "comments": 7
-        },
         {
           "number": 329,
           "title": "Mocks for lifecycle",
@@ -338,157 +209,153 @@
     {
       "repo": "sTUNTOW/openhalal",
       "slug": "stuntow--openhalal",
-      "lastCommitAt": "2026-12-14T02:40:14Z",
+      "lastCommitAt": "2026-12-14T17:02:07Z",
       "signals": {
-        "outsidePRsMerged": 20,
+        "outsidePRsMerged": 21,
         "outsidePRsCapped": false,
         "approxKloc": 2
       },
-      "goodFirstIssueCount": 49,
+      "goodFirstIssueCount": 48,
       "issues": [
         {
-          "number": 105,
-          "title": "Finnish: gini (gin) and punssi (arrack punch) are missed",
-          "url": "https://github.com/sTUNTOW/openhalal/issues/105",
+          "number": 1,
+          "title": "Add Indonesian and Malay",
+          "url": "https://github.com/sTUNTOW/openhalal/issues/1",
           "kind": "good first issue",
-          "createdAt": "2026-12-14T03:24:56Z",
+          "createdAt": "2026-12-11T12:50:32Z",
+          "comments": 1
+        },
+        {
+          "number": 2,
+          "title": "Add Urdu and Persian",
+          "url": "https://github.com/sTUNTOW/openhalal/issues/2",
+          "kind": "good first issue",
+          "createdAt": "2026-12-11T12:50:52Z",
           "comments": 0
         },
         {
-          "number": 104,
-          "title": "Arabic: mono- and diglycerides written in the other order (جليسريدات أحادية وثنائية) are missed",
-          "url": "https://github.com/sTUNTOW/openhalal/issues/104",
+          "number": 3,
+          "title": "Add Portuguese",
+          "url": "https://github.com/sTUNTOW/openhalal/issues/3",
           "kind": "good first issue",
-          "createdAt": "2026-12-14T03:24:55Z",
+          "createdAt": "2026-12-11T12:51:14Z",
+          "comments": 1
+        },
+        {
+          "number": 4,
+          "title": "Add Polish, Russian and Bosnian",
+          "url": "https://github.com/sTUNTOW/openhalal/issues/4",
+          "kind": "good first issue",
+          "createdAt": "2026-12-11T12:51:22Z",
           "comments": 0
         },
         {
-          "number": 103,
-          "title": "Persian: دم کرده (brewed, steeped) in herbal teas is read as blood",
-          "url": "https://github.com/sTUNTOW/openhalal/issues/103",
+          "number": 5,
+          "title": "Translate the explanations",
+          "url": "https://github.com/sTUNTOW/openhalal/issues/5",
           "kind": "good first issue",
-          "createdAt": "2026-12-14T03:24:55Z",
-          "comments": 0
-        },
-        {
-          "number": 96,
-          "title": "Meat rule: goose, rabbit, quail, guinea fowl, venison are missed (FR and NL)",
-          "url": "https://github.com/sTUNTOW/openhalal/issues/96",
-          "kind": "good first issue",
-          "createdAt": "2026-12-13T12:38:23Z",
-          "comments": 0
-        },
-        {
-          "number": 95,
-          "title": "US cheese \"enzymes\" in other orders: \"Cultured Pasteurized Milk, Salt, Enzymes\"",
-          "url": "https://github.com/sTUNTOW/openhalal/issues/95",
-          "kind": "good first issue",
-          "createdAt": "2026-12-13T12:37:48Z",
+          "createdAt": "2026-12-11T12:51:29Z",
           "comments": 0
         }
       ]
     },
     {
-      "repo": "rohanmalhotracodes/GSoC-Organizations",
-      "slug": "rohanmalhotracodes--gsoc-organizations",
-      "lastCommitAt": "2026-12-14T10:01:49Z",
+      "repo": "gpuweb/cts",
+      "slug": "gpuweb--cts",
+      "lastCommitAt": "2026-12-14T19:53:14Z",
       "signals": {
-        "outsidePRsMerged": 15,
-        "outsidePRsCapped": false,
-        "approxKloc": 11
-      },
-      "goodFirstIssueCount": 15,
-      "issues": [
-        {
-          "number": 528,
-          "title": "[Repository review] Check browser access to the VideoLAN Movie Creator repository",
-          "url": "https://github.com/rohanmalhotracodes/GSoC-Organizations/issues/528",
-          "kind": "good first issue",
-          "createdAt": "2026-12-12T22:12:45Z",
-          "comments": 0
-        },
-        {
-          "number": 527,
-          "title": "[Repository review] Check browser access to the xrdesktop repository",
-          "url": "https://github.com/rohanmalhotracodes/GSoC-Organizations/issues/527",
-          "kind": "good first issue",
-          "createdAt": "2026-12-12T22:12:43Z",
-          "comments": 0
-        },
-        {
-          "number": 526,
-          "title": "[Repository review] Check browser access to the Monado repository",
-          "url": "https://github.com/rohanmalhotracodes/GSoC-Organizations/issues/526",
-          "kind": "good first issue",
-          "createdAt": "2026-12-12T22:12:41Z",
-          "comments": 0
-        },
-        {
-          "number": 525,
-          "title": "[Repository review] Check browser access to the X.Org Foundation source collection",
-          "url": "https://github.com/rohanmalhotracodes/GSoC-Organizations/issues/525",
-          "kind": "good first issue",
-          "createdAt": "2026-12-12T22:12:38Z",
-          "comments": 0
-        },
-        {
-          "number": 524,
-          "title": "[Repository review] Check browser access to the libcamera repository",
-          "url": "https://github.com/rohanmalhotracodes/GSoC-Organizations/issues/524",
-          "kind": "good first issue",
-          "createdAt": "2026-12-12T22:12:36Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "Sall25/folio",
-      "slug": "sall25--folio",
-      "lastCommitAt": "2026-12-14T09:58:37Z",
-      "signals": {
-        "outsidePRsMerged": 11,
+        "outsidePRsMerged": 21,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 85,
+      "goodFirstIssueCount": 1,
       "issues": [
         {
-          "number": 381,
-          "title": "[Feature] Graph: watch the graph grow",
-          "url": "https://github.com/Sall25/folio/issues/381",
+          "number": 3971,
+          "title": "Add coverage for `GPUShaderModuleDescriptor.compilationHints`",
+          "url": "https://github.com/gpuweb/cts/issues/3971",
           "kind": "good first issue",
-          "createdAt": "2026-11-30T23:19:26Z",
+          "createdAt": "2024-09-27T00:14:55Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
+      "repo": "akshaysharma1088/dataranger",
+      "slug": "akshaysharma1088--dataranger",
+      "lastCommitAt": "2026-12-14T19:54:23Z",
+      "signals": {
+        "outsidePRsMerged": 17,
+        "outsidePRsCapped": false,
+        "approxKloc": 19
+      },
+      "goodFirstIssueCount": 4,
+      "issues": [
+        {
+          "number": 194,
+          "title": "Docs: glossary of the terms DataRanger uses",
+          "url": "https://github.com/akshaysharma1088/dataranger/issues/194",
+          "kind": "good first issue",
+          "createdAt": "2026-12-12T14:08:09Z",
           "comments": 0
         },
         {
-          "number": 369,
-          "title": "[Feature] Filter from the command palette, and jump to a record from search",
-          "url": "https://github.com/Sall25/folio/issues/369",
+          "number": 190,
+          "title": "Notify: page PagerDuty when an incident needs a person",
+          "url": "https://github.com/akshaysharma1088/dataranger/issues/190",
           "kind": "good first issue",
-          "createdAt": "2026-11-30T23:01:04Z",
+          "createdAt": "2026-12-12T14:08:07Z",
           "comments": 0
         },
         {
-          "number": 359,
-          "title": "[Feature] Timeline: a parent's bar spans its sub-items",
-          "url": "https://github.com/Sall25/folio/issues/359",
-          "kind": "good first issue",
-          "createdAt": "2026-11-30T22:29:15Z",
+          "number": 175,
+          "title": "Start here: good first issues for new contributors",
+          "url": "https://github.com/akshaysharma1088/dataranger/issues/175",
+          "kind": "help wanted",
+          "createdAt": "2026-12-11T19:03:14Z",
           "comments": 0
         },
         {
-          "number": 355,
-          "title": "[Feature] Row templates per group: a new card starts filled in for its column",
-          "url": "https://github.com/Sall25/folio/issues/355",
-          "kind": "good first issue",
-          "createdAt": "2026-11-30T22:16:34Z",
+          "number": 196,
+          "title": "patrol: read directly from Postgres with `--postgres`",
+          "url": "https://github.com/akshaysharma1088/dataranger/issues/196",
+          "kind": "help wanted",
+          "createdAt": "2026-12-12T14:08:11Z",
           "comments": 0
         },
         {
-          "number": 350,
-          "title": "[Feature] Conditional color: paint cards, bars and events too, not only table rows",
-          "url": "https://github.com/Sall25/folio/issues/350",
+          "number": 99,
+          "title": "Safe apply 3/4: --apply replays the verified fix on the table (no swap)",
+          "url": "https://github.com/akshaysharma1088/dataranger/issues/99",
+          "kind": "help wanted",
+          "createdAt": "2026-11-25T05:16:34Z",
+          "comments": 3
+        }
+      ]
+    },
+    {
+      "repo": "achiya-automation/safari-mcp",
+      "slug": "achiya-automation--safari-mcp",
+      "lastCommitAt": "2026-12-14T19:51:57Z",
+      "signals": {
+        "outsidePRsMerged": 13,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 212,
+          "title": "docs(examples): add a responsive / device-emulation example",
+          "url": "https://github.com/achiya-automation/safari-mcp/issues/212",
           "kind": "good first issue",
-          "createdAt": "2026-11-30T21:41:50Z",
+          "createdAt": "2026-10-31T22:05:37Z",
+          "comments": 0
+        },
+        {
+          "number": 8,
+          "title": "Linux/WSL support via WebKit automation",
+          "url": "https://github.com/achiya-automation/safari-mcp/issues/8",
+          "kind": "help wanted",
+          "createdAt": "2026-03-31T13:03:58Z",
           "comments": 0
         }
       ]
@@ -559,53 +426,22 @@
       ]
     },
     {
-      "repo": "lean-cn-law/lean-cn-law",
-      "slug": "lean-cn-law--lean-cn-law",
-      "lastCommitAt": "2026-12-14T10:00:40Z",
+      "repo": "JuliaIntervals/IntervalArithmetic.jl",
+      "slug": "juliaintervals--intervalarithmetic-jl",
+      "lastCommitAt": "2026-12-14T19:31:25Z",
       "signals": {
         "outsidePRsMerged": 8,
-        "outsidePRsCapped": false
+        "outsidePRsCapped": false,
+        "approxKloc": 43
       },
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 445,
-          "title": "[法学复核认领] 经济法：全国 300 部法律体检留存 72 项线索（含 42 项高优先级疑似瑕疵）",
-          "url": "https://github.com/lean-cn-law/lean-cn-law/issues/445",
+          "number": 637,
+          "title": "Warning seriously (using Logging.jl and with user settings)",
+          "url": "https://github.com/JuliaIntervals/IntervalArithmetic.jl/issues/637",
           "kind": "help wanted",
-          "createdAt": "2026-12-11T23:56:54Z",
-          "comments": 4
-        },
-        {
-          "number": 444,
-          "title": "[法学复核认领] 行政法：全国 300 部法律体检留存 91 项线索（含 28 项高优先级疑似瑕疵）",
-          "url": "https://github.com/lean-cn-law/lean-cn-law/issues/444",
-          "kind": "help wanted",
-          "createdAt": "2026-12-11T23:56:51Z",
-          "comments": 2
-        },
-        {
-          "number": 446,
-          "title": "[法学复核认领] 社会法：全国 300 部法律体检留存 29 项线索（含 12 项高优先级疑似瑕疵）",
-          "url": "https://github.com/lean-cn-law/lean-cn-law/issues/446",
-          "kind": "help wanted",
-          "createdAt": "2026-12-11T23:56:57Z",
-          "comments": 0
-        },
-        {
-          "number": 1599,
-          "title": "[置顶] 全国 300 部法律法学复核总入口（零代码门槛，#442–#449 分部门认领）",
-          "url": "https://github.com/lean-cn-law/lean-cn-law/issues/1599",
-          "kind": "help wanted",
-          "createdAt": "2026-12-12T12:40:52Z",
-          "comments": 0
-        },
-        {
-          "number": 449,
-          "title": "[法学复核认领] 诉讼与非诉讼程序法：全国 300 部法律体检留存 23 项线索（含 4 项高优先级疑似瑕疵）",
-          "url": "https://github.com/lean-cn-law/lean-cn-law/issues/449",
-          "kind": "help wanted",
-          "createdAt": "2026-12-11T23:57:05Z",
+          "createdAt": "2024-03-22T17:52:44Z",
           "comments": 2
         }
       ]
@@ -626,14 +462,6 @@
           "url": "https://github.com/anubhab7105/Assembly/issues/170",
           "kind": "good first issue",
           "createdAt": "2026-12-13T08:41:25Z",
-          "comments": 0
-        },
-        {
-          "number": 169,
-          "title": "Correct OpenRouter free-model detection to check input and output pricing",
-          "url": "https://github.com/anubhab7105/Assembly/issues/169",
-          "kind": "good first issue",
-          "createdAt": "2026-12-13T08:41:24Z",
           "comments": 0
         },
         {
@@ -665,7 +493,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-14T07:55:21Z",
+      "lastCommitAt": "2026-12-14T19:54:27Z",
       "signals": {
         "outsidePRsMerged": 6,
         "outsidePRsCapped": false
@@ -685,7 +513,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-14T07:55:21Z",
+      "lastCommitAt": "2026-12-14T19:54:27Z",
       "signals": {
         "outsidePRsMerged": 6,
         "outsidePRsCapped": false
@@ -705,7 +533,7 @@
     {
       "repo": "farena-ai/noetrel",
       "slug": "farena-ai--noetrel",
-      "lastCommitAt": "2026-12-13T21:32:42Z",
+      "lastCommitAt": "2026-12-14T18:43:02Z",
       "signals": {
         "outsidePRsMerged": 5,
         "outsidePRsCapped": false
@@ -783,6 +611,88 @@
       ]
     },
     {
+      "repo": "iblamemateus/basedrecon",
+      "slug": "iblamemateus--basedrecon",
+      "lastCommitAt": "2026-12-14T19:54:01Z",
+      "signals": {
+        "outsidePRsMerged": 2,
+        "outsidePRsCapped": false,
+        "approxKloc": 4
+      },
+      "goodFirstIssueCount": 4,
+      "issues": [
+        {
+          "number": 4,
+          "title": "Write short docs for each OSINT module",
+          "url": "https://github.com/iblamemateus/basedrecon/issues/4",
+          "kind": "good first issue",
+          "createdAt": "2026-12-07T14:45:46Z",
+          "comments": 2
+        },
+        {
+          "number": 2,
+          "title": "Add a short demo GIF of the Visual HUD to the README",
+          "url": "https://github.com/iblamemateus/basedrecon/issues/2",
+          "kind": "good first issue",
+          "createdAt": "2026-12-07T14:45:44Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "amandykovxd/anticheat",
+      "slug": "amandykovxd--anticheat",
+      "lastCommitAt": "2026-12-14T19:49:13Z",
+      "signals": {
+        "outsidePRsMerged": 2,
+        "outsidePRsCapped": false,
+        "approxKloc": 31
+      },
+      "goodFirstIssueCount": 3,
+      "issues": [
+        {
+          "number": 67,
+          "title": "feat(manifest_tool): add a show command that prints a manifest's header and entries",
+          "url": "https://github.com/amandykovxd/anticheat/issues/67",
+          "kind": "good first issue",
+          "createdAt": "2026-12-09T08:55:39Z",
+          "comments": 0
+        },
+        {
+          "number": 66,
+          "title": "ci: type-check the Python tools with mypy",
+          "url": "https://github.com/amandykovxd/anticheat/issues/66",
+          "kind": "good first issue",
+          "createdAt": "2026-12-09T08:55:38Z",
+          "comments": 0
+        },
+        {
+          "number": 63,
+          "title": "feat(verify_log): add --json output for scripts and CI",
+          "url": "https://github.com/amandykovxd/anticheat/issues/63",
+          "kind": "good first issue",
+          "createdAt": "2026-12-09T08:55:32Z",
+          "comments": 0
+        },
+        {
+          "number": 78,
+          "title": "test(integrations): verify the Unity package in a real project",
+          "url": "https://github.com/amandykovxd/anticheat/issues/78",
+          "kind": "help wanted",
+          "createdAt": "2026-12-09T10:05:35Z",
+          "comments": 0
+        },
+        {
+          "number": 77,
+          "title": "test(integrations): verify the Unreal Engine 5 package in a real project",
+          "url": "https://github.com/amandykovxd/anticheat/issues/77",
+          "kind": "help wanted",
+          "createdAt": "2026-12-09T10:05:33Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
       "repo": "oneydef/EarA-linux",
       "slug": "oneydef--eara-linux",
       "lastCommitAt": "2026-11-25T08:12:24Z",
@@ -804,51 +714,6 @@
       ]
     },
     {
-      "repo": "RobinBeraud/hermes-skills",
-      "slug": "robinberaud--hermes-skills",
-      "lastCommitAt": "2026-12-14T10:02:23Z",
-      "signals": {
-        "outsidePRsMerged": 1,
-        "outsidePRsCapped": false,
-        "approxKloc": 44
-      },
-      "goodFirstIssueCount": 4,
-      "issues": [
-        {
-          "number": 45,
-          "title": "Add an examples/ folder to a skill that doesn't have one yet",
-          "url": "https://github.com/RobinBeraud/hermes-skills/issues/45",
-          "kind": "good first issue",
-          "createdAt": "2026-12-01T14:59:39Z",
-          "comments": 1
-        },
-        {
-          "number": 44,
-          "title": "Publish a browsable index of all skills (INDEX.md)",
-          "url": "https://github.com/RobinBeraud/hermes-skills/issues/44",
-          "kind": "good first issue",
-          "createdAt": "2026-12-01T11:21:40Z",
-          "comments": 0
-        },
-        {
-          "number": 42,
-          "title": "Add unit tests for the standalone scripts (good first contribution)",
-          "url": "https://github.com/RobinBeraud/hermes-skills/issues/42",
-          "kind": "good first issue",
-          "createdAt": "2026-12-01T11:21:37Z",
-          "comments": 0
-        },
-        {
-          "number": 43,
-          "title": "Tried a skill? Tell us if it works with your Hermes Agent version",
-          "url": "https://github.com/RobinBeraud/hermes-skills/issues/43",
-          "kind": "help wanted",
-          "createdAt": "2026-12-01T11:21:39Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "HuggingMath/theorem-os-harness",
       "slug": "huggingmath--theorem-os-harness",
       "lastCommitAt": "2026-12-10T13:08:21Z",
@@ -905,73 +770,177 @@
       ]
     },
     {
-      "repo": "Ybucaille/nativ64",
-      "slug": "ybucaille--nativ64",
-      "lastCommitAt": "2026-12-14T10:02:47Z",
+      "repo": "luqman-v1/9router-go",
+      "slug": "luqman-v1--9router-go",
+      "lastCommitAt": "2026-12-14T18:58:03Z",
       "signals": {
         "outsidePRsMerged": 1,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 1,
+      "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 9,
-          "title": "Thread pool: work, timer and wait objects (api-ms-win-core-threadpool)",
-          "url": "https://github.com/Ybucaille/nativ64/issues/9",
+          "number": 1039,
+          "title": "feat: what do you think of rewriting 9Router-go into MD3-Expressive design style?",
+          "url": "https://github.com/luqman-v1/9router-go/issues/1039",
           "kind": "help wanted",
-          "createdAt": "2026-11-27T03:13:28Z",
-          "comments": 0
+          "createdAt": "2026-11-09T18:43:55Z",
+          "comments": 6
         }
       ]
     },
     {
-      "repo": "Novior-dev/MentorAgent",
-      "slug": "novior-dev--mentoragent",
-      "lastCommitAt": "2026-12-14T10:00:11Z",
+      "repo": "anton-abyzov/specwithcode",
+      "slug": "anton-abyzov--specwithcode",
+      "lastCommitAt": "2026-12-14T19:36:14Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 10,
+      "goodFirstIssueCount": 7,
       "issues": [
         {
-          "number": 2,
-          "title": "Add a recipe: keep the chat history in SQLite",
-          "url": "https://github.com/Novior-dev/MentorAgent/issues/2",
+          "number": 1238,
+          "title": "Add a unit test for relativeAge",
+          "url": "https://github.com/anton-abyzov/specwithcode/issues/1238",
           "kind": "good first issue",
-          "createdAt": "2026-12-11T13:11:55Z",
-          "comments": 2
-        },
-        {
-          "number": 11,
-          "title": "Make a README example shorter and still right",
-          "url": "https://github.com/Novior-dev/MentorAgent/issues/11",
-          "kind": "good first issue",
-          "createdAt": "2026-12-11T13:13:56Z",
+          "createdAt": "2026-12-04T14:23:37Z",
           "comments": 0
         },
         {
-          "number": 10,
-          "title": "Add a language to the widget",
-          "url": "https://github.com/Novior-dev/MentorAgent/issues/10",
+          "number": 1237,
+          "title": "Add unit tests for usage account key helpers",
+          "url": "https://github.com/anton-abyzov/specwithcode/issues/1237",
           "kind": "good first issue",
-          "createdAt": "2026-12-11T13:13:51Z",
+          "createdAt": "2026-12-04T14:23:35Z",
           "comments": 0
         },
         {
-          "number": 9,
-          "title": "Check the widget with a screen reader in your language",
-          "url": "https://github.com/Novior-dev/MentorAgent/issues/9",
+          "number": 1235,
+          "title": "Add five missing user guides to the docs index",
+          "url": "https://github.com/anton-abyzov/specwithcode/issues/1235",
           "kind": "good first issue",
-          "createdAt": "2026-12-11T13:13:43Z",
+          "createdAt": "2026-12-04T14:23:32Z",
           "comments": 0
         },
         {
-          "number": 8,
-          "title": "A React page that talks to the hub",
-          "url": "https://github.com/Novior-dev/MentorAgent/issues/8",
+          "number": 1234,
+          "title": "Update the default data folder in user guides to ~/.specwithcode",
+          "url": "https://github.com/anton-abyzov/specwithcode/issues/1234",
           "kind": "good first issue",
-          "createdAt": "2026-12-11T13:13:22Z",
+          "createdAt": "2026-12-04T14:23:30Z",
+          "comments": 0
+        },
+        {
+          "number": 1233,
+          "title": "Fix the list of context keys in the keybindings guide",
+          "url": "https://github.com/anton-abyzov/specwithcode/issues/1233",
+          "kind": "good first issue",
+          "createdAt": "2026-12-04T14:23:28Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "ChazY11/medradar",
+      "slug": "chazy11--medradar",
+      "lastCommitAt": "2026-12-14T18:53:30Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 7,
+      "issues": [
+        {
+          "number": 200,
+          "title": "[research] Reproduce the calibration on your machine and report the drift",
+          "url": "https://github.com/ChazY11/medradar/issues/200",
+          "kind": "good first issue",
+          "createdAt": "2026-12-05T19:30:18Z",
+          "comments": 0
+        },
+        {
+          "number": 198,
+          "title": "[docs] Document one modelling assumption you disagree with",
+          "url": "https://github.com/ChazY11/medradar/issues/198",
+          "kind": "good first issue",
+          "createdAt": "2026-12-05T19:30:15Z",
+          "comments": 0
+        },
+        {
+          "number": 197,
+          "title": "[tests] Add a regression test for a bug you found",
+          "url": "https://github.com/ChazY11/medradar/issues/197",
+          "kind": "good first issue",
+          "createdAt": "2026-12-05T19:30:13Z",
+          "comments": 0
+        },
+        {
+          "number": 195,
+          "title": "[data] Fix an obviously wrong product-family mapping",
+          "url": "https://github.com/ChazY11/medradar/issues/195",
+          "kind": "good first issue",
+          "createdAt": "2026-12-05T19:30:10Z",
+          "comments": 0
+        },
+        {
+          "number": 194,
+          "title": "[data] Correct a company alias that hides a subsidiary",
+          "url": "https://github.com/ChazY11/medradar/issues/194",
+          "kind": "good first issue",
+          "createdAt": "2026-12-05T19:30:08Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "rivetsoft/apps",
+      "slug": "rivetsoft--apps",
+      "lastCommitAt": "2026-12-14T19:53:29Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 6,
+      "issues": [
+        {
+          "number": 514,
+          "title": "Use American spelling in rivet-look and rivet-term's descriptions and comments",
+          "url": "https://github.com/rivetsoft/apps/issues/514",
+          "kind": "good first issue",
+          "createdAt": "2026-12-14T16:50:40Z",
+          "comments": 0
+        },
+        {
+          "number": 513,
+          "title": "Softcore: read the GTK high-contrast setting through rivet-xdg",
+          "url": "https://github.com/rivetsoft/apps/issues/513",
+          "kind": "good first issue",
+          "createdAt": "2026-12-14T16:50:38Z",
+          "comments": 0
+        },
+        {
+          "number": 512,
+          "title": "Docs: nine pages are missing from the docs index",
+          "url": "https://github.com/rivetsoft/apps/issues/512",
+          "kind": "good first issue",
+          "createdAt": "2026-12-14T16:50:36Z",
+          "comments": 0
+        },
+        {
+          "number": 511,
+          "title": "Rivet FTP: a speed limit for transfers",
+          "url": "https://github.com/rivetsoft/apps/issues/511",
+          "kind": "good first issue",
+          "createdAt": "2026-12-14T16:50:35Z",
+          "comments": 0
+        },
+        {
+          "number": 509,
+          "title": "Rivet FTP: a filter box for each pane",
+          "url": "https://github.com/rivetsoft/apps/issues/509",
+          "kind": "good first issue",
+          "createdAt": "2026-12-14T16:50:32Z",
           "comments": 0
         }
       ]
@@ -1058,58 +1027,6 @@
           "kind": "good first issue",
           "createdAt": "2026-11-26T05:49:29Z",
           "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "cnedwin/Egret_rebuild",
-      "slug": "cnedwin--egret-rebuild",
-      "lastCommitAt": "2026-12-14T09:04:27Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 93,
-          "title": "M4.3: Core preview and contributor handoff / 核心预览与社区交接",
-          "url": "https://github.com/cnedwin/Egret_rebuild/issues/93",
-          "kind": "help wanted",
-          "createdAt": "2026-10-21T05:31:49Z",
-          "comments": 7
-        },
-        {
-          "number": 92,
-          "title": "M4.2: Integrated lifecycle and budget qualification / 集成生命周期与预算验收",
-          "url": "https://github.com/cnedwin/Egret_rebuild/issues/92",
-          "kind": "help wanted",
-          "createdAt": "2026-10-21T05:31:48Z",
-          "comments": 8
-        },
-        {
-          "number": 88,
-          "title": "M3.2: Paragraph shaping, font identity and recoverable text caches / 段落整形、字体身份与可恢复文字缓存",
-          "url": "https://github.com/cnedwin/Egret_rebuild/issues/88",
-          "kind": "help wanted",
-          "createdAt": "2026-10-21T05:31:39Z",
-          "comments": 6
-        },
-        {
-          "number": 86,
-          "title": "M2.4: Animation content lifecycle and integrated scenario acceptance / 动画内容生命周期与组合场景验收",
-          "url": "https://github.com/cnedwin/Egret_rebuild/issues/86",
-          "kind": "help wanted",
-          "createdAt": "2026-10-21T05:31:35Z",
-          "comments": 7
-        },
-        {
-          "number": 85,
-          "title": "M2.3: Complete ordered Spine graphics on shared backends / 共享后端上的完整有序 Spine 图形",
-          "url": "https://github.com/cnedwin/Egret_rebuild/issues/85",
-          "kind": "help wanted",
-          "createdAt": "2026-10-21T05:31:34Z",
-          "comments": 1
         }
       ]
     },
@@ -1265,22 +1182,22 @@
       ]
     },
     {
-      "repo": "mizchi/zust",
-      "slug": "mizchi--zust",
-      "lastCommitAt": "2026-12-14T10:05:11Z",
+      "repo": "prometheion/ares",
+      "slug": "prometheion--ares",
+      "lastCommitAt": "2026-12-14T19:52:02Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 1,
+      "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 245,
-          "title": "E0080 in constants: remaining placement gaps after #238",
-          "url": "https://github.com/mizchi/zust/issues/245",
-          "kind": "good first issue",
-          "createdAt": "2026-11-26T11:32:54Z",
-          "comments": 1
+          "number": 26,
+          "title": "Turing (sm_75) on CUDA",
+          "url": "https://github.com/prometheion/ares/issues/26",
+          "kind": "help wanted",
+          "createdAt": "2026-11-26T22:07:34Z",
+          "comments": 0
         }
       ]
     }

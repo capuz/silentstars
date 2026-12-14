@@ -17,13 +17,13 @@ watchers: 0
 contributors: 12
 recentReleases: 0
 createdAt: "2026-07-10T11:34:59Z"
-lastCommitAt: "2026-12-10T13:11:26Z"
+lastCommitAt: "2026-12-14T13:50:35Z"
 lastReleaseAt: "2026-08-25T16:05:59Z"
 status: "thriving"
 tags: []
-healthScore: 96
+healthScore: 97
 undervaluedScore: 35
-maintainers: ["arpit-advant", "parth-advant019", "hironate"]
+maintainers: ["arpit-advant", "parth-advant019", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/11f9553201f4f3f3b40e268138709c91faf4afd19cf939012381df1c87ab39e1/Peon-sh/Peon"
 postedAt: "2026-09-29T08:20:14.976Z"
 ---

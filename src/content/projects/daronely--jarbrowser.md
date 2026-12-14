@@ -1,7 +1,7 @@
 ---
 repo: "Daronely/JarBrowser"
 name: "JarBrowser"
-description: "🫙 One exe = one browser. Rust launcher that clones itself into isolated browsers — own cookies, sessions & passwords. Windows + Linux."
+description: "A Rust launcher for independent browser profiles on Windows and Linux. Each profile keeps its own history, favorites and settings."
 readmeQualityOk: true
 url: "https://github.com/Daronely/JarBrowser"
 homepage: "https://github.com/Daronely/JarBrowser/releases/latest"
@@ -17,32 +17,38 @@ watchers: 0
 contributors: 1
 recentReleases: 10
 createdAt: "2026-12-02T19:19:50Z"
-lastCommitAt: "2026-12-09T15:59:43Z"
+lastCommitAt: "2026-12-14T14:11:46Z"
 lastReleaseAt: "2026-12-04T19:21:17Z"
 status: "newborn"
 tags: ["hidden_gem", "release_machine"]
-healthScore: 78
-undervaluedScore: 55
+healthScore: 79
+undervaluedScore: 56
 maintainers: ["Daronely"]
-openGraphImageUrl: "https://opengraph.githubassets.com/dab6e901ae2b8952aab06928d061a268d3df8727c38934de11cee9fabaa949c6/Daronely/JarBrowser"
+openGraphImageUrl: "https://opengraph.githubassets.com/3c05ec20a784fc05ea16a81a2dd9922870f3cd99444b2f0f43262130647eb942/Daronely/JarBrowser"
 promoted: true
 postedAt: "2026-12-04T20:39:30.479Z"
 ---
 
-# 🫙 JarBrowser
+## Take a first look
 
-**One executable, as many isolated browsers as you want, with a VPN built in. No installer, no admin rights.**
+1. [Install JarBrowser](#install) and choose **New jar**. Give it a name and a color you can recognize at a glance.
+2. Open a page and press <kbd>Ctrl</kbd> + <kbd>D</kbd> to save it. Open a second jar and compare the two start pages.
+3. Return to the launcher to find either profile by name.
 
-`Windows` · `Debian / Ubuntu (.deb)` · `Rust + WebView` · `~3 MB exe` · `no telemetry`
+| Browser window | Favorites |
+| :---: | :---: |
+|  |  |
 
-**New in v4.15:** the scrollbars are the app's own instead of Windows', a new jar follows your system theme (and Settings has a *Sync with Windows* chip), the toolbar star saves favorites, and a tab that is loading says so. This release also fixes 55 bugs, two of them security holes in how pages are kept away from your vault. [Release notes](https://github.com/Daronely/JarBrowser/blob/HEAD/../../releases/latest)
+| Dark start page | Light start page |
+| :---: | :---: |
+|  |  |
 
-📞 **+98 999 996 0295** · ✈️ Telegram: **[@daronelydev](https://t.me/daronelydev)** — questions, ideas, jars.
+| History | Launcher settings |
+| :---: | :---: |
+|  |  |
 
-**English** · [فارسی](#farsi) · [中文](#chinese) · [Русский](#russian)
+## How jars work
 
----
+On Windows, creating a jar copies the executable and associates the copy with a profile directory. The application uses the system WebView. Profiles share the operating system and are intended for organization. Use an appropriate OS isolation boundary for untrusted workloads.
 
-## What is this?
-
-`JarBrowser.exe` copies itself to make a new browser. Each copy (a *jar*) keeps its own cookies, passwords, history, favorites, icon and color. There is no VM and no container involved, and nothing is installed system-wide: you end up with a folder of exes, each one a separate browser.
+[Release notes](https://github.com/Daronely/JarBrowser/releases) · [Project history](https://github.com/Daronely/JarBrowser/blob/HEAD/history.md) · [License](https://github.com/Daronely/JarBrowser/blob/HEAD/LICENSE) · [Contact](https://t.me/daronelydev)

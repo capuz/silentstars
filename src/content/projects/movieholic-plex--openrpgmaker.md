@@ -11,18 +11,18 @@ languagePcts: [60, 28]
 topics: ["ai", "ai-assistant", "electron", "game-development", "game-engine", "gamedev", "jrpg", "level-editor", "phaser", "pixel-art"]
 stars: 12
 forks: 3
-openIssues: 34
+openIssues: 37
 closedIssues: 9
 watchers: 0
 contributors: 7
 recentReleases: 9
 createdAt: "2026-06-22T19:14:44Z"
-lastCommitAt: "2026-12-14T08:34:07Z"
+lastCommitAt: "2026-12-14T19:42:27Z"
 lastReleaseAt: "2026-09-24T01:00:10Z"
 status: "thriving"
 tags: ["release_machine"]
 healthScore: 84
-undervaluedScore: 52
+undervaluedScore: 51
 maintainers: ["MovieHolic-Plex", "github-actions[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/1a8c9d23dee25cfdc3740ff21d01345701ede5617102294bcb071876ed3c68a6/MovieHolic-Plex/OpenRPGMaker"
 postedAt: "2026-10-30T10:31:15.033Z"

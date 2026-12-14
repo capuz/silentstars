@@ -10,13 +10,13 @@ languages: ["TypeScript"]
 languagePcts: [76]
 stars: 6
 forks: 0
-openIssues: 86
-closedIssues: 261
+openIssues: 89
+closedIssues: 263
 watchers: 0
 contributors: 3
 recentReleases: 0
 createdAt: "2025-07-11T16:25:36Z"
-lastCommitAt: "2026-12-13T02:42:24Z"
+lastCommitAt: "2026-12-14T15:47:25Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 94

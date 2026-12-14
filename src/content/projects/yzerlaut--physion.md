@@ -6,7 +6,7 @@ readmeQualityOk: true
 url: "https://github.com/yzerlaut/physion"
 language: "Python"
 languages: ["Python", "Jupyter Notebook"]
-languagePcts: [67, 33]
+languagePcts: [68, 32]
 topics: ["electrophysiology", "imaging", "neuroscience", "vision"]
 stars: 7
 forks: 12
@@ -16,7 +16,7 @@ watchers: 3
 contributors: 7
 recentReleases: 0
 createdAt: "2022-10-18T08:41:57Z"
-lastCommitAt: "2026-12-14T09:58:05Z"
+lastCommitAt: "2026-12-14T12:59:55Z"
 status: "thriving"
 tags: ["hidden_gem", "fork_magnet"]
 healthScore: 99

@@ -9,22 +9,22 @@ language: "Rust"
 languages: ["Rust"]
 languagePcts: [97]
 topics: ["new-programming-language", "programming-language", "compiler", "compiled-language", "concurrency", "cranelift", "garbage-collection", "goroutines", "native-code", "package-manager"]
-stars: 116
+stars: 117
 forks: 31
-openIssues: 58
-closedIssues: 510
+openIssues: 47
+closedIssues: 523
 watchers: 2
 contributors: 3
 recentReleases: 0
 createdAt: "2025-04-12T08:49:07Z"
-lastCommitAt: "2026-12-14T09:36:25Z"
+lastCommitAt: "2026-12-14T19:45:11Z"
 lastReleaseAt: "2026-03-31T16:33:14Z"
 status: "thriving"
 tags: ["solo_builder"]
-healthScore: 97
+healthScore: 98
 undervaluedScore: 49
 maintainers: ["martian56", "dependabot[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/44517b977b4601dec1a55fd1da2e0e56c67e74700f0dd345bd67e8cfed125439/martian56/raven"
+openGraphImageUrl: "https://opengraph.githubassets.com/ef06665b2ec9ab9b2052d2d8e8c6de8cc41c821bd4dd31e607ff3f0a0c80937f/martian56/raven"
 discussionCount: 2
 postedAt: "2026-06-25T06:46:44.859Z"
 ---

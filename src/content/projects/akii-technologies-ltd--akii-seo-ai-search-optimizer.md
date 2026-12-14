@@ -9,7 +9,7 @@ language: "Markdown"
 languages: ["Markdown"]
 languagePcts: [80]
 topics: ["aeo", "ai-seo", "ai-visibility", "chatgpt-seo", "claude-code-plugin", "claude-plugin", "claude-seo", "geo", "llms-txt", "perplexity-seo"]
-stars: 84
+stars: 85
 forks: 9
 openIssues: 0
 closedIssues: 4
@@ -24,7 +24,7 @@ tags: ["solo_builder", "hidden_gem"]
 healthScore: 89
 undervaluedScore: 21
 maintainers: ["akii-technologies"]
-openGraphImageUrl: "https://opengraph.githubassets.com/c4c0029e6701d55f5532248711ae0c0270c43032d4574ae477044ce8eeb607f0/akii-technologies-ltd/akii-seo-ai-search-optimizer"
+openGraphImageUrl: "https://opengraph.githubassets.com/25cf941fec833f9a7fbf72e20678d1fa44aef339ce1dc08e0d056f06c04dac9a/akii-technologies-ltd/akii-seo-ai-search-optimizer"
 discussionCount: 0
 postedAt: "2026-11-05T00:29:41.580Z"
 ---

@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-11T05:28:12Z"
 lastReleaseAt: "2026-12-03T07:50:38Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 68
+healthScore: 67
 undervaluedScore: 46
 maintainers: ["KPhanindraReddy"]
 openGraphImageUrl: "https://opengraph.githubassets.com/58ffb0ffd14cb5fdaeb4de831b93a1915375f4f61a2bd3413e72e07eebee437b/uniqueopensource/permissionproof"

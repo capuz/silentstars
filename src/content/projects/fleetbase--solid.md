@@ -6,22 +6,22 @@ readmeQualityOk: true
 url: "https://github.com/fleetbase/solid"
 language: "PHP"
 languages: ["PHP"]
-languagePcts: [78]
+languagePcts: [75]
 topics: ["decentralized", "logistics", "solid-pods", "solid-protocol"]
 stars: 7
-forks: 6
+forks: 7
 openIssues: 1
 closedIssues: 0
 watchers: 1
 contributors: 2
 recentReleases: 4
 createdAt: "2023-12-05T02:10:55Z"
-lastCommitAt: "2026-12-06T11:30:12Z"
+lastCommitAt: "2026-12-14T13:15:45Z"
 lastReleaseAt: "2026-12-06T11:30:37Z"
 status: "thriving"
 tags: ["solo_builder", "fork_magnet"]
-healthScore: 69
-undervaluedScore: 70
+healthScore: 72
+undervaluedScore: 73
 maintainers: ["roncodes"]
 openGraphImageUrl: "https://opengraph.githubassets.com/affa3652fc42b98bcd585c91b29a74d5ad5b33906358d784e49035c248f312c8/fleetbase/solid"
 postedAt: "2026-12-04T04:51:51.142Z"

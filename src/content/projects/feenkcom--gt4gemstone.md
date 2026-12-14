@@ -5,8 +5,8 @@ description: "A Gtoolkit interface to GemStone"
 readmeQualityOk: true
 url: "https://github.com/feenkcom/gt4gemstone"
 language: "JavaScript"
-languages: ["JavaScript"]
-languagePcts: [80]
+languages: ["JavaScript", "Smalltalk"]
+languagePcts: [80, 20]
 stars: 8
 forks: 8
 openIssues: 7
@@ -15,10 +15,10 @@ watchers: 9
 contributors: 13
 recentReleases: 0
 createdAt: "2021-07-07T08:15:38Z"
-lastCommitAt: "2026-12-10T16:02:02Z"
+lastCommitAt: "2026-12-14T11:54:56Z"
 status: "thriving"
 tags: ["hidden_gem", "legacy_hero", "fork_magnet"]
-healthScore: 84
+healthScore: 85
 undervaluedScore: 73
 maintainers: ["chisandrei", "akgrant43", "JurajKubelka"]
 openGraphImageUrl: "https://opengraph.githubassets.com/817361b4addada52a3a5d088227aabde70dcfca08bd399564d9bb1ba30a1598d/feenkcom/gt4gemstone"

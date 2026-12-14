@@ -11,12 +11,12 @@ languagePcts: [85]
 stars: 11
 forks: 6
 openIssues: 445
-closedIssues: 1917
+closedIssues: 1933
 watchers: 3
 contributors: 18
 recentReleases: 0
 createdAt: "2022-10-05T13:20:00Z"
-lastCommitAt: "2026-12-14T10:04:54Z"
+lastCommitAt: "2026-12-14T17:20:28Z"
 lastReleaseAt: "2023-03-29T08:25:23Z"
 status: "thriving"
 tags: ["hidden_gem", "fork_magnet"]

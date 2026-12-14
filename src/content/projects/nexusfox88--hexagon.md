@@ -18,7 +18,7 @@ contributors: 1
 recentReleases: 0
 createdAt: "2026-11-20T04:17:47Z"
 lastCommitAt: "2026-11-30T12:44:12Z"
-status: "newborn"
+status: "quiet"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 63
 undervaluedScore: 16

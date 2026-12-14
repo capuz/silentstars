@@ -21,12 +21,13 @@ lastCommitAt: "2026-12-11T05:28:18Z"
 lastReleaseAt: "2026-11-25T11:39:58Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 77
+healthScore: 76
 undervaluedScore: 29
 maintainers: ["KPhanindraReddy"]
 openGraphImageUrl: "https://opengraph.githubassets.com/77549bee5b873e9514e5be598b124cbe8f9b24bd16b517c15ae8fb6831ba365e/uniqueopensource/project-ready"
 discussionCount: 0
 promoted: true
+postedAt: "2026-12-14T10:15:36.710Z"
 ---
 
 # Project Ready
