@@ -3479,5 +3479,17 @@
       }
     },
     "communityPick": true
+  },
+  {
+    "repo": "uniqueopensource/project-ready",
+    "slug": "uniqueopensource--project-ready",
+    "postedAt": "2026-12-14T10:15:36.710Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4mpdduuxi2b",
+        "postedAt": "2026-12-14T10:15:36.710Z"
+      }
+    },
+    "communityPick": true
   }
 ]
