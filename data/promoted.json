@@ -150,5 +150,9 @@
   {
     "repo": "uniqueopensource/permissionproof",
     "until": "2027-01-13"
+  },
+  {
+    "repo": "uniqueopensource/project-ready",
+    "until": "2027-01-13"
   }
 ]
