@@ -82,5 +82,11 @@
     "issue": 164,
     "since": "2026-12-12",
     "until": "2027-03-12"
+  },
+  {
+    "repo": "uniqueopensource/PromptSentinel",
+    "issue": 173,
+    "since": "2026-12-14",
+    "until": "2027-03-14"
   }
 ]
