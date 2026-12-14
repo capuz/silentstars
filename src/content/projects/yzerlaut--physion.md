@@ -16,12 +16,12 @@ watchers: 3
 contributors: 7
 recentReleases: 0
 createdAt: "2022-10-18T08:41:57Z"
-lastCommitAt: "2026-12-11T10:55:38Z"
+lastCommitAt: "2026-12-14T09:58:05Z"
 status: "thriving"
-tags: ["solo_builder", "hidden_gem", "fork_magnet"]
-healthScore: 95
+tags: ["hidden_gem", "fork_magnet"]
+healthScore: 99
 undervaluedScore: 88
-maintainers: ["yzerlaut", "claude"]
+maintainers: ["yzerlaut", "LauraGonzalez2000", "claude"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/553456112/31a0f3db-e676-4770-af95-098239c21eea"
 postedAt: "2026-09-25T09:10:20.328Z"
 ---

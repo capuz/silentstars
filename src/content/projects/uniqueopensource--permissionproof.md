@@ -27,6 +27,7 @@ maintainers: ["KPhanindraReddy"]
 openGraphImageUrl: "https://opengraph.githubassets.com/58ffb0ffd14cb5fdaeb4de831b93a1915375f4f61a2bd3413e72e07eebee437b/uniqueopensource/permissionproof"
 discussionCount: 0
 promoted: true
+postedAt: "2026-12-14T10:04:48.326Z"
 ---
 
 # <img src="https://raw.githubusercontent.com/uniqueopensource/permissionproof/HEAD/assets/permissionproof.svg" alt="" width="32" align="center"> PermissionProof
