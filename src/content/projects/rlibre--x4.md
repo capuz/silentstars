@@ -11,8 +11,8 @@ languagePcts: [81]
 topics: ["application", "framework", "typescript", "web"]
 stars: 9
 forks: 0
-openIssues: 3
-closedIssues: 5
+openIssues: 2
+closedIssues: 6
 watchers: 2
 contributors: 3
 recentReleases: 0
@@ -21,11 +21,12 @@ lastCommitAt: "2026-12-02T16:35:22Z"
 lastReleaseAt: "2026-05-15T15:53:41Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 77
-undervaluedScore: 70
+healthScore: 79
+undervaluedScore: 72
 maintainers: ["eco-incare", "ecochard"]
 openGraphImageUrl: "https://opengraph.githubassets.com/59e81de59522e383996d33bb3654dbbfae754e4e406d8580bf099dfba87249c9/rlibre/x4"
 promoted: true
+postedAt: "2026-12-13T19:41:36.587Z"
 ---
 
 # x4js

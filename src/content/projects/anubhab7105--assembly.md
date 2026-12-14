@@ -20,7 +20,7 @@ createdAt: "2026-08-15T21:36:42Z"
 lastCommitAt: "2026-12-13T17:27:37Z"
 status: "thriving"
 tags: ["needs_contributors", "hidden_gem", "fork_magnet"]
-healthScore: 96
+healthScore: 95
 undervaluedScore: 67
 maintainers: ["anubhab7105", "piyushbaruadebug", "github-actions[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/bb979e0ce5b1ffcefa0edc839c5ff9f89aeb63268997517c3f94a209821f987d/anubhab7105/Assembly"

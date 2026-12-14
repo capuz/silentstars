@@ -11,8 +11,8 @@ languagePcts: [100]
 topics: ["backlog", "nulab-backlog", "backlog-client", "backlog-api"]
 stars: 5
 forks: 2
-openIssues: 6
-closedIssues: 299
+openIssues: 7
+closedIssues: 300
 watchers: 0
 contributors: 5
 recentReleases: 0

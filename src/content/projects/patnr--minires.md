@@ -10,19 +10,19 @@ languages: ["Python"]
 languagePcts: [89]
 topics: ["history-matching", "reservoir-simulation"]
 stars: 15
-forks: 4
+forks: 5
 openIssues: 0
 closedIssues: 0
 watchers: 0
 contributors: 3
-recentReleases: 7
+recentReleases: 3
 createdAt: "2022-11-04T16:06:51Z"
 lastCommitAt: "2026-12-03T10:17:35Z"
 lastReleaseAt: "2026-12-03T10:18:02Z"
 status: "thriving"
-tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 80
-undervaluedScore: 75
+tags: ["solo_builder", "hidden_gem"]
+healthScore: 70
+undervaluedScore: 59
 maintainers: ["patnr", "KriFos1"]
 openGraphImageUrl: "https://opengraph.githubassets.com/b72f53914fc693aed217b01b02c22421662b5e088b4539085afa8a5d485e8b7f/patnr/MiniRes"
 postedAt: "2026-09-15T08:59:38.490Z"

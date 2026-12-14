@@ -12,12 +12,12 @@ topics: ["bittensor", "bittensor-subnets", "endpoint-monitoring", "metagraph", "
 stars: 11
 forks: 91
 openIssues: 3
-closedIssues: 4891
+closedIssues: 4903
 watchers: 0
 contributors: 84
 recentReleases: 0
 createdAt: "2026-06-06T00:29:04Z"
-lastCommitAt: "2026-12-13T16:46:39Z"
+lastCommitAt: "2026-12-14T08:48:17Z"
 lastReleaseAt: "2026-06-16T01:40:07Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "funded", "fork_magnet"]
@@ -31,10 +31,12 @@ postedAt: "2026-06-30T06:57:31.003Z"
 
 ### Every subnet, metagraphed.
 
-**The open registry and block explorer for Bittensor.** All 128 subnets, the APIs and schemas each one publishes, whether those endpoints answered our last probe, and how to call them — as REST, MCP tools and CSV.
-
-Bittensor didn't ship with a map, so we drew one. Every health figure here is probe-derived on a 15-minute cycle; none of it is self-reported.
+**An open Bittensor explorer and registry of public subnet interfaces.** Browse chain activity, subnet and validator history, and account positions. Find the APIs a subnet publishes, see when they were last checked, and use the same data from REST, MCP, or the typed SDKs.
 
 **[Website](https://metagraph.sh)** &nbsp;·&nbsp; [API](https://api.metagraph.sh) &nbsp;·&nbsp; [OpenAPI](https://api.metagraph.sh/metagraph/openapi.json) &nbsp;·&nbsp; [MCP](https://api.metagraph.sh/mcp) &nbsp;·&nbsp; [Agent docs](https://api.metagraph.sh/llms.txt) &nbsp;·&nbsp; [Agent workflows](https://api.metagraph.sh/agent-workflows.md) &nbsp;·&nbsp; [Feeds](https://api.metagraph.sh/api/v1/feeds/registry) &nbsp;·&nbsp; [npm](https://www.npmjs.com/package/@jsonbored/metagraphed) &nbsp;·&nbsp; [PyPI](https://pypi.org/project/metagraphed/)
 
 ---
+
+## What it is
+
+Metagraphed combines finalized chain records with a curated registry of subnet websites, source repositories, APIs, and schemas. Health comes from endpoint probes. History and economics responses expose the source, observed window, and coverage where those fields are supported.

@@ -5,7 +5,7 @@ description: "A curated list of projects, tools, and resources related to S3-com
 readmeQualityOk: true
 url: "https://github.com/artabramov/awesome-s3"
 stars: 2
-forks: 1
+forks: 2
 openIssues: 0
 closedIssues: 0
 watchers: 0
@@ -16,7 +16,7 @@ lastCommitAt: "2026-11-08T04:51:17Z"
 status: "quiet"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 56
-undervaluedScore: 23
+undervaluedScore: 33
 maintainers: ["artabramov"]
 openGraphImageUrl: "https://opengraph.githubassets.com/85e0618b3832e7afe6cab97613e7ef3cecb4c83cc8e614cd10e9d843ba6916fe/artabramov/awesome-s3"
 postedAt: "2026-11-07T16:20:05.395Z"

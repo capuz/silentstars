@@ -21,8 +21,8 @@ lastCommitAt: "2026-12-11T03:44:47Z"
 lastReleaseAt: "2026-04-08T20:44:43Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 99
-undervaluedScore: 51
+healthScore: 98
+undervaluedScore: 52
 maintainers: ["Hugo0", "abalinda", "ackalker"]
 openGraphImageUrl: "https://opengraph.githubassets.com/fb10669d3c53872aeea0b4224ccb9c27f6787a4b4c84a544b3a17f630c61cf6b/Hugo0/voiceio"
 discussionCount: 1

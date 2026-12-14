@@ -7,7 +7,7 @@ url: "https://github.com/amedee/ansible-servers"
 homepage: "https://amedee.be"
 language: "Python"
 languages: ["Python", "Jinja"]
-languagePcts: [62, 30]
+languagePcts: [61, 30]
 topics: ["ansible", "mailinabox", "nginx", "postfix", "ubuntu", "wordpress", "email", "github-actions", "mail-in-a-box"]
 stars: 6
 forks: 1
@@ -17,7 +17,7 @@ watchers: 1
 contributors: 2
 recentReleases: 0
 createdAt: "2024-06-04T23:55:48Z"
-lastCommitAt: "2026-12-11T16:34:26Z"
+lastCommitAt: "2026-12-13T22:04:59Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 98

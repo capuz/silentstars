@@ -17,7 +17,7 @@ watchers: 0
 contributors: 5
 recentReleases: 10
 createdAt: "2026-10-28T03:17:03Z"
-lastCommitAt: "2026-12-13T14:03:35Z"
+lastCommitAt: "2026-12-13T21:32:42Z"
 lastReleaseAt: "2026-10-29T02:48:43Z"
 status: "newborn"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine"]
@@ -36,7 +36,7 @@ Run local models (Ollama, vLLM, llama.cpp), cloud APIs, or the Claude, ChatGPT, 
 git clone https://github.com/farena-ai/noetrel && cd noetrel && sudo docker compose up -d
 ```
 
-> **Status:** 6.5.0 — **Companion intelligence** · Ask about earlier screenshots and inspect sampled video scenes and scanned pages. [See what changed](#whats-new)
+> **Status:** 6.5.1 — **Discord conversations** · Keep track of what an agent saw earlier when a different model replies. [See what changed](#whats-new)
 >
 > See the [latest release](https://github.com/farena-ai/noetrel/releases/latest) for available installers and signing details. [Android](https://play.google.com/store/apps/details?id=com.backstagecoding.sara) · [iPhone](https://github.com/farena-ai/noetrel/blob/HEAD/docs/PHONE.md).
 

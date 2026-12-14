@@ -1,7 +1,7 @@
 ---
 repo: "lumikeiju/pride-map"
 name: "pride-map"
-description: "Visualization of LGBTQ+-friendliness data in OpenStreetMap, powered by Ultra"
+description: "Interactive map of LGBTQ+ friendliness data in OpenStreetMap."
 readmeQualityOk: true
 url: "https://github.com/lumikeiju/pride-map"
 homepage: "https://lumikeiju.dev/pride-map"
@@ -17,7 +17,7 @@ watchers: 1
 contributors: 2
 recentReleases: 0
 createdAt: "2025-03-31T03:23:06Z"
-lastCommitAt: "2026-12-13T06:43:46Z"
+lastCommitAt: "2026-12-14T06:59:02Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 100

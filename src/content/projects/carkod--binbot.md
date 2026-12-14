@@ -6,16 +6,16 @@ readmeQualityOk: true
 url: "https://github.com/carkod/binbot"
 language: "Python"
 languages: ["Python", "TypeScript"]
-languagePcts: [72, 25]
+languagePcts: [71, 25]
 stars: 5
 forks: 8
-openIssues: 22
-closedIssues: 290
+openIssues: 23
+closedIssues: 292
 watchers: 3
 contributors: 2
 recentReleases: 0
 createdAt: "2019-10-31T18:44:44Z"
-lastCommitAt: "2026-12-13T19:05:56Z"
+lastCommitAt: "2026-12-13T19:53:17Z"
 lastReleaseAt: "2025-02-07T00:01:32Z"
 status: "thriving"
 tags: ["solo_builder", "legacy_hero", "under_pressure", "fork_magnet"]

@@ -6,7 +6,7 @@ readmeQualityOk: true
 url: "https://github.com/motoki317/manifest"
 language: "Shell"
 languages: ["Shell"]
-languagePcts: [68]
+languagePcts: [60]
 topics: ["k8s-at-home", "homelab"]
 stars: 8
 forks: 1
@@ -16,7 +16,7 @@ watchers: 0
 contributors: 4
 recentReleases: 0
 createdAt: "2023-04-07T10:50:06Z"
-lastCommitAt: "2026-12-13T00:50:08Z"
+lastCommitAt: "2026-12-14T08:59:41Z"
 status: "thriving"
 tags: []
 healthScore: 98

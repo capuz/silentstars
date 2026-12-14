@@ -19,7 +19,7 @@ createdAt: "2025-09-21T12:19:40Z"
 lastCommitAt: "2026-10-27T15:46:18Z"
 lastReleaseAt: "2026-07-29T06:27:41Z"
 status: "quiet"
-tags: ["hidden_gem", "fork_magnet"]
+tags: ["solo_builder", "hidden_gem", "fork_magnet"]
 healthScore: 76
 undervaluedScore: 53
 maintainers: ["genedna", "dependabot[bot]", "NJUWallSpider"]

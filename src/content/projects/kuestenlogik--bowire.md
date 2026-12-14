@@ -11,17 +11,17 @@ languagePcts: [62, 29]
 topics: ["api-client", "api-testing", "api-workbench", "csharp", "developer-tools", "dotnet", "graphql", "grpc", "http-client", "mcp"]
 stars: 15
 forks: 1
-openIssues: 45
-closedIssues: 754
+openIssues: 52
+closedIssues: 759
 watchers: 0
 contributors: 3
 recentReleases: 0
 createdAt: "2026-05-02T20:06:21Z"
-lastCommitAt: "2026-12-13T17:44:49Z"
+lastCommitAt: "2026-12-14T09:09:16Z"
 lastReleaseAt: "2026-05-04T21:44:30Z"
 status: "thriving"
 tags: ["hidden_gem", "community_hub"]
-healthScore: 99
+healthScore: 98
 undervaluedScore: 55
 maintainers: ["github-actions[bot]", "thomas-stegemann"]
 openGraphImageUrl: "https://opengraph.githubassets.com/933c1756b0dfd0346b3f05c72c62869adf319f5c23d5cdaaa4f3cda261b0f772/Kuestenlogik/Bowire"

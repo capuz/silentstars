@@ -8,7 +8,7 @@ language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [75]
 stars: 18
-forks: 35
+forks: 34
 openIssues: 9
 closedIssues: 73
 watchers: 0

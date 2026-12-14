@@ -17,11 +17,11 @@ watchers: 2
 contributors: 2
 recentReleases: 0
 createdAt: "2026-02-15T22:40:51Z"
-lastCommitAt: "2026-12-13T17:08:44Z"
+lastCommitAt: "2026-12-14T09:23:13Z"
 status: "thriving"
 tags: ["hidden_gem", "fork_magnet"]
 healthScore: 80
-undervaluedScore: 48
+undervaluedScore: 49
 maintainers: ["0-don"]
 openGraphImageUrl: "https://opengraph.githubassets.com/e00c3f89055d736a3990dc921fbcefb3fbe3694df0992b758cd6ca449e4687ad/unorouter/unorouter"
 postedAt: "2026-11-13T18:45:06.666Z"
