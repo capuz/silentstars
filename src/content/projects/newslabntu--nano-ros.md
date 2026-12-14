@@ -11,8 +11,8 @@ languagePcts: [57]
 topics: ["cortex-m", "cyclonedds", "dds", "embedded", "esp32", "freertos", "micro-ros", "microcontroller", "middleware", "no-std"]
 stars: 20
 forks: 3
-openIssues: 390
-closedIssues: 309
+openIssues: 392
+closedIssues: 310
 watchers: 1
 contributors: 4
 recentReleases: 10

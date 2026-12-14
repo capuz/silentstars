@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-14T09:48:06.062Z",
+  "collectedAt": "2026-12-14T09:59:08.476Z",
   "projects": [
     {
       "repo": "Code-Society-Lab/matrixpy",
@@ -55,42 +55,6 @@
       ]
     },
     {
-      "repo": "taskdeskdev/taskdesk",
-      "slug": "taskdeskdev--taskdesk",
-      "lastCommitAt": "2026-12-14T09:38:41Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true
-      },
-      "goodFirstIssueCount": 3,
-      "issues": [
-        {
-          "number": 600,
-          "title": "One shared \"N min ago\" helper instead of three private copies",
-          "url": "https://github.com/taskdeskdev/taskdesk/issues/600",
-          "kind": "good first issue",
-          "createdAt": "2026-12-08T16:20:57Z",
-          "comments": 2
-        },
-        {
-          "number": 257,
-          "title": "Accessibility pass: pause control for the website animation, keyboard and screen reader check of the cards",
-          "url": "https://github.com/taskdeskdev/taskdesk/issues/257",
-          "kind": "good first issue",
-          "createdAt": "2026-12-07T10:20:52Z",
-          "comments": 2
-        },
-        {
-          "number": 1332,
-          "title": "Server setup: watch page says \"The user data for DigitalOcean\" when Hetzner was picked",
-          "url": "https://github.com/taskdeskdev/taskdesk/issues/1332",
-          "kind": "help wanted",
-          "createdAt": "2026-12-11T01:05:23Z",
-          "comments": 2
-        }
-      ]
-    },
-    {
       "repo": "Human-Cognome-Project/human-cognome-project",
       "slug": "human-cognome-project--human-cognome-project",
       "lastCommitAt": "2026-12-11T13:18:26Z",
@@ -119,29 +83,9 @@
       ]
     },
     {
-      "repo": "c2siorg/tensormap",
-      "slug": "c2siorg--tensormap",
-      "lastCommitAt": "2026-12-14T09:44:00Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 268,
-          "title": "[Bug] _map_template raises KeyError on an unrecognised problem type",
-          "url": "https://github.com/c2siorg/tensormap/issues/268",
-          "kind": "good first issue",
-          "createdAt": "2026-03-27T06:28:49Z",
-          "comments": 3
-        }
-      ]
-    },
-    {
-      "repo": "tensorpass/aiconnect",
-      "slug": "tensorpass--aiconnect",
-      "lastCommitAt": "2026-12-14T09:40:36Z",
+      "repo": "libretro/beetle-psx-libretro",
+      "slug": "libretro--beetle-psx-libretro",
+      "lastCommitAt": "2026-12-14T09:51:44Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true
@@ -149,43 +93,19 @@
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 322,
-          "title": "WebMCP 1: register a ToolSource's tools through document.modelContext",
-          "url": "https://github.com/tensorpass/aiconnect/issues/322",
+          "number": 413,
+          "title": "[RHI] [OpenGL] Feature - Hazard tracking",
+          "url": "https://github.com/libretro/beetle-psx-libretro/issues/413",
           "kind": "help wanted",
-          "createdAt": "2026-12-12T16:56:30Z",
-          "comments": 2
-        },
-        {
-          "number": 314,
-          "title": "Tool approval 2: the approval policy and its pure decision order",
-          "url": "https://github.com/tensorpass/aiconnect/issues/314",
-          "kind": "help wanted",
-          "createdAt": "2026-12-12T16:56:07Z",
+          "createdAt": "2018-08-28T12:24:26Z",
           "comments": 3
         },
         {
-          "number": 315,
-          "title": "Tool approval 3: the approval gate in the conversation loop",
-          "url": "https://github.com/tensorpass/aiconnect/issues/315",
+          "number": 414,
+          "title": "[RHI] [OpenGL] Feature - Render pass batching",
+          "url": "https://github.com/libretro/beetle-psx-libretro/issues/414",
           "kind": "help wanted",
-          "createdAt": "2026-12-12T16:56:09Z",
-          "comments": 1
-        },
-        {
-          "number": 325,
-          "title": "WebMCP 4: demo, end to end test and docs",
-          "url": "https://github.com/tensorpass/aiconnect/issues/325",
-          "kind": "help wanted",
-          "createdAt": "2026-12-12T16:56:38Z",
-          "comments": 0
-        },
-        {
-          "number": 324,
-          "title": "WebMCP 3: the webmcp prop on the modules and attribute on the elements",
-          "url": "https://github.com/tensorpass/aiconnect/issues/324",
-          "kind": "help wanted",
-          "createdAt": "2026-12-12T16:56:35Z",
+          "createdAt": "2018-08-28T12:25:43Z",
           "comments": 0
         }
       ]
@@ -348,59 +268,205 @@
       ]
     },
     {
-      "repo": "nowledge-co/hawdb",
-      "slug": "nowledge-co--hawdb",
-      "lastCommitAt": "2026-12-14T09:17:01Z",
+      "repo": "jianghailong-xy/orbit",
+      "slug": "jianghailong-xy--orbit",
+      "lastCommitAt": "2026-12-14T09:42:43Z",
       "signals": {
-        "outsidePRsMerged": 14,
+        "outsidePRsMerged": 18,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 3,
+      "goodFirstIssueCount": 5,
       "issues": [
         {
-          "number": 2330,
-          "title": "integration on rig: the lovely rust agent",
-          "url": "https://github.com/nowledge-co/hawdb/issues/2330",
+          "number": 161,
+          "title": "docs: add a deployment secret-rotation runbook",
+          "url": "https://github.com/jianghailong-xy/orbit/issues/161",
           "kind": "good first issue",
-          "createdAt": "2026-12-10T08:25:53Z",
+          "createdAt": "2026-11-13T15:57:36Z",
+          "comments": 1
+        },
+        {
+          "number": 164,
+          "title": "docs: add a runner error-message index",
+          "url": "https://github.com/jianghailong-xy/orbit/issues/164",
+          "kind": "good first issue",
+          "createdAt": "2026-11-13T15:57:46Z",
           "comments": 0
         },
         {
-          "number": 1478,
-          "title": "plan-cypher: EXPLAIN for VectorIndexScan always prints metric=cosine",
-          "url": "https://github.com/nowledge-co/hawdb/issues/1478",
+          "number": 163,
+          "title": "docs: add an end-to-end first-contribution walkthrough",
+          "url": "https://github.com/jianghailong-xy/orbit/issues/163",
           "kind": "good first issue",
-          "createdAt": "2026-11-01T19:56:42Z",
+          "createdAt": "2026-11-13T15:57:43Z",
           "comments": 0
         },
         {
-          "number": 1455,
-          "title": "python: expose Database.checkpoint()",
-          "url": "https://github.com/nowledge-co/hawdb/issues/1455",
+          "number": 160,
+          "title": "docs: add a glossary of Orbit terms",
+          "url": "https://github.com/jianghailong-xy/orbit/issues/160",
           "kind": "good first issue",
-          "createdAt": "2026-11-01T05:49:23Z",
+          "createdAt": "2026-11-13T15:57:33Z",
           "comments": 0
         }
       ]
     },
     {
-      "repo": "fastify/fastify-static",
-      "slug": "fastify--fastify-static",
-      "lastCommitAt": "2026-12-14T09:42:29Z",
+      "repo": "sujalmallick/pqc-migration-skill",
+      "slug": "sujalmallick--pqc-migration-skill",
+      "lastCommitAt": "2026-12-14T09:52:13Z",
+      "signals": {
+        "outsidePRsMerged": 15,
+        "outsidePRsCapped": false,
+        "approxKloc": 4
+      },
+      "goodFirstIssueCount": 18,
+      "issues": [
+        {
+          "number": 196,
+          "title": "Scanner misses Java Signature.getInstance('SHA256withECDSA')",
+          "url": "https://github.com/sujalmallick/pqc-migration-skill/issues/196",
+          "kind": "good first issue",
+          "createdAt": "2026-12-11T15:18:55Z",
+          "comments": 1
+        },
+        {
+          "number": 209,
+          "title": "rsa-sign misses PyCryptodome Crypto.Signature.pkcs1_15 and pss",
+          "url": "https://github.com/sujalmallick/pqc-migration-skill/issues/209",
+          "kind": "good first issue",
+          "createdAt": "2026-12-11T15:45:54Z",
+          "comments": 0
+        },
+        {
+          "number": 208,
+          "title": "old-runtime misses EOL Ruby 2.x and PHP 7.x base images",
+          "url": "https://github.com/sujalmallick/pqc-migration-skill/issues/208",
+          "kind": "good first issue",
+          "createdAt": "2026-12-11T15:45:52Z",
+          "comments": 0
+        },
+        {
+          "number": 206,
+          "title": "ecc-keygen misses Java ECGenParameterSpec",
+          "url": "https://github.com/sujalmallick/pqc-migration-skill/issues/206",
+          "kind": "good first issue",
+          "createdAt": "2026-12-11T15:45:43Z",
+          "comments": 0
+        },
+        {
+          "number": 205,
+          "title": "tls-protocols misses Rust rustls::version::TLS12",
+          "url": "https://github.com/sujalmallick/pqc-migration-skill/issues/205",
+          "kind": "good first issue",
+          "createdAt": "2026-12-11T15:45:41Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "ioBroker/create-adapter",
+      "slug": "iobroker--create-adapter",
+      "lastCommitAt": "2026-12-14T09:55:11Z",
       "signals": {
         "outsidePRsMerged": 14,
         "outsidePRsCapped": false,
-        "approxKloc": 7
+        "approxKloc": 18
       },
-      "goodFirstIssueCount": 2,
+      "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 551,
-          "title": "Use built-in glob from `node:fs`",
-          "url": "https://github.com/fastify/fastify-static/issues/551",
+          "number": 1188,
+          "title": "Update react setup to use vite",
+          "url": "https://github.com/ioBroker/create-adapter/issues/1188",
+          "kind": "help wanted",
+          "createdAt": "2025-09-21T08:44:35Z",
+          "comments": 7
+        },
+        {
+          "number": 917,
+          "title": "Code 1 fehlgeschlagen",
+          "url": "https://github.com/ioBroker/create-adapter/issues/917",
+          "kind": "help wanted",
+          "createdAt": "2022-05-20T05:31:12Z",
+          "comments": 6
+        },
+        {
+          "number": 927,
+          "title": "Installation of global packages (dev-server) fails on Linux systems (and probably other systems as well)",
+          "url": "https://github.com/ioBroker/create-adapter/issues/927",
+          "kind": "help wanted",
+          "createdAt": "2022-06-24T10:14:16Z",
+          "comments": 3
+        },
+        {
+          "number": 1073,
+          "title": "automated creation of config file WebStorm to use debugging",
+          "url": "https://github.com/ioBroker/create-adapter/issues/1073",
+          "kind": "help wanted",
+          "createdAt": "2023-11-10T09:43:42Z",
+          "comments": 0
+        },
+        {
+          "number": 940,
+          "title": "adapter-react is deprecated",
+          "url": "https://github.com/ioBroker/create-adapter/issues/940",
+          "kind": "help wanted",
+          "createdAt": "2022-08-07T07:49:30Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
+      "repo": "lehuuchinh/labelint-rust",
+      "slug": "lehuuchinh--labelint-rust",
+      "lastCommitAt": "2026-12-14T09:53:19Z",
+      "signals": {
+        "outsidePRsMerged": 11,
+        "outsidePRsCapped": false,
+        "approxKloc": 23
+      },
+      "goodFirstIssueCount": 12,
+      "issues": [
+        {
+          "number": 172,
+          "title": "Example: labelint as a DVC stage before the training",
+          "url": "https://github.com/lehuuchinh/labelint-rust/issues/172",
           "kind": "good first issue",
-          "createdAt": "2025-12-26T18:30:13Z",
-          "comments": 8
+          "createdAt": "2026-12-14T09:50:02Z",
+          "comments": 0
+        },
+        {
+          "number": 171,
+          "title": "A Kaggle notebook that checks a public dataset",
+          "url": "https://github.com/lehuuchinh/labelint-rust/issues/171",
+          "kind": "good first issue",
+          "createdAt": "2026-12-14T09:49:59Z",
+          "comments": 0
+        },
+        {
+          "number": 170,
+          "title": "Complete the rule names after `rules` and `--allow`",
+          "url": "https://github.com/lehuuchinh/labelint-rust/issues/170",
+          "kind": "good first issue",
+          "createdAt": "2026-12-14T09:28:20Z",
+          "comments": 0
+        },
+        {
+          "number": 156,
+          "title": "Try lint --embed on X-rays, satellite images or other unusual pictures",
+          "url": "https://github.com/lehuuchinh/labelint-rust/issues/156",
+          "kind": "good first issue",
+          "createdAt": "2026-12-12T13:02:47Z",
+          "comments": 0
+        },
+        {
+          "number": 138,
+          "title": "An introduction to labelint in your language",
+          "url": "https://github.com/lehuuchinh/labelint-rust/issues/138",
+          "kind": "good first issue",
+          "createdAt": "2026-12-12T06:26:08Z",
+          "comments": 0
         }
       ]
     },
@@ -465,6 +531,58 @@
           "url": "https://github.com/baipix/baipix/issues/90",
           "kind": "help wanted",
           "createdAt": "2026-09-27T19:15:03Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "krewbot-organization/LocalMuse",
+      "slug": "krewbot-organization--localmuse",
+      "lastCommitAt": "2026-12-14T09:52:10Z",
+      "signals": {
+        "outsidePRsMerged": 9,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 3,
+      "issues": [
+        {
+          "number": 151,
+          "title": "fix(ui): show one \"Free models are busy\" card, not a stack of them",
+          "url": "https://github.com/krewbot-organization/LocalMuse/issues/151",
+          "kind": "good first issue",
+          "createdAt": "2026-12-12T22:26:53Z",
+          "comments": 0
+        },
+        {
+          "number": 150,
+          "title": "fix(mac): Send stays disabled when the message is set through Accessibility",
+          "url": "https://github.com/krewbot-organization/LocalMuse/issues/150",
+          "kind": "good first issue",
+          "createdAt": "2026-12-12T22:26:52Z",
+          "comments": 0
+        },
+        {
+          "number": 158,
+          "title": "feat: Home Screen and desktop widgets (plan first)",
+          "url": "https://github.com/krewbot-organization/LocalMuse/issues/158",
+          "kind": "help wanted",
+          "createdAt": "2026-12-12T23:32:54Z",
+          "comments": 0
+        },
+        {
+          "number": 157,
+          "title": "feat(mac): Shortcuts, Siri and Spotlight actions on the Mac (Ask, New chat)",
+          "url": "https://github.com/krewbot-organization/LocalMuse/issues/157",
+          "kind": "help wanted",
+          "createdAt": "2026-12-12T23:32:53Z",
+          "comments": 0
+        },
+        {
+          "number": 155,
+          "title": "docs: self-host guides for Linux servers, NAS and Raspberry Pi",
+          "url": "https://github.com/krewbot-organization/LocalMuse/issues/155",
+          "kind": "help wanted",
+          "createdAt": "2026-12-12T22:26:58Z",
           "comments": 0
         }
       ]
@@ -642,37 +760,22 @@
       ]
     },
     {
-      "repo": "xopcai/xopc",
-      "slug": "xopcai--xopc",
-      "lastCommitAt": "2026-12-14T09:39:39Z",
+      "repo": "konpeeyush/shifty",
+      "slug": "konpeeyush--shifty",
+      "lastCommitAt": "2026-12-14T09:51:35Z",
       "signals": {
-        "outsidePRsMerged": 2,
-        "outsidePRsCapped": false
+        "outsidePRsMerged": 3,
+        "outsidePRsCapped": false,
+        "approxKloc": 49
       },
-      "goodFirstIssueCount": 3,
+      "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 74,
-          "title": "docs: bring \"What's new\" up to date (currently through v0.0.561)",
-          "url": "https://github.com/xopcai/xopc/issues/74",
-          "kind": "good first issue",
-          "createdAt": "2026-12-14T09:10:30Z",
-          "comments": 0
-        },
-        {
-          "number": 71,
-          "title": "docs: add missing Chinese translations for docs/import.md and docs/chat-charts.md",
-          "url": "https://github.com/xopcai/xopc/issues/71",
-          "kind": "good first issue",
-          "createdAt": "2026-12-14T09:10:27Z",
-          "comments": 0
-        },
-        {
-          "number": 72,
-          "title": "docs: capture the missing P0 screenshots for the desktop first-run guide",
-          "url": "https://github.com/xopcai/xopc/issues/72",
-          "kind": "good first issue",
-          "createdAt": "2026-12-14T09:10:28Z",
+          "number": 19,
+          "title": "Sign and notarise the macOS app and sign the Windows installer",
+          "url": "https://github.com/konpeeyush/shifty/issues/19",
+          "kind": "help wanted",
+          "createdAt": "2026-11-30T07:20:59Z",
           "comments": 0
         }
       ]
@@ -755,53 +858,73 @@
       ]
     },
     {
-      "repo": "ckryptickunal/OpenDesigner",
-      "slug": "ckryptickunal--opendesigner",
-      "lastCommitAt": "2026-12-14T09:39:30Z",
+      "repo": "john-rocky/hf-to-litertlm",
+      "slug": "john-rocky--hf-to-litertlm",
+      "lastCommitAt": "2026-12-14T09:51:19Z",
+      "signals": {
+        "outsidePRsMerged": 1,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 2,
+      "issues": [
+        {
+          "number": 3,
+          "title": "ci: run the TypeScript and Dart reader tests on every PR",
+          "url": "https://github.com/john-rocky/hf-to-litertlm/issues/3",
+          "kind": "good first issue",
+          "createdAt": "2026-09-08T02:49:51Z",
+          "comments": 0
+        },
+        {
+          "number": 1,
+          "title": "readers: Python reference reader for litertlm_manifest.json",
+          "url": "https://github.com/john-rocky/hf-to-litertlm/issues/1",
+          "kind": "good first issue",
+          "createdAt": "2026-09-08T02:49:48Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "Yukthi-Systems/WebMail-UI",
+      "slug": "yukthi-systems--webmail-ui",
+      "lastCommitAt": "2026-12-14T09:49:17Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 8,
+      "goodFirstIssueCount": 4,
       "issues": [
         {
-          "number": 19,
-          "title": "Test how hosts handle the same skill in .agents/skills and .claude/skills",
-          "url": "https://github.com/ckryptickunal/OpenDesigner/issues/19",
+          "number": 5,
+          "title": "[Bug]: Cc/Bcc fields hidden after navigating away from compose and returning, despite containing recipients",
+          "url": "https://github.com/Yukthi-Systems/WebMail-UI/issues/5",
           "kind": "good first issue",
-          "createdAt": "2026-09-23T14:12:40Z",
+          "createdAt": "2026-07-20T15:13:31Z",
           "comments": 0
         },
         {
-          "number": 15,
-          "title": "Benchmark more public design systems (one PR per system)",
-          "url": "https://github.com/ckryptickunal/OpenDesigner/issues/15",
+          "number": 3,
+          "title": "[Bug]: Selected color scheme swatch is hard to distinguish in dark mode",
+          "url": "https://github.com/Yukthi-Systems/WebMail-UI/issues/3",
           "kind": "good first issue",
-          "createdAt": "2026-09-23T14:12:32Z",
+          "createdAt": "2026-07-16T04:40:24Z",
           "comments": 0
         },
         {
-          "number": 12,
-          "title": "Add European and Japanese driving HMI rules to the car device class",
-          "url": "https://github.com/ckryptickunal/OpenDesigner/issues/12",
+          "number": 2,
+          "title": "[Bug]:  Unnecessary vertical scrollbar in fullscreen compose modal",
+          "url": "https://github.com/Yukthi-Systems/WebMail-UI/issues/2",
           "kind": "good first issue",
-          "createdAt": "2026-09-23T14:12:26Z",
+          "createdAt": "2026-07-15T12:49:25Z",
           "comments": 0
         },
         {
-          "number": 7,
-          "title": "Keep Figma's \"Button states\" contrast and focus values out of the defaults",
-          "url": "https://github.com/ckryptickunal/OpenDesigner/issues/7",
+          "number": 1,
+          "title": "[Bug]: Bulk Create Contacts: validation errors shown before user interacts with fields",
+          "url": "https://github.com/Yukthi-Systems/WebMail-UI/issues/1",
           "kind": "good first issue",
-          "createdAt": "2026-09-23T14:12:16Z",
-          "comments": 0
-        },
-        {
-          "number": 6,
-          "title": "Replace WCAG criteria cited from memory with the official texts",
-          "url": "https://github.com/ckryptickunal/OpenDesigner/issues/6",
-          "kind": "good first issue",
-          "createdAt": "2026-09-23T14:12:15Z",
+          "createdAt": "2026-07-15T12:44:22Z",
           "comments": 0
         }
       ]
@@ -836,9 +959,9 @@
       ]
     },
     {
-      "repo": "AliMoharramy/gh-reviewproof",
-      "slug": "alimoharramy--gh-reviewproof",
-      "lastCommitAt": "2026-12-14T06:53:53Z",
+      "repo": "zuiho-kai/bothouse",
+      "slug": "zuiho-kai--bothouse",
+      "lastCommitAt": "2026-12-13T19:14:09Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
@@ -846,80 +969,81 @@
       "goodFirstIssueCount": 3,
       "issues": [
         {
-          "number": 45,
-          "title": "[C23-DOC] Write a verified CLI quickstart and structural report interpretation guide",
-          "url": "https://github.com/AliMoharramy/gh-reviewproof/issues/45",
+          "number": 2305,
+          "title": "[Epic] 桌宠：桌面显示、直播、一张图拆成 Live2D（新人欢迎认领）",
+          "url": "https://github.com/zuiho-kai/bothouse/issues/2305",
           "kind": "good first issue",
-          "createdAt": "2026-12-13T08:08:31Z",
-          "comments": 0
+          "createdAt": "2026-11-27T02:54:11Z",
+          "comments": 8
         },
         {
-          "number": 36,
-          "title": "[C23-FP] Inventory fixture provenance and licensing references",
-          "url": "https://github.com/AliMoharramy/gh-reviewproof/issues/36",
+          "number": 2306,
+          "title": "[Epic] 硬件端 bothouse-iot：表盘皮肤、语音交互、更多板子和传感器（新人欢迎认领）",
+          "url": "https://github.com/zuiho-kai/bothouse/issues/2306",
           "kind": "good first issue",
-          "createdAt": "2026-12-13T08:06:34Z",
-          "comments": 0
+          "createdAt": "2026-11-27T02:54:13Z",
+          "comments": 3
         },
         {
-          "number": 33,
-          "title": "[C22-PD] Document contributor-friendly offline validation on Windows and Linux",
-          "url": "https://github.com/AliMoharramy/gh-reviewproof/issues/33",
-          "kind": "good first issue",
-          "createdAt": "2026-12-13T08:06:30Z",
-          "comments": 0
-        },
-        {
-          "number": 31,
-          "title": "[C22-PV] Verify offline gh extension install and dispatch",
-          "url": "https://github.com/AliMoharramy/gh-reviewproof/issues/31",
+          "number": 3205,
+          "title": "[频道权限 3/5] 操作电脑：有原生走原生，没有的用内置 cua-driver，不抢鼠标键盘",
+          "url": "https://github.com/zuiho-kai/bothouse/issues/3205",
           "kind": "help wanted",
-          "createdAt": "2026-12-13T08:06:27Z",
-          "comments": 2
+          "createdAt": "2026-12-11T07:27:52Z",
+          "comments": 7
         },
         {
-          "number": 32,
-          "title": "[C22-PN] Collect native offline smoke evidence across supported platforms",
-          "url": "https://github.com/AliMoharramy/gh-reviewproof/issues/32",
+          "number": 3204,
+          "title": "[频道权限 2/5] 文件夹围栏：频道绑的文件夹真的拦住，bot 写不到外面",
+          "url": "https://github.com/zuiho-kai/bothouse/issues/3204",
           "kind": "help wanted",
-          "createdAt": "2026-12-13T08:06:28Z",
-          "comments": 0
+          "createdAt": "2026-12-11T07:27:50Z",
+          "comments": 5
+        },
+        {
+          "number": 3206,
+          "title": "[频道权限 4/5] 内置浏览器：bot 能操作网页、带登录态、登录时人能接手",
+          "url": "https://github.com/zuiho-kai/bothouse/issues/3206",
+          "kind": "help wanted",
+          "createdAt": "2026-12-11T07:27:54Z",
+          "comments": 3
         }
       ]
     },
     {
-      "repo": "InauguralSystems/EigenScript",
-      "slug": "inauguralsystems--eigenscript",
-      "lastCommitAt": "2026-12-14T08:48:21Z",
+      "repo": "limxdynamics/awesome-limx",
+      "slug": "limxdynamics--awesome-limx",
+      "lastCommitAt": "2026-12-14T09:54:33Z",
       "signals": {
         "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
+        "outsidePRsCapped": false,
+        "approxKloc": 5
       },
       "goodFirstIssueCount": 3,
       "issues": [
         {
-          "number": 2747,
-          "title": "nightly gate self-tests: the all-rows job ran 80 to 88 of its 90 minutes on five of six green nights and was cancelled at 90 on 12-08",
-          "url": "https://github.com/InauguralSystems/EigenScript/issues/2747",
+          "number": 5,
+          "title": "Translate CONTRIBUTING.md into Japanese and Korean",
+          "url": "https://github.com/limxdynamics/awesome-limx/issues/5",
           "kind": "good first issue",
-          "createdAt": "2026-12-09T12:50:05Z",
-          "comments": 3
+          "createdAt": "2026-12-08T02:49:29Z",
+          "comments": 0
         },
         {
-          "number": 2195,
-          "title": "Calling a misspelled module member says only 'cannot call null'",
-          "url": "https://github.com/InauguralSystems/EigenScript/issues/2195",
+          "number": 4,
+          "title": "Find demo videos for Perception & navigation projects",
+          "url": "https://github.com/limxdynamics/awesome-limx/issues/4",
           "kind": "good first issue",
-          "createdAt": "2026-10-29T21:48:38Z",
-          "comments": 3
+          "createdAt": "2026-12-08T02:48:54Z",
+          "comments": 0
         },
         {
-          "number": 2192,
-          "title": "Remove the toolkit's _ev_flag modifier shim once EigenOS ships bool modifiers (EigenOS#15)",
-          "url": "https://github.com/InauguralSystems/EigenScript/issues/2192",
+          "number": 3,
+          "title": "Find demo videos for Manipulation projects",
+          "url": "https://github.com/limxdynamics/awesome-limx/issues/3",
           "kind": "good first issue",
-          "createdAt": "2026-10-29T21:12:38Z",
-          "comments": 2
+          "createdAt": "2026-12-08T02:48:02Z",
+          "comments": 0
         }
       ]
     },
@@ -1033,46 +1157,31 @@
       ]
     },
     {
-      "repo": "aks129/HealthClawGuardrails",
-      "slug": "aks129--healthclawguardrails",
-      "lastCommitAt": "2026-12-14T09:37:27Z",
+      "repo": "dheid/micropolis",
+      "slug": "dheid--micropolis",
+      "lastCommitAt": "2026-12-14T09:54:00Z",
       "signals": {
         "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
+        "outsidePRsCapped": false,
+        "approxKloc": 35
       },
       "goodFirstIssueCount": 1,
       "issues": [
         {
-          "number": 53,
-          "title": "Labs: broaden the analyte table (TSH, liver panel, vitamin D)",
-          "url": "https://github.com/aks129/HealthClawGuardrails/issues/53",
-          "kind": "good first issue",
-          "createdAt": "2026-07-04T14:24:37Z",
-          "comments": 1
-        },
-        {
-          "number": 62,
-          "title": "Labs: trend/delta interpretation across successive results",
-          "url": "https://github.com/aks129/HealthClawGuardrails/issues/62",
+          "number": 85,
+          "title": "Get every change reviewed by a second person (Scorecard Code-Review)",
+          "url": "https://github.com/dheid/micropolis/issues/85",
           "kind": "help wanted",
-          "createdAt": "2026-07-04T14:26:27Z",
-          "comments": 4
-        },
-        {
-          "number": 184,
-          "title": "🧪 Community test drive — run HealthClaw, tell us what breaks",
-          "url": "https://github.com/aks129/HealthClawGuardrails/issues/184",
-          "kind": "help wanted",
-          "createdAt": "2026-07-21T11:33:23Z",
+          "createdAt": "2026-12-11T22:00:21Z",
           "comments": 0
         },
         {
-          "number": 55,
-          "title": "Quality: complete the CMS165v14 denominator exclusion set",
-          "url": "https://github.com/aks129/HealthClawGuardrails/issues/55",
+          "number": 89,
+          "title": "Grow the contributor community (Scorecard Contributors)",
+          "url": "https://github.com/dheid/micropolis/issues/89",
           "kind": "help wanted",
-          "createdAt": "2026-07-04T14:24:58Z",
-          "comments": 3
+          "createdAt": "2026-12-11T22:00:28Z",
+          "comments": 1
         }
       ]
     },
@@ -1155,27 +1264,6 @@
       ]
     },
     {
-      "repo": "hermes-labs-ai/lintlang",
-      "slug": "hermes-labs-ai--lintlang",
-      "lastCommitAt": "2026-12-14T09:39:28Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false,
-        "approxKloc": 41
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 255,
-          "title": "Add GitLab Code Quality regression coverage for suggestion visibility and stable finding identity",
-          "url": "https://github.com/hermes-labs-ai/lintlang/issues/255",
-          "kind": "good first issue",
-          "createdAt": "2026-12-09T05:29:40Z",
-          "comments": 1
-        }
-      ]
-    },
-    {
       "repo": "Itqan-community/cms-frontend",
       "slug": "itqan-community--cms-frontend",
       "lastCommitAt": "2026-12-09T17:26:23Z",
@@ -1196,9 +1284,9 @@
       ]
     },
     {
-      "repo": "NatronGitHub/openfx-io",
-      "slug": "natrongithub--openfx-io",
-      "lastCommitAt": "2026-12-14T08:47:50Z",
+      "repo": "amdghedy/openBIMstudio",
+      "slug": "amdghedy--openbimstudio",
+      "lastCommitAt": "2026-12-14T09:40:20Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
@@ -1206,40 +1294,12 @@
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 73,
-          "title": "ReadOIIO: decode only the resolution needed (JPEG 2000, JPEG, RAW reduced resolutions as MIP levels)",
-          "url": "https://github.com/NatronGitHub/openfx-io/issues/73",
+          "number": 144,
+          "title": "feat: Expose machine-readable standards packs (JSON schema) for community contributions",
+          "url": "https://github.com/amdghedy/openBIMstudio/issues/144",
           "kind": "help wanted",
-          "createdAt": "2026-11-16T10:57:09Z",
+          "createdAt": "2026-11-03T15:40:17Z",
           "comments": 1
-        },
-        {
-          "number": 76,
-          "title": "WriteFFmpeg: support hardware-accelerated encoders (NVENC, VideoToolbox, QSV, VAAPI)",
-          "url": "https://github.com/NatronGitHub/openfx-io/issues/76",
-          "kind": "help wanted",
-          "createdAt": "2026-11-16T11:04:48Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "bitdan/snap-desk",
-      "slug": "bitdan--snap-desk",
-      "lastCommitAt": "2026-12-14T09:39:58Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 62,
-          "title": "Linux 版本仍在测试适配中",
-          "url": "https://github.com/bitdan/snap-desk/issues/62",
-          "kind": "help wanted",
-          "createdAt": "2026-11-19T07:32:12Z",
-          "comments": 3
         }
       ]
     }
