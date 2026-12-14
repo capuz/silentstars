@@ -146,5 +146,9 @@
   {
     "repo": "rlibre/x4",
     "until": "2027-01-12"
+  },
+  {
+    "repo": "uniqueopensource/unique-sheetreview",
+    "until": "2027-01-13"
   }
 ]
