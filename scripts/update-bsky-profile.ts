@@ -25,6 +25,7 @@ export const DESCRIPTION = [
   '',
   '📬 Weekly roundup → silentstars.dev/weekly',
   '🛠️ Built one? → silentstars.dev/submit',
+  '☕ Support → ko-fi.com/silentstars',
 ].join('\n');
 
 // Rendered by scripts/render-bsky-banner.ts; uploaded only when UPDATE_BANNER=true.
