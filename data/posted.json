@@ -3526,5 +3526,17 @@
       }
     },
     "communityPick": true
+  },
+  {
+    "repo": "jordanxjason08-ironman/Grok-University-CN",
+    "slug": "jordanxjason08-ironman--grok-university-cn",
+    "postedAt": "2026-12-15T17:13:17.542Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4px555wm22y",
+        "postedAt": "2026-12-15T17:13:17.542Z"
+      }
+    },
+    "communityPick": true
   }
 ]
