@@ -158,5 +158,9 @@
   {
     "repo": "agentrail-co/software-factory",
     "until": "2027-01-14"
+  },
+  {
+    "repo": "agentrail-co/agentrail",
+    "until": "2027-01-14"
   }
 ]
