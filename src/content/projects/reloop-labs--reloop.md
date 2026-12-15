@@ -6,8 +6,8 @@ readmeQualityOk: true
 url: "https://github.com/reloop-labs/reloop"
 homepage: "https://reloop.sh"
 language: "TypeScript"
-languages: ["TypeScript"]
-languagePcts: [67]
+languages: ["TypeScript", "Rust"]
+languagePcts: [63, 22]
 topics: ["mailchimp-alternative", "resend-alternative", "self-hosted", "sendgrid-alternative", "smtp", "transactional-email", "bun", "developer-tools", "docker", "email-api"]
 stars: 219
 forks: 44
@@ -17,7 +17,7 @@ watchers: 1
 contributors: 11
 recentReleases: 0
 createdAt: "2025-07-23T17:12:45Z"
-lastCommitAt: "2026-12-15T15:07:31Z"
+lastCommitAt: "2026-12-15T15:46:38Z"
 lastReleaseAt: "2026-08-15T08:14:00Z"
 status: "thriving"
 tags: ["solo_builder", "funded"]

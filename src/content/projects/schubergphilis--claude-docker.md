@@ -6,7 +6,7 @@ readmeQualityOk: true
 url: "https://github.com/schubergphilis/claude-docker"
 language: "Shell"
 languages: ["Shell", "Python"]
-languagePcts: [74, 22]
+languagePcts: [75, 21]
 stars: 10
 forks: 9
 openIssues: 32

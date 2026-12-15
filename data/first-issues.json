@@ -1,58 +1,6 @@
 {
-  "collectedAt": "2026-12-15T15:14:07.303Z",
+  "collectedAt": "2026-12-15T17:06:33.302Z",
   "projects": [
-    {
-      "repo": "stoa-platform/stoa",
-      "slug": "stoa-platform--stoa",
-      "lastCommitAt": "2026-12-15T14:50:22Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true
-      },
-      "goodFirstIssueCount": 12,
-      "issues": [
-        {
-          "number": 1302,
-          "title": "chore: add EditorConfig for consistent formatting across editors",
-          "url": "https://github.com/stoa-platform/stoa/issues/1302",
-          "kind": "good first issue",
-          "createdAt": "2026-03-01T18:17:08Z",
-          "comments": 0
-        },
-        {
-          "number": 1301,
-          "title": "test(api): add unit tests for health router edge cases",
-          "url": "https://github.com/stoa-platform/stoa/issues/1301",
-          "kind": "good first issue",
-          "createdAt": "2026-03-01T18:16:59Z",
-          "comments": 0
-        },
-        {
-          "number": 1296,
-          "title": "docs(api): add docstrings to template gateway adapter mappers",
-          "url": "https://github.com/stoa-platform/stoa/issues/1296",
-          "kind": "good first issue",
-          "createdAt": "2026-03-01T18:16:12Z",
-          "comments": 0
-        },
-        {
-          "number": 1294,
-          "title": "refactor(portal): extract status color mappings to shared constants",
-          "url": "https://github.com/stoa-platform/stoa/issues/1294",
-          "kind": "good first issue",
-          "createdAt": "2026-03-01T18:15:51Z",
-          "comments": 0
-        },
-        {
-          "number": 1293,
-          "title": "docs(portal): add aria-labels to MarketplaceCard icons for screen readers",
-          "url": "https://github.com/stoa-platform/stoa/issues/1293",
-          "kind": "good first issue",
-          "createdAt": "2026-03-01T18:15:44Z",
-          "comments": 0
-        }
-      ]
-    },
     {
       "repo": "Code-Society-Lab/matrixpy",
       "slug": "code-society-lab--matrixpy",
@@ -187,22 +135,30 @@
       ]
     },
     {
-      "repo": "loteran/Arctis-Sound-Manager",
-      "slug": "loteran--arctis-sound-manager",
-      "lastCommitAt": "2026-12-15T15:10:36Z",
+      "repo": "taskdeskdev/taskdesk",
+      "slug": "taskdeskdev--taskdesk",
+      "lastCommitAt": "2026-12-15T16:56:38Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true
       },
-      "goodFirstIssueCount": 0,
+      "goodFirstIssueCount": 1,
       "issues": [
         {
-          "number": 467,
-          "title": "Steam Deck testers wanted: Decky plugin for Game Mode",
-          "url": "https://github.com/loteran/Arctis-Sound-Manager/issues/467",
+          "number": 257,
+          "title": "Accessibility pass: pause control for the website animation, keyboard and screen reader check of the cards",
+          "url": "https://github.com/taskdeskdev/taskdesk/issues/257",
+          "kind": "good first issue",
+          "createdAt": "2026-12-07T10:20:52Z",
+          "comments": 2
+        },
+        {
+          "number": 1332,
+          "title": "Server setup: watch page says \"The user data for DigitalOcean\" when Hetzner was picked",
+          "url": "https://github.com/taskdeskdev/taskdesk/issues/1332",
           "kind": "help wanted",
-          "createdAt": "2026-12-15T12:07:45Z",
-          "comments": 0
+          "createdAt": "2026-12-11T01:05:23Z",
+          "comments": 2
         }
       ]
     },
@@ -348,95 +304,22 @@
       ]
     },
     {
-      "repo": "ysb3996-blip/oops",
-      "slug": "ysb3996-blip--oops",
-      "lastCommitAt": "2026-12-15T15:09:19Z",
+      "repo": "10up/maps-block-apple",
+      "slug": "10up--maps-block-apple",
+      "lastCommitAt": "2026-12-15T17:01:36Z",
       "signals": {
-        "outsidePRsMerged": 16,
+        "outsidePRsMerged": 12,
         "outsidePRsCapped": false,
-        "approxKloc": 8
-      },
-      "goodFirstIssueCount": 18,
-      "issues": [
-        {
-          "number": 164,
-          "title": "Errors: show what the user typed with inspect, so escape sequences do not reach the terminal (unknown command, invalid option, unexpected argument, grep)",
-          "url": "https://github.com/ysb3996-blip/oops/issues/164",
-          "kind": "good first issue",
-          "createdAt": "2026-12-15T14:27:27Z",
-          "comments": 0
-        },
-        {
-          "number": 149,
-          "title": "README: how to update oops, and why to open a new tab afterwards",
-          "url": "https://github.com/ysb3996-blip/oops/issues/149",
-          "kind": "good first issue",
-          "createdAt": "2026-12-12T13:13:37Z",
-          "comments": 2
-        },
-        {
-          "number": 148,
-          "title": "README: how to uninstall oops",
-          "url": "https://github.com/ysb3996-blip/oops/issues/148",
-          "kind": "good first issue",
-          "createdAt": "2026-12-12T13:13:36Z",
-          "comments": 0
-        },
-        {
-          "number": 146,
-          "title": "doctor: say when the clipboard command in the config is not found on PATH",
-          "url": "https://github.com/ysb3996-blip/oops/issues/146",
-          "kind": "good first issue",
-          "createdAt": "2026-12-12T13:13:32Z",
-          "comments": 0
-        },
-        {
-          "number": 145,
-          "title": "Config: suggest the closest key for an unknown key (did you mean clipboard?)",
-          "url": "https://github.com/ysb3996-blip/oops/issues/145",
-          "kind": "good first issue",
-          "createdAt": "2026-12-12T13:13:31Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "mertkayacs/jevalt",
-      "slug": "mertkayacs--jevalt",
-      "lastCommitAt": "2026-12-15T15:08:26Z",
-      "signals": {
-        "outsidePRsMerged": 14,
-        "outsidePRsCapped": false,
-        "approxKloc": 13
+        "approxKloc": 2
       },
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 26,
-          "title": "Expose GGUF batch size and GPU layer controls",
-          "url": "https://github.com/mertkayacs/jevalt/issues/26",
+          "number": 253,
+          "title": "Saving credentials from block shows error, creds are saved.",
+          "url": "https://github.com/10up/maps-block-apple/issues/253",
           "kind": "help wanted",
-          "createdAt": "2026-12-11T16:23:06Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "rafaeltonholo/svg-to-compose",
-      "slug": "rafaeltonholo--svg-to-compose",
-      "lastCommitAt": "2026-12-15T15:09:07Z",
-      "signals": {
-        "outsidePRsMerged": 12,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 3,
-      "issues": [
-        {
-          "number": 269,
-          "title": "[Enhancement]: Implement URL source resolution",
-          "url": "https://github.com/rafaeltonholo/svg-to-compose/issues/269",
-          "kind": "good first issue",
-          "createdAt": "2026-03-28T17:10:13Z",
+          "createdAt": "2026-01-04T23:37:26Z",
           "comments": 0
         }
       ]
@@ -515,9 +398,9 @@
       ]
     },
     {
-      "repo": "eitsupi/arf",
-      "slug": "eitsupi--arf",
-      "lastCommitAt": "2026-12-15T15:08:23Z",
+      "repo": "SMTG-Bham/TurboMACE",
+      "slug": "smtg-bham--turbomace",
+      "lastCommitAt": "2026-12-15T16:57:58Z",
       "signals": {
         "outsidePRsMerged": 9,
         "outsidePRsCapped": false
@@ -525,56 +408,80 @@
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 21,
-          "title": "Feature request: Customize Key for Completion Selection",
-          "url": "https://github.com/eitsupi/arf/issues/21",
+          "number": 126,
+          "title": "Feasibility of an Intel GPU (oneAPI/SYCL) backend",
+          "url": "https://github.com/SMTG-Bham/TurboMACE/issues/126",
           "kind": "help wanted",
-          "createdAt": "2026-01-31T15:15:45Z",
-          "comments": 4
+          "createdAt": "2026-11-10T01:21:42Z",
+          "comments": 2
+        },
+        {
+          "number": 206,
+          "title": "AMD/HIP: qualify additional Instinct architectures beyond MI210",
+          "url": "https://github.com/SMTG-Bham/TurboMACE/issues/206",
+          "kind": "help wanted",
+          "createdAt": "2026-11-11T18:58:41Z",
+          "comments": 2
+        },
+        {
+          "number": 199,
+          "title": "AMD/HIP: Validate the Radeon HIP build on real hardware",
+          "url": "https://github.com/SMTG-Bham/TurboMACE/issues/199",
+          "kind": "help wanted",
+          "createdAt": "2026-11-11T18:57:43Z",
+          "comments": 2
         }
       ]
     },
     {
-      "repo": "qgis/QGIS-Website",
-      "slug": "qgis--qgis-website",
-      "lastCommitAt": "2026-12-15T15:04:56Z",
+      "repo": "skunal3318/Ramp-Autonomy",
+      "slug": "skunal3318--ramp-autonomy",
+      "lastCommitAt": "2026-12-15T17:01:38Z",
       "signals": {
         "outsidePRsMerged": 8,
         "outsidePRsCapped": false,
-        "approxKloc": 14
+        "approxKloc": 35
       },
-      "goodFirstIssueCount": 6,
+      "goodFirstIssueCount": 2,
       "issues": [
         {
-          "number": 1097,
-          "title": "MrSID and ECW format are not available for QGIS provided by macOS installers",
-          "url": "https://github.com/qgis/QGIS-Website/issues/1097",
+          "number": 1,
+          "title": "Report the real-time factor your machine sustains",
+          "url": "https://github.com/skunal3318/Ramp-Autonomy/issues/1",
           "kind": "good first issue",
-          "createdAt": "2026-09-08T22:08:30Z",
-          "comments": 2
-        },
-        {
-          "number": 938,
-          "title": "QGIS Debian/Ubuntu Installation unnecessary step",
-          "url": "https://github.com/qgis/QGIS-Website/issues/938",
-          "kind": "good first issue",
-          "createdAt": "2026-03-30T14:51:56Z",
-          "comments": 2
-        },
-        {
-          "number": 937,
-          "title": "Missing feature in Changelog for QGIS 3.44",
-          "url": "https://github.com/qgis/QGIS-Website/issues/937",
-          "kind": "good first issue",
-          "createdAt": "2026-03-29T08:28:36Z",
+          "createdAt": "2026-11-22T12:30:13Z",
           "comments": 0
         },
         {
-          "number": 918,
-          "title": "Contributors Present Twice on map",
-          "url": "https://github.com/qgis/QGIS-Website/issues/918",
+          "number": 2,
+          "title": "Reproduce a cell from the trusted 7-cell matrix",
+          "url": "https://github.com/skunal3318/Ramp-Autonomy/issues/2",
           "kind": "good first issue",
-          "createdAt": "2026-03-10T12:52:21Z",
+          "createdAt": "2026-11-22T12:30:15Z",
+          "comments": 0
+        },
+        {
+          "number": 5,
+          "title": "Attribute the construction site's real-time factor cost per node: the world itself is free",
+          "url": "https://github.com/skunal3318/Ramp-Autonomy/issues/5",
+          "kind": "help wanted",
+          "createdAt": "2026-11-22T12:31:02Z",
+          "comments": 6
+        },
+        {
+          "number": 9,
+          "title": "MPPI's optimizer is reset on every HALT entry and exit: 80% of all profile pushes",
+          "url": "https://github.com/skunal3318/Ramp-Autonomy/issues/9",
+          "kind": "help wanted",
+          "createdAt": "2026-11-22T12:32:14Z",
+          "comments": 2
+        },
+        {
+          "number": 4,
+          "title": "Add a liveness check for cmd_vel_watchdog_node",
+          "url": "https://github.com/skunal3318/Ramp-Autonomy/issues/4",
+          "kind": "help wanted",
+          "createdAt": "2026-11-22T12:30:38Z",
           "comments": 5
         }
       ]
@@ -626,7 +533,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-15T15:06:54Z",
+      "lastCommitAt": "2026-12-15T16:38:14Z",
       "signals": {
         "outsidePRsMerged": 6,
         "outsidePRsCapped": false
@@ -646,7 +553,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-15T15:06:54Z",
+      "lastCommitAt": "2026-12-15T16:38:14Z",
       "signals": {
         "outsidePRsMerged": 6,
         "outsidePRsCapped": false
@@ -744,54 +651,47 @@
       ]
     },
     {
-      "repo": "roeehrl/hopsesh",
-      "slug": "roeehrl--hopsesh",
-      "lastCommitAt": "2026-12-15T15:08:33Z",
+      "repo": "Poushali-02/seedreach",
+      "slug": "poushali-02--seedreach",
+      "lastCommitAt": "2026-12-15T16:59:22Z",
       "signals": {
         "outsidePRsMerged": 2,
-        "outsidePRsCapped": false
+        "outsidePRsCapped": false,
+        "approxKloc": 11
       },
       "goodFirstIssueCount": 4,
       "issues": [
         {
-          "number": 5,
-          "title": "doctor: report whether the tailscale CLI is available",
-          "url": "https://github.com/roeehrl/hopsesh/issues/5",
+          "number": 81,
+          "title": "Evals: save each company's answers in live runs",
+          "url": "https://github.com/Poushali-02/seedreach/issues/81",
           "kind": "good first issue",
-          "createdAt": "2026-10-02T13:24:38Z",
+          "createdAt": "2026-11-15T16:49:41Z",
+          "comments": 1
+        },
+        {
+          "number": 82,
+          "title": "Add an Internshala job-alert parser",
+          "url": "https://github.com/Poushali-02/seedreach/issues/82",
+          "kind": "good first issue",
+          "createdAt": "2026-11-15T16:49:44Z",
+          "comments": 4
+        },
+        {
+          "number": 80,
+          "title": "Don't permanently skip a company whose website was temporarily down",
+          "url": "https://github.com/Poushali-02/seedreach/issues/80",
+          "kind": "good first issue",
+          "createdAt": "2026-11-15T16:49:38Z",
           "comments": 0
         },
         {
-          "number": 3,
-          "title": "ls: add --since to show only recently active sessions",
-          "url": "https://github.com/roeehrl/hopsesh/issues/3",
+          "number": 15,
+          "title": "Use Product Hunt's official API instead of scraping",
+          "url": "https://github.com/Poushali-02/seedreach/issues/15",
           "kind": "good first issue",
-          "createdAt": "2026-10-02T13:24:35Z",
-          "comments": 0
-        },
-        {
-          "number": 2,
-          "title": "TUI search: also match branch names",
-          "url": "https://github.com/roeehrl/hopsesh/issues/2",
-          "kind": "good first issue",
-          "createdAt": "2026-10-02T13:24:33Z",
-          "comments": 0
-        },
-        {
-          "number": 1,
-          "title": "TUI: say why a machine is unreachable",
-          "url": "https://github.com/roeehrl/hopsesh/issues/1",
-          "kind": "good first issue",
-          "createdAt": "2026-10-02T13:24:32Z",
-          "comments": 0
-        },
-        {
-          "number": 6,
-          "title": "Help wanted: test hopsesh on Windows",
-          "url": "https://github.com/roeehrl/hopsesh/issues/6",
-          "kind": "help wanted",
-          "createdAt": "2026-10-02T13:24:40Z",
-          "comments": 0
+          "createdAt": "2026-10-31T10:09:51Z",
+          "comments": 2
         }
       ]
     },
@@ -845,6 +745,42 @@
       ]
     },
     {
+      "repo": "AntelopeJS/dms",
+      "slug": "antelopejs--dms",
+      "lastCommitAt": "2026-12-15T15:52:12Z",
+      "signals": {
+        "outsidePRsMerged": 1,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 3,
+      "issues": [
+        {
+          "number": 1255,
+          "title": "fix(ui): name the file field's remove buttons for screen readers",
+          "url": "https://github.com/AntelopeJS/dms/issues/1255",
+          "kind": "good first issue",
+          "createdAt": "2026-11-24T15:48:48Z",
+          "comments": 0
+        },
+        {
+          "number": 1254,
+          "title": "feat(layout): add a copy button to the rebuild command in the module store banner",
+          "url": "https://github.com/AntelopeJS/dms/issues/1254",
+          "kind": "good first issue",
+          "createdAt": "2026-11-24T15:48:46Z",
+          "comments": 0
+        },
+        {
+          "number": 1253,
+          "title": "feat(layout): add a copy button to a store module's npm package name",
+          "url": "https://github.com/AntelopeJS/dms/issues/1253",
+          "kind": "good first issue",
+          "createdAt": "2026-11-24T15:48:44Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
       "repo": "HuggingMath/theorem-os-harness",
       "slug": "huggingmath--theorem-os-harness",
       "lastCommitAt": "2026-12-15T11:10:18Z",
@@ -901,106 +837,125 @@
       ]
     },
     {
-      "repo": "hffgzktbcc-blip/ounce-core",
-      "slug": "hffgzktbcc-blip--ounce-core",
-      "lastCommitAt": "2026-12-15T15:09:04Z",
+      "repo": "PerFermat/KMySync",
+      "slug": "perfermat--kmysync",
+      "lastCommitAt": "2026-12-15T16:58:54Z",
       "signals": {
-        "outsidePRsMerged": 0,
+        "outsidePRsMerged": 1,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 50,
+      "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 901,
-          "title": "docs: add a troubleshooting section to docs/ACTION.md",
-          "url": "https://github.com/hffgzktbcc-blip/ounce-core/issues/901",
-          "kind": "good first issue",
-          "createdAt": "2026-12-07T11:31:04Z",
-          "comments": 0
-        },
-        {
-          "number": 902,
-          "title": "Add an examples/ folder with a hello-world you can run",
-          "url": "https://github.com/hffgzktbcc-blip/ounce-core/issues/902",
-          "kind": "good first issue",
-          "createdAt": "2026-12-07T11:31:06Z",
-          "comments": 0
-        },
-        {
-          "number": 903,
-          "title": "README: add badges for the new workflows",
-          "url": "https://github.com/hffgzktbcc-blip/ounce-core/issues/903",
-          "kind": "good first issue",
-          "createdAt": "2026-12-07T11:31:08Z",
-          "comments": 0
-        },
-        {
-          "number": 904,
-          "title": "docs: walk through posting a reproducibility receipt",
-          "url": "https://github.com/hffgzktbcc-blip/ounce-core/issues/904",
-          "kind": "good first issue",
-          "createdAt": "2026-12-07T11:31:10Z",
-          "comments": 0
-        },
-        {
-          "number": 940,
-          "title": "docs: malware advisory has no repo link and contradicts official binaries",
-          "url": "https://github.com/hffgzktbcc-blip/ounce-core/issues/940",
-          "kind": "good first issue",
-          "createdAt": "2026-12-07T18:25:47Z",
+          "number": 8,
+          "title": "Securities bookings: what works, what doesn't — and how the PDF recognition works",
+          "url": "https://github.com/PerFermat/KMySync/issues/8",
+          "kind": "help wanted",
+          "createdAt": "2026-09-05T12:08:08Z",
           "comments": 0
         }
       ]
     },
     {
-      "repo": "EschatiaLabs/localdive",
-      "slug": "eschatialabs--localdive",
-      "lastCommitAt": "2026-12-15T15:04:24Z",
+      "repo": "GlassworksHQ/glassworks",
+      "slug": "glassworkshq--glassworks",
+      "lastCommitAt": "2026-12-15T16:54:35Z",
       "signals": {
         "outsidePRsMerged": 0,
-        "outsidePRsCapped": false,
-        "approxKloc": 18
+        "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 20,
+      "goodFirstIssueCount": 12,
       "issues": [
         {
-          "number": 45,
-          "title": "Review the Arabic, Kiswahili, Hindi and Bengali README translations",
-          "url": "https://github.com/EschatiaLabs/localdive/issues/45",
+          "number": 2112,
+          "title": "Camera pane: stop publishing a camera that never opens (phantom cameras, first step)",
+          "url": "https://github.com/GlassworksHQ/glassworks/issues/2112",
           "kind": "good first issue",
-          "createdAt": "2026-12-15T12:38:13Z",
-          "comments": 1
-        },
-        {
-          "number": 47,
-          "title": "Collect Windows field reports across DPI, audio and privilege levels",
-          "url": "https://github.com/EschatiaLabs/localdive/issues/47",
-          "kind": "good first issue",
-          "createdAt": "2026-12-15T12:38:13Z",
+          "createdAt": "2026-12-12T20:32:51Z",
           "comments": 0
         },
         {
-          "number": 49,
-          "title": "Review the Turkish and German README translations",
-          "url": "https://github.com/EschatiaLabs/localdive/issues/49",
+          "number": 2108,
+          "title": "esphome-api: send the project name and version",
+          "url": "https://github.com/GlassworksHQ/glassworks/issues/2108",
           "kind": "good first issue",
-          "createdAt": "2026-12-15T12:38:13Z",
+          "createdAt": "2026-12-12T20:30:42Z",
           "comments": 0
         },
         {
-          "number": 46,
-          "title": "Review the Spanish, French and Brazilian Portuguese README translations",
-          "url": "https://github.com/EschatiaLabs/localdive/issues/46",
+          "number": 2106,
+          "title": "esphome-api: the siren entity",
+          "url": "https://github.com/GlassworksHQ/glassworks/issues/2106",
           "kind": "good first issue",
-          "createdAt": "2026-12-15T12:38:13Z",
+          "createdAt": "2026-12-12T20:30:39Z",
           "comments": 0
         },
         {
-          "number": 42,
-          "title": "Review the Chinese, Japanese and Korean README translations",
-          "url": "https://github.com/EschatiaLabs/localdive/issues/42",
+          "number": 2105,
+          "title": "esphome-api: the datetime entity",
+          "url": "https://github.com/GlassworksHQ/glassworks/issues/2105",
           "kind": "good first issue",
-          "createdAt": "2026-12-15T12:38:13Z",
+          "createdAt": "2026-12-12T20:30:37Z",
+          "comments": 0
+        },
+        {
+          "number": 2104,
+          "title": "esphome-api: the time entity",
+          "url": "https://github.com/GlassworksHQ/glassworks/issues/2104",
+          "kind": "good first issue",
+          "createdAt": "2026-12-12T20:30:36Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "ambujone/frugl",
+      "slug": "ambujone--frugl",
+      "lastCommitAt": "2026-12-15T17:00:58Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 5,
+      "issues": [
+        {
+          "number": 60,
+          "title": "Make the MPS tests follow `FRUGL_REQUIRE_TOOLS=1`",
+          "url": "https://github.com/ambujone/frugl/issues/60",
+          "kind": "good first issue",
+          "createdAt": "2026-12-07T14:27:52Z",
+          "comments": 0
+        },
+        {
+          "number": 59,
+          "title": "Build each CUDA training step once per test",
+          "url": "https://github.com/ambujone/frugl/issues/59",
+          "kind": "good first issue",
+          "createdAt": "2026-12-07T14:27:49Z",
+          "comments": 0
+        },
+        {
+          "number": 58,
+          "title": "Build each Metal training step once per test",
+          "url": "https://github.com/ambujone/frugl/issues/58",
+          "kind": "good first issue",
+          "createdAt": "2026-12-07T14:27:47Z",
+          "comments": 0
+        },
+        {
+          "number": 57,
+          "title": "Reject tensors whose size overflows",
+          "url": "https://github.com/ambujone/frugl/issues/57",
+          "kind": "good first issue",
+          "createdAt": "2026-12-07T14:27:44Z",
+          "comments": 0
+        },
+        {
+          "number": 56,
+          "title": "Let `frugl plan` plan for Metal and CUDA",
+          "url": "https://github.com/ambujone/frugl/issues/56",
+          "kind": "good first issue",
+          "createdAt": "2026-12-07T14:27:42Z",
           "comments": 0
         }
       ]
@@ -1087,6 +1042,34 @@
           "kind": "good first issue",
           "createdAt": "2026-11-26T05:49:29Z",
           "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "mizchi/zust",
+      "slug": "mizchi--zust",
+      "lastCommitAt": "2026-12-15T16:59:55Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 2,
+      "issues": [
+        {
+          "number": 1289,
+          "title": "parses_like_syn counts the `let` that a destructuring assignment lowers to, so zust's own sources cannot use the form",
+          "url": "https://github.com/mizchi/zust/issues/1289",
+          "kind": "good first issue",
+          "createdAt": "2026-12-07T08:21:12Z",
+          "comments": 1
+        },
+        {
+          "number": 245,
+          "title": "E0080 in constants: a constant that reads a failing constant in an untaken branch reports its own error too",
+          "url": "https://github.com/mizchi/zust/issues/245",
+          "kind": "good first issue",
+          "createdAt": "2026-11-26T11:32:54Z",
+          "comments": 2
         }
       ]
     },
@@ -1206,54 +1189,43 @@
       ]
     },
     {
-      "repo": "bfxh/trit",
-      "slug": "bfxh--trit",
-      "lastCommitAt": "2026-12-15T14:59:17Z",
+      "repo": "StuDevLabs/mutato",
+      "slug": "studevlabs--mutato",
+      "lastCommitAt": "2026-12-15T17:01:39Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
       },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 395,
+          "title": "First-run output papercuts: host never printed, a meaningless first-run warning, --help says Mutato.Cli",
+          "url": "https://github.com/StuDevLabs/mutato/issues/395",
+          "kind": "good first issue",
+          "createdAt": "2026-09-13T10:59:12Z",
+          "comments": 2
+        }
+      ]
+    },
+    {
+      "repo": "svetlyobg/Hardening",
+      "slug": "svetlyobg--hardening",
+      "lastCommitAt": "2026-12-15T17:00:02Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false,
+        "approxKloc": 29
+      },
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 1228,
-          "title": "[noise][distributed] 编排与网络层投票/仲裁的独立性假设审计",
-          "url": "https://github.com/bfxh/trit/issues/1228",
+          "number": 15,
+          "title": "Live VM Apply and Rollback verification: Exchange Server",
+          "url": "https://github.com/svetlyobg/Hardening/issues/15",
           "kind": "help wanted",
-          "createdAt": "2026-12-10T17:18:18Z",
+          "createdAt": "2026-12-15T13:58:45Z",
           "comments": 0
-        },
-        {
-          "number": 1227,
-          "title": "[noise][test] 测试预算：独立随机模型下组合测试的收益边界",
-          "url": "https://github.com/bfxh/trit/issues/1227",
-          "kind": "help wanted",
-          "createdAt": "2026-12-10T17:18:16Z",
-          "comments": 0
-        },
-        {
-          "number": 1226,
-          "title": "[noise] 噪声模型登记表：冗余设计先写清独立性假设",
-          "url": "https://github.com/bfxh/trit/issues/1226",
-          "kind": "help wanted",
-          "createdAt": "2026-12-10T17:18:13Z",
-          "comments": 0
-        },
-        {
-          "number": 1206,
-          "title": "[engine][high-compute][parked] 需要强机器的引擎验证清单（不要派给弱机）",
-          "url": "https://github.com/bfxh/trit/issues/1206",
-          "kind": "help wanted",
-          "createdAt": "2026-12-09T19:53:39Z",
-          "comments": 1
-        },
-        {
-          "number": 1207,
-          "title": "[engine][low-compute] 主库 151 个更新的引擎影响审计 + 后续更新值守",
-          "url": "https://github.com/bfxh/trit/issues/1207",
-          "kind": "help wanted",
-          "createdAt": "2026-12-09T19:53:48Z",
-          "comments": 1
         }
       ]
     }

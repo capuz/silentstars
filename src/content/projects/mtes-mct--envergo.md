@@ -14,10 +14,10 @@ openIssues: 0
 closedIssues: 2
 watchers: 1
 contributors: 20
-recentReleases: 5
+recentReleases: 6
 createdAt: "2021-07-05T07:55:49Z"
 lastCommitAt: "2026-12-15T13:03:07Z"
-lastReleaseAt: "2026-12-09T12:32:26Z"
+lastReleaseAt: "2026-12-15T15:45:11Z"
 status: "thriving"
 tags: ["hidden_gem", "legacy_hero", "release_machine", "fork_magnet"]
 healthScore: 99

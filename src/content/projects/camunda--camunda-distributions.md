@@ -17,13 +17,13 @@ watchers: 5
 contributors: 59
 recentReleases: 5
 createdAt: "2024-09-12T15:02:30Z"
-lastCommitAt: "2026-12-15T13:39:43Z"
-lastReleaseAt: "2026-12-15T13:40:17Z"
+lastCommitAt: "2026-12-15T15:22:22Z"
+lastReleaseAt: "2026-12-15T15:23:09Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine", "fork_magnet"]
 healthScore: 98
 undervaluedScore: 75
-maintainers: ["renovate[bot]", "bkenez", "hisImminence"]
+maintainers: ["renovate[bot]", "bkenez", "distro-ci[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/d46aa91c26f02956ed4a51c9370ea1269b5823c9d8401c97574ee5ba45f3145d/camunda/camunda-distributions"
 postedAt: "2026-08-28T15:40:10.930Z"
 ---

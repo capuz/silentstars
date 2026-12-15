@@ -16,12 +16,12 @@ watchers: 7
 contributors: 58
 recentReleases: 0
 createdAt: "2024-10-21T02:01:43Z"
-lastCommitAt: "2026-12-15T06:39:56Z"
+lastCommitAt: "2026-12-15T16:06:21Z"
 status: "thriving"
 tags: ["needs_contributors", "fork_magnet"]
 healthScore: 92
 undervaluedScore: 84
-maintainers: ["rw-jarvis-bot[bot]", "wjf3121", "xuhui-lu"]
+maintainers: ["rw-jarvis-bot[bot]", "wjf3121", "cyliu0"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/875864923/75401980-9a68-47bb-b0d8-4c7874e52b4c"
 postedAt: "2026-10-21T08:55:48.443Z"
 ---

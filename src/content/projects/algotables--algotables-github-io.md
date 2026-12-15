@@ -7,7 +7,7 @@ url: "https://github.com/algotables/algotables.github.io"
 homepage: "https://algotables.github.io"
 language: "JavaScript"
 languages: ["JavaScript"]
-languagePcts: [95]
+languagePcts: [94]
 topics: ["algorand", "blockchain", "defi"]
 stars: 8
 forks: 1
@@ -17,7 +17,7 @@ watchers: 1
 contributors: 3
 recentReleases: 0
 createdAt: "2022-05-20T22:00:21Z"
-lastCommitAt: "2026-12-15T10:59:04Z"
+lastCommitAt: "2026-12-15T17:02:03Z"
 status: "thriving"
 tags: ["solo_builder"]
 healthScore: 100
