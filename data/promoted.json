@@ -154,5 +154,9 @@
   {
     "repo": "uniqueopensource/project-ready",
     "until": "2027-01-13"
+  },
+  {
+    "repo": "agentrail-co/software-factory",
+    "until": "2027-01-14"
   }
 ]
