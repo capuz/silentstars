@@ -3502,5 +3502,17 @@
         "postedAt": "2026-12-14T20:04:36.504Z"
       }
     }
+  },
+  {
+    "repo": "agentrail-co/software-factory",
+    "slug": "agentrail-co--software-factory",
+    "postedAt": "2026-12-15T10:07:14.115Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4p7dc2y772l",
+        "postedAt": "2026-12-15T10:07:14.115Z"
+      }
+    },
+    "communityPick": true
   }
 ]
