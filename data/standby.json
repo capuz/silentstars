@@ -88,5 +88,11 @@
     "issue": 173,
     "since": "2026-12-14",
     "until": "2027-03-14"
+  },
+  {
+    "repo": "Pocketaigc/reddit-automod-precheck-examples",
+    "issue": 176,
+    "since": "2026-12-15",
+    "until": "2027-03-15"
   }
 ]
