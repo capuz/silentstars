@@ -7,7 +7,7 @@ url: "https://github.com/ComicalSoftwares/Antimatter"
 homepage: "https://comicalsoftwares.github.io/Antimatter/"
 language: "Python"
 languages: ["Python"]
-languagePcts: [81]
+languagePcts: [83]
 topics: ["editor", "ide", "lightweight", "lightweight-app", "optimized", "python", "code-edit", "code-editing", "code-editor", "code-editors"]
 stars: 12
 forks: 5
@@ -17,7 +17,7 @@ watchers: 3
 contributors: 4
 recentReleases: 4
 createdAt: "2026-03-29T20:26:23Z"
-lastCommitAt: "2026-12-13T14:57:27Z"
+lastCommitAt: "2026-12-14T20:37:19Z"
 lastReleaseAt: "2026-11-15T13:26:06Z"
 status: "thriving"
 tags: ["solo_builder"]
@@ -39,10 +39,6 @@ postedAt: "2026-12-04T20:06:58.240Z"
 [Discord](https://discord.gg/UubHnUNEc7)
 
 A modern, fast, and responsive Python/Markdown IDE built using **Python and PyQt6**.
-
-> **Important**
->
-> Antimatter is currently in **Maintenance mode**. New PRs that add features will be closed. Only bugfixes will be done.
 
 > **Warning**
 >

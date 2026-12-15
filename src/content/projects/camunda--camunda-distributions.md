@@ -24,7 +24,7 @@ tags: ["solo_builder", "hidden_gem", "release_machine", "fork_magnet"]
 healthScore: 98
 undervaluedScore: 75
 maintainers: ["renovate[bot]", "bkenez", "hisImminence"]
-openGraphImageUrl: "https://opengraph.githubassets.com/5c05fa12c49164bc69f26a43ada3bde96f8860d82e36712978420ba8ac743ccc/camunda/camunda-distributions"
+openGraphImageUrl: "https://opengraph.githubassets.com/d46aa91c26f02956ed4a51c9370ea1269b5823c9d8401c97574ee5ba45f3145d/camunda/camunda-distributions"
 postedAt: "2026-08-28T15:40:10.930Z"
 ---
 

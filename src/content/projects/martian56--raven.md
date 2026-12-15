@@ -7,17 +7,17 @@ url: "https://github.com/martian56/raven"
 homepage: "https://raven.ufazien.com"
 language: "Rust"
 languages: ["Rust"]
-languagePcts: [97]
+languagePcts: [98]
 topics: ["new-programming-language", "programming-language", "compiler", "compiled-language", "concurrency", "cranelift", "garbage-collection", "goroutines", "native-code", "package-manager"]
 stars: 117
 forks: 31
-openIssues: 47
-closedIssues: 523
+openIssues: 33
+closedIssues: 541
 watchers: 2
 contributors: 3
 recentReleases: 0
 createdAt: "2025-04-12T08:49:07Z"
-lastCommitAt: "2026-12-14T19:45:11Z"
+lastCommitAt: "2026-12-14T23:55:38Z"
 lastReleaseAt: "2026-03-31T16:33:14Z"
 status: "thriving"
 tags: ["solo_builder"]

@@ -17,13 +17,13 @@ watchers: 2
 contributors: 28
 recentReleases: 0
 createdAt: "2025-04-01T12:25:32Z"
-lastCommitAt: "2026-10-20T11:11:14Z"
-status: "quiet"
+lastCommitAt: "2026-12-15T08:45:02Z"
+status: "thriving"
 tags: ["hidden_gem", "fork_magnet"]
-healthScore: 75
-undervaluedScore: 67
+healthScore: 94
+undervaluedScore: 69
 maintainers: ["koushik369mondal", "dependabot[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/74eab599f1a15afc9d9f913123e9c2faef48b9a02bc4b888ebf1d8df768f2c2e/koushik369mondal/WanderLust"
+openGraphImageUrl: "https://opengraph.githubassets.com/6f0d7ec7efe71183376297e6d44a5a148635abb3a88cba7e22623e15cadc468e/koushik369mondal/WanderLust"
 discussionCount: 1
 postedAt: "2026-07-14T06:02:00.094Z"
 ---

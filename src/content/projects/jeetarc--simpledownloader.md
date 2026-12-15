@@ -14,14 +14,14 @@ openIssues: 0
 closedIssues: 1
 watchers: 0
 contributors: 1
-recentReleases: 3
+recentReleases: 2
 createdAt: "2026-05-17T17:14:05Z"
 lastCommitAt: "2026-12-14T07:27:04Z"
 lastReleaseAt: "2026-12-07T13:34:38Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 87
-undervaluedScore: 66
+undervaluedScore: 63
 maintainers: ["jeet-012"]
 openGraphImageUrl: "https://opengraph.githubassets.com/122befc782c7fcb7859134a9c21973970a94763c5e3a1aaf9932b2d99b77be62/jeetarc/SimpleDownloader"
 discussionCount: 9

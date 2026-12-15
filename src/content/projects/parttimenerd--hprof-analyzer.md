@@ -9,7 +9,7 @@ language: "Rust"
 languages: ["Rust"]
 languagePcts: [78]
 topics: ["heap-dump-analysis", "java"]
-stars: 9
+stars: 10
 forks: 2
 openIssues: 0
 closedIssues: 1
@@ -17,14 +17,14 @@ watchers: 0
 contributors: 4
 recentReleases: 5
 createdAt: "2026-07-14T09:55:32Z"
-lastCommitAt: "2026-12-11T21:10:51Z"
+lastCommitAt: "2026-12-15T09:02:26Z"
 lastReleaseAt: "2026-12-11T21:20:15Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 98
-undervaluedScore: 66
+healthScore: 99
+undervaluedScore: 65
 maintainers: ["parttimenerd"]
-openGraphImageUrl: "https://opengraph.githubassets.com/c6dce6626876db7fa8f591f67254ce63b2f88d952c664589f365d18a00bb7c57/parttimenerd/hprof-analyzer"
+openGraphImageUrl: "https://opengraph.githubassets.com/d431971471f5673443722db072730947ec886dd2ca96bdec721507a7963128b7/parttimenerd/hprof-analyzer"
 postedAt: "2026-11-09T12:06:47.127Z"
 ---
 

@@ -16,13 +16,13 @@ watchers: 1
 contributors: 16
 recentReleases: 10
 createdAt: "2025-02-03T12:40:15Z"
-lastCommitAt: "2026-12-14T18:42:42Z"
+lastCommitAt: "2026-12-15T09:29:16Z"
 lastReleaseAt: "2026-12-01T19:48:53Z"
 status: "thriving"
 tags: ["hidden_gem", "release_machine", "fork_magnet"]
 healthScore: 95
 undervaluedScore: 83
-maintainers: ["PatrickTobler", "mrosberghaus", "schaier-io"]
+maintainers: ["mrosberghaus", "PatrickTobler", "schaier-io"]
 openGraphImageUrl: "https://opengraph.githubassets.com/c97b79e847b4d4fc96e534dd1b89630e83c51d892047d2bbd61dd096608896d5/masumi-network/sokosumi"
 postedAt: "2026-09-06T08:08:53.944Z"
 ---

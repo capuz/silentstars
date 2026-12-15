@@ -12,7 +12,7 @@ forks: 54
 openIssues: 55
 closedIssues: 138
 watchers: 9
-contributors: 290
+contributors: 291
 recentReleases: 10
 createdAt: "2025-02-20T23:58:56Z"
 lastCommitAt: "2026-12-14T14:54:02Z"

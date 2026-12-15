@@ -8,7 +8,7 @@ homepage: "https://h-lang.dev"
 language: "Ruby"
 languages: ["Ruby"]
 languagePcts: [70]
-topics: ["compiler", "linux", "llvm", "programming-language", "self-hosted", "systems-programming", "windows", "freebsd", "macos"]
+topics: ["compiler", "linux", "llvm", "programming-language", "self-hosted", "systems-programming", "windows", "freebsd", "macos", "ai"]
 stars: 4
 forks: 0
 openIssues: 0
@@ -17,14 +17,15 @@ watchers: 0
 contributors: 1
 recentReleases: 7
 createdAt: "2026-12-01T02:56:35Z"
-lastCommitAt: "2026-12-14T09:42:53Z"
+lastCommitAt: "2026-12-14T22:24:45Z"
 lastReleaseAt: "2026-12-13T07:44:57Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 80
 undervaluedScore: 61
 maintainers: ["buntatoes"]
-openGraphImageUrl: "https://opengraph.githubassets.com/012e7a0feacb1f0e893593284f2df308c6bf64b18c732fe78bf7b8d866781f1a/buntatoes/h-lang"
+openGraphImageUrl: "https://opengraph.githubassets.com/27357eea0d809ca11a29b17d579ab5b09a5babc99b110420003f15a016747e5b/buntatoes/h-lang"
+discussionCount: 0
 promoted: true
 postedAt: "2026-12-11T02:38:24.581Z"
 ---
@@ -35,8 +36,8 @@ postedAt: "2026-12-11T02:38:24.581Z"
 
 The language is **H**. `h-lang` is the name of this repository.
 
-H was originally built for use in my own projects as a **Hybrid** compiled language designed to scale up to high-level application programming and down to low-level systems programming. Its syntax is Ruby-inspired, `nil` is checked before the program runs, and an H-written garbage collector pairs with compile-time `@[nogc]` checks, region-checked `with_arena` scopes, collector-free `--no-gc` builds, and `--freestanding` zero-libc output.
+H is a compiled language with Ruby-inspired syntax, compile-time `nil` safety, and flexible memory control. It compiles ahead of time through LLVM (or C with `--backend c`) and supports garbage-collected application code alongside `@[nogc]` functions, scoped arenas, `--no-gc`, and `--freestanding` builds.
 
 > **Note**
 >
-> **Developer's Note:** Syntax of the "H" Language will be frozen after update 0.4.0, nothing will change from the actual grammar for a very long time going forward. AI was used throughout this project for coding/development.
+> Language syntax is frozen as of `0.4.0`. Main updates ship weekly alongside occasional pre-releases. Also, AI was used throughout development of this project.

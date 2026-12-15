@@ -14,16 +14,17 @@ forks: 1
 openIssues: 0
 closedIssues: 0
 watchers: 0
-contributors: 4
+contributors: 5
 recentReleases: 0
 createdAt: "2025-07-30T16:46:08Z"
-lastCommitAt: "2026-12-14T19:54:36Z"
+lastCommitAt: "2026-12-15T08:06:00Z"
 status: "thriving"
 tags: ["hidden_gem"]
-healthScore: 68
-undervaluedScore: 69
-maintainers: ["ChernegaSergiy", "ChernegaVitaliy"]
-openGraphImageUrl: "https://opengraph.githubassets.com/bae559fa1a441cc379e0e0a5efb63dc6b7b6aedd35f202255041a12b2a7b13ed/xauth-ecosystem/xauth-pmmp"
+healthScore: 78
+undervaluedScore: 80
+maintainers: ["ChernegaSergiy", "ChernegaVitaliy", "claude"]
+openGraphImageUrl: "https://opengraph.githubassets.com/9616491a7ebcf5aa24eff14dc5c6367dce511f336d0ca0356e6303e517107e25/xauth-ecosystem/xauth-pmmp"
+postedAt: "2026-12-14T20:04:36.504Z"
 ---
 
 # XAuth (`xauth-pmmp`)

@@ -21,7 +21,7 @@ lastCommitAt: "2026-11-24T11:57:56Z"
 lastReleaseAt: "2026-06-08T02:49:57Z"
 status: "quiet"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 71
+healthScore: 70
 undervaluedScore: 15
 maintainers: ["SimZhou", "a5632645", "penguinway"]
 openGraphImageUrl: "https://opengraph.githubassets.com/82757dc00651c6e4cc81117e506921270495fd955057f833ed7bddecd4644b0f/SimZhou/vscode-audiolens"

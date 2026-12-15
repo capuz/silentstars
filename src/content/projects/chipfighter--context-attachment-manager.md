@@ -8,15 +8,15 @@ language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [92]
 topics: ["codex", "codex-plugin", "context-management", "mcp", "claude-code", "claude-code-plugin", "ai-agents", "multimodal", "codex-cli", "coding-agent"]
-stars: 851
-forks: 86
+stars: 840
+forks: 85
 openIssues: 1
 closedIssues: 17
 watchers: 1
 contributors: 8
 recentReleases: 10
 createdAt: "2026-09-24T05:00:09Z"
-lastCommitAt: "2026-12-14T07:02:45Z"
+lastCommitAt: "2026-12-15T07:54:17Z"
 lastReleaseAt: "2026-10-21T13:07:33Z"
 status: "thriving"
 tags: ["solo_builder", "release_machine"]

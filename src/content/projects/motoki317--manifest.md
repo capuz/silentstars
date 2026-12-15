@@ -16,7 +16,7 @@ watchers: 0
 contributors: 4
 recentReleases: 0
 createdAt: "2023-04-07T10:50:06Z"
-lastCommitAt: "2026-12-14T08:59:41Z"
+lastCommitAt: "2026-12-15T06:27:34Z"
 status: "thriving"
 tags: []
 healthScore: 98
@@ -28,4 +28,4 @@ postedAt: "2026-08-04T06:15:28.702Z"
 
 # manifest
 
-Argo CD deploys services under [toki317.dev](https://github.com/motoki317/toki317.dev) from `main`. To render an app locally, follow the [quick start](https://github.com/motoki317/manifest/blob/HEAD/.github/guides/local.md). See the [command reference](https://github.com/motoki317/manifest/blob/HEAD/.github/guides/commands.md) for validation and diffs.
+Argo CD deploys services under [toki317.dev](https://github.com/motoki317/toki317.dev) from `main`. To render an app locally, follow the [quick start](https://github.com/motoki317/manifest/blob/HEAD/.github/guides/local.md). See the [command reference](https://github.com/motoki317/manifest/blob/HEAD/.github/guides/commands.md) for validation and diffs, and the [Renovate guide](https://github.com/motoki317/manifest/blob/HEAD/.github/guides/renovate.md) for reviewing and merging Renovate PRs.

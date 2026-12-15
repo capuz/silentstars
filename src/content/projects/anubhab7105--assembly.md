@@ -9,8 +9,8 @@ language: "Python"
 languages: ["Python", "TypeScript"]
 languagePcts: [50, 38]
 topics: ["multi-agent-ai", "open-source", "python", "ai-agents", "fastapi", "llm-orchestration", "nextjs", "typescript"]
-stars: 9
-forks: 10
+stars: 10
+forks: 12
 openIssues: 16
 closedIssues: 60
 watchers: 0
@@ -21,9 +21,9 @@ lastCommitAt: "2026-12-13T17:27:37Z"
 status: "thriving"
 tags: ["needs_contributors", "hidden_gem", "fork_magnet"]
 healthScore: 95
-undervaluedScore: 67
+undervaluedScore: 66
 maintainers: ["anubhab7105", "piyushbaruadebug", "github-actions[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/bb979e0ce5b1ffcefa0edc839c5ff9f89aeb63268997517c3f94a209821f987d/anubhab7105/Assembly"
+openGraphImageUrl: "https://opengraph.githubassets.com/4fc1ae370b9ff828776a6e829ba715aa44dee54709f37bb2458da9f84d73b2ec/anubhab7105/Assembly"
 discussionCount: 1
 postedAt: "2026-11-27T13:08:11.077Z"
 ---

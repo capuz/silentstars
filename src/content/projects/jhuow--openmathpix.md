@@ -1,14 +1,14 @@
 ---
 repo: "JhuoW/OpenMathpix"
 name: "OpenMathpix"
-description: "An open-source alternative to Mathpix Snip Tool. Instantly extract LaTeX, math equations, and text from images and screenshots. | 开源 Mathpix 替代工具，支持公式截图转 LaTeX，请在Releases中下载最新版"
+description: "An open-source alternative to Mathpix Snip Tool. Instantly extract LaTeX, math equations, and text from images and screenshots. | 开源 Mathpix 替代工具，支持公式截图转 LaTeX，在Releases中下载最新版"
 readmeQualityOk: true
 url: "https://github.com/JhuoW/OpenMathpix"
 language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [77]
 topics: ["latex", "mathpix", "mathpix-ocr", "paddleocr", "paddleocr-vl", "paddlepaddle", "mathpix-alternative", "latex-ocr", "latex-ocr-document-ai", "math-ocr"]
-stars: 194
+stars: 222
 forks: 30
 openIssues: 1
 closedIssues: 3
@@ -20,10 +20,10 @@ lastCommitAt: "2026-12-14T06:43:37Z"
 lastReleaseAt: "2026-12-14T06:34:43Z"
 status: "thriving"
 tags: ["solo_builder", "release_machine"]
-healthScore: 83
-undervaluedScore: 31
+healthScore: 82
+undervaluedScore: 30
 maintainers: ["JhuoW"]
-openGraphImageUrl: "https://opengraph.githubassets.com/d6dc89d30f5d030afc1d98a89abddc611c895f9c6095cf73f7420d4d8e4818d0/JhuoW/OpenMathpix"
+openGraphImageUrl: "https://opengraph.githubassets.com/1cdd85056c97a35aa1c5f51f8b2c5381369484e5d039436b0389202bd45bb20a/JhuoW/OpenMathpix"
 postedAt: "2026-11-05T14:14:14.691Z"
 ---
 

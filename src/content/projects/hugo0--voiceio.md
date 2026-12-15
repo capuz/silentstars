@@ -26,7 +26,6 @@ undervaluedScore: 52
 maintainers: ["Hugo0", "abalinda", "ackalker"]
 openGraphImageUrl: "https://opengraph.githubassets.com/fb10669d3c53872aeea0b4224ccb9c27f6787a4b4c84a544b3a17f630c61cf6b/Hugo0/voiceio"
 discussionCount: 1
-promoted: true
 postedAt: "2026-11-15T08:37:20.001Z"
 ---
 

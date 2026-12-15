@@ -18,11 +18,11 @@ watchers: 0
 contributors: 2
 recentReleases: 0
 createdAt: "2026-01-26T02:01:37Z"
-lastCommitAt: "2026-12-14T19:51:43Z"
+lastCommitAt: "2026-12-15T09:58:14Z"
 lastReleaseAt: "2026-09-04T10:31:34Z"
 status: "thriving"
 tags: ["hidden_gem"]
-healthScore: 81
+healthScore: 85
 undervaluedScore: 77
 maintainers: ["cd000242-sudo", "github-actions[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/c6d83ffceff366ca0b3d233ce1b66553ba27619471fdb8053d3188e911744986/cd000242-sudo/naver"
