@@ -11,18 +11,18 @@ languagePcts: [61, 30]
 topics: ["ansible", "mailinabox", "nginx", "postfix", "ubuntu", "wordpress", "email", "github-actions", "mail-in-a-box"]
 stars: 6
 forks: 1
-openIssues: 10
-closedIssues: 274
+openIssues: 8
+closedIssues: 277
 watchers: 1
 contributors: 2
 recentReleases: 0
 createdAt: "2024-06-04T23:55:48Z"
-lastCommitAt: "2026-12-14T22:03:38Z"
+lastCommitAt: "2026-12-15T18:21:15Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 98
-undervaluedScore: 83
-maintainers: ["amedee", "github-actions[bot]", "pre-commit-ci[bot]"]
+healthScore: 99
+undervaluedScore: 84
+maintainers: ["amedee", "github-actions[bot]", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/487d94e3a3216ac531f259458720c586f43570fb4d6c700a32f2ff1c6f3ed611/amedee/ansible-servers"
 postedAt: "2026-10-07T10:37:46.775Z"
 ---

@@ -11,8 +11,8 @@ languagePcts: [70, 30]
 topics: ["csv", "data-quality", "excel", "python"]
 stars: 2
 forks: 0
-openIssues: 1
-closedIssues: 0
+openIssues: 0
+closedIssues: 1
 watchers: 0
 contributors: 1
 recentReleases: 1
@@ -21,8 +21,8 @@ lastCommitAt: "2026-12-11T05:28:12Z"
 lastReleaseAt: "2026-11-26T07:15:29Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 66
-undervaluedScore: 27
+healthScore: 86
+undervaluedScore: 45
 maintainers: ["KPhanindraReddy"]
 openGraphImageUrl: "https://opengraph.githubassets.com/0eaf76220b09ed1dbdd9f5986e87857b6f94ba3fc6ce332074b65d50270ab169/uniqueopensource/unique-sheetreview"
 promoted: true

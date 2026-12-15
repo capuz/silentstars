@@ -7,7 +7,7 @@ url: "https://github.com/downthecrop/2009scape-mirror"
 homepage: "https://gitlab.com/2009scape/2009scape"
 language: "Kotlin"
 languages: ["Kotlin", "Java"]
-languagePcts: [56, 43]
+languagePcts: [57, 43]
 topics: ["2009scape", "mirror", "runescape-server-emulator", "runescape", "kotlin", "osrs", "old-school-runescape", "emulation", "private-server"]
 stars: 13
 forks: 6
@@ -17,12 +17,12 @@ watchers: 1
 contributors: 82
 recentReleases: 0
 createdAt: "2021-08-18T19:03:16Z"
-lastCommitAt: "2026-12-15T17:00:02Z"
+lastCommitAt: "2026-12-15T23:40:02Z"
 status: "thriving"
 tags: ["hidden_gem", "legacy_hero"]
 healthScore: 78
 undervaluedScore: 72
-maintainers: ["sschiea956", "ovenbreado", "saad197"]
+maintainers: ["sschiea956", "ovenbreado", "Magiepie"]
 openGraphImageUrl: "https://opengraph.githubassets.com/ae3850b2ac24ec022d91adf9ec11ed37ba6f6af9598c35dbee5231ef49006aa1/downthecrop/2009scape-mirror"
 postedAt: "2026-12-10T18:56:50.078Z"
 ---

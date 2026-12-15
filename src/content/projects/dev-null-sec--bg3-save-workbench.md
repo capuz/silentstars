@@ -9,7 +9,7 @@ url: "https://github.com/dev-null-sec/bg3-save-workbench"
 homepage: "https://dev-null-sec.github.io/bg3-save-workbench/"
 language: "JavaScript"
 languages: ["JavaScript", "HTML"]
-languagePcts: [59, 31]
+languagePcts: [58, 31]
 topics: ["baldurs-gate-3", "bg3", "game-companion", "honour-mode", "larian", "save-analyzer", "save-inspector", "vue3"]
 stars: 44
 forks: 2
@@ -19,7 +19,7 @@ watchers: 0
 contributors: 2
 recentReleases: 10
 createdAt: "2026-11-27T09:53:00Z"
-lastCommitAt: "2026-12-15T15:54:41Z"
+lastCommitAt: "2026-12-15T19:45:08Z"
 lastReleaseAt: "2026-11-29T10:32:07Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
@@ -31,9 +31,13 @@ promoted: true
 postedAt: "2026-12-05T19:49:39.033Z"
 ---
 
-&nbsp;&nbsp;|&nbsp;&nbsp;
+Import a local <code>.lsv</code> save file (the Windows version supports automatic refresh by pressing <code>F5</code> in-game) to view the current act's equipment collection progress, map locations, quest critical points, long rest story queue, achievement conditions, and four-character build plans.</p>
+
   &nbsp;&nbsp;|&nbsp;&nbsp;
   &nbsp;&nbsp;|&nbsp;&nbsp;
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  &nbsp;&nbsp;·&nbsp;&nbsp;
   &nbsp;&nbsp;·&nbsp;&nbsp;
   &nbsp;&nbsp;·&nbsp;&nbsp;
 
@@ -41,6 +45,6 @@ postedAt: "2026-12-05T19:49:39.033Z"
 
 > **Important**
 >
-> **Honor Mode and Achievements 100% Safe**: This tool performs **strictly offline, read-only parsing** of local `.lsv` save files and game directories. It never injects into the game process, never modifies any game files or writes back to saves, and never triggers the `Modded=True` flag. The Windows version automatically backs up manual checkmarks, gear setups, and anti-spoiler settings to the local `data/user_profile.json`, so clearing the browser cache won't lose records.
+> **Save file safety note**: This tool only reads the contents of `.lsv` save files throughout. It does not modify the game program, write to the game directory or original saves, and will not trigger the `Modded` flag; Honor Mode and vanilla achievements remain fully usable. The Windows local version backs up manual checkmarks, build plans, and anti-spoiler settings in the local `data/user_profile.json`, without relying on browser cache.
 
 ---

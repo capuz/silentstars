@@ -23,7 +23,7 @@ tags: ["solo_builder", "hidden_gem", "fork_magnet"]
 healthScore: 73
 undervaluedScore: 57
 maintainers: ["SN-Abdullah-Al-Noman", "AlfCraft07"]
-openGraphImageUrl: "https://opengraph.githubassets.com/5c5f00dd5b5ad063e48425f55991cf9b18954d8d679f1678c827a9e2bfaf3340/SN-Abdullah-Al-Noman/QuantumROM"
+openGraphImageUrl: "https://opengraph.githubassets.com/636012f6f47833831fb016d2608a0b59905b73e0542fd2c496a5253451d55aa2/SN-Abdullah-Al-Noman/QuantumROM"
 postedAt: "2026-09-19T08:22:57.857Z"
 ---
 

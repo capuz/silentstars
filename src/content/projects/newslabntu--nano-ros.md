@@ -11,18 +11,18 @@ languagePcts: [57]
 topics: ["cortex-m", "cyclonedds", "dds", "embedded", "esp32", "freertos", "micro-ros", "microcontroller", "middleware", "no-std"]
 stars: 20
 forks: 3
-openIssues: 418
-closedIssues: 347
+openIssues: 437
+closedIssues: 354
 watchers: 1
 contributors: 4
 recentReleases: 10
 createdAt: "2026-01-17T09:32:50Z"
-lastCommitAt: "2026-12-15T16:08:33Z"
+lastCommitAt: "2026-12-15T22:34:30Z"
 lastReleaseAt: "2026-11-07T04:08:20Z"
 status: "thriving"
 tags: ["solo_builder", "release_machine"]
 healthScore: 89
-undervaluedScore: 63
+undervaluedScore: 62
 maintainers: ["jerry73204"]
 openGraphImageUrl: "https://opengraph.githubassets.com/533fde060c85a18f697da95b481876d82eb7743c1a46131448ec849cee05b281/NEWSLabNTU/nano-ros"
 postedAt: "2026-11-26T13:11:12.893Z"

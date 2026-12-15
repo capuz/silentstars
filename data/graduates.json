@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-12-15T17:08:50.788Z",
+  "checkedAt": "2026-12-15T23:48:32.552Z",
   "stars": {
-    "0sec-labs/0sec": 1935,
-    "AgnesAI-Labs/agnes-harness": 4571,
-    "autonomous-ai/autonomous-os": 612,
-    "callstackincubator/simlock": 779,
-    "ColinGPT9/clips-studio": 873,
+    "0sec-labs/0sec": 1937,
+    "AgnesAI-Labs/agnes-harness": 4588,
+    "autonomous-ai/autonomous-os": 613,
+    "callstackincubator/simlock": 780,
+    "ColinGPT9/clips-studio": 875,
     "cortex-docs/cortex": 3284,
     "fanyuantaier/wechatauto-replica": 812,
     "farming-labs/farm.js": 1063,
@@ -14,13 +14,13 @@
     "hajisensai/hibiki": 1185,
     "KunoLu/640-skills": 555,
     "LivXue/dsh-plugin-shop": 633,
-    "misakano7545/workbuddy2api-panel": 1944,
+    "misakano7545/workbuddy2api-panel": 1946,
     "OluOlus/ops-agent-controller": 587,
-    "poco-ai/Agentero": 3258,
+    "poco-ai/Agentero": 3259,
     "smartdoca/doca": 690,
-    "TubeLabHQ/youtube-research-skills": 711,
-    "webbrain-one/webbrain": 1894,
-    "wesmar/wsa-next": 2089,
-    "wuyoscar/AISafetyHot-Hub": 2036
+    "TubeLabHQ/youtube-research-skills": 1400,
+    "webbrain-one/webbrain": 1898,
+    "wesmar/wsa-next": 2098,
+    "wuyoscar/AISafetyHot-Hub": 2035
   }
 }

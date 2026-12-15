@@ -1,7 +1,7 @@
 ---
 repo: "Nwokike/proot-distro"
 name: "proot-distro"
-description: "Linux on Android, no root, no Termux: Run Ubuntu, Debian, Alpine, Fedora, Arch, Kali, openSUSE or any Docker image in a rootless container, with a terminal, a real X11 display for desktops and GUI apps."
+description: "Linux on Android, no root. Run rootless Linux containers with terminal, and a real X11 display for desktops and GUI apps"
 readmeQualityOk: true
 url: "https://github.com/Nwokike/proot-distro"
 homepage: "https://play.google.com/store/apps/details?id=ng.kiri.prootdistro"

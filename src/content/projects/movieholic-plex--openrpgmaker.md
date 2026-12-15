@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-15T08:28:29Z"
 lastReleaseAt: "2026-09-24T01:00:10Z"
 status: "thriving"
 tags: ["release_machine"]
-healthScore: 84
+healthScore: 83
 undervaluedScore: 51
 maintainers: ["MovieHolic-Plex", "github-actions[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/1a8c9d23dee25cfdc3740ff21d01345701ede5617102294bcb071876ed3c68a6/MovieHolic-Plex/OpenRPGMaker"

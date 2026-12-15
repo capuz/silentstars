@@ -17,7 +17,7 @@ watchers: 0
 contributors: 5
 recentReleases: 10
 createdAt: "2026-10-28T03:17:03Z"
-lastCommitAt: "2026-12-15T13:05:03Z"
+lastCommitAt: "2026-12-15T21:19:03Z"
 lastReleaseAt: "2026-10-29T02:48:43Z"
 status: "newborn"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine"]
@@ -36,8 +36,12 @@ Run local models (Ollama, vLLM, llama.cpp), cloud APIs, or the Claude, ChatGPT, 
 git clone https://github.com/farena-ai/noetrel && cd noetrel && sudo docker compose up -d
 ```
 
-> **Status:** 6.8.0 — **Longer coding sessions** · Keep working through long coding tasks with shorter tool output and automatic retries when context runs out. [See what changed](#whats-new)
+> **Status:** 6.10.0 — **Coding and verification** · Find related tests as you edit and follow unfinished work after an interruption. [See what changed](#whats-new)
 >
 > See the [latest release](https://github.com/farena-ai/noetrel/releases/latest) for available installers and signing details. [Android](https://play.google.com/store/apps/details?id=com.backstagecoding.sara) · [iPhone](https://github.com/farena-ai/noetrel/blob/HEAD/docs/PHONE.md).
 
 ---
+
+## Why Engineers & Power Users Pick Noetrel
+
+Give a coding task its own conversation and workspace. See which files changed, inspect the commands that ran, and decide when to approve the next action. Use the same server for projects, reminders, documents and personal conversations.

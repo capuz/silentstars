@@ -1,6 +1,59 @@
 {
-  "collectedAt": "2026-12-15T17:06:33.302Z",
+  "collectedAt": "2026-12-15T23:46:15.684Z",
   "projects": [
+    {
+      "repo": "Tallybook-Org/tallybook",
+      "slug": "tallybook-org--tallybook",
+      "lastCommitAt": "2026-12-15T23:39:17Z",
+      "signals": {
+        "outsidePRsMerged": 30,
+        "outsidePRsCapped": true,
+        "approxKloc": 27
+      },
+      "goodFirstIssueCount": 69,
+      "issues": [
+        {
+          "number": 446,
+          "title": "docs(store): add a runnable example for RequestStore.RecordRequest",
+          "url": "https://github.com/Tallybook-Org/tallybook/issues/446",
+          "kind": "good first issue",
+          "createdAt": "2026-12-15T21:38:39Z",
+          "comments": 0
+        },
+        {
+          "number": 445,
+          "title": "docs(store): add a runnable example for Migrate",
+          "url": "https://github.com/Tallybook-Org/tallybook/issues/445",
+          "kind": "good first issue",
+          "createdAt": "2026-12-15T21:38:34Z",
+          "comments": 0
+        },
+        {
+          "number": 444,
+          "title": "docs(stellar): add a runnable example for StatementRegistry.VerifyUsage",
+          "url": "https://github.com/Tallybook-Org/tallybook/issues/444",
+          "kind": "good first issue",
+          "createdAt": "2026-12-15T21:38:28Z",
+          "comments": 0
+        },
+        {
+          "number": 443,
+          "title": "docs(stellar): add a runnable example for StatementRegistry.OpenDispute",
+          "url": "https://github.com/Tallybook-Org/tallybook/issues/443",
+          "kind": "good first issue",
+          "createdAt": "2026-12-15T21:38:23Z",
+          "comments": 0
+        },
+        {
+          "number": 442,
+          "title": "docs(stellar): add a runnable example for StatementRegistry.ListStatements",
+          "url": "https://github.com/Tallybook-Org/tallybook/issues/442",
+          "kind": "good first issue",
+          "createdAt": "2026-12-15T21:38:17Z",
+          "comments": 0
+        }
+      ]
+    },
     {
       "repo": "Code-Society-Lab/matrixpy",
       "slug": "code-society-lab--matrixpy",
@@ -57,13 +110,21 @@
     {
       "repo": "agentrail-co/software-factory",
       "slug": "agentrail-co--software-factory",
-      "lastCommitAt": "2026-12-15T06:16:47Z",
+      "lastCommitAt": "2026-12-15T23:43:10Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true
       },
       "goodFirstIssueCount": 8,
       "issues": [
+        {
+          "number": 102,
+          "title": "Add `factory completion <bash|zsh|fish>` shell completions",
+          "url": "https://github.com/agentrail-co/software-factory/issues/102",
+          "kind": "good first issue",
+          "createdAt": "2026-12-14T02:06:37Z",
+          "comments": 4
+        },
         {
           "number": 96,
           "title": "Add example Gate definitions for Semgrep, Trivy, and dependency license checks",
@@ -89,19 +150,63 @@
           "comments": 2
         },
         {
-          "number": 102,
-          "title": "Add `factory completion <bash|zsh|fish>` shell completions",
-          "url": "https://github.com/agentrail-co/software-factory/issues/102",
-          "kind": "good first issue",
-          "createdAt": "2026-12-14T02:06:37Z",
-          "comments": 2
-        },
-        {
           "number": 95,
           "title": "Add digest-pinned starter offline verifier Dockerfiles for Rust, Java, and Ruby",
           "url": "https://github.com/agentrail-co/software-factory/issues/95",
           "kind": "good first issue",
           "createdAt": "2026-12-13T21:52:28Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "dutchman-cad/dutchman",
+      "slug": "dutchman-cad--dutchman",
+      "lastCommitAt": "2026-12-15T22:00:16Z",
+      "signals": {
+        "outsidePRsMerged": 30,
+        "outsidePRsCapped": true
+      },
+      "goodFirstIssueCount": 7,
+      "issues": [
+        {
+          "number": 844,
+          "title": "Solid Edge: report synchronous-mode parts plainly",
+          "url": "https://github.com/dutchman-cad/dutchman/issues/844",
+          "kind": "good first issue",
+          "createdAt": "2026-11-21T14:26:34Z",
+          "comments": 1
+        },
+        {
+          "number": 843,
+          "title": "Solid Edge: part units and template settings",
+          "url": "https://github.com/dutchman-cad/dutchman/issues/843",
+          "kind": "good first issue",
+          "createdAt": "2026-11-21T14:26:33Z",
+          "comments": 1
+        },
+        {
+          "number": 1570,
+          "title": "Open SketchUp .skp files (tracking; work happens in dutchman-cad/skp)",
+          "url": "https://github.com/dutchman-cad/dutchman/issues/1570",
+          "kind": "help wanted",
+          "createdAt": "2026-12-09T15:29:33Z",
+          "comments": 0
+        },
+        {
+          "number": 866,
+          "title": "SolidWorks support (.sldprt, .sldasm): editable history",
+          "url": "https://github.com/dutchman-cad/dutchman/issues/866",
+          "kind": "help wanted",
+          "createdAt": "2026-11-21T18:59:03Z",
+          "comments": 4
+        },
+        {
+          "number": 893,
+          "title": "Onshape: read .onshape-bundle through cadmpeg and remove Dutchman's in-tree reader",
+          "url": "https://github.com/dutchman-cad/dutchman/issues/893",
+          "kind": "help wanted",
+          "createdAt": "2026-11-22T04:31:16Z",
           "comments": 0
         }
       ]
@@ -131,34 +236,6 @@
           "kind": "good first issue",
           "createdAt": "2026-08-30T19:17:03Z",
           "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "taskdeskdev/taskdesk",
-      "slug": "taskdeskdev--taskdesk",
-      "lastCommitAt": "2026-12-15T16:56:38Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 257,
-          "title": "Accessibility pass: pause control for the website animation, keyboard and screen reader check of the cards",
-          "url": "https://github.com/taskdeskdev/taskdesk/issues/257",
-          "kind": "good first issue",
-          "createdAt": "2026-12-07T10:20:52Z",
-          "comments": 2
-        },
-        {
-          "number": 1332,
-          "title": "Server setup: watch page says \"The user data for DigitalOcean\" when Hetzner was picked",
-          "url": "https://github.com/taskdeskdev/taskdesk/issues/1332",
-          "kind": "help wanted",
-          "createdAt": "2026-12-11T01:05:23Z",
-          "comments": 2
         }
       ]
     },
@@ -215,6 +292,47 @@
       ]
     },
     {
+      "repo": "FiveNine/truekeys",
+      "slug": "fivenine--truekeys",
+      "lastCommitAt": "2026-12-15T23:42:29Z",
+      "signals": {
+        "outsidePRsMerged": 28,
+        "outsidePRsCapped": false,
+        "approxKloc": 27
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 7,
+          "title": "JoySystem mini games aren't controllable at all",
+          "url": "https://github.com/FiveNine/truekeys/issues/7",
+          "kind": "help wanted",
+          "createdAt": "2026-12-07T19:29:41Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
+      "repo": "kubestellar/console-kb",
+      "slug": "kubestellar--console-kb",
+      "lastCommitAt": "2026-12-15T23:45:16Z",
+      "signals": {
+        "outsidePRsMerged": 28,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 4256,
+          "title": "[architect] Gate proposal: never-runs liveness coverage for the scheduled set - the other eleven schedule:-bearing workflows have no detector that notices them stopping (mcp #1636/#1660 shape)",
+          "url": "https://github.com/kubestellar/console-kb/issues/4256",
+          "kind": "help wanted",
+          "createdAt": "2026-12-15T23:03:29Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
       "repo": "eclipse-score/lifecycle",
       "slug": "eclipse-score--lifecycle",
       "lastCommitAt": "2026-12-15T14:18:05Z",
@@ -247,6 +365,162 @@
           "kind": "good first issue",
           "createdAt": "2026-08-06T08:31:01Z",
           "comments": 1
+        }
+      ]
+    },
+    {
+      "repo": "Generous-Corp/pulp",
+      "slug": "generous-corp--pulp",
+      "lastCommitAt": "2026-12-15T22:20:49Z",
+      "signals": {
+        "outsidePRsMerged": 26,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 3040,
+          "title": "Help wanted: run PulpHostBench in your DAW to graduate quirks Speculative → Validated",
+          "url": "https://github.com/Generous-Corp/pulp/issues/3040",
+          "kind": "good first issue",
+          "createdAt": "2026-05-27T03:26:26Z",
+          "comments": 0
+        },
+        {
+          "number": 12414,
+          "title": "test: playback seek production test races its own producer thread",
+          "url": "https://github.com/Generous-Corp/pulp/issues/12414",
+          "kind": "help wanted",
+          "createdAt": "2026-11-16T07:26:20Z",
+          "comments": 3
+        },
+        {
+          "number": 12404,
+          "title": "test: control host preflight reports started after a throwing startup callback",
+          "url": "https://github.com/Generous-Corp/pulp/issues/12404",
+          "kind": "help wanted",
+          "createdAt": "2026-11-16T06:32:41Z",
+          "comments": 0
+        },
+        {
+          "number": 12405,
+          "title": "test: in-process AU scale probe reports the wrong input peak under UBSan",
+          "url": "https://github.com/Generous-Corp/pulp/issues/12405",
+          "kind": "help wanted",
+          "createdAt": "2026-11-16T06:32:43Z",
+          "comments": 0
+        },
+        {
+          "number": 12402,
+          "title": "ci: AddressSanitizer lane exhausts the hosted runner's disk during the SDK-consumer tests",
+          "url": "https://github.com/Generous-Corp/pulp/issues/12402",
+          "kind": "help wanted",
+          "createdAt": "2026-11-16T06:32:35Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "F3-Nation/f3-nation",
+      "slug": "f3-nation--f3-nation",
+      "lastCommitAt": "2026-12-15T23:26:30Z",
+      "signals": {
+        "outsidePRsMerged": 25,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 44,
+      "issues": [
+        {
+          "number": 1540,
+          "title": "fix(map): distinguish same-named AOs in the Move to different AO dropdown",
+          "url": "https://github.com/F3-Nation/f3-nation/issues/1540",
+          "kind": "good first issue",
+          "createdAt": "2026-11-07T12:30:12Z",
+          "comments": 0
+        },
+        {
+          "number": 2102,
+          "title": "Have AI add db:migrate label to PRs",
+          "url": "https://github.com/F3-Nation/f3-nation/issues/2102",
+          "kind": "good first issue",
+          "createdAt": "2026-12-12T16:35:58Z",
+          "comments": 0
+        },
+        {
+          "number": 2096,
+          "title": "Update PostHog API HOST",
+          "url": "https://github.com/F3-Nation/f3-nation/issues/2096",
+          "kind": "good first issue",
+          "createdAt": "2026-12-10T23:42:12Z",
+          "comments": 0
+        },
+        {
+          "number": 2087,
+          "title": "fix(db): keep the local seed from deleting a region's own position that shares a nation position's name",
+          "url": "https://github.com/F3-Nation/f3-nation/issues/2087",
+          "kind": "good first issue",
+          "createdAt": "2026-12-10T12:08:12Z",
+          "comments": 0
+        },
+        {
+          "number": 1763,
+          "title": "bug(slackbot): Calendar Home orders same-day events by creation, not start time",
+          "url": "https://github.com/F3-Nation/f3-nation/issues/1763",
+          "kind": "good first issue",
+          "createdAt": "2026-11-21T14:13:52Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
+      "repo": "wuisabel-gif/MemWhale",
+      "slug": "wuisabel-gif--memwhale",
+      "lastCommitAt": "2026-12-15T23:30:26Z",
+      "signals": {
+        "outsidePRsMerged": 24,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 36,
+      "issues": [
+        {
+          "number": 847,
+          "title": "feat(desktop): add a clear button to the search field",
+          "url": "https://github.com/wuisabel-gif/MemWhale/issues/847",
+          "kind": "good first issue",
+          "createdAt": "2026-12-15T22:07:04Z",
+          "comments": 0
+        },
+        {
+          "number": 846,
+          "title": "feat(desktop): show a loading indicator during memory search",
+          "url": "https://github.com/wuisabel-gif/MemWhale/issues/846",
+          "kind": "good first issue",
+          "createdAt": "2026-12-15T22:07:02Z",
+          "comments": 0
+        },
+        {
+          "number": 844,
+          "title": "fix(desktop): clear stale command history when filters change",
+          "url": "https://github.com/wuisabel-gif/MemWhale/issues/844",
+          "kind": "good first issue",
+          "createdAt": "2026-12-15T22:06:58Z",
+          "comments": 0
+        },
+        {
+          "number": 843,
+          "title": "feat(completions): suggest --json for mw onboard",
+          "url": "https://github.com/wuisabel-gif/MemWhale/issues/843",
+          "kind": "good first issue",
+          "createdAt": "2026-12-15T22:06:56Z",
+          "comments": 0
+        },
+        {
+          "number": 842,
+          "title": "feat(completions): suggest --json for mw recap",
+          "url": "https://github.com/wuisabel-gif/MemWhale/issues/842",
+          "kind": "good first issue",
+          "createdAt": "2026-12-15T22:06:54Z",
+          "comments": 0
         }
       ]
     },
@@ -299,27 +573,6 @@
           "url": "https://github.com/sTUNTOW/openhalal/issues/5",
           "kind": "good first issue",
           "createdAt": "2026-12-11T12:51:29Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "10up/maps-block-apple",
-      "slug": "10up--maps-block-apple",
-      "lastCommitAt": "2026-12-15T17:01:36Z",
-      "signals": {
-        "outsidePRsMerged": 12,
-        "outsidePRsCapped": false,
-        "approxKloc": 2
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 253,
-          "title": "Saving credentials from block shows error, creds are saved.",
-          "url": "https://github.com/10up/maps-block-apple/issues/253",
-          "kind": "help wanted",
-          "createdAt": "2026-01-04T23:37:26Z",
           "comments": 0
         }
       ]
@@ -398,95 +651,6 @@
       ]
     },
     {
-      "repo": "SMTG-Bham/TurboMACE",
-      "slug": "smtg-bham--turbomace",
-      "lastCommitAt": "2026-12-15T16:57:58Z",
-      "signals": {
-        "outsidePRsMerged": 9,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 126,
-          "title": "Feasibility of an Intel GPU (oneAPI/SYCL) backend",
-          "url": "https://github.com/SMTG-Bham/TurboMACE/issues/126",
-          "kind": "help wanted",
-          "createdAt": "2026-11-10T01:21:42Z",
-          "comments": 2
-        },
-        {
-          "number": 206,
-          "title": "AMD/HIP: qualify additional Instinct architectures beyond MI210",
-          "url": "https://github.com/SMTG-Bham/TurboMACE/issues/206",
-          "kind": "help wanted",
-          "createdAt": "2026-11-11T18:58:41Z",
-          "comments": 2
-        },
-        {
-          "number": 199,
-          "title": "AMD/HIP: Validate the Radeon HIP build on real hardware",
-          "url": "https://github.com/SMTG-Bham/TurboMACE/issues/199",
-          "kind": "help wanted",
-          "createdAt": "2026-11-11T18:57:43Z",
-          "comments": 2
-        }
-      ]
-    },
-    {
-      "repo": "skunal3318/Ramp-Autonomy",
-      "slug": "skunal3318--ramp-autonomy",
-      "lastCommitAt": "2026-12-15T17:01:38Z",
-      "signals": {
-        "outsidePRsMerged": 8,
-        "outsidePRsCapped": false,
-        "approxKloc": 35
-      },
-      "goodFirstIssueCount": 2,
-      "issues": [
-        {
-          "number": 1,
-          "title": "Report the real-time factor your machine sustains",
-          "url": "https://github.com/skunal3318/Ramp-Autonomy/issues/1",
-          "kind": "good first issue",
-          "createdAt": "2026-11-22T12:30:13Z",
-          "comments": 0
-        },
-        {
-          "number": 2,
-          "title": "Reproduce a cell from the trusted 7-cell matrix",
-          "url": "https://github.com/skunal3318/Ramp-Autonomy/issues/2",
-          "kind": "good first issue",
-          "createdAt": "2026-11-22T12:30:15Z",
-          "comments": 0
-        },
-        {
-          "number": 5,
-          "title": "Attribute the construction site's real-time factor cost per node: the world itself is free",
-          "url": "https://github.com/skunal3318/Ramp-Autonomy/issues/5",
-          "kind": "help wanted",
-          "createdAt": "2026-11-22T12:31:02Z",
-          "comments": 6
-        },
-        {
-          "number": 9,
-          "title": "MPPI's optimizer is reset on every HALT entry and exit: 80% of all profile pushes",
-          "url": "https://github.com/skunal3318/Ramp-Autonomy/issues/9",
-          "kind": "help wanted",
-          "createdAt": "2026-11-22T12:32:14Z",
-          "comments": 2
-        },
-        {
-          "number": 4,
-          "title": "Add a liveness check for cmd_vel_watchdog_node",
-          "url": "https://github.com/skunal3318/Ramp-Autonomy/issues/4",
-          "kind": "help wanted",
-          "createdAt": "2026-11-22T12:30:38Z",
-          "comments": 5
-        }
-      ]
-    },
-    {
       "repo": "baipix/baipix",
       "slug": "baipix--baipix",
       "lastCommitAt": "2026-12-15T13:09:23Z",
@@ -531,9 +695,45 @@
       ]
     },
     {
+      "repo": "Kalinka-Player/KalinkaPlayer",
+      "slug": "kalinka-player--kalinkaplayer",
+      "lastCommitAt": "2026-12-15T23:41:20Z",
+      "signals": {
+        "outsidePRsMerged": 6,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 3,
+      "issues": [
+        {
+          "number": 218,
+          "title": "dummydevice and musiccast READMEs show the old plugin API",
+          "url": "https://github.com/Kalinka-Player/KalinkaPlayer/issues/218",
+          "kind": "good first issue",
+          "createdAt": "2026-09-28T22:28:49Z",
+          "comments": 0
+        },
+        {
+          "number": 219,
+          "title": "The plugin template generates both the input module and the device stub, whatever plugin_type is chosen",
+          "url": "https://github.com/Kalinka-Player/KalinkaPlayer/issues/219",
+          "kind": "good first issue",
+          "createdAt": "2026-09-28T22:28:50Z",
+          "comments": 0
+        },
+        {
+          "number": 186,
+          "title": "SMB storage tests print four unraisable-exception traces on every run",
+          "url": "https://github.com/Kalinka-Player/KalinkaPlayer/issues/186",
+          "kind": "good first issue",
+          "createdAt": "2026-09-28T12:55:52Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-15T16:38:14Z",
+      "lastCommitAt": "2026-12-15T23:35:43Z",
       "signals": {
         "outsidePRsMerged": 6,
         "outsidePRsCapped": false
@@ -553,7 +753,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-15T16:38:14Z",
+      "lastCommitAt": "2026-12-15T23:35:43Z",
       "signals": {
         "outsidePRsMerged": 6,
         "outsidePRsCapped": false
@@ -567,13 +767,66 @@
           "kind": "help wanted",
           "createdAt": "2026-06-11T04:05:41Z",
           "comments": 3
+        }
+      ]
+    },
+    {
+      "repo": "neul-labs/fast-litellm",
+      "slug": "neul-labs--fast-litellm",
+      "lastCommitAt": "2026-12-15T23:35:43Z",
+      "signals": {
+        "outsidePRsMerged": 5,
+        "outsidePRsCapped": false,
+        "approxKloc": 13
+      },
+      "goodFirstIssueCount": 7,
+      "issues": [
+        {
+          "number": 18,
+          "title": "make format, .flake8 and pyproject still use black/isort/flake8, but CI formats and lints with ruff",
+          "url": "https://github.com/neul-labs/fast-litellm/issues/18",
+          "kind": "good first issue",
+          "createdAt": "2026-12-14T13:48:12Z",
+          "comments": 2
+        },
+        {
+          "number": 38,
+          "title": "Publish a supported-versions policy: which LiteLLM and Python versions each fast-litellm release supports, and for how long",
+          "url": "https://github.com/neul-labs/fast-litellm/issues/38",
+          "kind": "good first issue",
+          "createdAt": "2026-12-15T15:43:51Z",
+          "comments": 0
+        },
+        {
+          "number": 36,
+          "title": "Add an OpenSSF Scorecard workflow and badge, and pin workflow actions to commit SHAs",
+          "url": "https://github.com/neul-labs/fast-litellm/issues/36",
+          "kind": "good first issue",
+          "createdAt": "2026-12-15T15:41:34Z",
+          "comments": 0
+        },
+        {
+          "number": 35,
+          "title": "Content: blog post measuring a LiteLLM proxy with and without fast-litellm",
+          "url": "https://github.com/neul-labs/fast-litellm/issues/35",
+          "kind": "good first issue",
+          "createdAt": "2026-12-15T11:01:18Z",
+          "comments": 0
+        },
+        {
+          "number": 34,
+          "title": "Add AGENTS.md and fix CLAUDE.md commands that point at test files that don't exist",
+          "url": "https://github.com/neul-labs/fast-litellm/issues/34",
+          "kind": "good first issue",
+          "createdAt": "2026-12-15T10:59:59Z",
+          "comments": 0
         }
       ]
     },
     {
       "repo": "farena-ai/noetrel",
       "slug": "farena-ai--noetrel",
-      "lastCommitAt": "2026-12-15T13:05:03Z",
+      "lastCommitAt": "2026-12-15T21:19:03Z",
       "signals": {
         "outsidePRsMerged": 5,
         "outsidePRsCapped": false
@@ -615,6 +868,62 @@
       ]
     },
     {
+      "repo": "bnorthern42/GridLock",
+      "slug": "bnorthern42--gridlock",
+      "lastCommitAt": "2026-12-15T23:36:39Z",
+      "signals": {
+        "outsidePRsMerged": 5,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 42,
+          "title": "GPU Debugging and Accelerator Support",
+          "url": "https://github.com/bnorthern42/GridLock/issues/42",
+          "kind": "help wanted",
+          "createdAt": "2026-12-07T07:13:46Z",
+          "comments": 0
+        },
+        {
+          "number": 32,
+          "title": "[TRACKING] Debugger Backend & MI Compatibility Testing",
+          "url": "https://github.com/bnorthern42/GridLock/issues/32",
+          "kind": "help wanted",
+          "createdAt": "2026-11-24T18:34:48Z",
+          "comments": 1
+        },
+        {
+          "number": 6,
+          "title": "[TRACKING] MPI Implementation Compatibility & Integration Testing",
+          "url": "https://github.com/bnorthern42/GridLock/issues/6",
+          "kind": "help wanted",
+          "createdAt": "2026-06-25T02:16:38Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "swk-tools/threebot",
+      "slug": "swk-tools--threebot",
+      "lastCommitAt": "2026-12-15T23:39:13Z",
+      "signals": {
+        "outsidePRsMerged": 5,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 338,
+          "title": "Top of Threebot is cut off in iOS Home Screen mode on iPhone 17 Pro Max",
+          "url": "https://github.com/swk-tools/threebot/issues/338",
+          "kind": "help wanted",
+          "createdAt": "2026-12-12T08:57:42Z",
+          "comments": 3
+        }
+      ]
+    },
+    {
       "repo": "MeshLive/meshlive-android",
       "slug": "meshlive--meshlive-android",
       "lastCommitAt": "2026-12-12T21:10:45Z",
@@ -651,47 +960,83 @@
       ]
     },
     {
-      "repo": "Poushali-02/seedreach",
-      "slug": "poushali-02--seedreach",
-      "lastCommitAt": "2026-12-15T16:59:22Z",
+      "repo": "ashlrai/phantom",
+      "slug": "ashlrai--phantom",
+      "lastCommitAt": "2026-12-15T23:35:56Z",
       "signals": {
-        "outsidePRsMerged": 2,
-        "outsidePRsCapped": false,
-        "approxKloc": 11
+        "outsidePRsMerged": 3,
+        "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 4,
+      "goodFirstIssueCount": 3,
       "issues": [
         {
-          "number": 81,
-          "title": "Evals: save each company's answers in live runs",
-          "url": "https://github.com/Poushali-02/seedreach/issues/81",
+          "number": 8585,
+          "title": "Point CONTRIBUTING.md at the Code of Conduct and starter-issue searches",
+          "url": "https://github.com/ashlrai/phantom/issues/8585",
           "kind": "good first issue",
-          "createdAt": "2026-11-15T16:49:41Z",
-          "comments": 1
-        },
-        {
-          "number": 82,
-          "title": "Add an Internshala job-alert parser",
-          "url": "https://github.com/Poushali-02/seedreach/issues/82",
-          "kind": "good first issue",
-          "createdAt": "2026-11-15T16:49:44Z",
-          "comments": 4
-        },
-        {
-          "number": 80,
-          "title": "Don't permanently skip a company whose website was temporarily down",
-          "url": "https://github.com/Poushali-02/seedreach/issues/80",
-          "kind": "good first issue",
-          "createdAt": "2026-11-15T16:49:38Z",
+          "createdAt": "2026-11-24T07:40:50Z",
           "comments": 0
         },
         {
-          "number": 15,
-          "title": "Use Product Hunt's official API instead of scraping",
-          "url": "https://github.com/Poushali-02/seedreach/issues/15",
+          "number": 8582,
+          "title": "Add a Good first issue template under .github/ISSUE_TEMPLATE",
+          "url": "https://github.com/ashlrai/phantom/issues/8582",
           "kind": "good first issue",
-          "createdAt": "2026-10-31T10:09:51Z",
-          "comments": 2
+          "createdAt": "2026-11-24T07:40:48Z",
+          "comments": 0
+        },
+        {
+          "number": 8581,
+          "title": "Add an issue-template chooser config with a security contact link",
+          "url": "https://github.com/ashlrai/phantom/issues/8581",
+          "kind": "good first issue",
+          "createdAt": "2026-11-24T07:40:47Z",
+          "comments": 0
+        },
+        {
+          "number": 8584,
+          "title": "Verify and close leftover GitHub milestones M83, M85, M86, and M87",
+          "url": "https://github.com/ashlrai/phantom/issues/8584",
+          "kind": "help wanted",
+          "createdAt": "2026-11-24T07:40:49Z",
+          "comments": 0
+        },
+        {
+          "number": 8583,
+          "title": "phm release notes --repo fails to read published tags that gh can see",
+          "url": "https://github.com/ashlrai/phantom/issues/8583",
+          "kind": "help wanted",
+          "createdAt": "2026-11-24T07:40:48Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "AtharvRaotole/weave",
+      "slug": "atharvraotole--weave",
+      "lastCommitAt": "2026-12-15T23:43:08Z",
+      "signals": {
+        "outsidePRsMerged": 2,
+        "outsidePRsCapped": false,
+        "approxKloc": 48
+      },
+      "goodFirstIssueCount": 3,
+      "issues": [
+        {
+          "number": 41,
+          "title": "Document every static error in docs/language.html",
+          "url": "https://github.com/AtharvRaotole/weave/issues/41",
+          "kind": "good first issue",
+          "createdAt": "2026-11-17T22:51:41Z",
+          "comments": 0
+        },
+        {
+          "number": 44,
+          "title": "Ship official CPython 3.14 wheels",
+          "url": "https://github.com/AtharvRaotole/weave/issues/44",
+          "kind": "help wanted",
+          "createdAt": "2026-11-17T22:52:02Z",
+          "comments": 0
         }
       ]
     },
@@ -724,6 +1069,58 @@
       ]
     },
     {
+      "repo": "velocityzen/Plays",
+      "slug": "velocityzen--plays",
+      "lastCommitAt": "2026-12-15T23:38:06Z",
+      "signals": {
+        "outsidePRsMerged": 2,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 7,
+          "title": "Linux: a window sent to a TV keeps its sound instead of playing through the TV",
+          "url": "https://github.com/velocityzen/Plays/issues/7",
+          "kind": "help wanted",
+          "createdAt": "2026-12-05T00:28:59Z",
+          "comments": 0
+        },
+        {
+          "number": 6,
+          "title": "Linux: show HDR brighter than SDR white on Wayland",
+          "url": "https://github.com/velocityzen/Plays/issues/6",
+          "kind": "help wanted",
+          "createdAt": "2026-12-05T00:04:42Z",
+          "comments": 0
+        },
+        {
+          "number": 5,
+          "title": "Linux: draw VA-API decoded frames without copying them back (DMA-BUF)",
+          "url": "https://github.com/velocityzen/Plays/issues/5",
+          "kind": "help wanted",
+          "createdAt": "2026-12-05T00:04:41Z",
+          "comments": 0
+        },
+        {
+          "number": 4,
+          "title": "Linux: blend a cast's subtitles on the GPU (VA-API and NVENC)",
+          "url": "https://github.com/velocityzen/Plays/issues/4",
+          "kind": "help wanted",
+          "createdAt": "2026-12-05T00:04:40Z",
+          "comments": 0
+        },
+        {
+          "number": 3,
+          "title": "Linux: check casting with real devices",
+          "url": "https://github.com/velocityzen/Plays/issues/3",
+          "kind": "help wanted",
+          "createdAt": "2026-12-05T00:04:38Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
       "repo": "oneydef/EarA-linux",
       "slug": "oneydef--eara-linux",
       "lastCommitAt": "2026-11-25T08:12:24Z",
@@ -745,42 +1142,6 @@
       ]
     },
     {
-      "repo": "AntelopeJS/dms",
-      "slug": "antelopejs--dms",
-      "lastCommitAt": "2026-12-15T15:52:12Z",
-      "signals": {
-        "outsidePRsMerged": 1,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 3,
-      "issues": [
-        {
-          "number": 1255,
-          "title": "fix(ui): name the file field's remove buttons for screen readers",
-          "url": "https://github.com/AntelopeJS/dms/issues/1255",
-          "kind": "good first issue",
-          "createdAt": "2026-11-24T15:48:48Z",
-          "comments": 0
-        },
-        {
-          "number": 1254,
-          "title": "feat(layout): add a copy button to the rebuild command in the module store banner",
-          "url": "https://github.com/AntelopeJS/dms/issues/1254",
-          "kind": "good first issue",
-          "createdAt": "2026-11-24T15:48:46Z",
-          "comments": 0
-        },
-        {
-          "number": 1253,
-          "title": "feat(layout): add a copy button to a store module's npm package name",
-          "url": "https://github.com/AntelopeJS/dms/issues/1253",
-          "kind": "good first issue",
-          "createdAt": "2026-11-24T15:48:44Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "HuggingMath/theorem-os-harness",
       "slug": "huggingmath--theorem-os-harness",
       "lastCommitAt": "2026-12-15T11:10:18Z",
@@ -837,9 +1198,9 @@
       ]
     },
     {
-      "repo": "PerFermat/KMySync",
-      "slug": "perfermat--kmysync",
-      "lastCommitAt": "2026-12-15T16:58:54Z",
+      "repo": "hyrorre/bmz-player",
+      "slug": "hyrorre--bmz-player",
+      "lastCommitAt": "2026-12-15T22:35:49Z",
       "signals": {
         "outsidePRsMerged": 1,
         "outsidePRsCapped": false
@@ -847,116 +1208,12 @@
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 8,
-          "title": "Securities bookings: what works, what doesn't — and how the PDF recognition works",
-          "url": "https://github.com/PerFermat/KMySync/issues/8",
+          "number": 180,
+          "title": "[0.5.4-Windows, Render] Alt-Tabbing back to the game after holding it in the background for a while",
+          "url": "https://github.com/hyrorre/bmz-player/issues/180",
           "kind": "help wanted",
-          "createdAt": "2026-09-05T12:08:08Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "GlassworksHQ/glassworks",
-      "slug": "glassworkshq--glassworks",
-      "lastCommitAt": "2026-12-15T16:54:35Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 12,
-      "issues": [
-        {
-          "number": 2112,
-          "title": "Camera pane: stop publishing a camera that never opens (phantom cameras, first step)",
-          "url": "https://github.com/GlassworksHQ/glassworks/issues/2112",
-          "kind": "good first issue",
-          "createdAt": "2026-12-12T20:32:51Z",
-          "comments": 0
-        },
-        {
-          "number": 2108,
-          "title": "esphome-api: send the project name and version",
-          "url": "https://github.com/GlassworksHQ/glassworks/issues/2108",
-          "kind": "good first issue",
-          "createdAt": "2026-12-12T20:30:42Z",
-          "comments": 0
-        },
-        {
-          "number": 2106,
-          "title": "esphome-api: the siren entity",
-          "url": "https://github.com/GlassworksHQ/glassworks/issues/2106",
-          "kind": "good first issue",
-          "createdAt": "2026-12-12T20:30:39Z",
-          "comments": 0
-        },
-        {
-          "number": 2105,
-          "title": "esphome-api: the datetime entity",
-          "url": "https://github.com/GlassworksHQ/glassworks/issues/2105",
-          "kind": "good first issue",
-          "createdAt": "2026-12-12T20:30:37Z",
-          "comments": 0
-        },
-        {
-          "number": 2104,
-          "title": "esphome-api: the time entity",
-          "url": "https://github.com/GlassworksHQ/glassworks/issues/2104",
-          "kind": "good first issue",
-          "createdAt": "2026-12-12T20:30:36Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "ambujone/frugl",
-      "slug": "ambujone--frugl",
-      "lastCommitAt": "2026-12-15T17:00:58Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 5,
-      "issues": [
-        {
-          "number": 60,
-          "title": "Make the MPS tests follow `FRUGL_REQUIRE_TOOLS=1`",
-          "url": "https://github.com/ambujone/frugl/issues/60",
-          "kind": "good first issue",
-          "createdAt": "2026-12-07T14:27:52Z",
-          "comments": 0
-        },
-        {
-          "number": 59,
-          "title": "Build each CUDA training step once per test",
-          "url": "https://github.com/ambujone/frugl/issues/59",
-          "kind": "good first issue",
-          "createdAt": "2026-12-07T14:27:49Z",
-          "comments": 0
-        },
-        {
-          "number": 58,
-          "title": "Build each Metal training step once per test",
-          "url": "https://github.com/ambujone/frugl/issues/58",
-          "kind": "good first issue",
-          "createdAt": "2026-12-07T14:27:47Z",
-          "comments": 0
-        },
-        {
-          "number": 57,
-          "title": "Reject tensors whose size overflows",
-          "url": "https://github.com/ambujone/frugl/issues/57",
-          "kind": "good first issue",
-          "createdAt": "2026-12-07T14:27:44Z",
-          "comments": 0
-        },
-        {
-          "number": 56,
-          "title": "Let `frugl plan` plan for Metal and CUDA",
-          "url": "https://github.com/ambujone/frugl/issues/56",
-          "kind": "good first issue",
-          "createdAt": "2026-12-07T14:27:42Z",
-          "comments": 0
+          "createdAt": "2026-11-28T13:16:10Z",
+          "comments": 7
         }
       ]
     },
@@ -990,37 +1247,45 @@
       ]
     },
     {
-      "repo": "jenssenc/Zelo",
-      "slug": "jenssenc--zelo",
-      "lastCommitAt": "2026-12-08T02:17:11Z",
+      "repo": "OJamals/fi",
+      "slug": "ojamals--fi",
+      "lastCommitAt": "2026-12-15T23:40:52Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 2,
+      "goodFirstIssueCount": 3,
       "issues": [
         {
-          "number": 6,
-          "title": "[good first issue] Add an English guide for the Tickets admin example / 补充工单后台英文说明",
-          "url": "https://github.com/jenssenc/Zelo/issues/6",
+          "number": 15,
+          "title": "docs: add an installation feedback issue template",
+          "url": "https://github.com/OJamals/fi/issues/15",
           "kind": "good first issue",
-          "createdAt": "2026-11-26T05:50:16Z",
+          "createdAt": "2026-10-18T10:06:07Z",
           "comments": 0
         },
         {
-          "number": 5,
-          "title": "[good first issue] Clarify zero-Core MySQL setup / 补齐零 Core MySQL 配置说明",
-          "url": "https://github.com/jenssenc/Zelo/issues/5",
+          "number": 14,
+          "title": "docs: explain provider failures by sign-in, discovery, and generation stage",
+          "url": "https://github.com/OJamals/fi/issues/14",
           "kind": "good first issue",
-          "createdAt": "2026-11-26T05:49:29Z",
+          "createdAt": "2026-10-18T10:06:07Z",
+          "comments": 0
+        },
+        {
+          "number": 13,
+          "title": "docs: add a first-task walkthrough using a disposable project",
+          "url": "https://github.com/OJamals/fi/issues/13",
+          "kind": "good first issue",
+          "createdAt": "2026-10-18T10:06:06Z",
           "comments": 0
         }
       ]
     },
     {
-      "repo": "jenssenc/Zelo",
-      "slug": "jenssenc--zelo",
-      "lastCommitAt": "2026-12-08T02:17:11Z",
+      "repo": "DIMAAGR/Aether",
+      "slug": "dimaagr--aether",
+      "lastCommitAt": "2026-12-15T23:36:05Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
@@ -1028,48 +1293,142 @@
       "goodFirstIssueCount": 2,
       "issues": [
         {
-          "number": 6,
-          "title": "[good first issue] Add an English guide for the Tickets admin example / 补充工单后台英文说明",
-          "url": "https://github.com/jenssenc/Zelo/issues/6",
+          "number": 123,
+          "title": "Inventory one upstream Bionic case for the differential suite",
+          "url": "https://github.com/DIMAAGR/Aether/issues/123",
           "kind": "good first issue",
-          "createdAt": "2026-11-26T05:50:16Z",
+          "createdAt": "2026-12-07T15:30:18Z",
           "comments": 0
         },
         {
-          "number": 5,
-          "title": "[good first issue] Clarify zero-Core MySQL setup / 补齐零 Core MySQL 配置说明",
-          "url": "https://github.com/jenssenc/Zelo/issues/5",
+          "number": 122,
+          "title": "Document a 16 KiB ELF preflight for contributors",
+          "url": "https://github.com/DIMAAGR/Aether/issues/122",
           "kind": "good first issue",
-          "createdAt": "2026-11-26T05:49:29Z",
+          "createdAt": "2026-12-07T15:30:14Z",
+          "comments": 0
+        },
+        {
+          "number": 44,
+          "title": "AET-041: Select differential cases from ART, Bionic and CTS",
+          "url": "https://github.com/DIMAAGR/Aether/issues/44",
+          "kind": "help wanted",
+          "createdAt": "2026-12-07T15:23:13Z",
           "comments": 0
         }
       ]
     },
     {
-      "repo": "mizchi/zust",
-      "slug": "mizchi--zust",
-      "lastCommitAt": "2026-12-15T16:59:55Z",
+      "repo": "anguoyang/rk-edge-doctor",
+      "slug": "anguoyang--rk-edge-doctor",
+      "lastCommitAt": "2026-12-15T23:43:03Z",
       "signals": {
         "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
+        "outsidePRsCapped": false,
+        "approxKloc": 5
       },
       "goodFirstIssueCount": 2,
       "issues": [
         {
-          "number": 1289,
-          "title": "parses_like_syn counts the `let` that a destructuring assignment lowers to, so zust's own sources cannot use the form",
-          "url": "https://github.com/mizchi/zust/issues/1289",
+          "number": 1,
+          "title": "Validate on RK3588S boards (Orange Pi 5 / Radxa ROCK 5B)",
+          "url": "https://github.com/anguoyang/rk-edge-doctor/issues/1",
           "kind": "good first issue",
-          "createdAt": "2026-12-07T08:21:12Z",
+          "createdAt": "2026-11-01T06:44:53Z",
           "comments": 1
         },
         {
-          "number": 245,
-          "title": "E0080 in constants: a constant that reads a failing constant in an untaken branch reports its own error too",
-          "url": "https://github.com/mizchi/zust/issues/245",
+          "number": 2,
+          "title": "Validate on RK3566 / RK3568 boards",
+          "url": "https://github.com/anguoyang/rk-edge-doctor/issues/2",
           "kind": "good first issue",
-          "createdAt": "2026-11-26T11:32:54Z",
-          "comments": 2
+          "createdAt": "2026-11-01T06:44:53Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "jenssenc/Zelo",
+      "slug": "jenssenc--zelo",
+      "lastCommitAt": "2026-12-08T02:17:11Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 2,
+      "issues": [
+        {
+          "number": 6,
+          "title": "[good first issue] Add an English guide for the Tickets admin example / 补充工单后台英文说明",
+          "url": "https://github.com/jenssenc/Zelo/issues/6",
+          "kind": "good first issue",
+          "createdAt": "2026-11-26T05:50:16Z",
+          "comments": 0
+        },
+        {
+          "number": 5,
+          "title": "[good first issue] Clarify zero-Core MySQL setup / 补齐零 Core MySQL 配置说明",
+          "url": "https://github.com/jenssenc/Zelo/issues/5",
+          "kind": "good first issue",
+          "createdAt": "2026-11-26T05:49:29Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "jenssenc/Zelo",
+      "slug": "jenssenc--zelo",
+      "lastCommitAt": "2026-12-08T02:17:11Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 2,
+      "issues": [
+        {
+          "number": 6,
+          "title": "[good first issue] Add an English guide for the Tickets admin example / 补充工单后台英文说明",
+          "url": "https://github.com/jenssenc/Zelo/issues/6",
+          "kind": "good first issue",
+          "createdAt": "2026-11-26T05:50:16Z",
+          "comments": 0
+        },
+        {
+          "number": 5,
+          "title": "[good first issue] Clarify zero-Core MySQL setup / 补齐零 Core MySQL 配置说明",
+          "url": "https://github.com/jenssenc/Zelo/issues/5",
+          "kind": "good first issue",
+          "createdAt": "2026-11-26T05:49:29Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "top-frame/top-frame",
+      "slug": "top-frame--top-frame",
+      "lastCommitAt": "2026-12-15T23:38:14Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false,
+        "approxKloc": 39
+      },
+      "goodFirstIssueCount": 2,
+      "issues": [
+        {
+          "number": 237,
+          "title": "Docs: add a screenshot or short GIF of your menu bar setup",
+          "url": "https://github.com/top-frame/top-frame/issues/237",
+          "kind": "good first issue",
+          "createdAt": "2026-12-15T01:23:13Z",
+          "comments": 0
+        },
+        {
+          "number": 236,
+          "title": "Plugin gallery: add a useful xbar/SwiftBar-style plugin",
+          "url": "https://github.com/top-frame/top-frame/issues/236",
+          "kind": "good first issue",
+          "createdAt": "2026-12-15T01:23:12Z",
+          "comments": 0
         }
       ]
     },
@@ -1171,7 +1530,7 @@
     {
       "repo": "Itqan-community/cms-frontend",
       "slug": "itqan-community--cms-frontend",
-      "lastCommitAt": "2026-12-15T01:01:56Z",
+      "lastCommitAt": "2026-12-15T21:41:30Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
@@ -1189,42 +1548,66 @@
       ]
     },
     {
-      "repo": "StuDevLabs/mutato",
-      "slug": "studevlabs--mutato",
-      "lastCommitAt": "2026-12-15T17:01:39Z",
+      "repo": "memtomem/memtomem",
+      "slug": "memtomem--memtomem",
+      "lastCommitAt": "2026-12-15T23:35:48Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 1,
+      "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 395,
-          "title": "First-run output papercuts: host never printed, a meaningless first-run warning, --help says Mutato.Cli",
-          "url": "https://github.com/StuDevLabs/mutato/issues/395",
-          "kind": "good first issue",
-          "createdAt": "2026-09-13T10:59:12Z",
-          "comments": 2
+          "number": 4085,
+          "title": "OpenClaw: measure whether a memtomem MCP server configured in OpenClaw replaces the bundle's server",
+          "url": "https://github.com/memtomem/memtomem/issues/4085",
+          "kind": "help wanted",
+          "createdAt": "2026-12-13T02:18:40Z",
+          "comments": 0
+        },
+        {
+          "number": 4084,
+          "title": "Cursor: no way to keep the plugin's skills with a single Korean-capable memtomem server",
+          "url": "https://github.com/memtomem/memtomem/issues/4084",
+          "kind": "help wanted",
+          "createdAt": "2026-12-13T02:18:39Z",
+          "comments": 0
+        },
+        {
+          "number": 1064,
+          "title": "a11y(web): manual NVDA smoke pass on Windows (cross-SR complement to #1062)",
+          "url": "https://github.com/memtomem/memtomem/issues/1064",
+          "kind": "help wanted",
+          "createdAt": "2026-05-18T00:51:32Z",
+          "comments": 0
+        },
+        {
+          "number": 1062,
+          "title": "a11y(web): manual VoiceOver smoke pass (complement to #1053 axe coverage)",
+          "url": "https://github.com/memtomem/memtomem/issues/1062",
+          "kind": "help wanted",
+          "createdAt": "2026-05-18T00:44:20Z",
+          "comments": 0
         }
       ]
     },
     {
-      "repo": "svetlyobg/Hardening",
-      "slug": "svetlyobg--hardening",
-      "lastCommitAt": "2026-12-15T17:00:02Z",
+      "repo": "FOGProject/fog-docs",
+      "slug": "fogproject--fog-docs",
+      "lastCommitAt": "2026-12-15T23:15:39Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false,
-        "approxKloc": 29
+        "approxKloc": 17
       },
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 15,
-          "title": "Live VM Apply and Rollback verification: Exchange Server",
-          "url": "https://github.com/svetlyobg/Hardening/issues/15",
+          "number": 141,
+          "title": "Configure a translation provider (Cloudflare Workers AI) to turn the translation workflow back on",
+          "url": "https://github.com/FOGProject/fog-docs/issues/141",
           "kind": "help wanted",
-          "createdAt": "2026-12-15T13:58:45Z",
+          "createdAt": "2026-08-26T16:38:56Z",
           "comments": 0
         }
       ]

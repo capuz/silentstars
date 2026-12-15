@@ -10,18 +10,18 @@ languagePcts: [40, 30, 28]
 topics: ["ai-agents", "claude-code", "developer-tools", "linter", "mcp", "mise", "monorepo", "oxlint", "pnpm", "wayland"]
 stars: 7
 forks: 5
-openIssues: 5104
-closedIssues: 1820
+openIssues: 3184
+closedIssues: 3747
 watchers: 1
 contributors: 5
 recentReleases: 0
 createdAt: "2023-10-26T09:53:10Z"
-lastCommitAt: "2026-12-15T16:38:14Z"
+lastCommitAt: "2026-12-15T23:35:43Z"
 lastReleaseAt: "2026-05-17T22:06:10Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "fork_magnet"]
-healthScore: 85
-undervaluedScore: 75
+healthScore: 91
+undervaluedScore: 80
 maintainers: ["Aquaticat"]
 openGraphImageUrl: "https://opengraph.githubassets.com/3065ce6ee5c7a1c7052bcaa19619c3cb4cfe3da1ed5b43e5fd48ed2f3b4dc87d/Aquaticats/Monochromatic"
 discussionCount: 0

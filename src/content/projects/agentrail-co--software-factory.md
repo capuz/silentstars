@@ -9,15 +9,15 @@ language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [97]
 topics: ["ai-agents", "claude-code", "codex", "coding-agent", "developer-tools", "devsecops", "local-first", "mcp", "multi-agent", "self-hosted"]
-stars: 89
-forks: 27
-openIssues: 37
+stars: 94
+forks: 29
+openIssues: 38
 closedIssues: 7
 watchers: 0
-contributors: 7
+contributors: 8
 recentReleases: 1
 createdAt: "2026-11-22T09:57:29Z"
-lastCommitAt: "2026-12-15T06:16:47Z"
+lastCommitAt: "2026-12-15T23:43:10Z"
 lastReleaseAt: "2026-12-13T08:34:44Z"
 status: "newborn"
 tags: ["needs_contributors", "hidden_gem"]

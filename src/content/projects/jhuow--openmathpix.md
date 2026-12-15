@@ -12,7 +12,7 @@ stars: 229
 forks: 40
 openIssues: 1
 closedIssues: 3
-watchers: 18
+watchers: 27
 contributors: 1
 recentReleases: 7
 createdAt: "2026-03-23T12:59:26Z"
@@ -23,7 +23,7 @@ tags: ["solo_builder", "release_machine"]
 healthScore: 82
 undervaluedScore: 30
 maintainers: ["JhuoW"]
-openGraphImageUrl: "https://opengraph.githubassets.com/5d006f9a65ac870b77b7621bd429d09c6d6910b3502cdc3ccbea8619e1b285d2/JhuoW/OpenMathpix"
+openGraphImageUrl: "https://opengraph.githubassets.com/afea0941304a83a5c8e011e35cda9e2fba4d8c5027a8aa0f519af43d22e9b311/JhuoW/OpenMathpix"
 postedAt: "2026-11-05T14:14:14.691Z"
 ---
 
