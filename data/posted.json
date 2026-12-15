@@ -3538,5 +3538,16 @@
       }
     },
     "communityPick": true
+  },
+  {
+    "repo": "YianXie/LucidTree",
+    "slug": "yianxie--lucidtree",
+    "postedAt": "2026-12-15T23:52:37.643Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4qnh7extf26",
+        "postedAt": "2026-12-15T23:52:37.643Z"
+      }
+    }
   }
 ]
