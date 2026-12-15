@@ -16,10 +16,10 @@ watchers: 0
 contributors: 2
 recentReleases: 0
 createdAt: "2021-01-25T13:21:46Z"
-lastCommitAt: "2026-12-14T00:03:31Z"
+lastCommitAt: "2026-12-15T11:55:48Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "legacy_hero"]
-healthScore: 79
+healthScore: 80
 undervaluedScore: 75
 maintainers: ["actions-user"]
 openGraphImageUrl: "https://opengraph.githubassets.com/60e8b18a8e874585256813826f934b0d00d6931f2db9b97332be8923f789c424/morooi/homebrew-xray"

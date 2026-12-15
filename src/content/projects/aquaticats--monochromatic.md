@@ -10,13 +10,13 @@ languagePcts: [40, 30, 28]
 topics: ["ai-agents", "claude-code", "developer-tools", "linter", "mcp", "mise", "monorepo", "oxlint", "pnpm", "wayland"]
 stars: 7
 forks: 5
-openIssues: 5099
+openIssues: 5101
 closedIssues: 1820
 watchers: 1
 contributors: 5
 recentReleases: 0
 createdAt: "2023-10-26T09:53:10Z"
-lastCommitAt: "2026-12-15T06:16:02Z"
+lastCommitAt: "2026-12-15T15:06:54Z"
 lastReleaseAt: "2026-05-17T22:06:10Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "fork_magnet"]
@@ -30,8 +30,7 @@ postedAt: "2026-11-05T11:34:14.162Z"
 
 # Monochromatic
 
-A TypeScript and Rust monorepo (148 workspace packages plus 18 standalone Rust crates)
-for developer tooling,
+A TypeScript and Rust monorepo (148 workspace packages plus 18 standalone Rust crates) for developer tooling,
 coding-agent infrastructure,
 custom linters,
 desktop applications,
@@ -41,14 +40,12 @@ and infrastructure automation.
 ## Highlights
 
 **Minimal MCP server**:
-[`mcp-stdio`](https://github.com/Aquaticats/Monochromatic/blob/HEAD/package/mcp/stdio/) implements Model Context Protocol
-revision 2026-07-28 over stdio,
+[`mcp-stdio`](https://github.com/Aquaticats/Monochromatic/blob/HEAD/package/mcp/stdio/) implements Model Context Protocol revision 2026-07-28 over stdio,
 with three runtime dependencies:
 one workspace module,
 `valibot`,
 and `@valibot/to-json-schema`.
-The official `@modelcontextprotocol/sdk` pulled 5.8 MB and 17 dependencies
-at audit time (Express,
+The official `@modelcontextprotocol/sdk` pulled 5.8 MB and 17 dependencies at audit time (Express,
 Hono,
 jose,
 OAuth,

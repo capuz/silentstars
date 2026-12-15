@@ -8,21 +8,21 @@ homepage: "https://ausginer.github.io/material-x/"
 language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [76]
-stars: 7
+stars: 8
 forks: 0
-openIssues: 102
-closedIssues: 266
+openIssues: 108
+closedIssues: 273
 watchers: 0
 contributors: 3
 recentReleases: 0
 createdAt: "2025-07-11T16:25:36Z"
-lastCommitAt: "2026-12-15T07:42:09Z"
+lastCommitAt: "2026-12-15T13:46:01Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 94
-undervaluedScore: 77
+undervaluedScore: 75
 maintainers: ["Lodin"]
-openGraphImageUrl: "https://opengraph.githubassets.com/36d1b8acd739ebee093ee66a4b9f07b5632f4347260e35c891a11103626c9033/ausginer/material-x"
+openGraphImageUrl: "https://opengraph.githubassets.com/b2a68beb036a64958b81a560907ac77f43a331f0bd1519fcd82d81298b491fa3/ausginer/material-x"
 postedAt: "2026-12-07T14:13:59.888Z"
 ---
 

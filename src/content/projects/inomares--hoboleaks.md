@@ -16,10 +16,10 @@ watchers: 2
 contributors: 1
 recentReleases: 0
 createdAt: "2017-03-07T10:32:48Z"
-lastCommitAt: "2026-12-11T11:08:04Z"
+lastCommitAt: "2026-12-15T11:08:18Z"
 status: "thriving"
 tags: ["solo_builder", "legacy_hero"]
-healthScore: 87
+healthScore: 89
 undervaluedScore: 74
 maintainers: ["Inomares"]
 openGraphImageUrl: "https://opengraph.githubassets.com/38eb6979df24ee03c594455c7dddd0dda7f67d83543e4fb1c548ec9a4e6d6253/Inomares/hoboleaks"

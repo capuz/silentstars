@@ -11,17 +11,17 @@ languagePcts: [99]
 topics: ["database", "database-migrations", "database-schema", "database-tools", "mariadb", "migration-tool", "mysql", "sqlite", "clickhouse", "schema-migration"]
 stars: 22
 forks: 3
-openIssues: 37
-closedIssues: 2147
+openIssues: 24
+closedIssues: 2160
 watchers: 0
 contributors: 4
 recentReleases: 4
 createdAt: "2025-06-01T23:22:06Z"
-lastCommitAt: "2026-12-15T08:47:28Z"
+lastCommitAt: "2026-12-15T14:40:27Z"
 lastReleaseAt: "2026-09-22T21:57:50Z"
 status: "thriving"
 tags: ["hidden_gem"]
-healthScore: 99
+healthScore: 100
 undervaluedScore: 75
 maintainers: ["renovate[bot]", "denisvmedia", "ptah-automation[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/4d6f704cb8c9bbf80f461538fc84f6b4ee5a257af368e91917ec5f72d433d218/stokaro/ptah"

@@ -11,7 +11,7 @@ languagePcts: [98]
 topics: ["new-programming-language", "programming-language", "compiler", "compiled-language", "concurrency", "cranelift", "garbage-collection", "goroutines", "native-code", "package-manager"]
 stars: 117
 forks: 31
-openIssues: 33
+openIssues: 34
 closedIssues: 541
 watchers: 2
 contributors: 3

@@ -8,8 +8,8 @@ language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [77]
 topics: ["latex", "mathpix", "mathpix-ocr", "paddleocr", "paddleocr-vl", "paddlepaddle", "mathpix-alternative", "latex-ocr", "latex-ocr-document-ai", "math-ocr"]
-stars: 223
-forks: 30
+stars: 229
+forks: 31
 openIssues: 1
 closedIssues: 3
 watchers: 18
@@ -23,7 +23,7 @@ tags: ["solo_builder", "release_machine"]
 healthScore: 82
 undervaluedScore: 30
 maintainers: ["JhuoW"]
-openGraphImageUrl: "https://opengraph.githubassets.com/61997978847d811005d12439091c673c51aa46fbf2316bbd2ebca9a8b6f4f51b/JhuoW/OpenMathpix"
+openGraphImageUrl: "https://opengraph.githubassets.com/5d006f9a65ac870b77b7621bd429d09c6d6910b3502cdc3ccbea8619e1b285d2/JhuoW/OpenMathpix"
 postedAt: "2026-11-05T14:14:14.691Z"
 ---
 

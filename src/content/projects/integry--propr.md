@@ -12,12 +12,12 @@ topics: ["ai-agents", "antigravity", "claude", "code-review", "codex", "coding-a
 stars: 57
 forks: 19
 openIssues: 31
-closedIssues: 1801
+closedIssues: 1803
 watchers: 1
 contributors: 11
 recentReleases: 0
 createdAt: "2025-05-23T13:09:47Z"
-lastCommitAt: "2026-12-15T00:35:07Z"
+lastCommitAt: "2026-12-15T10:54:17Z"
 lastReleaseAt: "2026-08-13T00:09:34Z"
 status: "thriving"
 tags: ["hidden_gem"]

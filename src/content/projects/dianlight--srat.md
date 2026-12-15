@@ -11,7 +11,7 @@ languagePcts: [58, 38]
 topics: ["addons", "app", "custom-component", "home-assistant", "homeassistant"]
 stars: 11
 forks: 5
-openIssues: 7
+openIssues: 9
 closedIssues: 354
 watchers: 1
 contributors: 7

@@ -17,13 +17,13 @@ watchers: 0
 contributors: 2
 recentReleases: 10
 createdAt: "2026-11-17T06:46:04Z"
-lastCommitAt: "2026-12-14T10:38:17Z"
+lastCommitAt: "2026-12-15T11:00:29Z"
 lastReleaseAt: "2026-12-03T15:28:59Z"
 status: "newborn"
-tags: ["solo_builder", "hidden_gem", "funded", "release_machine"]
-healthScore: 97
+tags: ["hidden_gem", "funded", "release_machine"]
+healthScore: 99
 undervaluedScore: 61
-maintainers: ["ankit-kumar-khandelwal", "vishalnawal", "dependabot[bot]"]
+maintainers: ["ankit-kumar-khandelwal", "dependabot[bot]", "vishalnawal"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1461023285/e868f12a-9875-47d0-bda1-2a69315260b3"
 fundingLinks: ["GITHUB:https://github.com/ankit-kumar-khandelwal", "PATREON:https://patreon.com/AnkitKhandelwal"]
 discussionCount: 1

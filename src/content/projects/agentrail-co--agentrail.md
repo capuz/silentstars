@@ -9,8 +9,8 @@ language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [99]
 topics: ["a2a", "agent-analytics", "agent-evals", "agent-readiness", "ai-agents", "cli", "developer-tools", "docker-compose", "github-action", "llms-txt"]
-stars: 7
-forks: 0
+stars: 11
+forks: 2
 openIssues: 8
 closedIssues: 0
 watchers: 1
@@ -24,9 +24,10 @@ tags: ["solo_builder", "needs_contributors", "hidden_gem"]
 healthScore: 70
 undervaluedScore: 42
 maintainers: ["rajharsh81070", "GoyalSidhant"]
-openGraphImageUrl: "https://opengraph.githubassets.com/ff589044f11d22a6286752088d08485332388d82f5107fc13ab1ace7b976970a/agentrail-co/agentrail"
+openGraphImageUrl: "https://repository-images.githubusercontent.com/1495477223/8cfd25e0-9622-4e06-894c-6095b6201ffd"
 discussionCount: 0
 promoted: true
+postedAt: "2026-12-15T10:17:40.353Z"
 ---
 
 Apache-2.0 open-source Agentrail Core, 139-check Agent Readiness CLI, and GitHub Action — run locally, in CI, or self-hosted with no signup.
