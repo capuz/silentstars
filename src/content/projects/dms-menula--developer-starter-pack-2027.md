@@ -10,16 +10,16 @@ forks: 38
 openIssues: 0
 closedIssues: 1
 watchers: 6
-contributors: 33
+contributors: 35
 recentReleases: 2
 createdAt: "2025-12-16T13:19:26Z"
-lastCommitAt: "2026-12-15T05:52:31Z"
+lastCommitAt: "2026-12-15T10:00:27Z"
 lastReleaseAt: "2026-11-26T06:37:07Z"
 status: "thriving"
 tags: []
-healthScore: 98
+healthScore: 99
 undervaluedScore: 48
-maintainers: ["DMS-Menula", "DMS-ranil", "mantoufan"]
+maintainers: ["DMS-Menula", "mantoufan", "DMS-ranil"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1117547644/718954bf-466a-43f8-932a-7504d98d1dd9"
 discussionCount: 2
 postedAt: "2026-10-23T12:35:25.143Z"

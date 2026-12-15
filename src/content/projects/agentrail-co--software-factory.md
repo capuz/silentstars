@@ -27,6 +27,7 @@ maintainers: ["GoyalSidhant", "rajharsh81070", "KunjShah95"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1467419772/5e4f3d32-46d3-47de-8d27-98b87289b9f4"
 discussionCount: 0
 promoted: true
+postedAt: "2026-12-15T10:07:14.115Z"
 ---
 
 # Software Factory

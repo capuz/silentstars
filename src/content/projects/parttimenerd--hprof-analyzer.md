@@ -7,7 +7,7 @@ url: "https://github.com/parttimenerd/hprof-analyzer"
 homepage: "https://parttimenerd.github.io/hprof-analyzer/"
 language: "Rust"
 languages: ["Rust"]
-languagePcts: [78]
+languagePcts: [79]
 topics: ["heap-dump-analysis", "java"]
 stars: 10
 forks: 2
