@@ -3514,5 +3514,17 @@
       }
     },
     "communityPick": true
+  },
+  {
+    "repo": "agentrail-co/agentrail",
+    "slug": "agentrail-co--agentrail",
+    "postedAt": "2026-12-15T10:17:40.353Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4p7vxa3fb2f",
+        "postedAt": "2026-12-15T10:17:40.353Z"
+      }
+    },
+    "communityPick": true
   }
 ]
