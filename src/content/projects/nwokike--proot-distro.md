@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-13T15:45:50Z"
 lastReleaseAt: "2026-12-13T15:40:44Z"
 status: "thriving"
 tags: ["solo_builder", "release_machine"]
-healthScore: 88
+healthScore: 87
 undervaluedScore: 51
 maintainers: ["Nwokike"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1422148008/22be78cb-7bcf-445a-8bbe-347f2b38e939"

@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-15T23:48:32.552Z",
+  "checkedAt": "2026-12-16T01:11:38.335Z",
   "stars": {
-    "0sec-labs/0sec": 1937,
-    "AgnesAI-Labs/agnes-harness": 4588,
+    "0sec-labs/0sec": 1938,
+    "AgnesAI-Labs/agnes-harness": 4591,
     "autonomous-ai/autonomous-os": 613,
     "callstackincubator/simlock": 780,
     "ColinGPT9/clips-studio": 875,
@@ -17,10 +17,10 @@
     "misakano7545/workbuddy2api-panel": 1946,
     "OluOlus/ops-agent-controller": 587,
     "poco-ai/Agentero": 3259,
-    "smartdoca/doca": 690,
-    "TubeLabHQ/youtube-research-skills": 1400,
+    "smartdoca/doca": 691,
+    "TubeLabHQ/youtube-research-skills": 1416,
     "webbrain-one/webbrain": 1898,
-    "wesmar/wsa-next": 2098,
+    "wesmar/wsa-next": 2099,
     "wuyoscar/AISafetyHot-Hub": 2035
   }
 }

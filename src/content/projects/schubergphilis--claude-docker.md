@@ -19,7 +19,7 @@ lastCommitAt: "2026-12-15T17:45:17Z"
 lastReleaseAt: "2026-10-08T16:53:24Z"
 status: "thriving"
 tags: ["hidden_gem", "release_machine", "fork_magnet"]
-healthScore: 92
+healthScore: 91
 undervaluedScore: 67
 maintainers: ["stefanwb", "dtump", "sbp-bvanb-bot"]
 openGraphImageUrl: "https://opengraph.githubassets.com/b6f9fd355e168e2f245f0eb99746c282bbe48975d774653227e9f7c5326715f4/schubergphilis/claude-docker"

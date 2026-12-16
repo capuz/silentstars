@@ -11,13 +11,13 @@ languagePcts: [98]
 topics: ["new-programming-language", "programming-language", "compiler", "compiled-language", "concurrency", "cranelift", "garbage-collection", "goroutines", "native-code", "package-manager"]
 stars: 117
 forks: 32
-openIssues: 19
-closedIssues: 562
+openIssues: 18
+closedIssues: 563
 watchers: 2
 contributors: 3
 recentReleases: 0
 createdAt: "2025-04-12T08:49:07Z"
-lastCommitAt: "2026-12-15T23:37:23Z"
+lastCommitAt: "2026-12-16T00:00:56Z"
 lastReleaseAt: "2026-03-31T16:33:14Z"
 status: "thriving"
 tags: ["solo_builder"]

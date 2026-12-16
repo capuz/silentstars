@@ -11,7 +11,7 @@ languagePcts: [70]
 topics: ["ai-agent", "chromium", "fingerprint-browser", "anti-detect-browser", "browser-automation", "claude-code", "mcp", "multi-profile", "agent-skills", "browser-agent"]
 stars: 78
 forks: 18
-openIssues: 23
+openIssues: 24
 closedIssues: 14
 watchers: 1
 contributors: 3
