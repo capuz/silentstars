@@ -1,30 +1,30 @@
 ---
 repo: "thinpack-js/thinpack.js"
 name: "thinpack.js"
-description: "Node.js apps as one executable. Hello World on Linux x64: 3.9 MiB (Thinpack/QuickJS), 104.1 MiB (Bun), 143.7 MiB (Node SEA)."
+description: "Node.js apps as one executable. Hello World on Linux x64: 2.2 MiB (Thinpack/QuickJS), 104.1 MiB (Bun), 143.7 MiB (Node SEA)."
 readmeQualityOk: true
 url: "https://github.com/thinpack-js/thinpack.js"
 homepage: "https://thinpack.dev"
 language: "JavaScript"
 languages: ["JavaScript", "Rust"]
-languagePcts: [65, 32]
+languagePcts: [55, 43]
 topics: ["bundler", "executable", "nodejs", "quickjs", "rust", "single-file", "cli", "typescript", "vercel-pkg-alternative"]
 stars: 13
 forks: 3
-openIssues: 8
-closedIssues: 109
+openIssues: 3
+closedIssues: 117
 watchers: 1
 contributors: 3
 recentReleases: 7
 createdAt: "2026-11-17T07:28:20Z"
-lastCommitAt: "2026-12-15T07:39:04Z"
+lastCommitAt: "2026-12-16T08:22:30Z"
 lastReleaseAt: "2026-12-07T06:37:08Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 98
-undervaluedScore: 60
+healthScore: 99
+undervaluedScore: 61
 maintainers: ["0x5457", "dependabot[bot]", "buttercannfly"]
-openGraphImageUrl: "https://opengraph.githubassets.com/92f720c4ae54f63e63d4f2193047ba629460421e5efa446edf89f2d26c8ab154/thinpack-js/thinpack.js"
+openGraphImageUrl: "https://opengraph.githubassets.com/848b8a00b5df92d4f3197efc5e2f4f326fc38b715f2f99c931b82463e8ba1047/thinpack-js/thinpack.js"
 discussionCount: 0
 promoted: true
 postedAt: "2026-11-27T16:38:49.629Z"

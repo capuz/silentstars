@@ -10,7 +10,7 @@ languages: ["JavaScript"]
 languagePcts: [98]
 topics: ["fitness", "powerlifting", "strength", "visualization"]
 stars: 15
-forks: 2
+forks: 3
 openIssues: 0
 closedIssues: 4
 watchers: 2
@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-16T00:04:34Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 100
-undervaluedScore: 72
+undervaluedScore: 73
 maintainers: ["wayneschuller"]
 openGraphImageUrl: "https://opengraph.githubassets.com/3a7a7ca3e466a7ed2abed655dff72f957b66b07d1d92962fdce7574840ee975f/wayneschuller/strengthjourneys"
 postedAt: "2026-08-29T10:26:28.549Z"

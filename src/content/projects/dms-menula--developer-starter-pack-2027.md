@@ -5,8 +5,8 @@ description: "🚀 Everything a developer needs in 2027 tools, AI resources, roa
 readmeQualityOk: true
 url: "https://github.com/DMS-Menula/developer-starter-pack-2027"
 topics: ["2027", "awesome", "awesome-list", "developer-tools", "frontend", "productivity", "productivity-tools", "tools", "useful", "useful-tools"]
-stars: 132
-forks: 38
+stars: 133
+forks: 41
 openIssues: 0
 closedIssues: 1
 watchers: 6
@@ -17,8 +17,8 @@ lastCommitAt: "2026-12-15T10:00:27Z"
 lastReleaseAt: "2026-11-26T06:37:07Z"
 status: "thriving"
 tags: []
-healthScore: 99
-undervaluedScore: 47
+healthScore: 97
+undervaluedScore: 48
 maintainers: ["DMS-Menula", "mantoufan", "DMS-ranil"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1117547644/718954bf-466a-43f8-932a-7504d98d1dd9"
 discussionCount: 2

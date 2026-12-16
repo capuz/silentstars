@@ -9,7 +9,7 @@ language: "Lean"
 languages: ["Lean", "TypeScript", "JavaScript"]
 languagePcts: [56, 22, 20]
 topics: ["ai-agents", "ai-for-math", "formal-verification", "lean4", "mathlib", "theorem-proving", "westlakenlp", "human-ai-collaboration", "llm-agents", "neuro-symbolic"]
-stars: 5
+stars: 6
 forks: 3
 openIssues: 3
 closedIssues: 0
@@ -22,7 +22,7 @@ lastReleaseAt: "2026-12-04T07:04:43Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem"]
 healthScore: 79
-undervaluedScore: 58
+undervaluedScore: 55
 maintainers: ["LikC1606", "codex", "NipunaRanasinghe"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1410035547/cd1ea006-a308-415e-8c50-7d0fd9102460"
 discussionCount: 3

@@ -1,7 +1,7 @@
 ---
 repo: "agentrail-co/agentrail"
 name: "agentrail"
-description: "Agentrail open-core — agent readiness, simulation, and journey analytics"
+description: "Open-core Agent Experience platform — 139-check Agent Readiness CLI, GitHub Action, agent simulations, and journey analytics"
 readmeQualityOk: true
 url: "https://github.com/agentrail-co/agentrail"
 homepage: "https://www.agentrail.co"
@@ -9,8 +9,8 @@ language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [99]
 topics: ["a2a", "agent-analytics", "agent-evals", "agent-readiness", "ai-agents", "cli", "developer-tools", "docker-compose", "github-action", "llms-txt"]
-stars: 12
-forks: 3
+stars: 13
+forks: 4
 openIssues: 8
 closedIssues: 0
 watchers: 1
@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-15T08:30:22Z"
 lastReleaseAt: "2026-12-15T08:30:41Z"
 status: "newborn"
 tags: ["solo_builder", "needs_contributors", "hidden_gem"]
-healthScore: 69
+healthScore: 68
 undervaluedScore: 43
 maintainers: ["rajharsh81070", "GoyalSidhant"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1495477223/8cfd25e0-9622-4e06-894c-6095b6201ffd"

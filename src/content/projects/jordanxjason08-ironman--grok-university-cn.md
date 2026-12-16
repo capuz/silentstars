@@ -1,8 +1,8 @@
 ---
 repo: "jordanxjason08-ironman/Grok-University-CN"
 name: "Grok-University-CN"
-description: "Grok University Chinese Edition · 11+ hours of AI Mandarin dubbing, bilingual captions, and a learning community. After logging in, you can comment, ask questions, and answer questions below videos. Free, independent Grok University site with 11+ hours of Mandarin dubbing, bilingual captions, lesson comments, Q&A and open-source dubbing tools."
-originalDescription: "Grok 大学中文版 · 11+ 小时 AI 普通话配音、双语字幕和学习社区。登录后可在视频下方评论、提问和回答。Free, independent Grok University site with 11+ hours of Mandarin dubbing, bilingual captions, lesson comments, Q&A and open-source dubbing tools."
+description: "Grok University Chinese site (Grok University Chinese Edition) · Learn AI basics, Grok Bot and Grok Build for free, with 11+ hours of Mandarin dubbing, Chinese and English subtitles, self-tests and discussion. Independent Chinese learning site with bilingual Grok University courses and open-source dubbing tools."
+originalDescription: "Grok University 中文站（Grok 大学中文版）· 免费学习 AI 基础、Grok Bot 和 Grok Build，提供 11+ 小时普通话配音、中英字幕、自测与讨论。Independent Chinese learning site with bilingual Grok University courses and open-source dubbing tools."
 descriptionLang: "zh"
 readmeQualityOk: true
 url: "https://github.com/jordanxjason08-ironman/Grok-University-CN"
@@ -19,25 +19,25 @@ watchers: 0
 contributors: 1
 recentReleases: 0
 createdAt: "2026-12-14T13:44:05Z"
-lastCommitAt: "2026-12-14T13:57:38Z"
+lastCommitAt: "2026-12-16T07:18:39Z"
 status: "newborn"
 tags: ["hidden_gem"]
 healthScore: 79
-undervaluedScore: 16
+undervaluedScore: 18
 maintainers: ["jordanxjason08-ironman"]
-openGraphImageUrl: "https://opengraph.githubassets.com/cd2a89ff29764b33f6c2283f2217ba01ad365d79036d749f15a3935f198a3476/jordanxjason08-ironman/Grok-University-CN"
+openGraphImageUrl: "https://opengraph.githubassets.com/2f3fd16cf4eed5ade0630133c8600efdda7e76696780321e450da2b1b3e3f62a/jordanxjason08-ironman/Grok-University-CN"
 promoted: true
 postedAt: "2026-12-15T17:13:17.542Z"
 ---
 
-# Grok University CN
+# Grok University CN · Grok University Chinese Edition
 
-**English** · [简体中文](https://github.com/jordanxjason08-ironman/Grok-University-CN/blob/HEAD/README.zh-CN.md)　|　[Start learning](https://grok.51winwin.com/?lang=en) · [中文站](https://grok.51winwin.com/?lang=zh) · [Original courses](https://learn.grok.com/catalog)
+[Simplified Chinese](https://github.com/jordanxjason08-ironman/Grok-University-CN/blob/HEAD/README.zh-CN.md) · **English**　|　[Chinese site](https://grok.51winwin.com/) · [Learn in English](https://grok.51winwin.com/en/) · [Lesson index](https://github.com/jordanxjason08-ironman/Grok-University-CN/blob/HEAD/docs/CATALOG.md)
 
-### I taught Grok University to speak Mandarin. 🔊
+Learn **AI Fluency, Grok Bot and Grok Build** in Mandarin or English for free. This independent project includes the bilingual learning site and the tools I used to dub the lessons.
+
+[Listen to Mandarin dubbing, watch Chinese-English subtitles, and take post-lesson self-tests on the Grok University Chinese site.](https://grok.51winwin.com/catalog)
+
+## I taught Grok University to speak Mandarin. 🔊
 
 I used AI to dub over **11 hours of English lessons into Mandarin**. Switch audio mid-sentence and the lesson picks up right where you left off.
-
-**[15-second demo with sound](https://github.com/jordanxjason08-ironman/Grok-University-CN/raw/refs/heads/main/docs/demo/demo.mp4)** · [English captions](https://github.com/jordanxjason08-ironman/Grok-University-CN/blob/HEAD/docs/demo/demo.en.vtt) · [中文字幕](https://github.com/jordanxjason08-ironman/Grok-University-CN/blob/HEAD/docs/demo/demo.zh-CN.vtt)
-
-Try it yourself in [Tools in a loop](https://grok.51winwin.com/learn/ai-foundations/tools-in-a-loop?lang=en). Press play, then change **Audio** from **Original English** to **Chinese**. The edited demo above makes the switch at 4.75 seconds.

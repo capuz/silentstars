@@ -7,24 +7,24 @@ url: "https://github.com/yushui2022/Moltskin-Browser"
 homepage: "https://github.com/yushui2022/Moltskin-Browser/releases"
 language: "Python"
 languages: ["Python"]
-languagePcts: [70]
-topics: ["ai-agent", "chromium", "fingerprint-browser", "anti-detect-browser", "browser-automation", "claude-code", "mcp", "multi-profile", "agent-skills", "browser-agent"]
-stars: 78
-forks: 18
-openIssues: 24
+languagePcts: [71]
+topics: ["ai-agent", "fingerprint-browser", "anti-detect-browser", "browser-automation", "claude-code", "mcp", "multi-profile", "mcp-server"]
+stars: 80
+forks: 19
+openIssues: 28
 closedIssues: 14
 watchers: 1
 contributors: 3
 recentReleases: 10
 createdAt: "2026-10-25T15:39:06Z"
-lastCommitAt: "2026-12-16T01:53:01Z"
+lastCommitAt: "2026-12-16T08:09:25Z"
 lastReleaseAt: "2026-12-01T12:48:27Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 87
-undervaluedScore: 37
+undervaluedScore: 36
 maintainers: ["yushui2022", "tbs567-rgb", "dunature"]
-openGraphImageUrl: "https://opengraph.githubassets.com/c2b09977a8c09012444dffa9a4e4005dd60eb9703eac4d3f32465eba3fdbb4aa/yushui2022/Moltskin-Browser"
+openGraphImageUrl: "https://opengraph.githubassets.com/694757c4f6a54a8d6d549d922c65b66693ddd2f83401c34d3bb8581c1f497803/yushui2022/Moltskin-Browser"
 discussionCount: 1
 promoted: true
 postedAt: "2026-12-16T01:15:19.618Z"

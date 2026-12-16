@@ -21,12 +21,13 @@ lastCommitAt: "2026-12-15T22:27:41Z"
 lastReleaseAt: "2026-06-24T19:23:03Z"
 status: "thriving"
 tags: ["needs_contributors"]
-healthScore: 98
+healthScore: 97
 undervaluedScore: 34
 maintainers: ["rajudandigam", "github-actions[bot]", "connect-abdullah"]
 openGraphImageUrl: "https://opengraph.githubassets.com/f7fe83e31d6be50c544f3b1a118968d8ec34ab0a7e5fd4c88388389f7c384d9f/rajudandigam/agent-inspect"
 discussionCount: 5
 promoted: true
+postedAt: "2026-12-16T02:22:02.125Z"
 ---
 
 See what your agent did.<br>

@@ -17,7 +17,7 @@ watchers: 0
 contributors: 1
 recentReleases: 8
 createdAt: "2026-12-01T02:56:35Z"
-lastCommitAt: "2026-12-15T21:32:27Z"
+lastCommitAt: "2026-12-16T07:17:26Z"
 lastReleaseAt: "2026-12-15T21:49:11Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
@@ -38,6 +38,43 @@ The language is **H**. `h-lang` is the name of this repository.
 
 H is a compiled language with Ruby-inspired syntax, compile-time `nil` safety, and flexible memory control. It compiles ahead of time through LLVM (or C with `--backend c`) and supports garbage-collected application code alongside `@[nogc]` functions, scoped arenas, `--no-gc`, and `--freestanding` builds.
 
-> **Note**
->
-> Language syntax is frozen as of `0.4.0`. Main updates ship weekly alongside occasional pre-releases. Also, AI was used throughout development of this project.
+## Preview
+
+```ruby
+struct Vec2
+  x: F64
+  y: F64
+
+  @[nogc]
+  def +(other: Vec2) -> Vec2
+    Vec2.new(@x + other.x, @y + other.y)
+  end
+
+  @[nogc]
+  def length_sq() -> F64
+    @x * @x + @y * @y
+  end
+end
+
+def find_label(id: I32) -> String?
+  if id == 1
+    return "player"
+  end
+  nil
+end
+
+def main() -> I32
+  pos = Vec2.new(3.0, 4.0) + Vec2.new(1.0, -1.0)
+  label = find_label(1) ?? "unknown"
+
+  total = 0
+  for i in 1..=5
+    total += i
+  end
+
+  puts("#{label}: pos=(#{pos.x}, #{pos.y}) len2=#{pos.length_sq} sum=#{total}")
+  0
+end
+```
+
+Run it with `hlc run sample.hln` (output: `player: pos=(4, 3) len2=25 sum=15`).

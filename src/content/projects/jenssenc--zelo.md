@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-08T02:17:11Z"
 lastReleaseAt: "2026-11-27T16:22:22Z"
 status: "thriving"
 tags: ["needs_contributors", "hidden_gem", "release_machine"]
-healthScore: 69
+healthScore: 68
 undervaluedScore: 37
 maintainers: ["jenssenc"]
 openGraphImageUrl: "https://opengraph.githubassets.com/873c83c1338edfb66827fa559c51667def49109828051b95a1d8cf60f37f8270/jenssenc/Zelo"

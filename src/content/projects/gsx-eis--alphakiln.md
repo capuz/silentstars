@@ -16,11 +16,11 @@ watchers: 1
 contributors: 2
 recentReleases: 4
 createdAt: "2026-11-10T13:31:37Z"
-lastCommitAt: "2026-12-10T10:33:42Z"
+lastCommitAt: "2026-12-16T08:00:16Z"
 lastReleaseAt: "2026-12-10T10:34:18Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 85
+healthScore: 89
 undervaluedScore: 43
 maintainers: ["GSX-Eis", "lianghua1"]
 openGraphImageUrl: "https://opengraph.githubassets.com/190a90871b8ea31691dc6220d3e08e81a84fb94edab45913c3b1dbe101dd33e0/GSX-Eis/alphakiln"
@@ -29,22 +29,14 @@ postedAt: "2026-11-16T04:39:55.630Z"
 
 # AlphaKiln
 
-**An AI-native, end-to-end quantitative research harness — one closed loop from Factor Mining → Factor Evaluation → Factor Synthesis → Local Backtest via CLI and MCP.**
+**A local, end-to-end research framework for quant builders and AI agents — discover signals, stress-test them against luck and lookahead, combine what survives, and backtest on one consistent clock.**
 
-**100% Local & Offline · Zero Telemetry / Zero Data Upload · Once dependencies are installed, the full workflow runs air-gapped** *(network access occurs only when you opt in to fetch optional public market benchmarks)*
+**100% Local & Offline · Zero Telemetry, Zero Data Upload · Every result is auditable and reproducible** *(network access occurs only when you opt in to download optional `[markets]` public datasets)*
 
 English · [简体中文](https://github.com/GSX-Eis/alphakiln/blob/HEAD/README.zh-CN.md)
 
-## End-to-End Quantitative Workflow
+## Filter Lucky Backtests First, Talk Real Money Later
 
-### 1. Factor Mining
+Making a backtest look great is easy — tweak enough parameters on historical data and something always looks like a goldmine. AlphaKiln catches hidden lookahead bugs and accounts for logged trial families, letting only candidates that pass causal checks and multiple-testing adjustments move to the next step.
 
-*Automated search without brittle manual formulas.*
-
-- **PyTorch DSO** (policy search with structural priors) + **DEAP GP** (genetic programming meld) + **QuantaAlpha** proposal gate
-- Compiles passing candidates into standalone, auditable `FactorBase` modules
-- Extra: `[mining]` (`torch`, `deap`) · Entry: `symbolic-factor-mining` · [run_symbolic_factor_mining.py](https://github.com/GSX-Eis/alphakiln/blob/HEAD/run_symbolic_factor_mining.py)
-
-### 2. Factor Evaluation & Anti-Overfitting
-
-*Blocks lookahead bias and lucky-trial inflation.*
+> Backtest demo on public Binance historical data. Not investment advice.

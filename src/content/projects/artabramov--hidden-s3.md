@@ -9,22 +9,22 @@ language: "Python"
 languages: ["Python"]
 languagePcts: [98]
 topics: ["self-hosted", "s3", "security"]
-stars: 62
+stars: 63
 forks: 4
 openIssues: 0
 closedIssues: 0
-watchers: 2
+watchers: 3
 contributors: 4
 recentReleases: 3
 createdAt: "2026-06-07T05:35:30Z"
-lastCommitAt: "2026-12-13T13:25:24Z"
+lastCommitAt: "2026-12-16T05:38:23Z"
 lastReleaseAt: "2026-10-31T08:53:52Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 81
+healthScore: 82
 undervaluedScore: 39
 maintainers: ["artabramov", "notdepot", "chatsypatsy"]
-openGraphImageUrl: "https://opengraph.githubassets.com/683f49222886f791ce6757c1dd68277c47495021dbf635ae9e546c100e88f61f/artabramov/hidden-s3"
+openGraphImageUrl: "https://opengraph.githubassets.com/92d262574969212ba6966b9af55af99e309632c575da842c7287ab5869253c58/artabramov/hidden-s3"
 postedAt: "2026-10-29T05:58:03.283Z"
 ---
 

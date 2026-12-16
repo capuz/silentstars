@@ -1,44 +1,55 @@
 ---
 repo: "chipfighter/context-attachment-manager"
 name: "context-attachment-manager"
-description: "Automatic multimodal context management for AI agents. Reduce repeat uploads of screenshots and generated images, and let your agent retrieve originals on demand. Works with Codex, Claude Code, Google Antigravity App and more. Local and open source."
+description: "Multimodal context management for AI agents. In long chats, Codex and Claude Code can retrieve original screenshots and video keyframes after context compaction. Reuse a Codex draft in Gemini (Google Antigravity App) without uploading it again. Node.js SDK in preview."
 readmeQualityOk: true
 url: "https://github.com/chipfighter/context-attachment-manager"
 language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [92]
 topics: ["codex", "codex-plugin", "context-management", "mcp", "claude-code", "claude-code-plugin", "ai-agents", "multimodal", "codex-cli", "context-engineering"]
-stars: 840
+stars: 841
 forks: 85
-openIssues: 1
+openIssues: 3
 closedIssues: 17
 watchers: 1
 contributors: 8
 recentReleases: 10
 createdAt: "2026-09-24T05:00:09Z"
-lastCommitAt: "2026-12-15T15:05:14Z"
+lastCommitAt: "2026-12-16T08:33:31Z"
 lastReleaseAt: "2026-10-21T13:07:33Z"
 status: "thriving"
 tags: ["solo_builder", "release_machine"]
-healthScore: 98
-undervaluedScore: 26
-maintainers: ["chipfighter", "lin-coco", "TeapoyY"]
+healthScore: 96
+undervaluedScore: 25
+maintainers: ["chipfighter", "lin-coco"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1384702527/6eb1460c-2d64-4c28-a917-848d562824d6"
 discussionCount: 2
 postedAt: "2026-10-24T08:14:50.030Z"
 ---
 
-**CAM** runs locally with Codex, Claude Code and Google Antigravity App. It replaces earlier screenshots and generated images with short IDs. In Codex and Claude Code, your agent can fetch the originals even after context compaction.
+**CAM** gives AI agents visual memory. Revisit screenshots, video keyframes and design drafts without uploading them again. Codex and Claude Code can fetch originals even after context compaction. [Switch agents](#handoff) and keep the draft you chose.
 
-## Get started
+## How does CAM retrieve screenshots after context compaction?
 
-**Before you install** · CAM’s local proxy can read request bodies and authentication headers. Requests still go to your usual provider or gateway. Model charges apply. Codex and Claude Code plugins installed from GitHub [update automatically by default](https://github.com/chipfighter/context-attachment-manager/blob/main/INSTALL.md#update).
+CAM indexes images locally and replaces older ones with short IDs. After compaction, Codex and Claude Code can use that index to fetch one or more originals from local chat history. Just describe the image you want.
 
-[Security](https://github.com/chipfighter/context-attachment-manager/blob/main/SECURITY.md) · [Local data](https://github.com/chipfighter/context-attachment-manager/blob/main/INSTALL.md#your-data) · [Uninstall](https://github.com/chipfighter/context-attachment-manager/blob/main/INSTALL.md#uninstall)
-
-**Codex or Claude Code** · [Install manually](https://github.com/chipfighter/context-attachment-manager/blob/main/INSTALL.md) or paste this into your chat.
-
-```text
-Install Context Attachment Manager using this guide.
-https://github.com/chipfighter/context-attachment-manager/blob/main/INSTALL.md
+```mermaid
+flowchart TB
+    C["Codex"] --> P(["Client adapters"])
+    G["Gemini"] --> P
+    A["Claude Code"] --> P
+    Y["Your Agent"] --> S(["Node.js SDK"])
+    P --> M["CAM<br/>Multimodal context"]
+    S --> M
+    M --> I["Index assets"]
+    M --> O["Omit old images"]
+    M --> R["Fetch originals"]
+    M --> H["Share decisions"]
+    classDef core fill:#18558f,color:#fff,stroke:#144d83,stroke-width:2px
+    classDef entry fill:#eaf3ff,color:#164679,stroke:#8eb5e1
+    classDef task fill:#e4f6ef,color:#105540,stroke:#7dbba9
+    class M core
+    class P,S entry
+    class I,O,R,H task
 ```

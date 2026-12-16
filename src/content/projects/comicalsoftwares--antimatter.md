@@ -9,7 +9,7 @@ language: "Python"
 languages: ["Python"]
 languagePcts: [83]
 topics: ["editor", "ide", "lightweight", "lightweight-app", "optimized", "python", "code-edit", "code-editing", "code-editor", "code-editors"]
-stars: 12
+stars: 13
 forks: 5
 openIssues: 0
 closedIssues: 1
@@ -22,9 +22,9 @@ lastReleaseAt: "2026-11-15T13:26:06Z"
 status: "thriving"
 tags: ["solo_builder"]
 healthScore: 99
-undervaluedScore: 71
+undervaluedScore: 70
 maintainers: ["ComicalSoftwares", "Samiyyan", "ianilychh-b"]
-openGraphImageUrl: "https://opengraph.githubassets.com/7dfb5796eb4060217616971a6f5ba74cbc7a246c0994defe6969bc757df6ece9/ComicalSoftwares/Antimatter"
+openGraphImageUrl: "https://opengraph.githubassets.com/cd80c7dd5601cb840cff36a5f1029a324561838ae9721b2d6378622ed3bb920d/ComicalSoftwares/Antimatter"
 promoted: true
 postedAt: "2026-12-04T20:06:58.240Z"
 ---

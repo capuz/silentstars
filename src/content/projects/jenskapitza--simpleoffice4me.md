@@ -9,18 +9,18 @@ languages: ["Python"]
 languagePcts: [72]
 stars: 5
 forks: 0
-openIssues: 28
+openIssues: 29
 closedIssues: 121
 watchers: 1
 contributors: 2
 recentReleases: 1
 createdAt: "2021-05-17T22:00:40Z"
-lastCommitAt: "2026-12-16T01:50:43Z"
+lastCommitAt: "2026-12-16T05:40:42Z"
 lastReleaseAt: "2026-12-15T02:28:26Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "legacy_hero", "funded", "under_pressure"]
 healthScore: 96
-undervaluedScore: 79
+undervaluedScore: 78
 maintainers: ["JensKapitza"]
 openGraphImageUrl: "https://opengraph.githubassets.com/a28ef71539e47a9b7e4be9f476dfec74bd3977a15b13003fed1de2fde8aa6833/JensKapitza/SimpleOffice4Me"
 fundingLinks: ["GITHUB:https://github.com/JensKapitza"]

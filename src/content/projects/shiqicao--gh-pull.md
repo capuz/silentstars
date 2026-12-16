@@ -8,7 +8,7 @@ language: "JavaScript"
 languages: ["JavaScript"]
 languagePcts: [91]
 topics: ["gh-extension", "code-review", "code-reviews", "dashboard", "developer-tools", "github-cli", "github-cli-extension", "pr-dashboard", "pull-requests"]
-stars: 8
+stars: 9
 forks: 2
 openIssues: 0
 closedIssues: 2
@@ -21,9 +21,9 @@ lastReleaseAt: "2026-10-27T01:05:18Z"
 status: "quiet"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 93
-undervaluedScore: 64
+undervaluedScore: 62
 maintainers: ["shiqicao"]
-openGraphImageUrl: "https://opengraph.githubassets.com/624f368d02138b50a70fee7e1ea4c1a8d574ee0a744fdb9c5cbdc8e1509fed86/shiqicao/gh-pull"
+openGraphImageUrl: "https://opengraph.githubassets.com/e0100fbdd31b346d542655f91d2fe0d0ef6cc1b2d82136bdfa5b594d0c6bed34/shiqicao/gh-pull"
 discussionCount: 0
 postedAt: "2026-10-26T03:11:03.556Z"
 ---
