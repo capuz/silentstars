@@ -12,6 +12,8 @@ test('bio fits the 256-grapheme profile limit and points at /submit', () => {
   assert.ok(graphemes(DESCRIPTION) <= 256, `bio is ${graphemes(DESCRIPTION)}`);
   assert.ok(DESCRIPTION.includes('silentstars.dev/submit'));
   assert.ok(DESCRIPTION.includes('silentstars.dev/weekly'));
+  // Bluesky only links scheme-less domains without hyphens, so ko-fi.com needs https://.
+  assert.ok(DESCRIPTION.includes('https://ko-fi.com/silentstars'));
   assert.ok(!/\bsmall\b/i.test(DESCRIPTION), 'projects are never called small');
   assert.ok(SUBMIT_URL.startsWith('https://silentstars.dev/'));
 });
