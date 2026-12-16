@@ -162,5 +162,9 @@
   {
     "repo": "cixxwastaken/larp-rtx",
     "until": "2027-01-15"
+  },
+  {
+    "repo": "rajudandigam/agent-inspect",
+    "until": "2027-01-15"
   }
 ]
