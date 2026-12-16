@@ -1,7 +1,7 @@
 ---
 repo: "parttimenerd/hprof-analyzer"
 name: "hprof-analyzer"
-description: "Fast Java heap dump analyzer, that emulates standard Eclipse MAT views with minimal memory in Rust"
+description: "Fast Java heap dump analyzer that also runs in the browser, generates extensive reports, supports OQL, an MCP, and helps speed up Eclipse MAT."
 readmeQualityOk: true
 url: "https://github.com/parttimenerd/hprof-analyzer"
 homepage: "https://parttimenerd.github.io/hprof-analyzer/"
@@ -24,7 +24,7 @@ tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 100
 undervaluedScore: 65
 maintainers: ["parttimenerd"]
-openGraphImageUrl: "https://opengraph.githubassets.com/d431971471f5673443722db072730947ec886dd2ca96bdec721507a7963128b7/parttimenerd/hprof-analyzer"
+openGraphImageUrl: "https://opengraph.githubassets.com/286bd87fe6efa406fc98012c908571acd091b19395640fa05b4fb1834b1596d6/parttimenerd/hprof-analyzer"
 postedAt: "2026-11-09T12:06:47.127Z"
 ---
 

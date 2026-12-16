@@ -12,12 +12,12 @@ topics: ["bundler", "executable", "nodejs", "quickjs", "rust", "single-file", "c
 stars: 13
 forks: 3
 openIssues: 0
-closedIssues: 123
+closedIssues: 128
 watchers: 1
 contributors: 3
 recentReleases: 8
 createdAt: "2026-11-17T07:28:20Z"
-lastCommitAt: "2026-12-16T13:29:19Z"
+lastCommitAt: "2026-12-16T16:08:36Z"
 lastReleaseAt: "2026-12-16T14:18:25Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]

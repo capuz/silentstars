@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-16T02:57:44Z"
 lastReleaseAt: "2026-12-05T10:58:13Z"
 status: "thriving"
 tags: ["funded", "release_machine"]
-healthScore: 90
+healthScore: 89
 undervaluedScore: 80
 maintainers: ["ssnfts24"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/988049260/be0a9b0f-0fc1-488a-a2ac-e861d539217c"

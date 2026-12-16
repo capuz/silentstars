@@ -20,7 +20,7 @@ lastCommitAt: "2026-12-16T12:20:28Z"
 lastReleaseAt: "2026-10-21T13:07:33Z"
 status: "thriving"
 tags: ["solo_builder", "release_machine"]
-healthScore: 97
+healthScore: 96
 undervaluedScore: 25
 maintainers: ["chipfighter", "lin-coco"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1384702527/6eb1460c-2d64-4c28-a917-848d562824d6"

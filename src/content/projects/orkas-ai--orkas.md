@@ -10,7 +10,7 @@ languages: ["JavaScript", "TypeScript"]
 languagePcts: [58, 40]
 topics: ["agent-collaboration", "agent-orchestration", "agent-team", "ai-assistant", "ai-team", "ai-workflow", "autonomous-agents", "local-first", "multi-agent", "multi-agent-system"]
 stars: 6626
-forks: 444
+forks: 445
 openIssues: 16
 closedIssues: 10
 watchers: 131

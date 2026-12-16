@@ -15,14 +15,14 @@ openIssues: 13
 closedIssues: 2174
 watchers: 0
 contributors: 4
-recentReleases: 3
+recentReleases: 1
 createdAt: "2025-06-01T23:22:06Z"
 lastCommitAt: "2026-12-16T14:31:48Z"
 lastReleaseAt: "2026-09-22T21:57:50Z"
 status: "thriving"
 tags: ["hidden_gem"]
 healthScore: 100
-undervaluedScore: 75
+undervaluedScore: 70
 maintainers: ["renovate[bot]", "denisvmedia", "ptah-automation[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/4d6f704cb8c9bbf80f461538fc84f6b4ee5a257af368e91917ec5f72d433d218/stokaro/ptah"
 discussionCount: 2
