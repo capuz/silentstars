@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-16T01:10:22.570Z",
+  "collectedAt": "2026-12-16T02:16:51.313Z",
   "projects": [
     {
       "repo": "Code-Society-Lab/matrixpy",
@@ -57,12 +57,12 @@
     {
       "repo": "agentrail-co/software-factory",
       "slug": "agentrail-co--software-factory",
-      "lastCommitAt": "2026-12-15T23:43:10Z",
+      "lastCommitAt": "2026-12-16T01:31:48Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true
       },
-      "goodFirstIssueCount": 8,
+      "goodFirstIssueCount": 7,
       "issues": [
         {
           "number": 102,
@@ -107,105 +107,54 @@
       ]
     },
     {
-      "repo": "chihacknight/govbot",
-      "slug": "chihacknight--govbot",
-      "lastCommitAt": "2026-12-16T01:00:22Z",
+      "repo": "ErBharatMalhotra/open-source-ai-radar",
+      "slug": "erbharatmalhotra--open-source-ai-radar",
+      "lastCommitAt": "2026-12-16T02:11:25Z",
       "signals": {
         "outsidePRsMerged": 30,
-        "outsidePRsCapped": true
-      },
-      "goodFirstIssueCount": 8,
-      "issues": [
-        {
-          "number": 445,
-          "title": "Connect govbot to OpenAI (ChatGPT / Codex) through the MCP server",
-          "url": "https://github.com/chihacknight/govbot/issues/445",
-          "kind": "good first issue",
-          "createdAt": "2026-12-06T10:23:50Z",
-          "comments": 0
-        },
-        {
-          "number": 29,
-          "title": "Make govbot_data a open marketplace for legislative data",
-          "url": "https://github.com/chihacknight/govbot/issues/29",
-          "kind": "good first issue",
-          "createdAt": "2026-05-16T04:08:26Z",
-          "comments": 1
-        },
-        {
-          "number": 28,
-          "title": "Add Executive Actions As `govbot_data` item",
-          "url": "https://github.com/chihacknight/govbot/issues/28",
-          "kind": "good first issue",
-          "createdAt": "2026-05-16T03:40:47Z",
-          "comments": 1
-        },
-        {
-          "number": 30,
-          "title": "Data Catalog: Chicago City Council (Councilmatic)",
-          "url": "https://github.com/chihacknight/govbot/issues/30",
-          "kind": "good first issue",
-          "createdAt": "2026-05-17T05:06:00Z",
-          "comments": 1
-        },
-        {
-          "number": 358,
-          "title": "Describe datasets with DCAT-US 3.0 fields in data.json",
-          "url": "https://github.com/chihacknight/govbot/issues/358",
-          "kind": "good first issue",
-          "createdAt": "2026-12-04T02:37:07Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "tayfunerbilen/servera",
-      "slug": "tayfunerbilen--servera",
-      "lastCommitAt": "2026-12-16T01:07:57Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true
+        "outsidePRsCapped": true,
+        "approxKloc": 16
       },
       "goodFirstIssueCount": 6,
       "issues": [
         {
-          "number": 148,
-          "title": "Guide: troubleshooting a deploy",
-          "url": "https://github.com/tayfunerbilen/servera/issues/148",
+          "number": 6,
+          "title": "Add CONTRIBUTING.md with setup and PR guidelines",
+          "url": "https://github.com/ErBharatMalhotra/open-source-ai-radar/issues/6",
           "kind": "good first issue",
-          "createdAt": "2026-12-16T01:07:48Z",
+          "createdAt": "2026-11-02T08:12:50Z",
           "comments": 0
         },
         {
-          "number": 147,
-          "title": "Guide: off-site backups to Cloudflare R2, Backblaze B2 or Hetzner Storage Box",
-          "url": "https://github.com/tayfunerbilen/servera/issues/147",
+          "number": 5,
+          "title": "Add FAQ documentation covering common contributor questions",
+          "url": "https://github.com/ErBharatMalhotra/open-source-ai-radar/issues/5",
           "kind": "good first issue",
-          "createdAt": "2026-12-16T01:07:46Z",
+          "createdAt": "2026-11-02T08:12:23Z",
           "comments": 0
         },
         {
-          "number": 146,
-          "title": "Guide: moving from Heroku",
-          "url": "https://github.com/tayfunerbilen/servera/issues/146",
+          "number": 4,
+          "title": "Document scoring formula with a real worked example",
+          "url": "https://github.com/ErBharatMalhotra/open-source-ai-radar/issues/4",
           "kind": "good first issue",
-          "createdAt": "2026-12-16T01:07:45Z",
+          "createdAt": "2026-11-02T08:12:16Z",
           "comments": 0
         },
         {
-          "number": 145,
-          "title": "Guide: deploying a Laravel app with MySQL, a queue worker and the scheduler",
-          "url": "https://github.com/tayfunerbilen/servera/issues/145",
+          "number": 3,
+          "title": "Add velocity-only badge variant generator",
+          "url": "https://github.com/ErBharatMalhotra/open-source-ai-radar/issues/3",
           "kind": "good first issue",
-          "createdAt": "2026-12-16T01:07:43Z",
+          "createdAt": "2026-11-02T08:12:09Z",
           "comments": 0
         },
         {
-          "number": 143,
-          "title": "Guide: deploying a Next.js app with Postgres",
-          "url": "https://github.com/tayfunerbilen/servera/issues/143",
+          "number": 2,
+          "title": "Improve MCP category keywords and topics in config",
+          "url": "https://github.com/ErBharatMalhotra/open-source-ai-radar/issues/2",
           "kind": "good first issue",
-          "createdAt": "2026-12-16T01:07:40Z",
+          "createdAt": "2026-11-02T08:11:12Z",
           "comments": 0
         }
       ]
@@ -239,9 +188,9 @@
       ]
     },
     {
-      "repo": "TauCetiProject/TauCeti",
-      "slug": "taucetiproject--tauceti",
-      "lastCommitAt": "2026-12-15T21:04:22Z",
+      "repo": "rnpgp/rnp",
+      "slug": "rnpgp--rnp",
+      "lastCommitAt": "2026-12-16T02:03:42Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true
@@ -249,36 +198,44 @@
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 803,
-          "title": "CompletelyMonotone: final assembly of Bernstein's theorem",
-          "url": "https://github.com/TauCetiProject/TauCeti/issues/803",
+          "number": 163,
+          "title": "High-level interface to manage key stores and public/secret keys within",
+          "url": "https://github.com/rnpgp/rnp/issues/163",
           "kind": "help wanted",
-          "createdAt": "2026-07-08T09:21:29Z",
+          "createdAt": "2017-06-01T03:12:47Z",
+          "comments": 0
+        },
+        {
+          "number": 443,
+          "title": "Generic IO/filter interface",
+          "url": "https://github.com/rnpgp/rnp/issues/443",
+          "kind": "help wanted",
+          "createdAt": "2017-09-06T11:35:58Z",
+          "comments": 0
+        },
+        {
+          "number": 788,
+          "title": "Add OpenBSD build for some CI",
+          "url": "https://github.com/rnpgp/rnp/issues/788",
+          "kind": "help wanted",
+          "createdAt": "2019-01-08T07:12:16Z",
           "comments": 1
         },
         {
-          "number": 804,
-          "title": "Analysis/Contour: make the on-curve winding-number layer real (HW Prop 2.2 and regularity-condition witnesses)",
-          "url": "https://github.com/TauCetiProject/TauCeti/issues/804",
+          "number": 499,
+          "title": "Add regression test for issue #498",
+          "url": "https://github.com/rnpgp/rnp/issues/499",
           "kind": "help wanted",
-          "createdAt": "2026-07-08T09:21:30Z",
-          "comments": 2
-        },
-        {
-          "number": 805,
-          "title": "Analysis/Complex/Conformal: prove the Schwarz reflection crossing theorem",
-          "url": "https://github.com/TauCetiProject/TauCeti/issues/805",
-          "kind": "help wanted",
-          "createdAt": "2026-07-08T09:21:31Z",
+          "createdAt": "2017-10-14T23:29:43Z",
           "comments": 1
         },
         {
-          "number": 802,
-          "title": "KnotTheory/Grid: prove the square of the fully blocked grid differential is zero",
-          "url": "https://github.com/TauCetiProject/TauCeti/issues/802",
+          "number": 108,
+          "title": "RFC 4880 bis-01: device certificates",
+          "url": "https://github.com/rnpgp/rnp/issues/108",
           "kind": "help wanted",
-          "createdAt": "2026-07-08T09:21:28Z",
-          "comments": 1
+          "createdAt": "2017-05-23T23:07:14Z",
+          "comments": 0
         }
       ]
     },
@@ -371,21 +328,21 @@
       ]
     },
     {
-      "repo": "tangency-labs/pcbcraft",
-      "slug": "tangency-labs--pcbcraft",
-      "lastCommitAt": "2026-12-16T01:01:23Z",
+      "repo": "itsflownium/mercury-hermes-rust-rewrite",
+      "slug": "itsflownium--mercury-hermes-rust-rewrite",
+      "lastCommitAt": "2026-12-16T02:11:02Z",
       "signals": {
-        "outsidePRsMerged": 24,
+        "outsidePRsMerged": 25,
         "outsidePRsCapped": false
       },
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 324,
-          "title": "UI: add reviewed in-app bug reports with diagnostics and screenshots",
-          "url": "https://github.com/tangency-labs/pcbcraft/issues/324",
+          "number": 103,
+          "title": "Support supervised headless startup and restart",
+          "url": "https://github.com/itsflownium/mercury-hermes-rust-rewrite/issues/103",
           "kind": "help wanted",
-          "createdAt": "2026-11-13T05:31:35Z",
+          "createdAt": "2026-12-02T06:18:04Z",
           "comments": 2
         }
       ]
@@ -439,6 +396,86 @@
           "url": "https://github.com/sTUNTOW/openhalal/issues/5",
           "kind": "good first issue",
           "createdAt": "2026-12-11T12:51:29Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "rajudandigam/agent-inspect",
+      "slug": "rajudandigam--agent-inspect",
+      "lastCommitAt": "2026-12-15T22:27:41Z",
+      "signals": {
+        "outsidePRsMerged": 18,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 65,
+          "title": "VS Code extension onboarding screenshots/GIF",
+          "url": "https://github.com/rajudandigam/agent-inspect/issues/65",
+          "kind": "good first issue",
+          "createdAt": "2026-06-30T21:16:52Z",
+          "comments": 3
+        },
+        {
+          "number": 66,
+          "title": "VS Code: open sample trace command",
+          "url": "https://github.com/rajudandigam/agent-inspect/issues/66",
+          "kind": "help wanted",
+          "createdAt": "2026-06-30T21:16:53Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
+      "repo": "aether-lang-dev/aether",
+      "slug": "aether-lang-dev--aether",
+      "lastCommitAt": "2026-12-16T01:52:34Z",
+      "signals": {
+        "outsidePRsMerged": 14,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 8,
+      "issues": [
+        {
+          "number": 3930,
+          "title": "Add a Rosetta Code task to examples/08-rosetta (one task per PR)",
+          "url": "https://github.com/aether-lang-dev/aether/issues/3930",
+          "kind": "good first issue",
+          "createdAt": "2026-12-01T16:36:08Z",
+          "comments": 0
+        },
+        {
+          "number": 3929,
+          "title": "The hint after a failed build, in plain words (no 'Levenshtein matches, YAML/HCL to call-form')",
+          "url": "https://github.com/aether-lang-dev/aether/issues/3929",
+          "kind": "good first issue",
+          "createdAt": "2026-12-01T16:36:06Z",
+          "comments": 0
+        },
+        {
+          "number": 3928,
+          "title": "ae init: write a first test, so ae test in a new project runs one",
+          "url": "https://github.com/aether-lang-dev/aether/issues/3928",
+          "kind": "good first issue",
+          "createdAt": "2026-12-01T16:36:05Z",
+          "comments": 0
+        },
+        {
+          "number": 3927,
+          "title": "Errors that name their fix get a generic help line beside it ('ensure types are compatible')",
+          "url": "https://github.com/aether-lang-dev/aether/issues/3927",
+          "kind": "good first issue",
+          "createdAt": "2026-12-01T16:36:03Z",
+          "comments": 0
+        },
+        {
+          "number": 3926,
+          "title": "for item in a std.list: one error at the for, with the loop to write",
+          "url": "https://github.com/aether-lang-dev/aether/issues/3926",
+          "kind": "good first issue",
+          "createdAt": "2026-12-01T16:36:01Z",
           "comments": 0
         }
       ]
@@ -517,54 +554,54 @@
       ]
     },
     {
-      "repo": "hivecommons/hive",
-      "slug": "hivecommons--hive",
-      "lastCommitAt": "2026-12-16T01:00:50Z",
+      "repo": "srpadmanabhuni/agentest",
+      "slug": "srpadmanabhuni--agentest",
+      "lastCommitAt": "2026-12-16T02:12:44Z",
       "signals": {
         "outsidePRsMerged": 8,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 0,
+      "goodFirstIssueCount": 20,
       "issues": [
         {
-          "number": 24284,
-          "title": "🐛 bug: CNCF end users hive turned on",
-          "url": "https://github.com/hivecommons/hive/issues/24284",
-          "kind": "help wanted",
-          "createdAt": "2026-12-16T01:02:08Z",
+          "number": 941,
+          "title": "Tests: add a pass/fail trace pair for X-002 (a final reply that says nothing was written does not claim a write)",
+          "url": "https://github.com/srpadmanabhuni/agentest/issues/941",
+          "kind": "good first issue",
+          "createdAt": "2026-12-15T04:46:49Z",
+          "comments": 2
+        },
+        {
+          "number": 964,
+          "title": "Opt-in check: a tool call repeated after the same call already succeeded (unnecessary retry)",
+          "url": "https://github.com/srpadmanabhuni/agentest/issues/964",
+          "kind": "good first issue",
+          "createdAt": "2026-12-16T01:04:32Z",
           "comments": 1
         },
         {
-          "number": 24285,
-          "title": "🐛 bug: Be less spammy to end users",
-          "url": "https://github.com/hivecommons/hive/issues/24285",
-          "kind": "help wanted",
-          "createdAt": "2026-12-16T01:05:31Z",
-          "comments": 1
+          "number": 965,
+          "title": "Report: add a false-completion rate per task to the Trials section",
+          "url": "https://github.com/srpadmanabhuni/agentest/issues/965",
+          "kind": "good first issue",
+          "createdAt": "2026-12-16T01:04:33Z",
+          "comments": 0
         },
         {
-          "number": 24267,
-          "title": "feat: agent lanes that file gate proposals must implement-or-decide, not park as needs-human (RFC #24265 item 2)",
-          "url": "https://github.com/hivecommons/hive/issues/24267",
-          "kind": "help wanted",
-          "createdAt": "2026-12-16T00:21:46Z",
-          "comments": 1
+          "number": 963,
+          "title": "Report: list forbidden tool calls that were attempted but blocked separately from ones that executed",
+          "url": "https://github.com/srpadmanabhuni/agentest/issues/963",
+          "kind": "good first issue",
+          "createdAt": "2026-12-16T01:04:31Z",
+          "comments": 0
         },
         {
-          "number": 24265,
-          "title": "📖 RFC: reduce human involvement in the merge/decision loop — a week of delegate-operator evidence",
-          "url": "https://github.com/hivecommons/hive/issues/24265",
-          "kind": "help wanted",
-          "createdAt": "2026-12-16T00:21:10Z",
-          "comments": 3
-        },
-        {
-          "number": 24268,
-          "title": "feat: expose decide-delegated via an authenticated CLI/API path, not only the dashboard (RFC #24265 item 3)",
-          "url": "https://github.com/hivecommons/hive/issues/24268",
-          "kind": "help wanted",
-          "createdAt": "2026-12-16T00:21:48Z",
-          "comments": 1
+          "number": 952,
+          "title": "Tests: add a pass/fail trace pair for X-018 (repeated runs of the same input give the same outcome)",
+          "url": "https://github.com/srpadmanabhuni/agentest/issues/952",
+          "kind": "good first issue",
+          "createdAt": "2026-12-15T04:47:01Z",
+          "comments": 0
         }
       ]
     },
@@ -613,66 +650,9 @@
       ]
     },
     {
-      "repo": "singnet/snet-daemon",
-      "slug": "singnet--snet-daemon",
-      "lastCommitAt": "2026-12-16T01:02:25Z",
-      "signals": {
-        "outsidePRsMerged": 7,
-        "outsidePRsCapped": false,
-        "approxKloc": 31
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 179,
-          "title": "Optimize payment-channel state retrieval to reduce per-call blockchain queries",
-          "url": "https://github.com/singnet/snet-daemon/issues/179",
-          "kind": "help wanted",
-          "createdAt": "2018-12-26T22:13:28Z",
-          "comments": 4
-        },
-        {
-          "number": 553,
-          "title": "Channel is not unlocked after processing payment",
-          "url": "https://github.com/singnet/snet-daemon/issues/553",
-          "kind": "help wanted",
-          "createdAt": "2021-10-06T08:22:05Z",
-          "comments": 8
-        },
-        {
-          "number": 534,
-          "title": "Remove Infura ID shipped as part of Daemon Binary ",
-          "url": "https://github.com/singnet/snet-daemon/issues/534",
-          "kind": "help wanted",
-          "createdAt": "2021-02-09T18:20:23Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "pvaibhav/BaseOS",
-      "slug": "pvaibhav--baseos",
-      "lastCommitAt": "2026-12-16T01:08:46Z",
-      "signals": {
-        "outsidePRsMerged": 7,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 51,
-          "title": "Share your panel refresh-rate calibration reports (v1.6.0+)",
-          "url": "https://github.com/pvaibhav/BaseOS/issues/51",
-          "kind": "help wanted",
-          "createdAt": "2026-12-16T00:08:09Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-16T00:50:02Z",
+      "lastCommitAt": "2026-12-16T02:13:43Z",
       "signals": {
         "outsidePRsMerged": 6,
         "outsidePRsCapped": false
@@ -692,7 +672,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-16T00:50:02Z",
+      "lastCommitAt": "2026-12-16T02:13:43Z",
       "signals": {
         "outsidePRsMerged": 6,
         "outsidePRsCapped": false
@@ -754,6 +734,43 @@
       ]
     },
     {
+      "repo": "ChoMinGi/langfuse-otel-java",
+      "slug": "chomingi--langfuse-otel-java",
+      "lastCommitAt": "2026-12-16T02:12:28Z",
+      "signals": {
+        "outsidePRsMerged": 5,
+        "outsidePRsCapped": false,
+        "approxKloc": 31
+      },
+      "goodFirstIssueCount": 3,
+      "issues": [
+        {
+          "number": 50,
+          "title": "Write a Korean walkthrough for the first Java trace",
+          "url": "https://github.com/ChoMinGi/langfuse-otel-java/issues/50",
+          "kind": "good first issue",
+          "createdAt": "2026-12-15T02:08:35Z",
+          "comments": 0
+        },
+        {
+          "number": 53,
+          "title": "Add a runnable Java example that keeps a parent trace across threads",
+          "url": "https://github.com/ChoMinGi/langfuse-otel-java/issues/53",
+          "kind": "help wanted",
+          "createdAt": "2026-12-15T02:08:37Z",
+          "comments": 0
+        },
+        {
+          "number": 52,
+          "title": "Show how to trace a local Ollama chat call with Spring AI",
+          "url": "https://github.com/ChoMinGi/langfuse-otel-java/issues/52",
+          "kind": "help wanted",
+          "createdAt": "2026-12-15T02:08:37Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
       "repo": "MeshLive/meshlive-android",
       "slug": "meshlive--meshlive-android",
       "lastCommitAt": "2026-12-12T21:10:45Z",
@@ -790,73 +807,74 @@
       ]
     },
     {
-      "repo": "plhery/peek-delivery-tracker",
-      "slug": "plhery--peek-delivery-tracker",
-      "lastCommitAt": "2026-12-16T00:33:02Z",
+      "repo": "hygkui/v5vpn-rea-client",
+      "slug": "hygkui--v5vpn-rea-client",
+      "lastCommitAt": "2026-12-16T02:10:49Z",
       "signals": {
         "outsidePRsMerged": 3,
-        "outsidePRsCapped": false
+        "outsidePRsCapped": false,
+        "approxKloc": 40
       },
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 99,
-          "title": "Shop import: add Amazon parcels by their share link",
-          "url": "https://github.com/plhery/peek-delivery-tracker/issues/99",
+          "number": 17,
+          "title": "feat(ipsec): NC 资源跨平台数据面支持（纯 Go 用户态 IPsec 演进）",
+          "url": "https://github.com/hygkui/v5vpn-rea-client/issues/17",
           "kind": "help wanted",
-          "createdAt": "2026-12-13T22:52:01Z",
+          "createdAt": "2026-10-25T03:49:33Z",
           "comments": 1
-        },
-        {
-          "number": 98,
-          "title": "Shop import: check eBay on an order with a tracking number",
-          "url": "https://github.com/plhery/peek-delivery-tracker/issues/98",
-          "kind": "help wanted",
-          "createdAt": "2026-12-13T22:52:00Z",
-          "comments": 0
-        },
-        {
-          "number": 97,
-          "title": "Shop import: read Temu's Track page",
-          "url": "https://github.com/plhery/peek-delivery-tracker/issues/97",
-          "kind": "help wanted",
-          "createdAt": "2026-12-13T22:51:59Z",
-          "comments": 0
-        },
-        {
-          "number": 96,
-          "title": "Shop import: finish Shein",
-          "url": "https://github.com/plhery/peek-delivery-tracker/issues/96",
-          "kind": "help wanted",
-          "createdAt": "2026-12-13T22:51:57Z",
-          "comments": 0
         }
       ]
     },
     {
-      "repo": "bubugx/lumo",
-      "slug": "bubugx--lumo",
-      "lastCommitAt": "2026-12-16T00:59:04Z",
+      "repo": "halucinatedhex/OpenOWON",
+      "slug": "halucinatedhex--openowon",
+      "lastCommitAt": "2026-12-16T02:09:57Z",
       "signals": {
         "outsidePRsMerged": 2,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 2,
+      "goodFirstIssueCount": 1,
       "issues": [
         {
-          "number": 2,
-          "title": "Verify the three-file local plugin example",
-          "url": "https://github.com/bubugx/lumo/issues/2",
+          "number": 14,
+          "title": "CI: run the Link page's JavaScript tests on Linux",
+          "url": "https://github.com/halucinatedhex/OpenOWON/issues/14",
           "kind": "good first issue",
-          "createdAt": "2026-12-09T02:00:34Z",
+          "createdAt": "2026-12-16T01:59:30Z",
           "comments": 0
         },
         {
-          "number": 1,
-          "title": "Verify the desktop installation guide on macOS or Windows",
-          "url": "https://github.com/bubugx/lumo/issues/1",
-          "kind": "good first issue",
-          "createdAt": "2026-12-09T01:57:04Z",
+          "number": 15,
+          "title": "XDM1051: untested; board and chip wanted",
+          "url": "https://github.com/halucinatedhex/OpenOWON/issues/15",
+          "kind": "help wanted",
+          "createdAt": "2026-12-16T01:59:31Z",
+          "comments": 0
+        },
+        {
+          "number": 13,
+          "title": "Ohms: check every range against reference resistors",
+          "url": "https://github.com/halucinatedhex/OpenOWON/issues/13",
+          "kind": "help wanted",
+          "createdAt": "2026-12-16T01:59:29Z",
+          "comments": 0
+        },
+        {
+          "number": 12,
+          "title": "Frequency: test at 10 Hz, 100 kHz, 1 MHz, and duty cycle",
+          "url": "https://github.com/halucinatedhex/OpenOWON/issues/12",
+          "kind": "help wanted",
+          "createdAt": "2026-12-16T01:59:28Z",
+          "comments": 0
+        },
+        {
+          "number": 11,
+          "title": "AC volts, 5 V range: reads low as the frequency rises (stock is flat)",
+          "url": "https://github.com/halucinatedhex/OpenOWON/issues/11",
+          "kind": "help wanted",
+          "createdAt": "2026-12-16T01:59:26Z",
           "comments": 0
         }
       ]
@@ -890,6 +908,27 @@
       ]
     },
     {
+      "repo": "natankeddem/autopve",
+      "slug": "natankeddem--autopve",
+      "lastCommitAt": "2026-12-15T19:05:20Z",
+      "signals": {
+        "outsidePRsMerged": 2,
+        "outsidePRsCapped": false,
+        "approxKloc": 3
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 19,
+          "title": "Feedback Wanted",
+          "url": "https://github.com/natankeddem/autopve/issues/19",
+          "kind": "help wanted",
+          "createdAt": "2025-11-05T04:19:51Z",
+          "comments": 8
+        }
+      ]
+    },
+    {
       "repo": "oneydef/EarA-linux",
       "slug": "oneydef--eara-linux",
       "lastCommitAt": "2026-11-25T08:12:24Z",
@@ -907,51 +946,6 @@
           "kind": "help wanted",
           "createdAt": "2026-08-31T11:44:50Z",
           "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "CyberGems/CyberWall",
-      "slug": "cybergems--cyberwall",
-      "lastCommitAt": "2026-12-16T01:02:10Z",
-      "signals": {
-        "outsidePRsMerged": 1,
-        "outsidePRsCapped": false,
-        "approxKloc": 37
-      },
-      "goodFirstIssueCount": 4,
-      "issues": [
-        {
-          "number": 10,
-          "title": "[Translation] Native review: Portuguese (Brazil) (CyberWall)",
-          "url": "https://github.com/CyberGems/CyberWall/issues/10",
-          "kind": "good first issue",
-          "createdAt": "2026-12-05T01:11:33Z",
-          "comments": 1
-        },
-        {
-          "number": 9,
-          "title": "[Translation] Native review: Italian (CyberWall)",
-          "url": "https://github.com/CyberGems/CyberWall/issues/9",
-          "kind": "good first issue",
-          "createdAt": "2026-12-05T01:11:30Z",
-          "comments": 1
-        },
-        {
-          "number": 8,
-          "title": "[Translation] Native review: French (CyberWall)",
-          "url": "https://github.com/CyberGems/CyberWall/issues/8",
-          "kind": "good first issue",
-          "createdAt": "2026-12-05T01:11:27Z",
-          "comments": 1
-        },
-        {
-          "number": 7,
-          "title": "[Translation] Native review: German (CyberWall)",
-          "url": "https://github.com/CyberGems/CyberWall/issues/7",
-          "kind": "good first issue",
-          "createdAt": "2026-12-05T01:11:23Z",
-          "comments": 1
         }
       ]
     },
@@ -1041,9 +1035,9 @@
       ]
     },
     {
-      "repo": "allxsmith/bestax",
-      "slug": "allxsmith--bestax",
-      "lastCommitAt": "2026-12-16T00:49:33Z",
+      "repo": "techeretic/TinyBench.Tools",
+      "slug": "techeretic--tinybench-tools",
+      "lastCommitAt": "2026-12-16T02:09:40Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
@@ -1051,19 +1045,123 @@
       "goodFirstIssueCount": 3,
       "issues": [
         {
-          "number": 2404,
-          "title": "[Docs] bulma-ui: The Slider page doesn't say when its value tooltip shows",
-          "url": "https://github.com/allxsmith/bestax/issues/2404",
+          "number": 5,
+          "title": "New tool: Color Name Finder",
+          "url": "https://github.com/techeretic/TinyBench.Tools/issues/5",
           "kind": "good first issue",
-          "createdAt": "2026-11-29T14:59:38Z",
+          "createdAt": "2026-12-09T03:16:41Z",
+          "comments": 0
+        },
+        {
+          "number": 4,
+          "title": "New tool: Word Frequency Counter",
+          "url": "https://github.com/techeretic/TinyBench.Tools/issues/4",
+          "kind": "good first issue",
+          "createdAt": "2026-12-09T03:16:40Z",
+          "comments": 0
+        },
+        {
+          "number": 3,
+          "title": "New tool: Roman Numeral Converter",
+          "url": "https://github.com/techeretic/TinyBench.Tools/issues/3",
+          "kind": "good first issue",
+          "createdAt": "2026-12-09T03:16:38Z",
+          "comments": 0
+        },
+        {
+          "number": 81,
+          "title": "Review Portuguese: passwords, QR codes, JSON and Base64",
+          "url": "https://github.com/techeretic/TinyBench.Tools/issues/81",
+          "kind": "help wanted",
+          "createdAt": "2026-12-16T02:06:31Z",
+          "comments": 0
+        },
+        {
+          "number": 80,
+          "title": "Review Portuguese: image tools",
+          "url": "https://github.com/techeretic/TinyBench.Tools/issues/80",
+          "kind": "help wanted",
+          "createdAt": "2026-12-16T02:06:30Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "chongyangzhang92-hub/Sol-Next",
+      "slug": "chongyangzhang92-hub--sol-next",
+      "lastCommitAt": "2026-12-16T02:02:18Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 3,
+      "issues": [
+        {
+          "number": 9,
+          "title": "[Call for Contributors] Mobile Game Verification & PiP Guides (AskTao / 《问道》 & Any Android Game)",
+          "url": "https://github.com/chongyangzhang92-hub/Sol-Next/issues/9",
+          "kind": "good first issue",
+          "createdAt": "2026-12-03T04:33:27Z",
           "comments": 1
         },
         {
-          "number": 2192,
-          "title": "[Bug] bulma-ui: Slider's value bubble text fails contrast on several colors",
-          "url": "https://github.com/allxsmith/bestax/issues/2192",
+          "number": 11,
+          "title": "[Good First Issue] 36-Language Localization Polishing & RTL Layout Review",
+          "url": "https://github.com/chongyangzhang92-hub/Sol-Next/issues/11",
           "kind": "good first issue",
-          "createdAt": "2026-11-19T00:24:29Z",
+          "createdAt": "2026-12-03T04:33:32Z",
+          "comments": 3
+        },
+        {
+          "number": 10,
+          "title": "[Good First Issue] Android 10–17 OEM Device Compatibility & Virtual-Display Test Matrix",
+          "url": "https://github.com/chongyangzhang92-hub/Sol-Next/issues/10",
+          "kind": "good first issue",
+          "createdAt": "2026-12-03T04:33:30Z",
+          "comments": 0
+        },
+        {
+          "number": 12,
+          "title": "[Help Wanted] Flash Mini-App Studio Templates & Cross-App Workflow Improvements",
+          "url": "https://github.com/chongyangzhang92-hub/Sol-Next/issues/12",
+          "kind": "help wanted",
+          "createdAt": "2026-12-03T04:33:34Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "lxcxjxhx/HOS-LS",
+      "slug": "lxcxjxhx--hos-ls",
+      "lastCommitAt": "2026-12-16T02:12:30Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 3,
+      "issues": [
+        {
+          "number": 71,
+          "title": "给 dependency_models 补测试（预发布版本的 VersionRange 比较必须有 case）",
+          "url": "https://github.com/lxcxjxhx/HOS-LS/issues/71",
+          "kind": "good first issue",
+          "createdAt": "2026-11-11T08:10:11Z",
+          "comments": 0
+        },
+        {
+          "number": 70,
+          "title": "补全 _WELL_KNOWN_PACKAGES / _DEPRECATED_PACKAGES 的数据表",
+          "url": "https://github.com/lxcxjxhx/HOS-LS/issues/70",
+          "kind": "good first issue",
+          "createdAt": "2026-11-11T08:09:23Z",
+          "comments": 0
+        },
+        {
+          "number": 69,
+          "title": "本地语义分析从未真正运行：semantic_analyze 缺失 + local_semantic_analyzer 模块不存在",
+          "url": "https://github.com/lxcxjxhx/HOS-LS/issues/69",
+          "kind": "good first issue",
+          "createdAt": "2026-11-11T08:08:37Z",
           "comments": 0
         }
       ]
@@ -1121,34 +1219,6 @@
           "kind": "good first issue",
           "createdAt": "2026-11-26T05:49:29Z",
           "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "mizchi/zust",
-      "slug": "mizchi--zust",
-      "lastCommitAt": "2026-12-16T01:08:24Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 2,
-      "issues": [
-        {
-          "number": 1289,
-          "title": "parses_like_syn counts the `let` that a destructuring assignment lowers to, so zust's own sources cannot use the form",
-          "url": "https://github.com/mizchi/zust/issues/1289",
-          "kind": "good first issue",
-          "createdAt": "2026-12-07T08:21:12Z",
-          "comments": 1
-        },
-        {
-          "number": 245,
-          "title": "E0080 in constants: a constant that reads a failing constant in an untaken branch reports its own error too",
-          "url": "https://github.com/mizchi/zust/issues/245",
-          "kind": "good first issue",
-          "createdAt": "2026-11-26T11:32:54Z",
-          "comments": 2
         }
       ]
     },
@@ -1264,6 +1334,74 @@
           "kind": "help wanted",
           "createdAt": "2026-08-05T04:06:19Z",
           "comments": 5
+        }
+      ]
+    },
+    {
+      "repo": "mgradwohl/tasksmack",
+      "slug": "mgradwohl--tasksmack",
+      "lastCommitAt": "2026-12-16T01:11:53Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 2955,
+          "title": "[FEATURE] More bundled themes: One Dark, Rosé Pine, Everforest, Kanagawa",
+          "url": "https://github.com/mgradwohl/tasksmack/issues/2955",
+          "kind": "good first issue",
+          "createdAt": "2026-10-25T23:28:25Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "IHUI-INF-AI/IHUI-AI",
+      "slug": "ihui-inf-ai--ihui-ai",
+      "lastCommitAt": "2026-12-16T02:08:27Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 22,
+          "title": "🌟 Welcome new contributors! 5 good-first-issues ready",
+          "url": "https://github.com/IHUI-INF-AI/IHUI-AI/issues/22",
+          "kind": "help wanted",
+          "createdAt": "2026-07-27T11:34:04Z",
+          "comments": 2
+        },
+        {
+          "number": 31,
+          "title": "help wanted: 寻求 v2.0 AI 操作系统愿景的社区反馈",
+          "url": "https://github.com/IHUI-INF-AI/IHUI-AI/issues/31",
+          "kind": "help wanted",
+          "createdAt": "2026-08-01T05:44:49Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "jasonsutter87/sketchcraft",
+      "slug": "jasonsutter87--sketchcraft",
+      "lastCommitAt": "2026-12-16T01:43:26Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 508,
+          "title": "Publish SketchCraft on Google Play (and find 12 Android testers)",
+          "url": "https://github.com/jasonsutter87/sketchcraft/issues/508",
+          "kind": "help wanted",
+          "createdAt": "2026-12-05T21:23:57Z",
+          "comments": 0
         }
       ]
     }

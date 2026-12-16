@@ -4,7 +4,7 @@ name: "larp-rtx"
 description: "Personal fork of LarpCity for NVIDIA RTX with ray tracing: adds the mesh-shader stale-data fix (#2811), keeps loose memory windows clear of GPU-owned buffers (#392 + review fixes), and makes the LARP_HOST_FLOAT min/max shortcut exact. See FORK.md."
 readmeQualityOk: true
 url: "https://github.com/cixxwastaken/larp-rtx"
-homepage: "https://fluxer.gg/pyn9buDF"
+homepage: "https://git.gtahub.st/github/cixxwastaken--larp-rtx"
 language: "HLSL"
 languages: ["HLSL", "Rust"]
 languagePcts: [71, 27]
@@ -23,9 +23,10 @@ tags: ["hidden_gem", "release_machine"]
 healthScore: 79
 undervaluedScore: 57
 maintainers: ["vanya890", "cixxwastaken", "ExzoTikStyle"]
-openGraphImageUrl: "https://opengraph.githubassets.com/7ad2d22f70640a53ac4b58356da681cca280aa575d31165d98d41494186759f7/cixxwastaken/larp-rtx"
+openGraphImageUrl: "https://opengraph.githubassets.com/49eef665b203772f3505ebcc9390c79c4c6ab99acba573a27479a37f21351ba1/cixxwastaken/larp-rtx"
 discussionCount: 5
 promoted: true
+postedAt: "2026-12-16T01:15:25.487Z"
 ---
 
 # LarpRTX

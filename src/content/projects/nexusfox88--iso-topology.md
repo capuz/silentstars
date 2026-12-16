@@ -17,13 +17,13 @@ watchers: 3
 contributors: 2
 recentReleases: 0
 createdAt: "2026-06-09T14:00:17Z"
-lastCommitAt: "2026-12-15T00:17:36Z"
+lastCommitAt: "2026-12-16T01:25:05Z"
 lastReleaseAt: "2026-06-16T23:44:53Z"
 status: "thriving"
 tags: []
-healthScore: 84
+healthScore: 85
 undervaluedScore: 26
-maintainers: ["claude", "NexusFox88"]
+maintainers: ["NexusFox88", "claude"]
 openGraphImageUrl: "https://opengraph.githubassets.com/283ad046ab363316b411351592406a9dffd016765ee2c1adee65234177e90e8b/NexusFox88/iso-topology"
 discussionCount: 0
 promoted: true

@@ -17,7 +17,7 @@ watchers: 1
 contributors: 3
 recentReleases: 10
 createdAt: "2026-10-25T15:39:06Z"
-lastCommitAt: "2026-12-15T14:39:33Z"
+lastCommitAt: "2026-12-16T01:53:01Z"
 lastReleaseAt: "2026-12-01T12:48:27Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
@@ -27,6 +27,7 @@ maintainers: ["yushui2022", "tbs567-rgb", "dunature"]
 openGraphImageUrl: "https://opengraph.githubassets.com/c2b09977a8c09012444dffa9a4e4005dd60eb9703eac4d3f32465eba3fdbb4aa/yushui2022/Moltskin-Browser"
 discussionCount: 1
 promoted: true
+postedAt: "2026-12-16T01:15:19.618Z"
 ---
 
 ### Open-Source Anti-Detect Fingerprint Browser for Multi-Account & AI Agents

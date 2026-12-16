@@ -7,7 +7,7 @@ url: "https://github.com/YianXie/LucidTree"
 homepage: "https://huggingface.co/YianXie/LucidTree"
 language: "Python"
 languages: ["Python"]
-languagePcts: [99]
+languagePcts: [100]
 topics: ["go-ai", "python", "pytest", "pytorch", "mcts", "minimax", "nn", "alphazero"]
 stars: 5
 forks: 0

@@ -20,7 +20,7 @@ createdAt: "2026-11-21T13:22:12Z"
 lastCommitAt: "2026-11-29T08:48:48Z"
 status: "quiet"
 tags: []
-healthScore: 74
+healthScore: 73
 undervaluedScore: 6
 maintainers: ["ankurmans"]
 openGraphImageUrl: "https://opengraph.githubassets.com/8f433e1c4169c92d58bbe3a8aa19fc6485d1f20b52f6f8b1be637ddd134a3da2/ankurmans/vertov-screen-recorder"
