@@ -166,5 +166,9 @@
   {
     "repo": "rajudandigam/agent-inspect",
     "until": "2027-01-15"
+  },
+  {
+    "repo": "naheel0/dev-skills",
+    "until": "2027-01-15"
   }
 ]
