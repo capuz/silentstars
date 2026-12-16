@@ -9,7 +9,7 @@ language: "Python"
 languages: ["Python"]
 languagePcts: [100]
 topics: ["agent-skills", "ai-agents", "claude-code", "content-creation", "developer-tools", "devto", "opencode", "writing", "copilot", "ai-writing"]
-stars: 114
+stars: 116
 forks: 1
 openIssues: 0
 closedIssues: 0

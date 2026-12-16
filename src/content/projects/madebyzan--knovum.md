@@ -11,7 +11,7 @@ languagePcts: [49, 32]
 topics: ["local-first", "tauri", "infinite-canvas", "pkm", "mcp", "note-taking", "notebooklm-alternative", "obsidian-alternative", "heptabase-alternative", "ai-knowledge-base"]
 stars: 220
 forks: 17
-openIssues: 10
+openIssues: 11
 closedIssues: 10
 watchers: 1
 contributors: 3
@@ -24,7 +24,7 @@ tags: ["release_machine"]
 healthScore: 88
 undervaluedScore: 30
 maintainers: ["madebyzan", "dependabot[bot]", "ahmedrowaihi"]
-openGraphImageUrl: "https://opengraph.githubassets.com/4e2cd7e51c7abdb41d79bba40a5c86e3d7964dfc22dab8f44d09d993841484d8/madebyzan/knovum"
+openGraphImageUrl: "https://opengraph.githubassets.com/0c55c0e8d3b82311ecbb1119ebb2ae50e73a8f35ead73069ff2e28c0f7229989/madebyzan/knovum"
 discussionCount: 0
 promoted: true
 postedAt: "2026-12-08T13:56:01.458Z"

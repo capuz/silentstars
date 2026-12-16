@@ -9,17 +9,17 @@ languages: ["Python"]
 languagePcts: [100]
 topics: ["ai-agents", "algorithmic-trading", "alpha-research", "backtesting", "duckdb", "factor-investing", "mcp", "python", "quantitative-finance", "time-series"]
 stars: 29
-forks: 5
+forks: 6
 openIssues: 0
 closedIssues: 0
 watchers: 1
 contributors: 2
-recentReleases: 4
+recentReleases: 5
 createdAt: "2026-11-10T13:31:37Z"
 lastCommitAt: "2026-12-16T08:00:16Z"
-lastReleaseAt: "2026-12-10T10:34:18Z"
+lastReleaseAt: "2026-12-16T14:09:47Z"
 status: "newborn"
-tags: ["solo_builder", "hidden_gem"]
+tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 89
 undervaluedScore: 43
 maintainers: ["GSX-Eis", "lianghua1"]

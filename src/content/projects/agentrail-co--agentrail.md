@@ -9,20 +9,20 @@ language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [99]
 topics: ["a2a", "agent-analytics", "agent-evals", "agent-readiness", "ai-agents", "cli", "developer-tools", "docker-compose", "github-action", "llms-txt"]
-stars: 13
-forks: 4
-openIssues: 8
-closedIssues: 0
-watchers: 1
-contributors: 2
+stars: 19
+forks: 6
+openIssues: 7
+closedIssues: 1
+watchers: 2
+contributors: 3
 recentReleases: 1
 createdAt: "2026-12-13T20:41:24Z"
-lastCommitAt: "2026-12-15T08:30:22Z"
+lastCommitAt: "2026-12-16T10:23:02Z"
 lastReleaseAt: "2026-12-15T08:30:41Z"
 status: "newborn"
 tags: ["solo_builder", "needs_contributors", "hidden_gem"]
-healthScore: 68
-undervaluedScore: 43
+healthScore: 70
+undervaluedScore: 42
 maintainers: ["rajharsh81070", "GoyalSidhant"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1495477223/8cfd25e0-9622-4e06-894c-6095b6201ffd"
 discussionCount: 0
@@ -30,7 +30,7 @@ promoted: true
 postedAt: "2026-12-15T10:17:40.353Z"
 ---
 
-Apache-2.0 open-source Agentrail Core, 139-check Agent Readiness CLI, and GitHub Action — run locally, in CI, or self-hosted with no signup.
+The open-core Agent Experience platform. Start with one command, <code>agentrail check</code>: a 139-check Agent Readiness scan with no signup. Then gate every pull request with the GitHub Action, run agent simulations, and link agent journeys in self-hosted, Apache-2.0 Agentrail Core. Agentrail Cloud adds hosted simulations and journey analytics, and Actor Trust.
 
 ---
 
@@ -41,11 +41,11 @@ Apache-2.0 open-source Agentrail Core, 139-check Agent Readiness CLI, and GitHub
 Requires Node.js 22.12.0 or newer.
 
 ```bash
-npx agentrail-cli check http://localhost:3000
+npx agentrail-cli check https://example.com
 ```
 
-Works on your local dev server, a PR preview, or production (`npx agentrail-cli check https://docs.example.com`). Prefer a global install? Run `npm i -g agentrail-cli`, then `agentrail check <url>`.
+Works on production, a PR preview, or your local dev server (`npx agentrail-cli check http://localhost:3000`). Prefer a global install? Run `npm i -g agentrail-cli`, then `agentrail check <url>`.
 
 Prints an overall score, the top fixes ranked by score gain, and a ready-to-paste prompt for your coding agent (`--fix-prompt`). Want to test it right away? Start the bundled synthetic site in [`examples/demo-site`](https://github.com/agentrail-co/agentrail/blob/HEAD/examples/demo-site/server.mjs) (`node examples/demo-site/server.mjs`) and run `npx agentrail-cli check http://127.0.0.1:4321`.
 
-Prefer running from a coding agent? Install [Agentrail's Agent Skills](https://github.com/agentrail-co/agentrail-skills) with `npx agentrail-skills@latest` (`agentrail-getting-started` for guided setup, `agentrail-check-readiness` for public readiness checks).
+Prefer running from a coding agent? There are two sets of skills:

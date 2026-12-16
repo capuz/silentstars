@@ -9,17 +9,17 @@ languages: ["C++", "Python"]
 languagePcts: [65, 25]
 stars: 7
 forks: 4
-openIssues: 40
+openIssues: 41
 closedIssues: 74
 watchers: 3
 contributors: 3
 recentReleases: 0
 createdAt: "2026-01-18T19:12:01Z"
-lastCommitAt: "2026-12-11T13:18:26Z"
+lastCommitAt: "2026-12-16T14:05:13Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem"]
-healthScore: 90
-undervaluedScore: 70
+healthScore: 91
+undervaluedScore: 69
 maintainers: ["VagariesOfFate"]
 openGraphImageUrl: "https://opengraph.githubassets.com/61c27121263ce3a7e53a97bc7c9252309856f8f7c9b97346520c41d380e47170/Human-Cognome-Project/human-cognome-project"
 discussionCount: 1

@@ -8,20 +8,20 @@ language: "Shell"
 languages: ["Shell", "Python"]
 languagePcts: [75, 21]
 stars: 10
-forks: 9
+forks: 10
 openIssues: 32
 closedIssues: 68
 watchers: 0
-contributors: 17
+contributors: 16
 recentReleases: 10
 createdAt: "2026-07-13T11:55:02Z"
-lastCommitAt: "2026-12-15T17:45:17Z"
+lastCommitAt: "2026-12-16T12:10:14Z"
 lastReleaseAt: "2026-10-08T16:53:24Z"
 status: "thriving"
 tags: ["hidden_gem", "release_machine", "fork_magnet"]
-healthScore: 91
-undervaluedScore: 67
-maintainers: ["stefanwb", "dtump", "sbp-bvanb-bot"]
+healthScore: 92
+undervaluedScore: 68
+maintainers: ["stefanwb", "sbp-bvanb-bot", "dtump"]
 openGraphImageUrl: "https://opengraph.githubassets.com/b6f9fd355e168e2f245f0eb99746c282bbe48975d774653227e9f7c5326715f4/schubergphilis/claude-docker"
 postedAt: "2026-10-12T11:21:10.066Z"
 ---

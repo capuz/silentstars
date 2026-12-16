@@ -11,7 +11,7 @@ languagePcts: [96]
 topics: ["python", "python-typing", "typeshed", "typing"]
 stars: 15
 forks: 7
-openIssues: 3
+openIssues: 4
 closedIssues: 179
 watchers: 3
 contributors: 8

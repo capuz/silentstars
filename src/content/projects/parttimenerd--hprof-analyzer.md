@@ -17,8 +17,8 @@ watchers: 0
 contributors: 4
 recentReleases: 5
 createdAt: "2026-07-14T09:55:32Z"
-lastCommitAt: "2026-12-15T21:00:24Z"
-lastReleaseAt: "2026-12-15T21:26:29Z"
+lastCommitAt: "2026-12-16T13:55:00Z"
+lastReleaseAt: "2026-12-16T14:22:19Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 100
@@ -30,7 +30,7 @@ postedAt: "2026-11-09T12:06:47.127Z"
 
 # hprof-analyzer
 
-Analyze Java heap dumps and find memory leaks. One binary, no JVM required — generates self-contained HTML reports you can email, diff in CI, or open offline. Peak RSS stays well below the dump size (under 15 GiB on a 34 GiB dump), so you can analyze on the same machine that took the dump.
+Analyze Java heap dumps and find memory leaks. One binary, no JVM required — generates self-contained HTML reports you can email, diff in CI, or open offline. Peak RSS stays well below the dump size (about 13 GiB on a 34 GiB dump), so you can analyze on the same machine that took the dump.
 
 *By the [SapMachine](https://sapmachine.io) team.*
 

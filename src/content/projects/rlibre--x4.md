@@ -7,7 +7,7 @@ url: "https://github.com/rlibre/x4"
 homepage: "https://x4js.org/"
 language: "TypeScript"
 languages: ["TypeScript"]
-languagePcts: [80]
+languagePcts: [85]
 topics: ["application", "framework", "typescript", "web"]
 stars: 9
 forks: 0
@@ -17,7 +17,7 @@ watchers: 2
 contributors: 3
 recentReleases: 0
 createdAt: "2024-10-04T07:28:39Z"
-lastCommitAt: "2026-12-14T15:25:40Z"
+lastCommitAt: "2026-12-16T11:07:22Z"
 lastReleaseAt: "2026-05-15T15:53:41Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]

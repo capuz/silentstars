@@ -16,12 +16,12 @@ watchers: 4
 contributors: 25
 recentReleases: 0
 createdAt: "2023-11-30T11:30:20Z"
-lastCommitAt: "2026-12-15T18:07:41Z"
+lastCommitAt: "2026-12-16T11:57:53Z"
 status: "thriving"
 tags: ["fork_magnet"]
 healthScore: 99
 undervaluedScore: 94
-maintainers: ["jbfeldis", "Samuelfaure", "evaspae"]
+maintainers: ["jbfeldis", "Samuelfaure", "skelz0r"]
 openGraphImageUrl: "https://opengraph.githubassets.com/f10777a9f3a57ae68aa5a24ba1c4559d0ae16f92a6f9b7922b5b29c1af44b163/etalab/data_pass"
 postedAt: "2026-09-21T09:22:04.623Z"
 ---

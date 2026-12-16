@@ -12,7 +12,7 @@ topics: ["acroform", "go", "golang", "markdown-to-pdf", "mit-license", "no-cgo",
 stars: 8
 forks: 6
 openIssues: 0
-closedIssues: 30
+closedIssues: 31
 watchers: 0
 contributors: 3
 recentReleases: 0
