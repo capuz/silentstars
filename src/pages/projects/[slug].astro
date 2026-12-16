@@ -7,6 +7,7 @@ import Base from '../../layouts/Base.astro';
 import { postedFor } from '../../lib/posted.ts';
 import { isExcludedOwner, isListable } from '../../../scripts/discovery-filter.ts';
 import ProjectCard from '../../components/ProjectCard.astro';
+import { breadcrumbs, projectSource } from '../../lib/structured-data.ts';
 import { vtName } from '../../lib/view-transition.ts';
 import WeeklySpark from '../../components/WeeklySpark.astro';
 import { listEditions, projectSeries, isoWeekKey, type History, type ProjectSeries } from '../../../scripts/weekly.ts';
@@ -161,8 +162,12 @@ const sectionLabels = { newcomers: 'new', rising: 'rising', revived: 'back' } as
 const why  = whyItsHere(d);
 const onFirstIssues = firstIssuesJson.projects.some(p => p.slug === project.id);
 const help = helpLinks(d, onFirstIssues ? { firstIssuesSlug: project.id } : {});
+const jsonLd = [
+  breadcrumbs(Astro.site!.href, [['Directory', 'projects/'], [d.name, `projects/${project.id}/`]]),
+  projectSource(d),
+];
 ---
-<Base title={d.name} description={d.description} ogImage={ogImage} noindex={isExcludedOwner(d.repo)}>
+<Base title={d.name} description={d.description} ogImage={ogImage} noindex={isExcludedOwner(d.repo)} jsonLd={jsonLd}>
   <div class="container section">
 
     <nav class="breadcrumb">
