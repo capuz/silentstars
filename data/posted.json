@@ -3573,5 +3573,17 @@
       }
     },
     "communityPick": true
+  },
+  {
+    "repo": "rajudandigam/agent-inspect",
+    "slug": "rajudandigam--agent-inspect",
+    "postedAt": "2026-12-16T02:22:02.125Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4qvsdzt4f2l",
+        "postedAt": "2026-12-16T02:22:02.125Z"
+      }
+    },
+    "communityPick": true
   }
 ]
