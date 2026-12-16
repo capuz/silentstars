@@ -94,5 +94,11 @@
     "issue": 176,
     "since": "2026-12-15",
     "until": "2027-03-15"
+  },
+  {
+    "repo": "DioExodus99/codex-oss-starter",
+    "issue": 185,
+    "since": "2026-12-16",
+    "until": "2027-03-16"
   }
 ]
