@@ -3549,5 +3549,29 @@
         "postedAt": "2026-12-15T23:52:37.643Z"
       }
     }
+  },
+  {
+    "repo": "yushui2022/Moltskin-Browser",
+    "slug": "yushui2022--moltskin-browser",
+    "postedAt": "2026-12-16T01:15:19.618Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4qs337x2l2i",
+        "postedAt": "2026-12-16T01:15:19.618Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "cixxwastaken/larp-rtx",
+    "slug": "cixxwastaken--larp-rtx",
+    "postedAt": "2026-12-16T01:15:25.487Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4qs3arz642a",
+        "postedAt": "2026-12-16T01:15:25.487Z"
+      }
+    },
+    "communityPick": true
   }
 ]
