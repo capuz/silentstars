@@ -11,7 +11,7 @@ languagePcts: [60, 34]
 topics: ["status-page", "upptime", "uptime-monitor", "openfoodfacts"]
 stars: 13
 forks: 4
-openIssues: 6
+openIssues: 7
 closedIssues: 14786
 watchers: 1
 contributors: 13
