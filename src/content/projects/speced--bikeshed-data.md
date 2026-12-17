@@ -15,11 +15,11 @@ watchers: 1
 contributors: 6
 recentReleases: 10
 createdAt: "2017-08-24T21:26:04Z"
-lastCommitAt: "2026-12-17T09:37:47Z"
+lastCommitAt: "2026-12-17T20:41:29Z"
 lastReleaseAt: "2026-12-14T10:54:31Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "legacy_hero", "release_machine", "fork_magnet"]
-healthScore: 95
+healthScore: 100
 undervaluedScore: 88
 maintainers: ["tabatkins"]
 openGraphImageUrl: "https://opengraph.githubassets.com/d8b2bc35062fae04b952c659d21262993179ff51abb6f7263af93b1b8bf84085/speced/bikeshed-data"

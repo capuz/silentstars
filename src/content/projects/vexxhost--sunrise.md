@@ -15,10 +15,10 @@ watchers: 9
 contributors: 16
 recentReleases: 0
 createdAt: "2023-09-21T18:31:55Z"
-lastCommitAt: "2026-12-16T11:56:52Z"
+lastCommitAt: "2026-12-17T18:41:41Z"
 status: "thriving"
 tags: ["solo_builder", "fork_magnet"]
-healthScore: 94
+healthScore: 95
 undervaluedScore: 76
 maintainers: ["fitbeard"]
 openGraphImageUrl: "https://opengraph.githubassets.com/fca4d7c1ad8d9e68f7624d2229a8e3d7d491416873c595e825598ddb215a9cfe/vexxhost/sunrise"

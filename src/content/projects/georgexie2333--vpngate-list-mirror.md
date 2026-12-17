@@ -1,0 +1,40 @@
+---
+repo: "GeorgeXie2333/vpngate-list-mirror"
+name: "vpngate-list-mirror"
+description: "Hourly snapshots of VPN Gate servers and OpenVPN configurations, available as CSV and JSON."
+readmeQualityOk: true
+url: "https://github.com/GeorgeXie2333/vpngate-list-mirror"
+language: "Python"
+languages: ["Python"]
+languagePcts: [71]
+topics: ["vpn", "vpngate", "mirror", "python"]
+stars: 11
+forks: 3
+openIssues: 0
+closedIssues: 1
+watchers: 0
+contributors: 1
+recentReleases: 0
+createdAt: "2026-09-11T13:07:22Z"
+lastCommitAt: "2026-12-17T23:00:11Z"
+status: "thriving"
+tags: ["solo_builder", "hidden_gem"]
+healthScore: 98
+undervaluedScore: 53
+maintainers: ["github-actions[bot]"]
+openGraphImageUrl: "https://opengraph.githubassets.com/756e2bfaf01f531e7c0824e6bea3e64237e2363150c5fbdbaf0e6ac319e489ae/GeorgeXie2333/vpngate-list-mirror"
+---
+
+# VPN Gate directory mirror
+
+[中文说明](https://github.com/GeorgeXie2333/vpngate-list-mirror/blob/HEAD/README.zh-CN.md) · [Data protocol](https://github.com/GeorgeXie2333/vpngate-list-mirror/blob/HEAD/docs/protocol.md) · [Operations](https://github.com/GeorgeXie2333/vpngate-list-mirror/blob/HEAD/docs/operations.md) · [Initial verification](https://github.com/GeorgeXie2333/vpngate-list-mirror/blob/HEAD/docs/verification.md)
+
+A public HTTPS mirror of the server directory returned by the
+[official VPN Gate CSV API](https://www.vpngate.net/api/iphone/).
+Anyone can download the directory and its complete public OpenVPN configurations:
+no login, registration, API key, or consumer-side GitHub token is required.
+
+Cloudflare Worker `vgate-list-update` requests a refresh at minutes **29 and 59
+of every hour (UTC)** (`29,59 * * * *`, 48 attempts per day), dispatching GitHub
+Actions to fetch, validate and commit a complete response. GitHub Raw serves a small version index;
+jsDelivr distributes files pinned to one full data commit SHA.

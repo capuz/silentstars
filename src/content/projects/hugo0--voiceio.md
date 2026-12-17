@@ -7,22 +7,22 @@ url: "https://github.com/Hugo0/voiceio"
 homepage: "https://voiceio.dev"
 language: "Python"
 languages: ["Python"]
-languagePcts: [85]
+languagePcts: [84]
 topics: ["asr", "dictation", "gnome", "ibus", "linux", "offline", "parakeet", "privacy", "python", "speech-to-text"]
 stars: 39
-forks: 5
+forks: 6
 openIssues: 0
 closedIssues: 11
 watchers: 0
 contributors: 4
 recentReleases: 0
 createdAt: "2026-03-08T18:29:10Z"
-lastCommitAt: "2026-12-11T03:44:47Z"
+lastCommitAt: "2026-12-17T19:27:45Z"
 lastReleaseAt: "2026-04-08T20:44:43Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 97
-undervaluedScore: 51
+healthScore: 99
+undervaluedScore: 52
 maintainers: ["Hugo0", "abalinda", "ackalker"]
 openGraphImageUrl: "https://opengraph.githubassets.com/fb10669d3c53872aeea0b4224ccb9c27f6787a4b4c84a544b3a17f630c61cf6b/Hugo0/voiceio"
 discussionCount: 1

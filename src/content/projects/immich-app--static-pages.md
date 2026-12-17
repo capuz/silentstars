@@ -7,16 +7,16 @@ url: "https://github.com/immich-app/static-pages"
 homepage: "https://immich.app"
 language: "TypeScript"
 languages: ["TypeScript", "Svelte"]
-languagePcts: [49, 48]
+languagePcts: [50, 47]
 stars: 18
-forks: 95
+forks: 96
 openIssues: 1
 closedIssues: 6
 watchers: 3
-contributors: 126
+contributors: 128
 recentReleases: 0
 createdAt: "2024-07-01T17:38:28Z"
-lastCommitAt: "2026-12-16T04:04:17Z"
+lastCommitAt: "2026-12-17T19:39:41Z"
 lastReleaseAt: "2026-06-15T18:35:17Z"
 status: "thriving"
 tags: ["hidden_gem", "funded", "fork_magnet"]

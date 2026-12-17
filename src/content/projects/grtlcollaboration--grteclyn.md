@@ -18,7 +18,7 @@ contributors: 32
 recentReleases: 0
 createdAt: "2022-10-04T13:44:45Z"
 lastCommitAt: "2026-12-03T13:54:38Z"
-status: "thriving"
+status: "quiet"
 tags: ["needs_contributors", "hidden_gem", "fork_magnet"]
 healthScore: 85
 undervaluedScore: 75

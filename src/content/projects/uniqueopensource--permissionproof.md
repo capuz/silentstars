@@ -24,7 +24,7 @@ tags: ["solo_builder", "hidden_gem"]
 healthScore: 66
 undervaluedScore: 38
 maintainers: ["KPhanindraReddy"]
-openGraphImageUrl: "https://opengraph.githubassets.com/b11b903a24483b8a90bee7e13cc6e2fb377699d54b43cc934be125e9473bd71c/uniqueopensource/permissionproof"
+openGraphImageUrl: "https://opengraph.githubassets.com/f9866d003de122bece56146b4df316c89b608f507423d19102a36c8521e7060f/uniqueopensource/permissionproof"
 discussionCount: 0
 promoted: true
 postedAt: "2026-12-14T10:04:48.326Z"

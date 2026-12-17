@@ -16,13 +16,13 @@ watchers: 1
 contributors: 20
 recentReleases: 7
 createdAt: "2021-07-05T07:55:49Z"
-lastCommitAt: "2026-12-16T09:03:43Z"
+lastCommitAt: "2026-12-17T14:46:35Z"
 lastReleaseAt: "2026-12-17T05:30:26Z"
 status: "thriving"
 tags: ["hidden_gem", "legacy_hero", "release_machine", "fork_magnet"]
 healthScore: 99
 undervaluedScore: 100
-maintainers: ["pyDez", "thibault", "tut-tuuut"]
+maintainers: ["pyDez", "tut-tuuut", "thibault"]
 openGraphImageUrl: "https://opengraph.githubassets.com/2ccc527dbdac2c90aaf552fa599679a349ce29b3814febe4edcfd48c895f7c21/MTES-MCT/envergo"
 postedAt: "2026-08-13T05:22:15.856Z"
 ---

@@ -15,12 +15,12 @@ watchers: 16
 contributors: 39
 recentReleases: 0
 createdAt: "2023-12-28T15:24:52Z"
-lastCommitAt: "2026-12-17T11:18:51Z"
+lastCommitAt: "2026-12-17T22:49:27Z"
 status: "thriving"
 tags: ["solo_builder", "community_watch", "fork_magnet"]
 healthScore: 90
 undervaluedScore: 65
-maintainers: ["actions-user"]
+maintainers: ["actions-user", "ThomasRalee"]
 openGraphImageUrl: "https://opengraph.githubassets.com/4a172a62c263fd7b64fb14ff0f73c66a406fb3b071c68483e0d9b587e6aa67c7/InjectiveLabs/injective-lists"
 postedAt: "2026-08-30T09:29:46.843Z"
 ---

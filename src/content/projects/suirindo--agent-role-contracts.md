@@ -21,7 +21,7 @@ lastCommitAt: "2026-11-29T00:46:56Z"
 lastReleaseAt: "2026-11-04T03:51:45Z"
 status: "quiet"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "funded", "release_machine"]
-healthScore: 82
+healthScore: 81
 undervaluedScore: 56
 maintainers: ["suirindo", "claude"]
 openGraphImageUrl: "https://opengraph.githubassets.com/bb20c8b10190cea7d9bc1aa01ab44c111ef9041f3833a39726f51e5b546dbe61/suirindo/agent-role-contracts"

@@ -7,7 +7,7 @@ url: "https://github.com/camunda/camunda-distributions"
 homepage: "https://docs.camunda.io/docs/self-managed/about-self-managed"
 language: "TypeScript"
 languages: ["TypeScript"]
-languagePcts: [92]
+languagePcts: [100]
 topics: ["camunda", "camunda-8", "hacktoberfest", "hacktoberfest2024", "team-smx"]
 stars: 30
 forks: 23
@@ -17,7 +17,7 @@ watchers: 5
 contributors: 59
 recentReleases: 5
 createdAt: "2024-09-12T15:02:30Z"
-lastCommitAt: "2026-12-17T08:58:28Z"
+lastCommitAt: "2026-12-17T16:12:04Z"
 lastReleaseAt: "2026-12-15T15:23:09Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine", "fork_magnet"]

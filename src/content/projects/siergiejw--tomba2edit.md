@@ -17,11 +17,11 @@ watchers: 1
 contributors: 1
 recentReleases: 0
 createdAt: "2025-01-27T15:56:30Z"
-lastCommitAt: "2026-12-14T15:44:17Z"
+lastCommitAt: "2026-12-17T12:31:24Z"
 lastReleaseAt: "2026-08-21T12:28:11Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 88
+healthScore: 89
 undervaluedScore: 63
 maintainers: ["SiergiejW"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/923078276/6b9b9202-9a46-4423-b9bd-d29b90de0b8d"

@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-16T03:47:34Z"
 lastReleaseAt: "2026-04-17T15:51:01Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "legacy_hero"]
-healthScore: 97
+healthScore: 96
 undervaluedScore: 90
 maintainers: ["nattokin", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/1998a3adb45a79e1d9f4b02689509a75a8d54e9a06900fec8a4b2696acdc6e2e/nattokin/go-backlog"

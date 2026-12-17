@@ -10,13 +10,13 @@ languages: ["C++"]
 languagePcts: [71]
 stars: 9
 forks: 44
-openIssues: 184
-closedIssues: 331
+openIssues: 183
+closedIssues: 332
 watchers: 1
 contributors: 67
 recentReleases: 2
 createdAt: "2025-09-09T09:52:08Z"
-lastCommitAt: "2026-12-17T06:08:29Z"
+lastCommitAt: "2026-12-17T14:09:00Z"
 lastReleaseAt: "2026-10-29T14:05:09Z"
 status: "thriving"
 tags: ["needs_contributors", "hidden_gem", "fork_magnet"]

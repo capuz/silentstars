@@ -9,7 +9,7 @@ language: "Go"
 languages: ["Go"]
 languagePcts: [94]
 topics: ["claude-code", "google-colab", "gpu", "macos", "golang", "comfyui", "video-generation", "windows", "wsl2", "ai-video"]
-stars: 61
+stars: 62
 forks: 5
 openIssues: 6
 closedIssues: 0
@@ -21,10 +21,10 @@ lastCommitAt: "2026-12-07T16:14:41Z"
 lastReleaseAt: "2026-11-25T17:12:13Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 76
+healthScore: 75
 undervaluedScore: 33
 maintainers: ["LJMStark"]
-openGraphImageUrl: "https://opengraph.githubassets.com/00563e6241f92374a76daa227eea949b578a1923c410bb3dd15a65d4095d688c/LJMStark/Colab-Tools"
+openGraphImageUrl: "https://opengraph.githubassets.com/9f9f7b04819a662daf8c8a5e4571e5fd91755139f701612e39ada973cd460a7d/LJMStark/Colab-Tools"
 discussionCount: 2
 promoted: true
 postedAt: "2026-12-08T18:12:18.259Z"

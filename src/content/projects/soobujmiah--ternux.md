@@ -9,13 +9,13 @@ language: "Shell"
 languages: ["Shell", "Python"]
 languagePcts: [48, 28]
 topics: ["adreno", "android", "debian", "gpu-acceleration", "no-root", "proot", "termux", "turnip", "vulkan", "xfce4"]
-stars: 11
-forks: 2
+stars: 12
+forks: 3
 openIssues: 0
 closedIssues: 0
 watchers: 0
 contributors: 3
-recentReleases: 6
+recentReleases: 5
 createdAt: "2026-08-13T01:02:33Z"
 lastCommitAt: "2026-12-16T23:03:33Z"
 lastReleaseAt: "2026-11-30T20:26:34Z"

@@ -11,13 +11,13 @@ languagePcts: [96]
 topics: ["python", "python-typing", "typeshed", "typing"]
 stars: 15
 forks: 7
-openIssues: 5
-closedIssues: 179
+openIssues: 3
+closedIssues: 181
 watchers: 3
 contributors: 8
 recentReleases: 0
 createdAt: "2022-10-09T23:59:17Z"
-lastCommitAt: "2026-12-17T05:28:03Z"
+lastCommitAt: "2026-12-17T17:51:06Z"
 lastReleaseAt: "2024-06-09T01:15:01Z"
 status: "thriving"
 tags: ["hidden_gem"]
