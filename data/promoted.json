@@ -178,5 +178,9 @@
   {
     "repo": "zhexusun10/Pi-n",
     "until": "2027-01-16"
+  },
+  {
+    "repo": "nks-hub/textida",
+    "until": "2027-01-16"
   }
 ]
