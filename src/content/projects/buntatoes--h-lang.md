@@ -9,7 +9,7 @@ language: "Ruby"
 languages: ["Ruby"]
 languagePcts: [70]
 topics: ["compiler", "linux", "llvm", "programming-language", "self-hosted", "systems-programming", "windows", "freebsd", "macos", "ai"]
-stars: 10
+stars: 15
 forks: 0
 openIssues: 0
 closedIssues: 0
@@ -22,9 +22,9 @@ lastReleaseAt: "2026-12-15T21:49:11Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 80
-undervaluedScore: 54
+undervaluedScore: 50
 maintainers: ["buntatoes"]
-openGraphImageUrl: "https://opengraph.githubassets.com/f3bdffa974796b5932909c8962b6caa3bc1e3611c50b63ac318345271cf3b335/buntatoes/h-lang"
+openGraphImageUrl: "https://opengraph.githubassets.com/038fdfcc75ea97c424551fd6f2d06bf6b30146f248e89392fa849a4ad0abfc90/buntatoes/h-lang"
 discussionCount: 0
 promoted: true
 postedAt: "2026-12-11T02:38:24.581Z"

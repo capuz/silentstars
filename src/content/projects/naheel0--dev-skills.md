@@ -9,7 +9,7 @@ language: "Python"
 languages: ["Python"]
 languagePcts: [100]
 topics: ["agent-skills", "ai-agents", "claude-code", "content-creation", "developer-tools", "devto", "opencode", "writing", "copilot", "ai-writing"]
-stars: 117
+stars: 119
 forks: 1
 openIssues: 0
 closedIssues: 0
@@ -27,6 +27,7 @@ maintainers: ["naheel0"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1463064070/c31f3912-a02a-455d-b231-ece31362a2b2"
 discussionCount: 1
 promoted: true
+postedAt: "2026-12-17T01:47:25.846Z"
 ---
 
 # dev-skills

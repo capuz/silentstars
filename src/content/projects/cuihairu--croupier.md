@@ -9,7 +9,7 @@ language: "Go"
 languages: ["Go", "TypeScript"]
 languagePcts: [60, 27]
 topics: ["clickhouse", "game", "game-analytics", "game-backend", "game-telemetry", "golang", "jaeger", "liveops", "logging", "metrics"]
-stars: 11
+stars: 10
 forks: 1
 openIssues: 0
 closedIssues: 1
@@ -22,9 +22,9 @@ lastReleaseAt: "2026-12-13T17:50:20Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 99
-undervaluedScore: 83
+undervaluedScore: 85
 maintainers: ["cuihairu", "dependabot[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/95969b57113d807a08f751304c313ecf85dfd86969812a903032f8015f4c6875/cuihairu/croupier"
+openGraphImageUrl: "https://opengraph.githubassets.com/f2a037ce2a5b8e67ceca9ae4aab92f7105de751c43c4155204fb36583114c692/cuihairu/croupier"
 discussionCount: 1
 postedAt: "2026-10-04T10:09:15.128Z"
 ---

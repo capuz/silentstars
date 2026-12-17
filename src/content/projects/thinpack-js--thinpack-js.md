@@ -7,7 +7,7 @@ url: "https://github.com/thinpack-js/thinpack.js"
 homepage: "https://thinpack.dev"
 language: "JavaScript"
 languages: ["JavaScript", "Rust"]
-languagePcts: [55, 43]
+languagePcts: [53, 45]
 topics: ["bundler", "executable", "nodejs", "quickjs", "rust", "single-file", "cli", "typescript", "vercel-pkg-alternative"]
 stars: 13
 forks: 3
@@ -15,10 +15,10 @@ openIssues: 0
 closedIssues: 128
 watchers: 1
 contributors: 3
-recentReleases: 8
+recentReleases: 9
 createdAt: "2026-11-17T07:28:20Z"
-lastCommitAt: "2026-12-16T16:08:36Z"
-lastReleaseAt: "2026-12-16T14:18:25Z"
+lastCommitAt: "2026-12-17T04:58:15Z"
+lastReleaseAt: "2026-12-16T18:23:55Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 99

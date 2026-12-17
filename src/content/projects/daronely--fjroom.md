@@ -6,8 +6,8 @@ readmeQualityOk: true
 url: "https://github.com/Daronely/FJRoom"
 homepage: "https://fj.jx3.ir/"
 language: "JavaScript"
-languages: ["JavaScript"]
-languagePcts: [52]
+languages: ["JavaScript", "CSS"]
+languagePcts: [51, 20]
 topics: ["javascript", "persian", "php", "rtl", "sqlite", "voice-chat", "webrtc", "collaboration", "cpanel", "pair-programming"]
 stars: 2
 forks: 0
@@ -27,6 +27,7 @@ maintainers: ["Daronely", "codex"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1494834452/8962fe71-9f40-487a-9735-111ee9aa9ee7"
 discussionCount: 1
 promoted: true
+postedAt: "2026-12-17T01:47:36.926Z"
 ---
 
 ## FJRoom 9.3

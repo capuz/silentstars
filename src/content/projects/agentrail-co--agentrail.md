@@ -9,16 +9,16 @@ language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [99]
 topics: ["a2a", "agent-analytics", "agent-evals", "agent-readiness", "ai-agents", "cli", "developer-tools", "docker-compose", "github-action", "llms-txt"]
-stars: 24
-forks: 6
+stars: 32
+forks: 7
 openIssues: 7
 closedIssues: 1
 watchers: 2
 contributors: 3
-recentReleases: 1
+recentReleases: 2
 createdAt: "2026-12-13T20:41:24Z"
-lastCommitAt: "2026-12-16T10:23:02Z"
-lastReleaseAt: "2026-12-15T08:30:41Z"
+lastCommitAt: "2026-12-16T22:47:46Z"
+lastReleaseAt: "2026-12-16T22:48:06Z"
 status: "newborn"
 tags: ["solo_builder", "needs_contributors", "hidden_gem"]
 healthScore: 70

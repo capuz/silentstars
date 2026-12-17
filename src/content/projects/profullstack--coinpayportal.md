@@ -10,18 +10,18 @@ languages: ["TypeScript"]
 languagePcts: [86]
 topics: ["api", "blockchain", "cryptocurrency", "payments", "webhooks"]
 stars: 22
-forks: 26
+forks: 27
 openIssues: 1
 closedIssues: 95
 watchers: 0
-contributors: 21
+contributors: 22
 recentReleases: 0
 createdAt: "2025-11-26T13:29:53Z"
 lastCommitAt: "2026-12-15T06:49:58Z"
 lastReleaseAt: "2026-07-26T09:36:26Z"
 status: "thriving"
 tags: ["hidden_gem", "fork_magnet"]
-healthScore: 99
+healthScore: 98
 undervaluedScore: 79
 maintainers: ["ralyodio", "sh1pt-actions-fleet[bot]", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/9ccfd207a8c3dda6e7391535ff59ed7a2eb46d527d43fc7b626bee11949b00b0/profullstack/coinpayportal"

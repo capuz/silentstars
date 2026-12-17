@@ -11,7 +11,7 @@ languagePcts: [63, 33]
 topics: ["container-optimization", "containers", "devops", "devops-tools", "docker", "docker-extension", "docker-extensions", "dockerfile", "dockerfiles", "finops"]
 stars: 0
 forks: 1
-openIssues: 16
+openIssues: 17
 closedIssues: 2
 watchers: 0
 contributors: 1

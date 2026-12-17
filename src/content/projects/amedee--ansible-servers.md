@@ -7,20 +7,20 @@ url: "https://github.com/amedee/ansible-servers"
 homepage: "https://amedee.be"
 language: "Python"
 languages: ["Python", "Jinja"]
-languagePcts: [61, 30]
+languagePcts: [64, 28]
 topics: ["ansible", "mailinabox", "nginx", "postfix", "ubuntu", "wordpress", "email", "github-actions", "mail-in-a-box"]
 stars: 6
 forks: 1
-openIssues: 8
-closedIssues: 278
+openIssues: 7
+closedIssues: 279
 watchers: 1
 contributors: 2
 recentReleases: 0
 createdAt: "2024-06-04T23:55:48Z"
-lastCommitAt: "2026-12-15T18:21:15Z"
+lastCommitAt: "2026-12-16T23:03:14Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 98
+healthScore: 99
 undervaluedScore: 84
 maintainers: ["amedee", "github-actions[bot]", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/487d94e3a3216ac531f259458720c586f43570fb4d6c700a32f2ff1c6f3ed611/amedee/ansible-servers"

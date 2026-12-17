@@ -15,12 +15,12 @@ watchers: 1
 contributors: 1
 recentReleases: 0
 createdAt: "2026-06-05T01:26:54Z"
-lastCommitAt: "2026-12-16T06:43:51Z"
+lastCommitAt: "2026-12-16T21:46:03Z"
 lastReleaseAt: "2026-08-25T23:07:54Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 80
-undervaluedScore: 48
+undervaluedScore: 49
 maintainers: ["github-actions[bot]", "DRA3V50"]
 openGraphImageUrl: "https://opengraph.githubassets.com/8ba9750768ef3c47dd9fa883053c2653d27a39ab5aaa01a8e21fbefe926fd599/DRA3V50/BioDefense-Intelligence-Division"
 postedAt: "2026-11-09T03:37:22.051Z"
@@ -36,11 +36,11 @@ postedAt: "2026-11-09T03:37:22.051Z"
 ◆ <a href="reports/bioterror_threat_score_csharp.json">C# Canonical Threat Score (JSON)</a><br>
 ◆ <a href="reports/bioterror_threat_score_csharp.xml">C# Canonical Threat Score (XML)</a><br>
 ◆ <a href="reports/investigative_leads.md">Investigative Leads</a></td>
-◆ <a href="evidence/BID-2026-9966/evidence_manifest.json">Evidence Manifest</a><br>
-◆ <a href="evidence/BID-2026-9966/evidence_correlations.json">Evidence Correlations</a><br>
-◆ <a href="evidence/BID-2026-9966/chain_of_custody.md">Chain of Custody</a><br>
-◆ <a href="evidence/BID-2026-9966/forensic_summary.md">Forensic Summary</a><br>
-◆ <a href="evidence/BID-2026-9966/acquisition_summary.md">Acquisition Summary</a></td>
+◆ <a href="evidence/BID-2026-7605/evidence_manifest.json">Evidence Manifest</a><br>
+◆ <a href="evidence/BID-2026-7605/evidence_correlations.json">Evidence Correlations</a><br>
+◆ <a href="evidence/BID-2026-7605/chain_of_custody.md">Chain of Custody</a><br>
+◆ <a href="evidence/BID-2026-7605/forensic_summary.md">Forensic Summary</a><br>
+◆ <a href="evidence/BID-2026-7605/acquisition_summary.md">Acquisition Summary</a></td>
 ◆ <a href="operations/investigation_timeline.md">Investigation Timeline</a><br>
 ◆ <a href="workbooks/Exposure-Tracking-Matrix.csv">Exposure Matrix (CSV Preview)</a><br>
 ◆ <a href="workbooks/Exposure-Tracking-Matrix.xlsx">Exposure Matrix (Excel)</a></td>

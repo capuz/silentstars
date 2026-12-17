@@ -9,13 +9,13 @@ languages: ["JavaScript"]
 languagePcts: [90]
 stars: 9
 forks: 54
-openIssues: 56
+openIssues: 58
 closedIssues: 138
 watchers: 9
 contributors: 291
 recentReleases: 10
 createdAt: "2025-02-20T23:58:56Z"
-lastCommitAt: "2026-12-16T16:14:11Z"
+lastCommitAt: "2026-12-16T23:28:44Z"
 lastReleaseAt: "2026-10-06T21:34:48Z"
 status: "thriving"
 tags: ["hidden_gem", "release_machine", "fork_magnet"]

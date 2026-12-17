@@ -6,7 +6,7 @@ readmeQualityOk: true
 url: "https://github.com/DMS-Menula/developer-starter-pack-2027"
 topics: ["2027", "awesome", "awesome-list", "developer-tools", "frontend", "productivity", "productivity-tools", "tools", "useful", "useful-tools"]
 stars: 134
-forks: 41
+forks: 42
 openIssues: 0
 closedIssues: 1
 watchers: 6
@@ -17,7 +17,7 @@ lastCommitAt: "2026-12-16T14:29:13Z"
 lastReleaseAt: "2026-11-26T06:37:07Z"
 status: "thriving"
 tags: []
-healthScore: 99
+healthScore: 98
 undervaluedScore: 48
 maintainers: ["DMS-Menula", "mantoufan", "moonlitnayeem-p"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1117547644/718954bf-466a-43f8-932a-7504d98d1dd9"

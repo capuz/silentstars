@@ -7,7 +7,7 @@ url: "https://github.com/ilpersi/Popmundo-Utils"
 homepage: "https://chrome.google.com/webstore/detail/popmundo-utils/hadmgokiimlhekhogafchemcebilkcgi"
 language: "JavaScript"
 languages: ["JavaScript"]
-languagePcts: [85]
+languagePcts: [84]
 topics: ["chrome-extension", "popmundo"]
 stars: 5
 forks: 1
@@ -17,7 +17,7 @@ watchers: 2
 contributors: 2
 recentReleases: 0
 createdAt: "2022-10-20T20:16:10Z"
-lastCommitAt: "2026-12-16T13:38:31Z"
+lastCommitAt: "2026-12-16T20:51:54Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 96

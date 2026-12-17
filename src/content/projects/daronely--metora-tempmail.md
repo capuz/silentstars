@@ -25,7 +25,6 @@ healthScore: 72
 undervaluedScore: 18
 maintainers: ["Daronely"]
 openGraphImageUrl: "https://opengraph.githubassets.com/1685445309885dbdf99e4d4f47b464a778e65bd7d2538b6d5bea4ccf2b6f9f8c/Daronely/metora-tempmail"
-promoted: true
 postedAt: "2026-11-17T14:56:18.760Z"
 ---
 

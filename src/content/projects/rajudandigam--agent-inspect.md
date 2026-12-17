@@ -10,8 +10,8 @@ languages: ["TypeScript"]
 languagePcts: [90]
 topics: ["observability", "typescript", "ai-agents", "cli", "debugging", "devtools", "evidence", "jsonl", "langchain", "langgraph"]
 stars: 225
-forks: 61
-openIssues: 11
+forks: 62
+openIssues: 12
 closedIssues: 182
 watchers: 24
 contributors: 24
