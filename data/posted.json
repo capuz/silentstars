@@ -3632,5 +3632,16 @@
       }
     },
     "communityPick": true
+  },
+  {
+    "repo": "chaichuk/UA-power-outages-monitor",
+    "slug": "chaichuk--ua-power-outages-monitor",
+    "postedAt": "2026-12-17T10:34:12.082Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4ubre4qht2a",
+        "postedAt": "2026-12-17T10:34:12.082Z"
+      }
+    }
   }
 ]
