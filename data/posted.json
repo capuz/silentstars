@@ -3596,5 +3596,41 @@
         "postedAt": "2026-12-16T14:56:31.410Z"
       }
     }
+  },
+  {
+    "repo": "naheel0/dev-skills",
+    "slug": "naheel0--dev-skills",
+    "postedAt": "2026-12-17T01:47:25.846Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4tedftyzj26",
+        "postedAt": "2026-12-17T01:47:25.846Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "bigtcze/tendo",
+    "slug": "bigtcze--tendo",
+    "postedAt": "2026-12-17T01:47:31.537Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4tedl72gz2y",
+        "postedAt": "2026-12-17T01:47:31.537Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "Daronely/FJRoom",
+    "slug": "daronely--fjroom",
+    "postedAt": "2026-12-17T01:47:36.926Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4tedqifjz2s",
+        "postedAt": "2026-12-17T01:47:36.926Z"
+      }
+    },
+    "communityPick": true
   }
 ]
