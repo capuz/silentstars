@@ -15,13 +15,13 @@ openIssues: 0
 closedIssues: 0
 watchers: 0
 contributors: 1
-recentReleases: 8
+recentReleases: 9
 createdAt: "2026-12-01T02:56:35Z"
-lastCommitAt: "2026-12-16T09:25:19Z"
-lastReleaseAt: "2026-12-15T21:49:11Z"
+lastCommitAt: "2026-12-17T10:56:43Z"
+lastReleaseAt: "2026-12-17T11:27:32Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 89
+healthScore: 90
 undervaluedScore: 50
 maintainers: ["buntatoes"]
 openGraphImageUrl: "https://opengraph.githubassets.com/038fdfcc75ea97c424551fd6f2d06bf6b30146f248e89392fa849a4ad0abfc90/buntatoes/h-lang"

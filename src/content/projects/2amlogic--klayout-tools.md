@@ -11,7 +11,7 @@ languagePcts: [75, 22]
 topics: ["asap7", "eda", "gf180mcu", "ic-design", "klayout", "open-silicon", "sg13g2", "sky130"]
 stars: 6
 forks: 2
-openIssues: 61
+openIssues: 62
 closedIssues: 4903
 watchers: 0
 contributors: 3

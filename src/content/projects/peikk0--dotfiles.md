@@ -6,8 +6,8 @@ readmeQualityOk: true
 url: "https://github.com/peikk0/dotfiles"
 homepage: "https://gitlab.com/peikk0/dotfiles"
 language: "Lua"
-languages: ["Lua", "Shell"]
-languagePcts: [68, 20]
+languages: ["Lua"]
+languagePcts: [70]
 topics: ["dotfiles", "zsh", "vim", "i3", "mutt", "git", "tmux", "irssi", "bash", "x11"]
 stars: 6
 forks: 3
