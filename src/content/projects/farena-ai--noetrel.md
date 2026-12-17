@@ -17,7 +17,7 @@ watchers: 0
 contributors: 5
 recentReleases: 10
 createdAt: "2026-10-28T03:17:03Z"
-lastCommitAt: "2026-12-17T04:18:45Z"
+lastCommitAt: "2026-12-17T09:14:51Z"
 lastReleaseAt: "2026-10-29T02:48:43Z"
 status: "newborn"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine"]
@@ -36,7 +36,7 @@ Run local models (Ollama, vLLM, llama.cpp), cloud APIs, or the Claude, ChatGPT, 
 git clone https://github.com/farena-ai/noetrel && cd noetrel && sudo docker compose up -d
 ```
 
-> **Status:** 7.3.0 — **Identity and memory continuity** · Quarantined facts stay out of imported memories. [See what changed](#whats-new)
+> **Status:** 7.4.0 — **Memory and evidence** · Corrections now follow linked memories. [See what changed](#whats-new)
 >
 > See the [latest release](https://github.com/farena-ai/noetrel/releases/latest) for available installers and signing details. [Android](https://play.google.com/store/apps/details?id=com.backstagecoding.sara) · [iPhone](https://github.com/farena-ai/noetrel/blob/HEAD/docs/PHONE.md).
 

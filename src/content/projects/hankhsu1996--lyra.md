@@ -6,11 +6,11 @@ readmeQualityOk: true
 url: "https://github.com/hankhsu1996/lyra"
 language: "C++"
 languages: ["C++", "SystemVerilog"]
-languagePcts: [74, 22]
+languagePcts: [74, 23]
 topics: ["compiler", "simulation", "simulator", "systemverilog", "verilog", "eda", "hdl", "llvm", "verification"]
 stars: 8
 forks: 1
-openIssues: 516
+openIssues: 521
 closedIssues: 321
 watchers: 1
 contributors: 4

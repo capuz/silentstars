@@ -9,8 +9,8 @@ language: "JavaScript"
 languages: ["JavaScript"]
 languagePcts: [84]
 topics: ["access-control", "authorization", "developer-tools", "firebase", "github-actions", "rbac", "typescript", "vscode-extension"]
-stars: 2
-forks: 1
+stars: 1
+forks: 0
 openIssues: 0
 closedIssues: 0
 watchers: 0
@@ -21,10 +21,10 @@ lastCommitAt: "2026-12-11T05:28:12Z"
 lastReleaseAt: "2026-12-03T07:50:38Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 67
-undervaluedScore: 46
+healthScore: 66
+undervaluedScore: 38
 maintainers: ["KPhanindraReddy"]
-openGraphImageUrl: "https://opengraph.githubassets.com/58ffb0ffd14cb5fdaeb4de831b93a1915375f4f61a2bd3413e72e07eebee437b/uniqueopensource/permissionproof"
+openGraphImageUrl: "https://opengraph.githubassets.com/b11b903a24483b8a90bee7e13cc6e2fb377699d54b43cc934be125e9473bd71c/uniqueopensource/permissionproof"
 discussionCount: 0
 promoted: true
 postedAt: "2026-12-14T10:04:48.326Z"

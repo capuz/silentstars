@@ -9,22 +9,22 @@ language: "Python"
 languages: ["Python", "Jupyter Notebook"]
 languagePcts: [78, 22]
 topics: ["csv", "data-quality", "excel", "python"]
-stars: 2
+stars: 1
 forks: 0
 openIssues: 0
-closedIssues: 1
+closedIssues: 0
 watchers: 0
 contributors: 2
 recentReleases: 1
 createdAt: "2026-11-26T06:51:05Z"
-lastCommitAt: "2026-12-16T12:21:38Z"
+lastCommitAt: "2026-12-17T07:30:00Z"
 lastReleaseAt: "2026-11-26T07:15:29Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 97
+healthScore: 78
 undervaluedScore: 51
-maintainers: ["KPhanindraReddy", "uniqueopensources"]
-openGraphImageUrl: "https://opengraph.githubassets.com/0eaf76220b09ed1dbdd9f5986e87857b6f94ba3fc6ce332074b65d50270ab169/uniqueopensource/unique-sheetreview"
+maintainers: ["KPhanindraReddy", "durgesh1065"]
+openGraphImageUrl: "https://opengraph.githubassets.com/e254a465cd4f2d2726ff4ee5595709d9bda198fbfe8be8741cdf849fc238c752/uniqueopensource/unique-sheetreview"
 promoted: true
 postedAt: "2026-12-14T09:54:54.239Z"
 ---

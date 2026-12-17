@@ -11,7 +11,7 @@ languagePcts: [99]
 topics: ["sbml", "sbml-simulation"]
 stars: 16
 forks: 8
-openIssues: 6
+openIssues: 7
 closedIssues: 300
 watchers: 1
 contributors: 6

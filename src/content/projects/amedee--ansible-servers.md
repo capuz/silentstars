@@ -12,7 +12,7 @@ topics: ["ansible", "mailinabox", "nginx", "postfix", "ubuntu", "wordpress", "em
 stars: 6
 forks: 1
 openIssues: 7
-closedIssues: 279
+closedIssues: 280
 watchers: 1
 contributors: 2
 recentReleases: 0

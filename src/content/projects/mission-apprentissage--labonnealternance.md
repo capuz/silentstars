@@ -11,7 +11,7 @@ languagePcts: [85]
 stars: 11
 forks: 6
 openIssues: 470
-closedIssues: 1941
+closedIssues: 1942
 watchers: 3
 contributors: 18
 recentReleases: 0

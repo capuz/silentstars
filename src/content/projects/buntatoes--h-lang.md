@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-16T09:25:19Z"
 lastReleaseAt: "2026-12-15T21:49:11Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 80
+healthScore: 89
 undervaluedScore: 50
 maintainers: ["buntatoes"]
 openGraphImageUrl: "https://opengraph.githubassets.com/038fdfcc75ea97c424551fd6f2d06bf6b30146f248e89392fa849a4ad0abfc90/buntatoes/h-lang"

@@ -17,7 +17,7 @@ watchers: 0
 contributors: 7
 recentReleases: 2
 createdAt: "2026-10-08T09:03:59Z"
-lastCommitAt: "2026-12-15T11:10:18Z"
+lastCommitAt: "2026-12-17T09:38:42Z"
 lastReleaseAt: "2026-12-04T07:04:43Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem"]

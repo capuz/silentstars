@@ -9,7 +9,7 @@ language: "JavaScript"
 languages: ["JavaScript", "Python"]
 languagePcts: [59, 41]
 topics: ["cli", "dependency-management", "developer-onboarding", "developer-tools", "nodejs", "npm"]
-stars: 2
+stars: 1
 forks: 0
 openIssues: 0
 closedIssues: 0
@@ -22,9 +22,9 @@ lastReleaseAt: "2026-11-25T11:39:58Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 75
-undervaluedScore: 29
+undervaluedScore: 31
 maintainers: ["KPhanindraReddy"]
-openGraphImageUrl: "https://opengraph.githubassets.com/77549bee5b873e9514e5be598b124cbe8f9b24bd16b517c15ae8fb6831ba365e/uniqueopensource/project-ready"
+openGraphImageUrl: "https://opengraph.githubassets.com/e254a465cd4f2d2726ff4ee5595709d9bda198fbfe8be8741cdf849fc238c752/uniqueopensource/project-ready"
 discussionCount: 0
 promoted: true
 postedAt: "2026-12-14T10:15:36.710Z"

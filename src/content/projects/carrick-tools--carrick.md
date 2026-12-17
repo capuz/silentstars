@@ -12,12 +12,12 @@ topics: ["ai-agents", "code-intelligence", "developer-tools", "github-actions", 
 stars: 6
 forks: 1
 openIssues: 1775
-closedIssues: 968
+closedIssues: 971
 watchers: 1
 contributors: 3
 recentReleases: 0
 createdAt: "2025-04-03T10:08:36Z"
-lastCommitAt: "2026-12-17T01:49:14Z"
+lastCommitAt: "2026-12-17T10:05:47Z"
 lastReleaseAt: "2025-06-12T12:56:41Z"
 status: "thriving"
 tags: ["solo_builder"]
