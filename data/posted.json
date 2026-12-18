@@ -3643,5 +3643,41 @@
         "postedAt": "2026-12-17T10:34:12.082Z"
       }
     }
+  },
+  {
+    "repo": "healthvietnam/healthvietnam.com",
+    "slug": "healthvietnam--healthvietnam-com",
+    "postedAt": "2026-12-18T00:35:17.679Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4vqrdr2ya26",
+        "postedAt": "2026-12-18T00:35:17.679Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "zhexusun10/Pi-n",
+    "slug": "zhexusun10--pi-n",
+    "postedAt": "2026-12-18T00:35:23.272Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4vqriy2oo26",
+        "postedAt": "2026-12-18T00:35:23.272Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "nks-hub/textida",
+    "slug": "nks-hub--textida",
+    "postedAt": "2026-12-18T00:35:28.732Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4vqrob5p62m",
+        "postedAt": "2026-12-18T00:35:28.732Z"
+      }
+    },
+    "communityPick": true
   }
 ]
