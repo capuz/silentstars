@@ -17,13 +17,13 @@ watchers: 1
 contributors: 11
 recentReleases: 0
 createdAt: "2025-05-23T13:09:47Z"
-lastCommitAt: "2026-12-17T21:35:47Z"
+lastCommitAt: "2026-12-18T09:52:17Z"
 lastReleaseAt: "2026-08-13T00:09:34Z"
 status: "thriving"
 tags: ["hidden_gem"]
 healthScore: 99
 undervaluedScore: 58
-maintainers: ["dot", "integry", "codex"]
+maintainers: ["dot", "integry", "proprdev"]
 openGraphImageUrl: "https://opengraph.githubassets.com/510efef030da083ffa00310c0096890eb501cdd501a7cec12c4f97da2f4cf5a7/integry/propr"
 discussionCount: 0
 postedAt: "2026-09-23T08:56:00.034Z"

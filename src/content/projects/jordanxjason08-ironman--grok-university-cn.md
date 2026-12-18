@@ -11,7 +11,7 @@ language: "JavaScript"
 languages: ["JavaScript"]
 languagePcts: [82]
 topics: ["ai-dubbing", "ai-education", "ffmpeg", "grok", "mandarin", "react", "sqlite", "subtitles", "video-localization", "grok-university"]
-stars: 2
+stars: 3
 forks: 0
 openIssues: 0
 closedIssues: 0
@@ -23,9 +23,9 @@ lastCommitAt: "2026-12-16T07:18:39Z"
 status: "newborn"
 tags: ["hidden_gem"]
 healthScore: 79
-undervaluedScore: 18
+undervaluedScore: 17
 maintainers: ["jordanxjason08-ironman"]
-openGraphImageUrl: "https://opengraph.githubassets.com/2f3fd16cf4eed5ade0630133c8600efdda7e76696780321e450da2b1b3e3f62a/jordanxjason08-ironman/Grok-University-CN"
+openGraphImageUrl: "https://opengraph.githubassets.com/e147c248e379f3251bf6d586591903dedd8bc5ac71782ccf622c0e234fed2b8b/jordanxjason08-ironman/Grok-University-CN"
 promoted: true
 postedAt: "2026-12-15T17:13:17.542Z"
 ---

@@ -20,7 +20,7 @@ createdAt: "2025-07-30T16:46:08Z"
 lastCommitAt: "2026-12-15T20:31:59Z"
 status: "thriving"
 tags: ["hidden_gem"]
-healthScore: 78
+healthScore: 77
 undervaluedScore: 80
 maintainers: ["ChernegaSergiy", "ChernegaVitaliy", "claude"]
 openGraphImageUrl: "https://opengraph.githubassets.com/9616491a7ebcf5aa24eff14dc5c6367dce511f336d0ca0356e6303e517107e25/xauth-ecosystem/xauth-pmmp"

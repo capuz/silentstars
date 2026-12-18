@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-17T13:57:54Z"
 lastReleaseAt: "2026-06-16T01:40:07Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "funded", "fork_magnet"]
-healthScore: 100
+healthScore: 99
 undervaluedScore: 70
 maintainers: ["JSONbored", "github-actions[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/c7bae25b11a52f37fcd6e11d2503715d0e3f508d86d7c6356b5ee6b57a201d59/JSONbored/metagraphed"

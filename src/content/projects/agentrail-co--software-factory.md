@@ -12,16 +12,16 @@ topics: ["ai-agents", "claude-code", "codex", "coding-agent", "developer-tools",
 stars: 103
 forks: 42
 openIssues: 34
-closedIssues: 33
+closedIssues: 34
 watchers: 0
 contributors: 20
 recentReleases: 1
 createdAt: "2026-11-22T09:57:29Z"
-lastCommitAt: "2026-12-18T03:56:17Z"
+lastCommitAt: "2026-12-18T08:44:15Z"
 lastReleaseAt: "2026-12-13T08:34:44Z"
 status: "newborn"
 tags: ["needs_contributors"]
-healthScore: 84
+healthScore: 85
 undervaluedScore: 35
 maintainers: ["GoyalSidhant", "rajharsh81070", "FranprzDev"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1467419772/5e4f3d32-46d3-47de-8d27-98b87289b9f4"

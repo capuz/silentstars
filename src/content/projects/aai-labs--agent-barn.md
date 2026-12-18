@@ -17,13 +17,13 @@ watchers: 0
 contributors: 14
 recentReleases: 0
 createdAt: "2026-05-05T14:30:13Z"
-lastCommitAt: "2026-12-17T14:09:13Z"
+lastCommitAt: "2026-12-18T08:08:56Z"
 lastReleaseAt: "2026-09-08T16:32:14Z"
 status: "thriving"
 tags: []
 healthScore: 88
 undervaluedScore: 31
-maintainers: ["kalibetre", "AnaniyaT", "dominykas-aai-labs"]
+maintainers: ["kalibetre", "AnaniyaT", "ddlaurin"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1229946638/86f3e469-7d92-4805-ae95-b4a638387c64"
 discussionCount: 0
 promoted: true

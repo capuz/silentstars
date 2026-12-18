@@ -11,7 +11,7 @@ language: "JavaScript"
 languages: ["JavaScript", "HTML"]
 languagePcts: [57, 31]
 topics: ["baldurs-gate-3", "bg3", "game-companion", "honour-mode", "larian", "save-analyzer", "save-inspector", "vue3"]
-stars: 49
+stars: 50
 forks: 3
 openIssues: 1
 closedIssues: 12
@@ -19,14 +19,14 @@ watchers: 0
 contributors: 3
 recentReleases: 10
 createdAt: "2026-11-27T09:53:00Z"
-lastCommitAt: "2026-12-17T11:08:11Z"
+lastCommitAt: "2026-12-18T07:05:15Z"
 lastReleaseAt: "2026-11-29T10:32:07Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 98
 undervaluedScore: 45
 maintainers: ["dev-null-sec", "luo-5", "attack-delete"]
-openGraphImageUrl: "https://opengraph.githubassets.com/567154e76e7bfd6d15e53096327e516ad0da67042f38801c5b7b886c42b46af9/dev-null-sec/bg3-save-workbench"
+openGraphImageUrl: "https://opengraph.githubassets.com/761fb39d9bcc247dbb88e58e86a60fc4cf587ab7a2dc9e24c403493b95360e12/dev-null-sec/bg3-save-workbench"
 promoted: true
 postedAt: "2026-12-05T19:49:39.033Z"
 ---
