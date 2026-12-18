@@ -13,14 +13,14 @@ openIssues: 34
 closedIssues: 121
 watchers: 1
 contributors: 2
-recentReleases: 2
+recentReleases: 3
 createdAt: "2021-05-17T22:00:40Z"
-lastCommitAt: "2026-12-17T22:40:50Z"
-lastReleaseAt: "2026-12-17T00:58:16Z"
+lastCommitAt: "2026-12-18T05:33:15Z"
+lastReleaseAt: "2026-12-17T23:48:04Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "legacy_hero", "funded", "under_pressure"]
 healthScore: 95
-undervaluedScore: 81
+undervaluedScore: 84
 maintainers: ["JensKapitza"]
 openGraphImageUrl: "https://opengraph.githubassets.com/a28ef71539e47a9b7e4be9f476dfec74bd3977a15b13003fed1de2fde8aa6833/JensKapitza/SimpleOffice4Me"
 fundingLinks: ["GITHUB:https://github.com/JensKapitza"]

@@ -6,9 +6,9 @@ readmeQualityOk: true
 url: "https://github.com/adobe/da-nx"
 language: "JavaScript"
 languages: ["JavaScript"]
-languagePcts: [90]
+languagePcts: [91]
 stars: 9
-forks: 56
+forks: 57
 openIssues: 62
 closedIssues: 138
 watchers: 9

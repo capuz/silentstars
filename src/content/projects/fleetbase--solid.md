@@ -20,7 +20,7 @@ lastCommitAt: "2026-12-14T13:15:45Z"
 lastReleaseAt: "2026-12-06T11:30:37Z"
 status: "thriving"
 tags: ["solo_builder", "fork_magnet"]
-healthScore: 71
+healthScore: 70
 undervaluedScore: 73
 maintainers: ["roncodes"]
 openGraphImageUrl: "https://opengraph.githubassets.com/affa3652fc42b98bcd585c91b29a74d5ad5b33906358d784e49035c248f312c8/fleetbase/solid"

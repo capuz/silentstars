@@ -11,7 +11,7 @@ languagePcts: [100]
 topics: ["fastapi", "faststream", "leader-election", "python", "asyncio", "circuit-breaker", "resilience", "cache", "cron", "distributed-lock"]
 stars: 5
 forks: 3
-openIssues: 65
+openIssues: 66
 closedIssues: 435
 watchers: 1
 contributors: 2

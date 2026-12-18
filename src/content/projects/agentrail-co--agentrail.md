@@ -1,7 +1,7 @@
 ---
 repo: "agentrail-co/agentrail"
 name: "agentrail"
-description: "Open-core Agent Experience platform — 139-check Agent Readiness CLI, GitHub Action, agent simulations, and journey analytics"
+description: "Open-core infrastructure for AI agents: 139-check local Agent Readiness CLI & GitHub Action, OTLP journey linking, and self-hosted agent simulations."
 readmeQualityOk: true
 url: "https://github.com/agentrail-co/agentrail"
 homepage: "https://www.agentrail.co"
@@ -9,20 +9,20 @@ language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [99]
 topics: ["a2a", "agent-analytics", "agent-evals", "agent-readiness", "ai-agents", "cli", "developer-tools", "docker-compose", "github-action", "llms-txt"]
-stars: 62
-forks: 8
+stars: 74
+forks: 9
 openIssues: 7
 closedIssues: 1
-watchers: 3
+watchers: 4
 contributors: 3
 recentReleases: 2
 createdAt: "2026-12-13T20:41:24Z"
-lastCommitAt: "2026-12-17T09:51:25Z"
+lastCommitAt: "2026-12-18T05:37:35Z"
 lastReleaseAt: "2026-12-16T22:48:06Z"
 status: "newborn"
 tags: ["solo_builder", "needs_contributors", "hidden_gem"]
-healthScore: 70
-undervaluedScore: 33
+healthScore: 71
+undervaluedScore: 32
 maintainers: ["rajharsh81070", "GoyalSidhant"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1495477223/8cfd25e0-9622-4e06-894c-6095b6201ffd"
 discussionCount: 0
@@ -30,22 +30,12 @@ promoted: true
 postedAt: "2026-12-15T10:17:40.353Z"
 ---
 
-The open-core Agent Experience platform. Start with one command, <code>agentrail check</code>: a 139-check Agent Readiness scan with no signup. Then gate every pull request with the GitHub Action, run agent simulations, and link agent journeys in self-hosted, Apache-2.0 Agentrail Core. Agentrail Cloud adds hosted simulations and journey analytics, and Actor Trust.
+Agentrail is the open-source (Apache-2.0) Agent Experience platform for product and engineering teams building for AI agents. Run sandboxed coding-agent simulations across Claude Code, Codex, Cursor, and more; trace cross-surface agent journeys across your docs, MCP server, CLI, and API; capture agent feedback; and ship with built-in CI checks.
 
 ---
 
-## Quickstart
+## What Agentrail does
 
-### 1. Check any site with the CLI (no signup, no Docker)
-
-Requires Node.js 22.12.0 or newer.
-
-```bash
-npx agentrail-cli check https://example.com
-```
-
-Works on production, a PR preview, or your local dev server (`npx agentrail-cli check http://localhost:3000`). Prefer a global install? Run `npm i -g agentrail-cli`, then `agentrail check <url>`.
-
-Prints an overall score, the top fixes ranked by score gain, and a ready-to-paste prompt for your coding agent (`--fix-prompt`). Want to test it right away? Start the bundled synthetic site in [`examples/demo-site`](https://github.com/agentrail-co/agentrail/blob/HEAD/examples/demo-site/server.mjs) (`node examples/demo-site/server.mjs`) and run `npx agentrail-cli check http://127.0.0.1:4321`.
-
-Prefer running from a coding agent? There are two sets of skills:
+- **Agent Simulations & Evaluations** — Run real coding agents (Claude Code, Codex, Cursor, OpenCode, Grok Build, Pi, OpenClaw) in isolated containers against real prompts and repositories. Replay sessions, benchmark against competitors, and measure whether agents choose your product and succeed.
+- **Agent Journey Analytics & Observability** — Follow an AI agent across your website, docs, MCP server, WebMCP tools, CLI, and API as one linked journey (`packages/journey-linker/` + `packages/agent-identity/`). Track tool calls, error rates, latency, and verified agent identities.
+- **Agent Feedback & Brand Vault** — Give AI agents a structured feedback endpoint to report where they got stuck, and maintain a Brand Vault with competitive intelligence, preference prompts, and actionable recommendations.

@@ -12,7 +12,7 @@ topics: ["ai-agents", "antigravity", "claude", "code-review", "codex", "coding-a
 stars: 58
 forks: 19
 openIssues: 38
-closedIssues: 1811
+closedIssues: 1813
 watchers: 1
 contributors: 11
 recentReleases: 0
@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-17T21:35:47Z"
 lastReleaseAt: "2026-08-13T00:09:34Z"
 status: "thriving"
 tags: ["hidden_gem"]
-healthScore: 100
+healthScore: 99
 undervaluedScore: 58
 maintainers: ["dot", "integry", "codex"]
 openGraphImageUrl: "https://opengraph.githubassets.com/510efef030da083ffa00310c0096890eb501cdd501a7cec12c4f97da2f4cf5a7/integry/propr"

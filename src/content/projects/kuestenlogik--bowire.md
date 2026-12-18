@@ -12,12 +12,12 @@ topics: ["api-client", "api-testing", "api-workbench", "csharp", "developer-tool
 stars: 16
 forks: 1
 openIssues: 54
-closedIssues: 765
+closedIssues: 768
 watchers: 0
 contributors: 3
 recentReleases: 0
 createdAt: "2026-05-02T20:06:21Z"
-lastCommitAt: "2026-12-17T05:26:58Z"
+lastCommitAt: "2026-12-18T02:50:40Z"
 lastReleaseAt: "2026-05-04T21:44:30Z"
 status: "thriving"
 tags: ["hidden_gem", "community_hub"]

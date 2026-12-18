@@ -15,9 +15,9 @@ watchers: 0
 contributors: 11
 recentReleases: 0
 createdAt: "2022-12-16T12:19:28Z"
-lastCommitAt: "2026-12-17T22:15:48Z"
+lastCommitAt: "2026-12-17T23:28:01Z"
 status: "thriving"
-tags: ["solo_builder", "hidden_gem", "fork_magnet"]
+tags: ["hidden_gem", "fork_magnet"]
 healthScore: 98
 undervaluedScore: 93
 maintainers: ["GelatoGenesis", "punk6529"]

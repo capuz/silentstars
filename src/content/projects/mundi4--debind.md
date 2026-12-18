@@ -10,7 +10,7 @@ languages: ["Lua"]
 languagePcts: [97]
 topics: ["keybindings", "lua", "world-of-warcraft", "wow-addon"]
 stars: 7
-forks: 2
+forks: 3
 openIssues: 0
 closedIssues: 9
 watchers: 0
@@ -19,10 +19,10 @@ recentReleases: 0
 createdAt: "2024-02-03T15:23:41Z"
 lastCommitAt: "2026-10-12T10:40:44Z"
 lastReleaseAt: "2024-07-25T06:56:24Z"
-status: "quiet"
+status: "at_risk"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 74
-undervaluedScore: 86
+healthScore: 67
+undervaluedScore: 88
 maintainers: ["mundi4"]
 openGraphImageUrl: "https://opengraph.githubassets.com/c3fbb4b9dfd0b0d57c36fbd211ecee84f42b9f7b797a4ea7f105e3c0e504d63f/mundi4/debind"
 postedAt: "2026-10-08T10:57:51.451Z"

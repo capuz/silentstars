@@ -8,7 +8,7 @@ language: "Rust"
 languages: ["Rust", "TypeScript", "JavaScript"]
 languagePcts: [48, 26, 20]
 topics: ["agent-harness", "ai-coding", "coding-agent", "desktop-app", "developer-tools", "local-first", "multi-agent", "pi-agent", "pi-coding-agent", "acp"]
-stars: 2
+stars: 3
 forks: 1
 openIssues: 0
 closedIssues: 0
@@ -16,15 +16,16 @@ watchers: 0
 contributors: 1
 recentReleases: 10
 createdAt: "2026-11-26T03:54:20Z"
-lastCommitAt: "2026-12-17T14:31:15Z"
+lastCommitAt: "2026-12-18T04:44:06Z"
 lastReleaseAt: "2026-11-29T16:04:17Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 90
-undervaluedScore: 69
+undervaluedScore: 64
 maintainers: ["zhexusun10"]
-openGraphImageUrl: "https://opengraph.githubassets.com/4ced8662e04526a9674ea1d7f35d700878d485a879c798ca355e2b8b129ec201/zhexusun10/Pi-n"
+openGraphImageUrl: "https://opengraph.githubassets.com/2e4821b4450be2889b4c42e71d7066181ce5e4d24cf57aae0f7a97a0ab5d6160/zhexusun10/Pi-n"
 promoted: true
+postedAt: "2026-12-18T00:35:23.272Z"
 ---
 
 A local-first AI coding workbench powered by <a href="https://github.com/earendil-works/pi">Pi</a>.<br>

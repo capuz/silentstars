@@ -6,7 +6,7 @@ readmeQualityOk: true
 url: "https://github.com/healthvietnam/healthvietnam.com"
 homepage: "https://healthvietnam.com"
 topics: ["health", "health-check", "health-data", "health-tech", "healthcare-analytics", "healthcare-application", "healthkit", "healthtech", "medical", "medical-ai"]
-stars: 3
+stars: 4
 forks: 0
 openIssues: 0
 closedIssues: 0
@@ -20,8 +20,9 @@ tags: ["solo_builder", "hidden_gem"]
 healthScore: 79
 undervaluedScore: 22
 maintainers: []
-openGraphImageUrl: "https://opengraph.githubassets.com/31aade41c3de83c0f1a5ab924b8a2f67bdfc3836a189110220a857de089395ae/healthvietnam/healthvietnam.com"
+openGraphImageUrl: "https://opengraph.githubassets.com/cd75b8c6d5d0d45b04801df0fd6699ce9c842e5611b851abf2bbe8ec96ca4ff3/healthvietnam/healthvietnam.com"
 promoted: true
+postedAt: "2026-12-18T00:35:17.679Z"
 ---
 
 # Health Vietnam — 41 Free Clinical Tools, Open Multilingual Health Directory, 5 Agent Skills & Zero-Auth Health MCP

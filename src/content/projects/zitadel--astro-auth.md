@@ -21,9 +21,9 @@ lastCommitAt: "2026-09-11T04:46:09Z"
 lastReleaseAt: "2026-06-20T23:36:31Z"
 status: "at_risk"
 tags: []
-healthScore: 41
+healthScore: 39
 undervaluedScore: 37
-maintainers: ["semantic-release-bot", "dependabot[bot]", "mridang"]
+maintainers: ["semantic-release-bot", "mridang", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/fa60668889d37d3f3218b4b636d983683875d642854883423e6d17ede2eb8414/zitadel/astro-auth"
 postedAt: "2026-06-20T23:46:36.407Z"
 ---
