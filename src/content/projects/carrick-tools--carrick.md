@@ -11,13 +11,13 @@ languagePcts: [73, 26]
 topics: ["ai-agents", "code-intelligence", "developer-tools", "github-actions", "llm", "mcp", "mcp-server", "microservices", "rust", "static-analysis"]
 stars: 6
 forks: 1
-openIssues: 1784
-closedIssues: 973
+openIssues: 1795
+closedIssues: 974
 watchers: 1
 contributors: 3
 recentReleases: 0
 createdAt: "2025-04-03T10:08:36Z"
-lastCommitAt: "2026-12-18T08:21:09Z"
+lastCommitAt: "2026-12-18T14:52:06Z"
 lastReleaseAt: "2025-06-12T12:56:41Z"
 status: "thriving"
 tags: ["solo_builder"]

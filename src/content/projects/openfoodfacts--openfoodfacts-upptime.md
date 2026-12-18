@@ -11,13 +11,13 @@ languagePcts: [60, 34]
 topics: ["status-page", "upptime", "uptime-monitor", "openfoodfacts"]
 stars: 13
 forks: 4
-openIssues: 4
-closedIssues: 14826
+openIssues: 5
+closedIssues: 14833
 watchers: 1
 contributors: 13
 recentReleases: 0
 createdAt: "2023-01-20T07:38:09Z"
-lastCommitAt: "2026-12-18T09:57:39Z"
+lastCommitAt: "2026-12-18T15:03:03Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "funded"]
 healthScore: 98

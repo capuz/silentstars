@@ -12,7 +12,7 @@ languages: ["C#"]
 languagePcts: [100]
 topics: ["c-sharp", "launcher", "minecraft-launcher", "wpf", "wpf-ui"]
 stars: 13
-forks: 2
+forks: 1
 openIssues: 0
 closedIssues: 1
 watchers: 1
@@ -22,8 +22,8 @@ createdAt: "2025-12-29T20:53:37Z"
 lastCommitAt: "2026-12-14T11:06:04Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "funded"]
-healthScore: 97
-undervaluedScore: 70
+healthScore: 98
+undervaluedScore: 69
 maintainers: ["WER-CORE", "dependabot[bot]", "kotykua"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1124913990/7ae635fd-c9db-4c73-95c6-4554cf888731"
 fundingLinks: ["KO_FI:https://ko-fi.com/wercore", "CUSTOM:https://www.privat24.ua/send/cg081", "CUSTOM:https://send.monobank.ua/jar/APZdKjTvuT"]

@@ -3376,8 +3376,8 @@
     }
   },
   {
-    "repo": "buntatoes/h-lang",
-    "slug": "buntatoes--h-lang",
+    "repo": "hlangdev/h-lang",
+    "slug": "hlangdev--h-lang",
     "postedAt": "2026-12-11T02:38:24.581Z",
     "platforms": {
       "bsky": {
@@ -3385,7 +3385,10 @@
         "postedAt": "2026-12-11T02:38:24.581Z"
       }
     },
-    "communityPick": true
+    "communityPick": true,
+    "previousSlugs": [
+      "buntatoes--h-lang"
+    ]
   },
   {
     "repo": "vexxhost/sunrise",

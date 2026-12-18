@@ -25,7 +25,7 @@ status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 98
 undervaluedScore: 45
-maintainers: ["dev-null-sec", "luo-5", "attack-delete"]
+maintainers: ["dev-null-sec", "attack-delete"]
 openGraphImageUrl: "https://opengraph.githubassets.com/761fb39d9bcc247dbb88e58e86a60fc4cf587ab7a2dc9e24c403493b95360e12/dev-null-sec/bg3-save-workbench"
 promoted: true
 postedAt: "2026-12-05T19:49:39.033Z"

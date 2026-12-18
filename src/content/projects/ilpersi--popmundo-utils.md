@@ -7,7 +7,7 @@ url: "https://github.com/ilpersi/Popmundo-Utils"
 homepage: "https://chrome.google.com/webstore/detail/popmundo-utils/hadmgokiimlhekhogafchemcebilkcgi"
 language: "JavaScript"
 languages: ["JavaScript"]
-languagePcts: [84]
+languagePcts: [86]
 topics: ["chrome-extension", "popmundo"]
 stars: 5
 forks: 1

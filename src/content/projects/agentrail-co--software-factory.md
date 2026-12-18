@@ -9,8 +9,8 @@ language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [97]
 topics: ["ai-agents", "claude-code", "codex", "coding-agent", "developer-tools", "devsecops", "local-first", "mcp", "multi-agent", "self-hosted"]
-stars: 103
-forks: 42
+stars: 105
+forks: 41
 openIssues: 34
 closedIssues: 34
 watchers: 0
@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-18T08:44:15Z"
 lastReleaseAt: "2026-12-13T08:34:44Z"
 status: "newborn"
 tags: ["needs_contributors"]
-healthScore: 85
+healthScore: 84
 undervaluedScore: 35
 maintainers: ["GoyalSidhant", "rajharsh81070", "FranprzDev"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1467419772/5e4f3d32-46d3-47de-8d27-98b87289b9f4"

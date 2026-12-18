@@ -16,11 +16,11 @@ watchers: 27
 contributors: 1
 recentReleases: 7
 createdAt: "2026-03-23T12:59:26Z"
-lastCommitAt: "2026-12-14T06:43:37Z"
+lastCommitAt: "2026-12-18T14:08:55Z"
 lastReleaseAt: "2026-12-14T06:34:43Z"
 status: "thriving"
 tags: ["solo_builder", "release_machine"]
-healthScore: 81
+healthScore: 83
 undervaluedScore: 30
 maintainers: ["JhuoW"]
 openGraphImageUrl: "https://opengraph.githubassets.com/548f34b681e0895d8c823dc0dee40a085cab99c39e0d5e8b954588ac41d65fb2/JhuoW/OpenMathpix"
@@ -28,6 +28,8 @@ postedAt: "2026-11-05T14:14:14.691Z"
 ---
 
 Free and open source · Runs fully offline · Fast and accurate
+
+  🎉 <b>OpenMathpix has been downloaded more than <a href="https://tooomm.github.io/github-release-stats/?username=JhuoW&repository=OpenMathpix">1,000</a> times!</b> 🎉
 
 ## Features
 
@@ -37,9 +39,6 @@ Free and open source · Runs fully offline · Fast and accurate
   [Technical Report](https://github.com/JhuoW/OpenMathpix/blob/HEAD/TR/technical_report.pdf) for model details.
 - **Snip from anything.** PDFs, slides, web pages, videos, scanned notes. Press `Ctrl+Shift+S`, drag
   around a formula, and the LaTeX is already on your clipboard. You can also paste or drop an image.
-- **Private by design.** Recognition runs on your CPU. Your screenshots never leave your computer.
 - **Three local models.** The default, screen2tex, is fast and accurate on printed formulas and also
   reads handwriting. MFR-1.5 is the smallest download, and TexTeller is for long, multi-line and
   matrix-heavy formulas. Each downloads once with one click and then works offline.
-- **Paste-ready output.** Copy as LaTeX, `$…$`, `$$…$$`, `\[…\]`, an `equation` environment, or
-  MathML for an editable Microsoft Word equation.

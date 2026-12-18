@@ -13,7 +13,7 @@ forks: 0
 openIssues: 0
 closedIssues: 0
 watchers: 0
-contributors: 272
+contributors: 271
 recentReleases: 7
 createdAt: "2026-12-11T10:00:50Z"
 lastCommitAt: "2026-12-16T14:13:36Z"

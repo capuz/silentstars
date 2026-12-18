@@ -10,7 +10,7 @@ languages: ["C++"]
 languagePcts: [96]
 topics: ["amrex", "numerical-relativity"]
 stars: 18
-forks: 25
+forks: 26
 openIssues: 31
 closedIssues: 81
 watchers: 5

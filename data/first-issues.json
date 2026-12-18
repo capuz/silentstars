@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-18T10:02:52.307Z",
+  "collectedAt": "2026-12-18T15:13:03.313Z",
   "projects": [
     {
       "repo": "sTUNTOW/openhalal",
@@ -50,59 +50,6 @@
           "url": "https://github.com/sTUNTOW/openhalal/issues/67",
           "kind": "good first issue",
           "createdAt": "2026-12-13T09:38:00Z",
-          "comments": 2
-        }
-      ]
-    },
-    {
-      "repo": "sorocon-labs/sorocron",
-      "slug": "sorocon-labs--sorocron",
-      "lastCommitAt": "2026-12-18T09:55:32Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true,
-        "approxKloc": 28
-      },
-      "goodFirstIssueCount": 24,
-      "issues": [
-        {
-          "number": 340,
-          "title": "Helm chart: pod annotations, labels and extra environment",
-          "url": "https://github.com/sorocon-labs/sorocron/issues/340",
-          "kind": "good first issue",
-          "createdAt": "2026-12-18T09:29:44Z",
-          "comments": 0
-        },
-        {
-          "number": 347,
-          "title": "CI: cancel superseded runs",
-          "url": "https://github.com/sorocon-labs/sorocron/issues/347",
-          "kind": "good first issue",
-          "createdAt": "2026-12-18T09:30:32Z",
-          "comments": 1
-        },
-        {
-          "number": 348,
-          "title": "contract-snapshots.sh: check the Stellar CLI version first",
-          "url": "https://github.com/sorocon-labs/sorocron/issues/348",
-          "kind": "good first issue",
-          "createdAt": "2026-12-18T09:30:39Z",
-          "comments": 1
-        },
-        {
-          "number": 332,
-          "title": "Registry page: show the treasury, fee token and stake token",
-          "url": "https://github.com/sorocon-labs/sorocron/issues/332",
-          "kind": "good first issue",
-          "createdAt": "2026-12-18T09:28:55Z",
-          "comments": 2
-        },
-        {
-          "number": 317,
-          "title": "Rust keeper: exit non-zero when a `--once` pass fails",
-          "url": "https://github.com/sorocon-labs/sorocron/issues/317",
-          "kind": "good first issue",
-          "createdAt": "2026-12-18T09:27:27Z",
           "comments": 2
         }
       ]
@@ -241,38 +188,46 @@
       ]
     },
     {
-      "repo": "0x000NULL/vicehook",
-      "slug": "0x000null--vicehook",
-      "lastCommitAt": "2026-12-18T09:54:04Z",
+      "repo": "TauCetiProject/TauCeti",
+      "slug": "taucetiproject--tauceti",
+      "lastCommitAt": "2026-12-18T14:05:47Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true
       },
-      "goodFirstIssueCount": 1,
+      "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 57,
-          "title": "An offline test for the empty pad-slot spread (#51)",
-          "url": "https://github.com/0x000NULL/vicehook/issues/57",
-          "kind": "good first issue",
-          "createdAt": "2026-12-15T19:40:28Z",
+          "number": 803,
+          "title": "CompletelyMonotone: final assembly of Bernstein's theorem",
+          "url": "https://github.com/TauCetiProject/TauCeti/issues/803",
+          "kind": "help wanted",
+          "createdAt": "2026-07-08T09:21:29Z",
           "comments": 1
         },
         {
-          "number": 69,
-          "title": "Compatibility reports wanted: run the self-test on your layer",
-          "url": "https://github.com/0x000NULL/vicehook/issues/69",
+          "number": 804,
+          "title": "Analysis/Contour: make the on-curve winding-number layer real (HW Prop 2.2 and regularity-condition witnesses)",
+          "url": "https://github.com/TauCetiProject/TauCeti/issues/804",
           "kind": "help wanted",
-          "createdAt": "2026-12-16T17:53:37Z",
-          "comments": 3
+          "createdAt": "2026-07-08T09:21:30Z",
+          "comments": 2
         },
         {
-          "number": 70,
-          "title": "Docs: playing an animation clip from a plugin",
-          "url": "https://github.com/0x000NULL/vicehook/issues/70",
+          "number": 805,
+          "title": "Analysis/Complex/Conformal: prove the Schwarz reflection crossing theorem",
+          "url": "https://github.com/TauCetiProject/TauCeti/issues/805",
           "kind": "help wanted",
-          "createdAt": "2026-12-16T17:53:39Z",
-          "comments": 0
+          "createdAt": "2026-07-08T09:21:31Z",
+          "comments": 1
+        },
+        {
+          "number": 802,
+          "title": "KnotTheory/Grid: prove the square of the fully blocked grid differential is zero",
+          "url": "https://github.com/TauCetiProject/TauCeti/issues/802",
+          "kind": "help wanted",
+          "createdAt": "2026-07-08T09:21:28Z",
+          "comments": 1
         }
       ]
     },
@@ -331,7 +286,7 @@
     {
       "repo": "eclipse-score/lifecycle",
       "slug": "eclipse-score--lifecycle",
-      "lastCommitAt": "2026-12-18T08:37:51Z",
+      "lastCommitAt": "2026-12-18T12:44:38Z",
       "signals": {
         "outsidePRsMerged": 28,
         "outsidePRsCapped": false
@@ -365,67 +320,55 @@
       ]
     },
     {
-      "repo": "OWASP/cornucopia",
-      "slug": "owasp--cornucopia",
-      "lastCommitAt": "2026-12-18T09:52:09Z",
+      "repo": "dmitriy-iliyov/spring-idempotency",
+      "slug": "dmitriy-iliyov--spring-idempotency",
+      "lastCommitAt": "2026-12-18T15:05:59Z",
       "signals": {
-        "outsidePRsMerged": 28,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 281,
-          "title": "Add German translations",
-          "url": "https://github.com/OWASP/cornucopia/issues/281",
-          "kind": "good first issue",
-          "createdAt": "2024-01-11T11:57:33Z",
-          "comments": 3
-        },
-        {
-          "number": 3851,
-          "title": "Use a different color for the thumb up to show that you have voted in copi.owasp.org",
-          "url": "https://github.com/OWASP/cornucopia/issues/3851",
-          "kind": "help wanted",
-          "createdAt": "2026-12-17T12:32:58Z",
-          "comments": 2
-        },
-        {
-          "number": 3405,
-          "title": "Create scenarios for the EoP game",
-          "url": "https://github.com/OWASP/cornucopia/issues/3405",
-          "kind": "help wanted",
-          "createdAt": "2026-08-24T16:17:54Z",
-          "comments": 6
-        }
-      ]
-    },
-    {
-      "repo": "Scalingo/cli",
-      "slug": "scalingo--cli",
-      "lastCommitAt": "2026-12-18T09:53:09Z",
-      "signals": {
-        "outsidePRsMerged": 22,
+        "outsidePRsMerged": 27,
         "outsidePRsCapped": false,
-        "approxKloc": 18
+        "approxKloc": 11
       },
-      "goodFirstIssueCount": 3,
+      "goodFirstIssueCount": 20,
       "issues": [
         {
-          "number": 1247,
-          "title": "Remove support for internal db-api",
-          "url": "https://github.com/Scalingo/cli/issues/1247",
+          "number": 92,
+          "title": "Idempotency Key Pattern - [Chore]: Scan the published images with Trivy in the release workflow",
+          "url": "https://github.com/dmitriy-iliyov/spring-idempotency/issues/92",
           "kind": "good first issue",
-          "createdAt": "2026-08-10T10:26:44Z",
-          "comments": 1
+          "createdAt": "2026-12-16T14:25:41Z",
+          "comments": 0
         },
         {
-          "number": 1098,
-          "title": "[suggestion] Add an option to get a plain list of app names",
-          "url": "https://github.com/Scalingo/cli/issues/1098",
+          "number": 91,
+          "title": "Idempotency Key Pattern - [Chore]: Add a healthcheck for Grafana in compose",
+          "url": "https://github.com/dmitriy-iliyov/spring-idempotency/issues/91",
           "kind": "good first issue",
-          "createdAt": "2025-02-26T17:16:07Z",
-          "comments": 1
+          "createdAt": "2026-12-16T14:25:38Z",
+          "comments": 0
+        },
+        {
+          "number": 89,
+          "title": "Idempotency Key Pattern - [Docs]: Add a malformed key and the actuator endpoints to requests.http",
+          "url": "https://github.com/dmitriy-iliyov/spring-idempotency/issues/89",
+          "kind": "good first issue",
+          "createdAt": "2026-12-16T14:25:32Z",
+          "comments": 0
+        },
+        {
+          "number": 88,
+          "title": "Idempotency Key Pattern - [Test]: Add a schema migration test to receipt-service",
+          "url": "https://github.com/dmitriy-iliyov/spring-idempotency/issues/88",
+          "kind": "good first issue",
+          "createdAt": "2026-12-16T14:25:29Z",
+          "comments": 0
+        },
+        {
+          "number": 87,
+          "title": "Idempotency Key Pattern - [Feature]: Log one summary line per reaper run",
+          "url": "https://github.com/dmitriy-iliyov/spring-idempotency/issues/87",
+          "kind": "good first issue",
+          "createdAt": "2026-12-16T14:25:25Z",
+          "comments": 0
         }
       ]
     },
@@ -510,47 +453,127 @@
       ]
     },
     {
-      "repo": "DominikTobureto/awesome-grok-build",
-      "slug": "dominiktobureto--awesome-grok-build",
-      "lastCommitAt": "2026-12-18T09:56:29Z",
+      "repo": "ISKME/Open-Metadata-Exchange",
+      "slug": "iskme--open-metadata-exchange",
+      "lastCommitAt": "2026-12-18T15:06:46Z",
       "signals": {
-        "outsidePRsMerged": 10,
-        "outsidePRsCapped": false,
-        "approxKloc": 1
+        "outsidePRsMerged": 15,
+        "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 3,
+      "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 2,
-          "title": "Skill idea: Playwright QA for Grok Build",
-          "url": "https://github.com/DominikTobureto/awesome-grok-build/issues/2",
+          "number": 403,
+          "title": "Make the NNTP storage persistant across docker restarts",
+          "url": "https://github.com/ISKME/Open-Metadata-Exchange/issues/403",
+          "kind": "help wanted",
+          "createdAt": "2026-10-12T04:05:13Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "Saransh-Jainbu/NestNAS",
+      "slug": "saransh-jainbu--nestnas",
+      "lastCommitAt": "2026-12-18T15:05:05Z",
+      "signals": {
+        "outsidePRsMerged": 14,
+        "outsidePRsCapped": false,
+        "approxKloc": 27
+      },
+      "goodFirstIssueCount": 8,
+      "issues": [
+        {
+          "number": 44,
+          "title": "Dashboard: friendly empty states on every tab",
+          "url": "https://github.com/Saransh-Jainbu/NestNAS/issues/44",
           "kind": "good first issue",
-          "createdAt": "2026-05-26T00:36:52Z",
+          "createdAt": "2026-12-09T06:13:08Z",
+          "comments": 4
+        },
+        {
+          "number": 82,
+          "title": "Movies: test playback on real phones, tablets and browsers",
+          "url": "https://github.com/Saransh-Jainbu/NestNAS/issues/82",
+          "kind": "good first issue",
+          "createdAt": "2026-12-13T17:36:23Z",
+          "comments": 8
+        },
+        {
+          "number": 33,
+          "title": "macOS: storage on an external USB drive",
+          "url": "https://github.com/Saransh-Jainbu/NestNAS/issues/33",
+          "kind": "help wanted",
+          "createdAt": "2026-12-08T15:38:43Z",
+          "comments": 2
+        },
+        {
+          "number": 98,
+          "title": "Android: build a signed app bundle (.aab) for Google Play, and document Play App Signing",
+          "url": "https://github.com/Saransh-Jainbu/NestNAS/issues/98",
+          "kind": "help wanted",
+          "createdAt": "2026-12-16T06:42:30Z",
           "comments": 1
         },
         {
-          "number": 4,
-          "title": "Skill idea: deployment readiness checklist",
-          "url": "https://github.com/DominikTobureto/awesome-grok-build/issues/4",
-          "kind": "good first issue",
-          "createdAt": "2026-05-26T00:36:54Z",
-          "comments": 0
-        },
-        {
-          "number": 3,
-          "title": "Skill idea: database migration reviewer",
-          "url": "https://github.com/DominikTobureto/awesome-grok-build/issues/3",
-          "kind": "good first issue",
-          "createdAt": "2026-05-26T00:36:53Z",
-          "comments": 0
-        },
-        {
-          "number": 5,
-          "title": "Docs idea: MCP setup examples for Grok Build",
-          "url": "https://github.com/DominikTobureto/awesome-grok-build/issues/5",
+          "number": 97,
+          "title": "Android: raise targetSdk to what Google Play requires, and handle edge-to-edge",
+          "url": "https://github.com/Saransh-Jainbu/NestNAS/issues/97",
           "kind": "help wanted",
-          "createdAt": "2026-05-26T00:36:55Z",
+          "createdAt": "2026-12-16T06:42:29Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
+      "repo": "hivecommons/hive",
+      "slug": "hivecommons--hive",
+      "lastCommitAt": "2026-12-18T15:04:49Z",
+      "signals": {
+        "outsidePRsMerged": 10,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 25171,
+          "title": "[telemetry] docs proof run alpha consolidator twin anchor marker",
+          "url": "https://github.com/hivecommons/hive/issues/25171",
+          "kind": "help wanted",
+          "createdAt": "2026-12-18T14:55:38Z",
+          "comments": 2
+        },
+        {
+          "number": 25172,
+          "title": "[telemetry] docs proof run beta consolidator fold candidate marker",
+          "url": "https://github.com/hivecommons/hive/issues/25172",
+          "kind": "help wanted",
+          "createdAt": "2026-12-18T14:55:46Z",
           "comments": 0
+        },
+        {
+          "number": 25173,
+          "title": "[telemetry] docs proof run root two: bundling exercise children anchor",
+          "url": "https://github.com/hivecommons/hive/issues/25173",
+          "kind": "help wanted",
+          "createdAt": "2026-12-18T15:04:36Z",
+          "comments": 0
+        },
+        {
+          "number": 25162,
+          "title": "[PROOF RUN] Planning exercise: document planning/fold audit events (plan only, no code)",
+          "url": "https://github.com/hivecommons/hive/issues/25162",
+          "kind": "help wanted",
+          "createdAt": "2026-12-18T14:24:53Z",
+          "comments": 5
+        },
+        {
+          "number": 25157,
+          "title": "Consolidator: bundling, stack recognition and issue folding have no durable audit trail",
+          "url": "https://github.com/hivecommons/hive/issues/25157",
+          "kind": "help wanted",
+          "createdAt": "2026-12-18T14:10:13Z",
+          "comments": 2
         }
       ]
     },
@@ -622,7 +645,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-18T08:31:16Z",
+      "lastCommitAt": "2026-12-18T11:48:35Z",
       "signals": {
         "outsidePRsMerged": 7,
         "outsidePRsCapped": false
@@ -642,7 +665,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-18T08:31:16Z",
+      "lastCommitAt": "2026-12-18T11:48:35Z",
       "signals": {
         "outsidePRsMerged": 7,
         "outsidePRsCapped": false
@@ -656,6 +679,58 @@
           "kind": "help wanted",
           "createdAt": "2026-06-11T04:05:41Z",
           "comments": 3
+        }
+      ]
+    },
+    {
+      "repo": "permitzip/mutinybim",
+      "slug": "permitzip--mutinybim",
+      "lastCommitAt": "2026-12-18T15:09:20Z",
+      "signals": {
+        "outsidePRsMerged": 6,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 12,
+      "issues": [
+        {
+          "number": 1515,
+          "title": "Camera paths: atmosphere fields other than four snap at the segment midpoint",
+          "url": "https://github.com/permitzip/mutinybim/issues/1515",
+          "kind": "good first issue",
+          "createdAt": "2026-12-18T14:33:42Z",
+          "comments": 0
+        },
+        {
+          "number": 1048,
+          "title": "Fire protection starter: tell a missing door rating from an explicit Not rated entry",
+          "url": "https://github.com/permitzip/mutinybim/issues/1048",
+          "kind": "good first issue",
+          "createdAt": "2026-12-13T20:39:43Z",
+          "comments": 1
+        },
+        {
+          "number": 1073,
+          "title": "Plumbing starter: read a drain crossing in section",
+          "url": "https://github.com/permitzip/mutinybim/issues/1073",
+          "kind": "good first issue",
+          "createdAt": "2026-12-14T17:21:59Z",
+          "comments": 0
+        },
+        {
+          "number": 1047,
+          "title": "Plumbing starter: name the table behind a fixture-unit total",
+          "url": "https://github.com/permitzip/mutinybim/issues/1047",
+          "kind": "good first issue",
+          "createdAt": "2026-12-13T20:39:43Z",
+          "comments": 1
+        },
+        {
+          "number": 1042,
+          "title": "Structural starter: a pipe through a slab opening is not a slab clash",
+          "url": "https://github.com/permitzip/mutinybim/issues/1042",
+          "kind": "good first issue",
+          "createdAt": "2026-12-13T20:39:39Z",
+          "comments": 1
         }
       ]
     },
@@ -691,58 +766,6 @@
           "url": "https://github.com/MeshLive/meshlive-android/issues/3",
           "kind": "help wanted",
           "createdAt": "2026-10-11T13:40:21Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "flitai-io/gpuworks",
-      "slug": "flitai-io--gpuworks",
-      "lastCommitAt": "2026-12-18T09:42:02Z",
-      "signals": {
-        "outsidePRsMerged": 6,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 678,
-          "title": "[模板] MOSS 语音三件套：H20 已验证可开图，补齐参数并在 A100 上补测后去掉 --enforce-eager",
-          "url": "https://github.com/flitai-io/gpuworks/issues/678",
-          "kind": "help wanted",
-          "createdAt": "2026-12-08T08:22:14Z",
-          "comments": 0
-        },
-        {
-          "number": 677,
-          "title": "[模板] jina-reranker-m0：H20 已验证可开图，需在 A100 上补测后去掉 --enforce-eager",
-          "url": "https://github.com/flitai-io/gpuworks/issues/677",
-          "kind": "help wanted",
-          "createdAt": "2026-12-08T08:22:08Z",
-          "comments": 0
-        },
-        {
-          "number": 680,
-          "title": "[模板] Mistral 系列的 A100 FP8 档在 A100 上实测后决定是否去掉 --enforce-eager",
-          "url": "https://github.com/flitai-io/gpuworks/issues/680",
-          "kind": "help wanted",
-          "createdAt": "2026-12-08T08:22:24Z",
-          "comments": 0
-        },
-        {
-          "number": 681,
-          "title": "[模板] ERNIE-4.5-300B 的 A100 档在 8 × A100 上实测后决定是否去掉 --enforce-eager",
-          "url": "https://github.com/flitai-io/gpuworks/issues/681",
-          "kind": "help wanted",
-          "createdAt": "2026-12-08T08:22:29Z",
-          "comments": 0
-        },
-        {
-          "number": 682,
-          "title": "[模板] MiniMax-H3 的 general / 4090 / 5090 / Blackwell 档实测后决定是否去掉 --enforce-eager",
-          "url": "https://github.com/flitai-io/gpuworks/issues/682",
-          "kind": "help wanted",
-          "createdAt": "2026-12-08T08:22:34Z",
           "comments": 0
         }
       ]
@@ -844,9 +867,82 @@
       ]
     },
     {
+      "repo": "bbossola/konacode",
+      "slug": "bbossola--konacode",
+      "lastCommitAt": "2026-12-18T15:07:41Z",
+      "signals": {
+        "outsidePRsMerged": 4,
+        "outsidePRsCapped": false,
+        "approxKloc": 18
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 10,
+          "title": "Capture `finish_reason` so a truncated reply is visible",
+          "url": "https://github.com/bbossola/konacode/issues/10",
+          "kind": "good first issue",
+          "createdAt": "2026-08-24T14:30:34Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "monabji/Loom",
+      "slug": "monabji--loom",
+      "lastCommitAt": "2026-12-18T15:05:53Z",
+      "signals": {
+        "outsidePRsMerged": 2,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 5,
+      "issues": [
+        {
+          "number": 12,
+          "title": "[Good First Issue] Add tests for filename matching with Windows-style paths",
+          "url": "https://github.com/monabji/Loom/issues/12",
+          "kind": "good first issue",
+          "createdAt": "2026-11-06T04:29:10Z",
+          "comments": 0
+        },
+        {
+          "number": 11,
+          "title": "[Good first issue] Handle incomplete Zotero creator entries safely",
+          "url": "https://github.com/monabji/Loom/issues/11",
+          "kind": "good first issue",
+          "createdAt": "2026-11-06T04:29:09Z",
+          "comments": 0
+        },
+        {
+          "number": 10,
+          "title": "[Good first issue] Normalize arXiv URLs case-insensitively when parsing results",
+          "url": "https://github.com/monabji/Loom/issues/10",
+          "kind": "good first issue",
+          "createdAt": "2026-11-06T04:29:08Z",
+          "comments": 0
+        },
+        {
+          "number": 9,
+          "title": "[Good first issue] Add a targeted test command to the contribution guide",
+          "url": "https://github.com/monabji/Loom/issues/9",
+          "kind": "good first issue",
+          "createdAt": "2026-11-06T04:27:38Z",
+          "comments": 0
+        },
+        {
+          "number": 8,
+          "title": "[Good first issue] Add focused tests for DOI normalization",
+          "url": "https://github.com/monabji/Loom/issues/8",
+          "kind": "good first issue",
+          "createdAt": "2026-11-06T04:27:37Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
       "repo": "grelinfo/grelmicro",
       "slug": "grelinfo--grelmicro",
-      "lastCommitAt": "2026-12-18T08:43:54Z",
+      "lastCommitAt": "2026-12-18T10:11:31Z",
       "signals": {
         "outsidePRsMerged": 2,
         "outsidePRsCapped": false
@@ -893,9 +989,61 @@
       ]
     },
     {
+      "repo": "coders-farm-official/domovoi",
+      "slug": "coders-farm-official--domovoi",
+      "lastCommitAt": "2026-12-18T15:08:56Z",
+      "signals": {
+        "outsidePRsMerged": 1,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 5,
+      "issues": [
+        {
+          "number": 105,
+          "title": "Remove \"Mm-hmm?\" from the default wake greetings",
+          "url": "https://github.com/coders-farm-official/domovoi/issues/105",
+          "kind": "good first issue",
+          "createdAt": "2026-11-30T05:50:42Z",
+          "comments": 0
+        },
+        {
+          "number": 99,
+          "title": "Add more list phrases to the manual's \"Try saying\"",
+          "url": "https://github.com/coders-farm-official/domovoi/issues/99",
+          "kind": "good first issue",
+          "createdAt": "2026-11-30T01:38:43Z",
+          "comments": 0
+        },
+        {
+          "number": 98,
+          "title": "Test the \"listening along\" note on the room card",
+          "url": "https://github.com/coders-farm-official/domovoi/issues/98",
+          "kind": "good first issue",
+          "createdAt": "2026-11-30T01:38:42Z",
+          "comments": 0
+        },
+        {
+          "number": 97,
+          "title": "Add \"listening along\" to the user manual",
+          "url": "https://github.com/coders-farm-official/domovoi/issues/97",
+          "kind": "good first issue",
+          "createdAt": "2026-11-30T01:38:41Z",
+          "comments": 0
+        },
+        {
+          "number": 95,
+          "title": "Name the play buttons on the room card for screen readers",
+          "url": "https://github.com/coders-farm-official/domovoi/issues/95",
+          "kind": "good first issue",
+          "createdAt": "2026-11-30T01:38:30Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
       "repo": "HuggingMath/theorem-os-harness",
       "slug": "huggingmath--theorem-os-harness",
-      "lastCommitAt": "2026-12-18T07:39:12Z",
+      "lastCommitAt": "2026-12-18T12:39:34Z",
       "signals": {
         "outsidePRsMerged": 1,
         "outsidePRsCapped": false
@@ -923,7 +1071,7 @@
     {
       "repo": "HuggingMath/theorem-os-harness",
       "slug": "huggingmath--theorem-os-harness",
-      "lastCommitAt": "2026-12-18T07:39:12Z",
+      "lastCommitAt": "2026-12-18T12:39:34Z",
       "signals": {
         "outsidePRsMerged": 1,
         "outsidePRsCapped": false
@@ -1002,105 +1150,21 @@
       ]
     },
     {
-      "repo": "ansvisor/ansvisor",
-      "slug": "ansvisor--ansvisor",
-      "lastCommitAt": "2026-12-18T09:39:29Z",
+      "repo": "PointOfPressure/cg100-plus",
+      "slug": "pointofpressure--cg100-plus",
+      "lastCommitAt": "2026-12-18T15:06:03Z",
       "signals": {
-        "outsidePRsMerged": 0,
+        "outsidePRsMerged": 1,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 15,
+      "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 2381,
-          "title": "Submit live pages to Bing Webmaster Tools (optional, per brand)",
-          "url": "https://github.com/ansvisor/ansvisor/issues/2381",
-          "kind": "good first issue",
-          "createdAt": "2026-11-13T19:24:56Z",
-          "comments": 1
-        },
-        {
-          "number": 2173,
-          "title": "feat(integrations): send a content brief or draft to Google Docs",
-          "url": "https://github.com/ansvisor/ansvisor/issues/2173",
-          "kind": "good first issue",
-          "createdAt": "2026-11-05T21:13:40Z",
-          "comments": 1
-        },
-        {
-          "number": 2380,
-          "title": "HubSpot site pages and landing pages as Send to CMS targets",
-          "url": "https://github.com/ansvisor/ansvisor/issues/2380",
-          "kind": "good first issue",
-          "createdAt": "2026-11-13T19:24:54Z",
-          "comments": 1
-        },
-        {
-          "number": 2159,
-          "title": "feat(integrations): Strapi as a Send to CMS target",
-          "url": "https://github.com/ansvisor/ansvisor/issues/2159",
-          "kind": "good first issue",
-          "createdAt": "2026-11-05T21:11:00Z",
-          "comments": 0
-        },
-        {
-          "number": 2158,
-          "title": "feat(integrations): Contentful as a Send to CMS target",
-          "url": "https://github.com/ansvisor/ansvisor/issues/2158",
-          "kind": "good first issue",
-          "createdAt": "2026-11-05T21:10:49Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "1lker/openCompliance",
-      "slug": "1lker--opencompliance",
-      "lastCommitAt": "2026-12-18T09:53:24Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 9,
-      "issues": [
-        {
-          "number": 774,
-          "title": "Pin the remaining unpinned dependencies Scorecard reports",
-          "url": "https://github.com/1lker/openCompliance/issues/774",
-          "kind": "good first issue",
-          "createdAt": "2026-12-14T16:49:05Z",
-          "comments": 0
-        },
-        {
-          "number": 1344,
-          "title": "Review the French translation as a native speaker",
-          "url": "https://github.com/1lker/openCompliance/issues/1344",
-          "kind": "good first issue",
-          "createdAt": "2026-12-17T11:02:02Z",
-          "comments": 1
-        },
-        {
-          "number": 1350,
-          "title": "Write the Turkish translation glossary",
-          "url": "https://github.com/1lker/openCompliance/issues/1350",
-          "kind": "good first issue",
-          "createdAt": "2026-12-17T11:02:13Z",
-          "comments": 0
-        },
-        {
-          "number": 1349,
-          "title": "Review the Japanese translation as a native speaker",
-          "url": "https://github.com/1lker/openCompliance/issues/1349",
-          "kind": "good first issue",
-          "createdAt": "2026-12-17T11:02:11Z",
-          "comments": 0
-        },
-        {
-          "number": 1348,
-          "title": "Review the Dutch translation as a native speaker",
-          "url": "https://github.com/1lker/openCompliance/issues/1348",
-          "kind": "good first issue",
-          "createdAt": "2026-12-17T11:02:09Z",
+          "number": 136,
+          "title": "Chemistry and Biology add-ins (help wanted)",
+          "url": "https://github.com/PointOfPressure/cg100-plus/issues/136",
+          "kind": "help wanted",
+          "createdAt": "2026-12-14T21:16:03Z",
           "comments": 0
         }
       ]
@@ -1135,9 +1199,9 @@
       ]
     },
     {
-      "repo": "eyadsibai/beam-tv",
-      "slug": "eyadsibai--beam-tv",
-      "lastCommitAt": "2026-12-18T09:57:25Z",
+      "repo": "DIMAAGR/Aether",
+      "slug": "dimaagr--aether",
+      "lastCommitAt": "2026-12-18T15:09:09Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
@@ -1145,44 +1209,28 @@
       "goodFirstIssueCount": 2,
       "issues": [
         {
-          "number": 22,
-          "title": "Raycast extension (macOS)",
-          "url": "https://github.com/eyadsibai/beam-tv/issues/22",
+          "number": 123,
+          "title": "Inventory one upstream Bionic case for the differential suite",
+          "url": "https://github.com/DIMAAGR/Aether/issues/123",
           "kind": "good first issue",
-          "createdAt": "2026-12-08T21:44:18Z",
+          "createdAt": "2026-12-07T15:30:18Z",
           "comments": 0
         },
         {
-          "number": 83,
-          "title": "Android TV emulator script: try it on macOS and arm64 Linux",
-          "url": "https://github.com/eyadsibai/beam-tv/issues/83",
+          "number": 122,
+          "title": "Document a 16 KiB ELF preflight for contributors",
+          "url": "https://github.com/DIMAAGR/Aether/issues/122",
           "kind": "good first issue",
-          "createdAt": "2026-12-10T00:31:55Z",
+          "createdAt": "2026-12-07T15:30:14Z",
           "comments": 0
         },
         {
-          "number": 82,
-          "title": "Android TV: confirm on a real TV what the emulator showed",
-          "url": "https://github.com/eyadsibai/beam-tv/issues/82",
+          "number": 44,
+          "title": "AET-041: Select differential cases from ART, Bionic and CTS",
+          "url": "https://github.com/DIMAAGR/Aether/issues/44",
           "kind": "help wanted",
-          "createdAt": "2026-12-10T00:31:53Z",
+          "createdAt": "2026-12-07T15:23:13Z",
           "comments": 0
-        },
-        {
-          "number": 13,
-          "title": "Roku support",
-          "url": "https://github.com/eyadsibai/beam-tv/issues/13",
-          "kind": "help wanted",
-          "createdAt": "2026-12-08T21:44:00Z",
-          "comments": 1
-        },
-        {
-          "number": 14,
-          "title": "Apple TV support",
-          "url": "https://github.com/eyadsibai/beam-tv/issues/14",
-          "kind": "help wanted",
-          "createdAt": "2026-12-08T21:44:02Z",
-          "comments": 2
         }
       ]
     },
@@ -1358,29 +1406,30 @@
       ]
     },
     {
-      "repo": "PH4NTXMOFFICIAL/PH4NTXM",
-      "slug": "ph4ntxmofficial--ph4ntxm",
-      "lastCommitAt": "2026-12-18T09:57:41Z",
+      "repo": "nicedreamzapp/nemotron-omni-mlx",
+      "slug": "nicedreamzapp--nemotron-omni-mlx",
+      "lastCommitAt": "2026-12-18T15:06:28Z",
       "signals": {
         "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
+        "outsidePRsCapped": false,
+        "approxKloc": 6
       },
-      "goodFirstIssueCount": 1,
+      "goodFirstIssueCount": 0,
       "issues": [
         {
           "number": 1,
-          "title": "🛸 Welcome to PH4NTXM! Drop your feedback here!",
-          "url": "https://github.com/PH4NTXMOFFICIAL/PH4NTXM/issues/1",
-          "kind": "good first issue",
-          "createdAt": "2026-05-20T06:16:12Z",
+          "title": "Help wanted: run it on a 32 GB Mac",
+          "url": "https://github.com/nicedreamzapp/nemotron-omni-mlx/issues/1",
+          "kind": "help wanted",
+          "createdAt": "2026-09-19T08:54:56Z",
           "comments": 0
         }
       ]
     },
     {
-      "repo": "qfiber/q-pbx",
-      "slug": "qfiber--q-pbx",
-      "lastCommitAt": "2026-12-18T09:55:34Z",
+      "repo": "nicedreamzapp/RealTimeAICam",
+      "slug": "nicedreamzapp--realtimeaicam",
+      "lastCommitAt": "2026-12-18T15:06:27Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
@@ -1388,11 +1437,11 @@
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 67,
-          "title": "Provisioning: Unify (Siemens) OpenStage and OpenScape Desk Phone IP",
-          "url": "https://github.com/qfiber/q-pbx/issues/67",
+          "number": 1,
+          "title": "Help wanted: VoiceOver and TalkBack testers",
+          "url": "https://github.com/nicedreamzapp/RealTimeAICam/issues/1",
           "kind": "help wanted",
-          "createdAt": "2026-12-15T19:21:16Z",
+          "createdAt": "2026-09-19T08:54:59Z",
           "comments": 0
         }
       ]

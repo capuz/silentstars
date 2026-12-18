@@ -23,6 +23,7 @@ healthScore: 96
 undervaluedScore: 90
 maintainers: ["claude", "matskkolstad", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/4dce468ecc84bcee3dfde95bec5fdb093d4225d608ce2aad2a7f21f24ad15db9/matskkolstad/MMM-Sonos"
+postedAt: "2026-12-18T10:09:46.077Z"
 ---
 
 # MMM-Sonos

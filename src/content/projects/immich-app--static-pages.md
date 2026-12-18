@@ -16,13 +16,13 @@ watchers: 3
 contributors: 128
 recentReleases: 0
 createdAt: "2024-07-01T17:38:28Z"
-lastCommitAt: "2026-12-17T19:39:41Z"
+lastCommitAt: "2026-12-18T14:42:19Z"
 lastReleaseAt: "2026-06-15T18:35:17Z"
 status: "thriving"
 tags: ["hidden_gem", "funded", "fork_magnet"]
 healthScore: 96
 undervaluedScore: 79
-maintainers: ["renovate[bot]", "jrasm91", "immich-push-o-matic[bot]"]
+maintainers: ["jrasm91", "renovate[bot]", "danieldietzler"]
 openGraphImageUrl: "https://opengraph.githubassets.com/a306a1243c874f2b2a50e798ce1164ef1739fe6452907a4d8f94980d27ee224c/immich-app/static-pages"
 fundingLinks: ["CUSTOM:https://buy.immich.app", "CUSTOM:https://immich.store"]
 postedAt: "2026-11-02T11:44:50.353Z"
