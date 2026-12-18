@@ -9,7 +9,7 @@ language: "HTML"
 languages: ["HTML", "JavaScript"]
 languagePcts: [49, 35]
 topics: ["android-tv", "pwa", "streaming", "anime", "family", "fire-tv", "free", "home-cinema", "iptv", "live-tv"]
-stars: 82
+stars: 81
 forks: 6
 openIssues: 2
 closedIssues: 6

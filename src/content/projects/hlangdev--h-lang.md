@@ -9,7 +9,7 @@ language: "Ruby"
 languages: ["Ruby", "C"]
 languagePcts: [53, 31]
 topics: ["compiler", "linux", "llvm", "programming-language", "self-hosted", "systems-programming", "windows", "freebsd", "macos", "ai"]
-stars: 19
+stars: 18
 forks: 1
 openIssues: 0
 closedIssues: 0
@@ -24,9 +24,8 @@ tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 90
 undervaluedScore: 49
 maintainers: ["buntatoes"]
-openGraphImageUrl: "https://opengraph.githubassets.com/742283a88bc246a31930501bcdd3b6549a934ae23a876a0e9a1660bfc97cdc29/hlangdev/h-lang"
+openGraphImageUrl: "https://opengraph.githubassets.com/cf9be1172fd13d3c1fb8c00383e6196805519f8f786a50792c027a8674232f0d/hlangdev/h-lang"
 discussionCount: 0
-promoted: true
 postedAt: "2026-12-11T02:38:24.581Z"
 ---
 

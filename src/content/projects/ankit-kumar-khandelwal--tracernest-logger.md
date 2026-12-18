@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-16T06:13:20Z"
 lastReleaseAt: "2026-12-03T15:28:59Z"
 status: "newborn"
 tags: ["hidden_gem", "funded", "release_machine"]
-healthScore: 99
+healthScore: 98
 undervaluedScore: 61
 maintainers: ["ankit-kumar-khandelwal", "dependabot[bot]", "vishalnawal"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1461023285/e868f12a-9875-47d0-bda1-2a69315260b3"

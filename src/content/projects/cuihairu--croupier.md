@@ -17,11 +17,11 @@ watchers: 1
 contributors: 4
 recentReleases: 3
 createdAt: "2024-07-31T10:19:15Z"
-lastCommitAt: "2026-12-18T04:05:07Z"
+lastCommitAt: "2026-12-18T20:00:40Z"
 lastReleaseAt: "2026-12-13T17:50:20Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 99
+healthScore: 100
 undervaluedScore: 85
 maintainers: ["cuihairu", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/f2a037ce2a5b8e67ceca9ae4aab92f7105de751c43c4155204fb36583114c692/cuihairu/croupier"

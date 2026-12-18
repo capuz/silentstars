@@ -1,10 +1,10 @@
 {
-  "collectedAt": "2026-12-18T15:13:03.313Z",
+  "collectedAt": "2026-12-18T22:28:05.730Z",
   "projects": [
     {
       "repo": "sTUNTOW/openhalal",
       "slug": "stuntow--openhalal",
-      "lastCommitAt": "2026-12-18T06:34:11Z",
+      "lastCommitAt": "2026-12-18T17:20:25Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true,
@@ -12,6 +12,14 @@
       },
       "goodFirstIssueCount": 31,
       "issues": [
+        {
+          "number": 135,
+          "title": "German \"ganzen\" (whole) is read as Dutch \"ganzen\" (geese): Haferflocken aus dem ganzen Korn is doubtful",
+          "url": "https://github.com/sTUNTOW/openhalal/issues/135",
+          "kind": "good first issue",
+          "createdAt": "2026-12-18T17:20:58Z",
+          "comments": 0
+        },
         {
           "number": 77,
           "title": "French wine names used as ingredients: Sauternes, Jurançon, Floc de Gascogne, chouchen…",
@@ -29,14 +37,6 @@
           "comments": 2
         },
         {
-          "number": 50,
-          "title": "New rule: collagen (pork, beef or fish?), including sausage casings",
-          "url": "https://github.com/sTUNTOW/openhalal/issues/50",
-          "kind": "good first issue",
-          "createdAt": "2026-12-12T21:53:27Z",
-          "comments": 2
-        },
-        {
           "number": 82,
           "title": "Czech, Slovak, Polish: gelatin (želatina) and spirit (líh, etylalkohol, spirytus) are missed",
           "url": "https://github.com/sTUNTOW/openhalal/issues/82",
@@ -51,6 +51,58 @@
           "kind": "good first issue",
           "createdAt": "2026-12-13T09:38:00Z",
           "comments": 2
+        }
+      ]
+    },
+    {
+      "repo": "stella/stella",
+      "slug": "stella--stella",
+      "lastCommitAt": "2026-12-18T20:31:19Z",
+      "signals": {
+        "outsidePRsMerged": 30,
+        "outsidePRsCapped": true
+      },
+      "goodFirstIssueCount": 27,
+      "issues": [
+        {
+          "number": 10077,
+          "title": "feat: public registries: Sweden",
+          "url": "https://github.com/stella/stella/issues/10077",
+          "kind": "good first issue",
+          "createdAt": "2026-12-02T12:45:09Z",
+          "comments": 0
+        },
+        {
+          "number": 10076,
+          "title": "feat: public registries: Spain",
+          "url": "https://github.com/stella/stella/issues/10076",
+          "kind": "good first issue",
+          "createdAt": "2026-12-02T12:44:56Z",
+          "comments": 0
+        },
+        {
+          "number": 10075,
+          "title": "feat: public registries: Slovenia",
+          "url": "https://github.com/stella/stella/issues/10075",
+          "kind": "good first issue",
+          "createdAt": "2026-12-02T12:44:42Z",
+          "comments": 0
+        },
+        {
+          "number": 10074,
+          "title": "feat: public registries: Romania",
+          "url": "https://github.com/stella/stella/issues/10074",
+          "kind": "good first issue",
+          "createdAt": "2026-12-02T12:44:29Z",
+          "comments": 0
+        },
+        {
+          "number": 10073,
+          "title": "feat: public registries: Portugal",
+          "url": "https://github.com/stella/stella/issues/10073",
+          "kind": "good first issue",
+          "createdAt": "2026-12-02T12:44:16Z",
+          "comments": 0
         }
       ]
     },
@@ -162,7 +214,7 @@
     {
       "repo": "Human-Cognome-Project/human-cognome-project",
       "slug": "human-cognome-project--human-cognome-project",
-      "lastCommitAt": "2026-12-18T01:07:23Z",
+      "lastCommitAt": "2026-12-18T19:56:43Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true
@@ -188,9 +240,9 @@
       ]
     },
     {
-      "repo": "TauCetiProject/TauCeti",
-      "slug": "taucetiproject--tauceti",
-      "lastCommitAt": "2026-12-18T14:05:47Z",
+      "repo": "kubestellar/console",
+      "slug": "kubestellar--console",
+      "lastCommitAt": "2026-12-18T22:00:19Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true
@@ -198,57 +250,77 @@
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 803,
-          "title": "CompletelyMonotone: final assembly of Bernstein's theorem",
-          "url": "https://github.com/TauCetiProject/TauCeti/issues/803",
+          "number": 26099,
+          "title": "[strategist] the Auto-QA console-errors scan has filed the same false-positive-dominated issue weekly since February (40 members): mock handlers, multi-line try/catch, t() locale keys, and guarded ref chains all read as findings",
+          "url": "https://github.com/kubestellar/console/issues/26099",
           "kind": "help wanted",
-          "createdAt": "2026-07-08T09:21:29Z",
+          "createdAt": "2026-12-18T21:15:12Z",
+          "comments": 0
+        },
+        {
+          "number": 26059,
+          "title": "[strategist] GitOps RFC Phase 4 (GA hardening) is the milestone's only open scope with no tracker: docs, demo coverage, upgrade notes, and the adoption-reporting rows the exit criterion needs",
+          "url": "https://github.com/kubestellar/console/issues/26059",
+          "kind": "help wanted",
+          "createdAt": "2026-12-18T01:29:28Z",
           "comments": 1
         },
         {
-          "number": 804,
-          "title": "Analysis/Contour: make the on-curve winding-number layer real (HW Prop 2.2 and regularity-condition witnesses)",
-          "url": "https://github.com/TauCetiProject/TauCeti/issues/804",
+          "number": 25980,
+          "title": "[strategist] the GA4 custom-dimension registration (card_count, title) lost its tracker when #25891 closed on its doc half: two adoption-metrics rows stay _TBD_ on every refresh until the owner registers them",
+          "url": "https://github.com/kubestellar/console/issues/25980",
           "kind": "help wanted",
-          "createdAt": "2026-07-08T09:21:30Z",
-          "comments": 2
+          "createdAt": "2026-12-16T17:22:21Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
+      "repo": "ldbumble/taskuary",
+      "slug": "ldbumble--taskuary",
+      "lastCommitAt": "2026-12-18T22:23:30Z",
+      "signals": {
+        "outsidePRsMerged": 29,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 258,
+          "title": "Industry packs: write packs for more industries (legal, construction, accounting, ...)",
+          "url": "https://github.com/ldbumble/taskuary/issues/258",
+          "kind": "help wanted",
+          "createdAt": "2026-10-16T15:57:49Z",
+          "comments": 4
         },
         {
-          "number": 805,
-          "title": "Analysis/Complex/Conformal: prove the Schwarz reflection crossing theorem",
-          "url": "https://github.com/TauCetiProject/TauCeti/issues/805",
+          "number": 267,
+          "title": "Help wanted: new connectors and larger features",
+          "url": "https://github.com/ldbumble/taskuary/issues/267",
           "kind": "help wanted",
-          "createdAt": "2026-07-08T09:21:31Z",
-          "comments": 1
+          "createdAt": "2026-10-21T19:21:18Z",
+          "comments": 0
         },
         {
-          "number": 802,
-          "title": "KnotTheory/Grid: prove the square of the fully blocked grid differential is zero",
-          "url": "https://github.com/TauCetiProject/TauCeti/issues/802",
+          "number": 171,
+          "title": "Zulip or Signal as a messaging connector",
+          "url": "https://github.com/ldbumble/taskuary/issues/171",
           "kind": "help wanted",
-          "createdAt": "2026-07-08T09:21:28Z",
-          "comments": 1
+          "createdAt": "2026-10-12T01:58:12Z",
+          "comments": 3
         }
       ]
     },
     {
       "repo": "benelabs/crucible",
       "slug": "benelabs--crucible",
-      "lastCommitAt": "2026-12-17T14:24:21Z",
+      "lastCommitAt": "2026-12-18T21:43:14Z",
       "signals": {
         "outsidePRsMerged": 28,
         "outsidePRsCapped": false
       },
       "goodFirstIssueCount": 11,
       "issues": [
-        {
-          "number": 1550,
-          "title": "[PROD-READY 158/170] Add dark mode toggle to frontend dashboard",
-          "url": "https://github.com/benelabs/crucible/issues/1550",
-          "kind": "good first issue",
-          "createdAt": "2026-12-16T20:58:17Z",
-          "comments": 1
-        },
         {
           "number": 1447,
           "title": "[PROD-READY 029/120] Parse Content-Type as a MIME type instead of using starts_with",
@@ -279,6 +351,14 @@
           "url": "https://github.com/benelabs/crucible/issues/1422",
           "kind": "good first issue",
           "createdAt": "2026-11-21T02:43:51Z",
+          "comments": 0
+        },
+        {
+          "number": 1413,
+          "title": "[PROD-READY 061/120] Implement accessible tab semantics and keyboard navigation in the app header",
+          "url": "https://github.com/benelabs/crucible/issues/1413",
+          "kind": "good first issue",
+          "createdAt": "2026-11-21T02:42:49Z",
           "comments": 0
         }
       ]
@@ -320,54 +400,53 @@
       ]
     },
     {
-      "repo": "dmitriy-iliyov/spring-idempotency",
-      "slug": "dmitriy-iliyov--spring-idempotency",
-      "lastCommitAt": "2026-12-18T15:05:59Z",
+      "repo": "open-nt/Nt6",
+      "slug": "open-nt--nt6",
+      "lastCommitAt": "2026-12-18T22:19:09Z",
       "signals": {
         "outsidePRsMerged": 27,
-        "outsidePRsCapped": false,
-        "approxKloc": 11
+        "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 20,
+      "goodFirstIssueCount": 7,
       "issues": [
         {
-          "number": 92,
-          "title": "Idempotency Key Pattern - [Chore]: Scan the published images with Trivy in the release workflow",
-          "url": "https://github.com/dmitriy-iliyov/spring-idempotency/issues/92",
+          "number": 14,
+          "title": "Nt Widgets: add QStyleFactory",
+          "url": "https://github.com/open-nt/Nt6/issues/14",
           "kind": "good first issue",
-          "createdAt": "2026-12-16T14:25:41Z",
+          "createdAt": "2026-11-10T21:04:36Z",
           "comments": 0
         },
         {
-          "number": 91,
-          "title": "Idempotency Key Pattern - [Chore]: Add a healthcheck for Grafana in compose",
-          "url": "https://github.com/dmitriy-iliyov/spring-idempotency/issues/91",
+          "number": 13,
+          "title": "Nt Network: add QHttpPart and QHttpMultiPart",
+          "url": "https://github.com/open-nt/Nt6/issues/13",
           "kind": "good first issue",
-          "createdAt": "2026-12-16T14:25:38Z",
+          "createdAt": "2026-11-10T21:04:34Z",
           "comments": 0
         },
         {
-          "number": 89,
-          "title": "Idempotency Key Pattern - [Docs]: Add a malformed key and the actuator endpoints to requests.http",
-          "url": "https://github.com/dmitriy-iliyov/spring-idempotency/issues/89",
+          "number": 12,
+          "title": "Nt Network: add QNetworkCookie and QNetworkCookieJar",
+          "url": "https://github.com/open-nt/Nt6/issues/12",
           "kind": "good first issue",
-          "createdAt": "2026-12-16T14:25:32Z",
+          "createdAt": "2026-11-10T21:04:32Z",
           "comments": 0
         },
         {
-          "number": 88,
-          "title": "Idempotency Key Pattern - [Test]: Add a schema migration test to receipt-service",
-          "url": "https://github.com/dmitriy-iliyov/spring-idempotency/issues/88",
+          "number": 11,
+          "title": "Nt Core: add QFutureIterator",
+          "url": "https://github.com/open-nt/Nt6/issues/11",
           "kind": "good first issue",
-          "createdAt": "2026-12-16T14:25:29Z",
+          "createdAt": "2026-11-10T21:04:30Z",
           "comments": 0
         },
         {
-          "number": 87,
-          "title": "Idempotency Key Pattern - [Feature]: Log one summary line per reaper run",
-          "url": "https://github.com/dmitriy-iliyov/spring-idempotency/issues/87",
+          "number": 10,
+          "title": "Nt Core: add QDirListing",
+          "url": "https://github.com/open-nt/Nt6/issues/10",
           "kind": "good first issue",
-          "createdAt": "2026-12-16T14:25:25Z",
+          "createdAt": "2026-11-10T21:04:27Z",
           "comments": 0
         }
       ]
@@ -375,9 +454,9 @@
     {
       "repo": "rajudandigam/agent-inspect",
       "slug": "rajudandigam--agent-inspect",
-      "lastCommitAt": "2026-12-17T22:35:20Z",
+      "lastCommitAt": "2026-12-18T22:21:06Z",
       "signals": {
-        "outsidePRsMerged": 20,
+        "outsidePRsMerged": 21,
         "outsidePRsCapped": false
       },
       "goodFirstIssueCount": 1,
@@ -453,127 +532,54 @@
       ]
     },
     {
-      "repo": "ISKME/Open-Metadata-Exchange",
-      "slug": "iskme--open-metadata-exchange",
-      "lastCommitAt": "2026-12-18T15:06:46Z",
+      "repo": "emakish/emaki",
+      "slug": "emakish--emaki",
+      "lastCommitAt": "2026-12-18T22:21:28Z",
       "signals": {
         "outsidePRsMerged": 15,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 0,
+      "goodFirstIssueCount": 5,
       "issues": [
         {
-          "number": 403,
-          "title": "Make the NNTP storage persistant across docker restarts",
-          "url": "https://github.com/ISKME/Open-Metadata-Exchange/issues/403",
-          "kind": "help wanted",
-          "createdAt": "2026-10-12T04:05:13Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "Saransh-Jainbu/NestNAS",
-      "slug": "saransh-jainbu--nestnas",
-      "lastCommitAt": "2026-12-18T15:05:05Z",
-      "signals": {
-        "outsidePRsMerged": 14,
-        "outsidePRsCapped": false,
-        "approxKloc": 27
-      },
-      "goodFirstIssueCount": 8,
-      "issues": [
-        {
-          "number": 44,
-          "title": "Dashboard: friendly empty states on every tab",
-          "url": "https://github.com/Saransh-Jainbu/NestNAS/issues/44",
+          "number": 9,
+          "title": "Review Russian wording on the Welcome screen",
+          "url": "https://github.com/emakish/emaki/issues/9",
           "kind": "good first issue",
-          "createdAt": "2026-12-09T06:13:08Z",
-          "comments": 4
+          "createdAt": "2026-10-27T16:02:51Z",
+          "comments": 0
         },
         {
-          "number": 82,
-          "title": "Movies: test playback on real phones, tablets and browsers",
-          "url": "https://github.com/Saransh-Jainbu/NestNAS/issues/82",
+          "number": 8,
+          "title": "Review French wording on the Welcome screen",
+          "url": "https://github.com/emakish/emaki/issues/8",
           "kind": "good first issue",
-          "createdAt": "2026-12-13T17:36:23Z",
-          "comments": 8
-        },
-        {
-          "number": 33,
-          "title": "macOS: storage on an external USB drive",
-          "url": "https://github.com/Saransh-Jainbu/NestNAS/issues/33",
-          "kind": "help wanted",
-          "createdAt": "2026-12-08T15:38:43Z",
-          "comments": 2
-        },
-        {
-          "number": 98,
-          "title": "Android: build a signed app bundle (.aab) for Google Play, and document Play App Signing",
-          "url": "https://github.com/Saransh-Jainbu/NestNAS/issues/98",
-          "kind": "help wanted",
-          "createdAt": "2026-12-16T06:42:30Z",
-          "comments": 1
-        },
-        {
-          "number": 97,
-          "title": "Android: raise targetSdk to what Google Play requires, and handle edge-to-edge",
-          "url": "https://github.com/Saransh-Jainbu/NestNAS/issues/97",
-          "kind": "help wanted",
-          "createdAt": "2026-12-16T06:42:29Z",
-          "comments": 1
-        }
-      ]
-    },
-    {
-      "repo": "hivecommons/hive",
-      "slug": "hivecommons--hive",
-      "lastCommitAt": "2026-12-18T15:04:49Z",
-      "signals": {
-        "outsidePRsMerged": 10,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 25171,
-          "title": "[telemetry] docs proof run alpha consolidator twin anchor marker",
-          "url": "https://github.com/hivecommons/hive/issues/25171",
-          "kind": "help wanted",
-          "createdAt": "2026-12-18T14:55:38Z",
-          "comments": 2
-        },
-        {
-          "number": 25172,
-          "title": "[telemetry] docs proof run beta consolidator fold candidate marker",
-          "url": "https://github.com/hivecommons/hive/issues/25172",
-          "kind": "help wanted",
-          "createdAt": "2026-12-18T14:55:46Z",
+          "createdAt": "2026-10-27T16:02:48Z",
           "comments": 0
         },
         {
-          "number": 25173,
-          "title": "[telemetry] docs proof run root two: bundling exercise children anchor",
-          "url": "https://github.com/hivecommons/hive/issues/25173",
-          "kind": "help wanted",
-          "createdAt": "2026-12-18T15:04:36Z",
+          "number": 7,
+          "title": "Review German wording on the Welcome screen",
+          "url": "https://github.com/emakish/emaki/issues/7",
+          "kind": "good first issue",
+          "createdAt": "2026-10-27T16:02:47Z",
           "comments": 0
         },
         {
-          "number": 25162,
-          "title": "[PROOF RUN] Planning exercise: document planning/fold audit events (plan only, no code)",
-          "url": "https://github.com/hivecommons/hive/issues/25162",
-          "kind": "help wanted",
-          "createdAt": "2026-12-18T14:24:53Z",
-          "comments": 5
+          "number": 6,
+          "title": "Review Brazilian Portuguese wording on the Welcome screen",
+          "url": "https://github.com/emakish/emaki/issues/6",
+          "kind": "good first issue",
+          "createdAt": "2026-10-27T16:02:45Z",
+          "comments": 0
         },
         {
-          "number": 25157,
-          "title": "Consolidator: bundling, stack recognition and issue folding have no durable audit trail",
-          "url": "https://github.com/hivecommons/hive/issues/25157",
-          "kind": "help wanted",
-          "createdAt": "2026-12-18T14:10:13Z",
-          "comments": 2
+          "number": 5,
+          "title": "Review Latin American Spanish wording on the Welcome screen",
+          "url": "https://github.com/emakish/emaki/issues/5",
+          "kind": "good first issue",
+          "createdAt": "2026-10-27T16:02:43Z",
+          "comments": 0
         }
       ]
     },
@@ -645,7 +651,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-18T11:48:35Z",
+      "lastCommitAt": "2026-12-18T22:25:35Z",
       "signals": {
         "outsidePRsMerged": 7,
         "outsidePRsCapped": false
@@ -665,7 +671,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-18T11:48:35Z",
+      "lastCommitAt": "2026-12-18T22:25:35Z",
       "signals": {
         "outsidePRsMerged": 7,
         "outsidePRsCapped": false
@@ -679,58 +685,6 @@
           "kind": "help wanted",
           "createdAt": "2026-06-11T04:05:41Z",
           "comments": 3
-        }
-      ]
-    },
-    {
-      "repo": "permitzip/mutinybim",
-      "slug": "permitzip--mutinybim",
-      "lastCommitAt": "2026-12-18T15:09:20Z",
-      "signals": {
-        "outsidePRsMerged": 6,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 12,
-      "issues": [
-        {
-          "number": 1515,
-          "title": "Camera paths: atmosphere fields other than four snap at the segment midpoint",
-          "url": "https://github.com/permitzip/mutinybim/issues/1515",
-          "kind": "good first issue",
-          "createdAt": "2026-12-18T14:33:42Z",
-          "comments": 0
-        },
-        {
-          "number": 1048,
-          "title": "Fire protection starter: tell a missing door rating from an explicit Not rated entry",
-          "url": "https://github.com/permitzip/mutinybim/issues/1048",
-          "kind": "good first issue",
-          "createdAt": "2026-12-13T20:39:43Z",
-          "comments": 1
-        },
-        {
-          "number": 1073,
-          "title": "Plumbing starter: read a drain crossing in section",
-          "url": "https://github.com/permitzip/mutinybim/issues/1073",
-          "kind": "good first issue",
-          "createdAt": "2026-12-14T17:21:59Z",
-          "comments": 0
-        },
-        {
-          "number": 1047,
-          "title": "Plumbing starter: name the table behind a fixture-unit total",
-          "url": "https://github.com/permitzip/mutinybim/issues/1047",
-          "kind": "good first issue",
-          "createdAt": "2026-12-13T20:39:43Z",
-          "comments": 1
-        },
-        {
-          "number": 1042,
-          "title": "Structural starter: a pipe through a slab opening is not a slab clash",
-          "url": "https://github.com/permitzip/mutinybim/issues/1042",
-          "kind": "good first issue",
-          "createdAt": "2026-12-13T20:39:39Z",
-          "comments": 1
         }
       ]
     },
@@ -773,7 +727,7 @@
     {
       "repo": "farena-ai/noetrel",
       "slug": "farena-ai--noetrel",
-      "lastCommitAt": "2026-12-17T21:33:57Z",
+      "lastCommitAt": "2026-12-18T21:15:05Z",
       "signals": {
         "outsidePRsMerged": 5,
         "outsidePRsCapped": false
@@ -867,74 +821,22 @@
       ]
     },
     {
-      "repo": "bbossola/konacode",
-      "slug": "bbossola--konacode",
-      "lastCommitAt": "2026-12-18T15:07:41Z",
+      "repo": "antoniopaya22/apollon",
+      "slug": "antoniopaya22--apollon",
+      "lastCommitAt": "2026-12-18T22:19:08Z",
       "signals": {
         "outsidePRsMerged": 4,
         "outsidePRsCapped": false,
-        "approxKloc": 18
+        "approxKloc": 9
       },
-      "goodFirstIssueCount": 1,
+      "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 10,
-          "title": "Capture `finish_reason` so a truncated reply is visible",
-          "url": "https://github.com/bbossola/konacode/issues/10",
-          "kind": "good first issue",
-          "createdAt": "2026-08-24T14:30:34Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "monabji/Loom",
-      "slug": "monabji--loom",
-      "lastCommitAt": "2026-12-18T15:05:53Z",
-      "signals": {
-        "outsidePRsMerged": 2,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 5,
-      "issues": [
-        {
-          "number": 12,
-          "title": "[Good First Issue] Add tests for filename matching with Windows-style paths",
-          "url": "https://github.com/monabji/Loom/issues/12",
-          "kind": "good first issue",
-          "createdAt": "2026-11-06T04:29:10Z",
-          "comments": 0
-        },
-        {
-          "number": 11,
-          "title": "[Good first issue] Handle incomplete Zotero creator entries safely",
-          "url": "https://github.com/monabji/Loom/issues/11",
-          "kind": "good first issue",
-          "createdAt": "2026-11-06T04:29:09Z",
-          "comments": 0
-        },
-        {
-          "number": 10,
-          "title": "[Good first issue] Normalize arXiv URLs case-insensitively when parsing results",
-          "url": "https://github.com/monabji/Loom/issues/10",
-          "kind": "good first issue",
-          "createdAt": "2026-11-06T04:29:08Z",
-          "comments": 0
-        },
-        {
-          "number": 9,
-          "title": "[Good first issue] Add a targeted test command to the contribution guide",
-          "url": "https://github.com/monabji/Loom/issues/9",
-          "kind": "good first issue",
-          "createdAt": "2026-11-06T04:27:38Z",
-          "comments": 0
-        },
-        {
-          "number": 8,
-          "title": "[Good first issue] Add focused tests for DOI normalization",
-          "url": "https://github.com/monabji/Loom/issues/8",
-          "kind": "good first issue",
-          "createdAt": "2026-11-06T04:27:37Z",
+          "number": 19,
+          "title": "Check the synthetic demo on a clean environment",
+          "url": "https://github.com/antoniopaya22/apollon/issues/19",
+          "kind": "help wanted",
+          "createdAt": "2026-12-18T21:43:04Z",
           "comments": 0
         }
       ]
@@ -989,61 +891,9 @@
       ]
     },
     {
-      "repo": "coders-farm-official/domovoi",
-      "slug": "coders-farm-official--domovoi",
-      "lastCommitAt": "2026-12-18T15:08:56Z",
-      "signals": {
-        "outsidePRsMerged": 1,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 5,
-      "issues": [
-        {
-          "number": 105,
-          "title": "Remove \"Mm-hmm?\" from the default wake greetings",
-          "url": "https://github.com/coders-farm-official/domovoi/issues/105",
-          "kind": "good first issue",
-          "createdAt": "2026-11-30T05:50:42Z",
-          "comments": 0
-        },
-        {
-          "number": 99,
-          "title": "Add more list phrases to the manual's \"Try saying\"",
-          "url": "https://github.com/coders-farm-official/domovoi/issues/99",
-          "kind": "good first issue",
-          "createdAt": "2026-11-30T01:38:43Z",
-          "comments": 0
-        },
-        {
-          "number": 98,
-          "title": "Test the \"listening along\" note on the room card",
-          "url": "https://github.com/coders-farm-official/domovoi/issues/98",
-          "kind": "good first issue",
-          "createdAt": "2026-11-30T01:38:42Z",
-          "comments": 0
-        },
-        {
-          "number": 97,
-          "title": "Add \"listening along\" to the user manual",
-          "url": "https://github.com/coders-farm-official/domovoi/issues/97",
-          "kind": "good first issue",
-          "createdAt": "2026-11-30T01:38:41Z",
-          "comments": 0
-        },
-        {
-          "number": 95,
-          "title": "Name the play buttons on the room card for screen readers",
-          "url": "https://github.com/coders-farm-official/domovoi/issues/95",
-          "kind": "good first issue",
-          "createdAt": "2026-11-30T01:38:30Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "HuggingMath/theorem-os-harness",
       "slug": "huggingmath--theorem-os-harness",
-      "lastCommitAt": "2026-12-18T12:39:34Z",
+      "lastCommitAt": "2026-12-18T18:32:14Z",
       "signals": {
         "outsidePRsMerged": 1,
         "outsidePRsCapped": false
@@ -1071,7 +921,7 @@
     {
       "repo": "HuggingMath/theorem-os-harness",
       "slug": "huggingmath--theorem-os-harness",
-      "lastCommitAt": "2026-12-18T12:39:34Z",
+      "lastCommitAt": "2026-12-18T18:32:14Z",
       "signals": {
         "outsidePRsMerged": 1,
         "outsidePRsCapped": false
@@ -1150,21 +1000,53 @@
       ]
     },
     {
-      "repo": "PointOfPressure/cg100-plus",
-      "slug": "pointofpressure--cg100-plus",
-      "lastCommitAt": "2026-12-18T15:06:03Z",
+      "repo": "1lker/openCompliance",
+      "slug": "1lker--opencompliance",
+      "lastCommitAt": "2026-12-18T22:26:52Z",
       "signals": {
-        "outsidePRsMerged": 1,
+        "outsidePRsMerged": 0,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 0,
+      "goodFirstIssueCount": 8,
       "issues": [
         {
-          "number": 136,
-          "title": "Chemistry and Biology add-ins (help wanted)",
-          "url": "https://github.com/PointOfPressure/cg100-plus/issues/136",
+          "number": 1709,
+          "title": "feat(zendesk): name failing resources so an exception can accept them one by one",
+          "url": "https://github.com/1lker/openCompliance/issues/1709",
           "kind": "help wanted",
-          "createdAt": "2026-12-14T21:16:03Z",
+          "createdAt": "2026-12-18T21:05:04Z",
+          "comments": 0
+        },
+        {
+          "number": 1708,
+          "title": "feat(confluence): name failing resources so an exception can accept them one by one",
+          "url": "https://github.com/1lker/openCompliance/issues/1708",
+          "kind": "help wanted",
+          "createdAt": "2026-12-18T21:05:00Z",
+          "comments": 0
+        },
+        {
+          "number": 1707,
+          "title": "feat(notion): name failing resources so an exception can accept them one by one",
+          "url": "https://github.com/1lker/openCompliance/issues/1707",
+          "kind": "help wanted",
+          "createdAt": "2026-12-18T21:04:57Z",
+          "comments": 0
+        },
+        {
+          "number": 1706,
+          "title": "feat(sentry): name failing resources so an exception can accept them one by one",
+          "url": "https://github.com/1lker/openCompliance/issues/1706",
+          "kind": "help wanted",
+          "createdAt": "2026-12-18T21:04:53Z",
+          "comments": 0
+        },
+        {
+          "number": 1705,
+          "title": "feat(auth0): name failing resources so an exception can accept them one by one",
+          "url": "https://github.com/1lker/openCompliance/issues/1705",
+          "kind": "help wanted",
+          "createdAt": "2026-12-18T21:04:49Z",
           "comments": 0
         }
       ]
@@ -1194,42 +1076,6 @@
           "url": "https://github.com/SankarGaneshb/rover-slim/issues/8",
           "kind": "good first issue",
           "createdAt": "2026-11-08T09:56:41Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "DIMAAGR/Aether",
-      "slug": "dimaagr--aether",
-      "lastCommitAt": "2026-12-18T15:09:09Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 2,
-      "issues": [
-        {
-          "number": 123,
-          "title": "Inventory one upstream Bionic case for the differential suite",
-          "url": "https://github.com/DIMAAGR/Aether/issues/123",
-          "kind": "good first issue",
-          "createdAt": "2026-12-07T15:30:18Z",
-          "comments": 0
-        },
-        {
-          "number": 122,
-          "title": "Document a 16 KiB ELF preflight for contributors",
-          "url": "https://github.com/DIMAAGR/Aether/issues/122",
-          "kind": "good first issue",
-          "createdAt": "2026-12-07T15:30:14Z",
-          "comments": 0
-        },
-        {
-          "number": 44,
-          "title": "AET-041: Select differential cases from ART, Bionic and CTS",
-          "url": "https://github.com/DIMAAGR/Aether/issues/44",
-          "kind": "help wanted",
-          "createdAt": "2026-12-07T15:23:13Z",
           "comments": 0
         }
       ]
@@ -1406,42 +1252,22 @@
       ]
     },
     {
-      "repo": "nicedreamzapp/nemotron-omni-mlx",
-      "slug": "nicedreamzapp--nemotron-omni-mlx",
-      "lastCommitAt": "2026-12-18T15:06:28Z",
+      "repo": "physicalaff/Knight-Chess-Helper",
+      "slug": "physicalaff--knight-chess-helper",
+      "lastCommitAt": "2026-12-18T20:53:43Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false,
-        "approxKloc": 6
+        "approxKloc": 8
       },
-      "goodFirstIssueCount": 0,
+      "goodFirstIssueCount": 1,
       "issues": [
         {
-          "number": 1,
-          "title": "Help wanted: run it on a 32 GB Mac",
-          "url": "https://github.com/nicedreamzapp/nemotron-omni-mlx/issues/1",
-          "kind": "help wanted",
-          "createdAt": "2026-09-19T08:54:56Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "nicedreamzapp/RealTimeAICam",
-      "slug": "nicedreamzapp--realtimeaicam",
-      "lastCommitAt": "2026-12-18T15:06:27Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 1,
-          "title": "Help wanted: VoiceOver and TalkBack testers",
-          "url": "https://github.com/nicedreamzapp/RealTimeAICam/issues/1",
-          "kind": "help wanted",
-          "createdAt": "2026-09-19T08:54:59Z",
+          "number": 12,
+          "title": "Clarify local analysis and optional network requests in the user guide",
+          "url": "https://github.com/physicalaff/Knight-Chess-Helper/issues/12",
+          "kind": "good first issue",
+          "createdAt": "2026-12-18T15:11:38Z",
           "comments": 0
         }
       ]

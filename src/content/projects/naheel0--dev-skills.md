@@ -9,11 +9,11 @@ language: "Python"
 languages: ["Python"]
 languagePcts: [100]
 topics: ["agent-skills", "ai-agents", "claude-code", "content-creation", "developer-tools", "devto", "opencode", "writing", "copilot", "ai-writing"]
-stars: 120
+stars: 121
 forks: 1
 openIssues: 0
 closedIssues: 0
-watchers: 4
+watchers: 5
 contributors: 1
 recentReleases: 4
 createdAt: "2026-11-18T16:38:12Z"

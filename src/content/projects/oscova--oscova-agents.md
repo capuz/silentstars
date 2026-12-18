@@ -17,12 +17,12 @@ watchers: 0
 contributors: 7
 recentReleases: 8
 createdAt: "2026-09-03T17:14:25Z"
-lastCommitAt: "2026-12-17T21:15:02Z"
+lastCommitAt: "2026-12-18T21:41:38Z"
 lastReleaseAt: "2026-12-11T14:11:25Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 96
-undervaluedScore: 59
+healthScore: 97
+undervaluedScore: 60
 maintainers: ["Leslie-Timmy"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1356234358/2948d238-40ac-4095-a7b1-4e0c45f60fb0"
 discussionCount: 0
@@ -38,4 +38,4 @@ https://github.com/user-attachments/assets/aa69fee6-bbf9-42dd-b272-fce347194f89
 
 Oscova Agents is a private AI agent OS: your agents' chats, memory, instructions and settings are encrypted under a Vault Password only you hold. An Egress Audit shows every call that leaves your machine. It runs on hardware you own, at home or in the office, with local models such as Ollama. On Windows, the free Oscova Avatar Engine app gives your agent a realistic 3D avatar that speaks on your screen.
 
-Agents run as durable services. They keep working on scheduled tasks while you sleep and answer from any browser on your network.
+Agents run as durable services. They keep working on scheduled tasks while you sleep and answer from any browser on your network. Each person in the household or office gets their own sign-in, agents, tasks and conversations, with roles and per-agent tool control.

@@ -9,13 +9,13 @@ languages: ["Rust"]
 languagePcts: [66]
 stars: 17
 forks: 147
-openIssues: 136
-closedIssues: 913
+openIssues: 132
+closedIssues: 917
 watchers: 0
 contributors: 141
 recentReleases: 0
 createdAt: "2026-03-15T23:40:02Z"
-lastCommitAt: "2026-12-17T14:24:21Z"
+lastCommitAt: "2026-12-18T21:43:14Z"
 lastReleaseAt: "2026-08-29T19:57:01Z"
 status: "thriving"
 tags: ["needs_contributors", "hidden_gem", "fork_magnet"]

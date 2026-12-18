@@ -14,9 +14,9 @@ openIssues: 33
 closedIssues: 103
 watchers: 1
 contributors: 16
-recentReleases: 10
+recentReleases: 9
 createdAt: "2025-02-03T12:40:15Z"
-lastCommitAt: "2026-12-18T14:57:16Z"
+lastCommitAt: "2026-12-18T22:05:20Z"
 lastReleaseAt: "2026-12-01T19:48:53Z"
 status: "thriving"
 tags: ["hidden_gem", "release_machine", "fork_magnet"]
