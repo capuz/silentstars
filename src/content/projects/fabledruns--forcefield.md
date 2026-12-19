@@ -20,7 +20,7 @@ lastCommitAt: "2026-11-14T15:19:54Z"
 lastReleaseAt: "2026-09-15T09:31:09Z"
 status: "quiet"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 86
+healthScore: 85
 undervaluedScore: 51
 maintainers: ["fabledruns", "claude", "Copilot"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1311100791/9a6332dd-17f9-48db-8b8c-95ae61f53036"

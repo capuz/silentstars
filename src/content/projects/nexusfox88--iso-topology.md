@@ -9,7 +9,7 @@ language: "Go"
 languages: ["Go"]
 languagePcts: [86]
 topics: ["agent", "d2", "diagram", "dsl", "go", "iso", "isometric", "svg", "topology", "yaml"]
-stars: 290
+stars: 305
 forks: 3
 openIssues: 9
 closedIssues: 3
@@ -24,7 +24,7 @@ tags: []
 healthScore: 83
 undervaluedScore: 23
 maintainers: ["NexusFox88", "claude"]
-openGraphImageUrl: "https://opengraph.githubassets.com/913571131254fd9440de89fcd9a51fcfaac5da8078b3b3cd6ca7e4c33146d021/NexusFox88/iso-topology"
+openGraphImageUrl: "https://opengraph.githubassets.com/15491b095d8c91f7dcdbf15e350c4f944214310ba6712e075d60b27eb8b6246e/NexusFox88/iso-topology"
 discussionCount: 0
 promoted: true
 postedAt: "2026-12-07T10:46:05.858Z"

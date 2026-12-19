@@ -8,19 +8,19 @@ language: "Rust"
 languages: ["Rust"]
 languagePcts: [67]
 stars: 17
-forks: 147
-openIssues: 132
-closedIssues: 917
+forks: 150
+openIssues: 108
+closedIssues: 941
 watchers: 0
-contributors: 141
+contributors: 144
 recentReleases: 0
 createdAt: "2026-03-15T23:40:02Z"
-lastCommitAt: "2026-12-18T21:43:14Z"
+lastCommitAt: "2026-12-19T13:20:01Z"
 lastReleaseAt: "2026-08-29T19:57:01Z"
 status: "thriving"
 tags: ["needs_contributors", "hidden_gem", "fork_magnet"]
-healthScore: 94
-undervaluedScore: 67
+healthScore: 95
+undervaluedScore: 68
 maintainers: ["Dimank92", "semantic-release-bot", "adams813"]
 openGraphImageUrl: "https://opengraph.githubassets.com/18d9e9aa9362ed8abb9e895c9b7a6d510abdf0cb0082b8ae6bf80d8070055475/benelabs/crucible"
 postedAt: "2026-11-21T11:46:31.167Z"

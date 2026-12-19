@@ -10,19 +10,20 @@ languages: ["Rust"]
 languagePcts: [82]
 stars: 5
 forks: 1
-openIssues: 782
-closedIssues: 3121
+openIssues: 785
+closedIssues: 3157
 watchers: 0
 contributors: 3
 recentReleases: 0
 createdAt: "2026-01-09T19:07:09Z"
-lastCommitAt: "2026-12-19T08:01:22Z"
+lastCommitAt: "2026-12-19T11:10:33Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 96
 undervaluedScore: 79
 maintainers: ["claude"]
 openGraphImageUrl: "https://opengraph.githubassets.com/eb1e1c339340cf86d8f2aa23fb0576aad10938416ec5673139e5c89e06826a68/Nikaia-Foundation/Nikaia"
+postedAt: "2026-12-19T09:45:10.458Z"
 ---
 
 Safe, very fast and easy to read, all three at once.

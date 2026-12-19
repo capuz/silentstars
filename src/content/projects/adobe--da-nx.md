@@ -19,7 +19,7 @@ lastCommitAt: "2026-12-18T20:14:06Z"
 lastReleaseAt: "2026-10-06T21:34:48Z"
 status: "thriving"
 tags: ["hidden_gem", "release_machine", "fork_magnet"]
-healthScore: 92
+healthScore: 91
 undervaluedScore: 82
 maintainers: ["semantic-release-bot", "benpeter", "amol-anand"]
 openGraphImageUrl: "https://opengraph.githubassets.com/0a9f4776a4a531bcd3e428c024b6a290d86712d0ac10d81147c046a945a6c413/adobe/da-nx"

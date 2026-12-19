@@ -16,15 +16,14 @@ watchers: 0
 contributors: 271
 recentReleases: 8
 createdAt: "2026-12-11T10:00:50Z"
-lastCommitAt: "2026-12-18T23:01:47Z"
+lastCommitAt: "2026-12-19T16:34:47Z"
 lastReleaseAt: "2026-12-18T23:14:05Z"
 status: "newborn"
-tags: ["hidden_gem", "funded", "release_machine"]
+tags: ["hidden_gem", "release_machine"]
 healthScore: 80
 undervaluedScore: 56
 maintainers: ["cixxwastaken", "vanya890", "Yahiake"]
 openGraphImageUrl: "https://opengraph.githubassets.com/160c7d26fb332e68f35fdb3831863aac01f2fdfe32ca9d50e2dddbaa96052a15/cixxwastaken/larp-rtx"
-fundingLinks: ["KO_FI:https://ko-fi.com/gamingwithhomie"]
 discussionCount: 5
 promoted: true
 postedAt: "2026-12-16T01:15:25.487Z"

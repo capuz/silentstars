@@ -19,7 +19,7 @@ recentReleases: 0
 createdAt: "2026-05-24T18:00:48Z"
 lastCommitAt: "2026-10-21T11:46:05Z"
 status: "quiet"
-tags: ["solo_builder", "hidden_gem"]
+tags: ["hidden_gem"]
 healthScore: 32
 undervaluedScore: 29
 maintainers: ["aprsn"]

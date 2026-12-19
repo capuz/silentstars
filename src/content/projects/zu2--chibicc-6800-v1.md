@@ -11,20 +11,20 @@ languagePcts: [90]
 topics: ["6800", "8bit", "mc6800", "motorola", "c", "compiler", "basicmaster", "jr100", "jr200"]
 stars: 13
 forks: 3
-openIssues: 1
-closedIssues: 63
+openIssues: 0
+closedIssues: 64
 watchers: 2
 contributors: 2
 recentReleases: 0
 createdAt: "2024-12-31T19:32:54Z"
-lastCommitAt: "2026-12-16T20:50:28Z"
+lastCommitAt: "2026-12-19T16:05:03Z"
 lastReleaseAt: "2025-06-06T02:32:11Z"
 status: "thriving"
-tags: ["solo_builder", "needs_contributors", "hidden_gem"]
-healthScore: 98
+tags: ["solo_builder", "hidden_gem"]
+healthScore: 100
 undervaluedScore: 75
 maintainers: ["zu2"]
-openGraphImageUrl: "https://opengraph.githubassets.com/deeb6203e2575bef37a2dbb2b08b044e849adc921dc123a877946313c25ec3f0/zu2/chibicc-6800-v1"
+openGraphImageUrl: "https://opengraph.githubassets.com/7c47ccc3bb4a928caae75ed89e694b0cd9df4085333e770a4f86fe9312b2f443/zu2/chibicc-6800-v1"
 postedAt: "2026-06-26T06:54:23.801Z"
 ---
 
