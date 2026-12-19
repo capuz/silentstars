@@ -3693,5 +3693,41 @@
         "postedAt": "2026-12-18T10:09:46.077Z"
       }
     }
+  },
+  {
+    "repo": "ZEVIN17/Insight-skill",
+    "slug": "zevin17--insight-skill",
+    "postedAt": "2026-12-19T00:29:43.488Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4yawcibix2i",
+        "postedAt": "2026-12-19T00:29:43.488Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "physicalaff/Knight-Chess-Helper",
+    "slug": "physicalaff--knight-chess-helper",
+    "postedAt": "2026-12-19T00:29:49.271Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4yawhyxkw2h",
+        "postedAt": "2026-12-19T00:29:49.271Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "jackpas23/pitstop",
+    "slug": "jackpas23--pitstop",
+    "postedAt": "2026-12-19T00:29:55.090Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4yawnl5pm2v",
+        "postedAt": "2026-12-19T00:29:55.090Z"
+      }
+    },
+    "communityPick": true
   }
 ]
