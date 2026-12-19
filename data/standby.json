@@ -100,5 +100,11 @@
     "issue": 185,
     "since": "2026-12-16",
     "until": "2027-03-16"
+  },
+  {
+    "repo": "jintkim12/tarbloom",
+    "issue": 196,
+    "since": "2026-12-19",
+    "until": "2027-03-19"
   }
 ]
