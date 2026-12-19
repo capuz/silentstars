@@ -3729,5 +3729,16 @@
       }
     },
     "communityPick": true
+  },
+  {
+    "repo": "Nikaia-Foundation/Nikaia",
+    "slug": "nikaia-foundation--nikaia",
+    "postedAt": "2026-12-19T09:45:10.458Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4z7xjlewe2v",
+        "postedAt": "2026-12-19T09:45:10.458Z"
+      }
+    }
   }
 ]
