@@ -11,7 +11,7 @@ languagePcts: [50, 48]
 topics: ["discussion-board", "discussion-forum", "forum", "forum-software", "forums", "forum-application", "forum-site", "agentic-ai", "cms"]
 stars: 357
 forks: 44
-openIssues: 78
+openIssues: 80
 closedIssues: 207
 watchers: 9
 contributors: 20

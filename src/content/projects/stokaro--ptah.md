@@ -12,12 +12,12 @@ topics: ["database", "database-migrations", "database-schema", "database-tools",
 stars: 22
 forks: 3
 openIssues: 9
-closedIssues: 2178
+closedIssues: 2180
 watchers: 0
 contributors: 4
 recentReleases: 1
 createdAt: "2025-06-01T23:22:06Z"
-lastCommitAt: "2026-12-18T21:37:01Z"
+lastCommitAt: "2026-12-19T08:59:51Z"
 lastReleaseAt: "2026-09-22T21:57:50Z"
 status: "thriving"
 tags: ["hidden_gem"]

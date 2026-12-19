@@ -16,7 +16,7 @@ watchers: 27
 contributors: 1
 recentReleases: 7
 createdAt: "2026-03-23T12:59:26Z"
-lastCommitAt: "2026-12-18T14:08:55Z"
+lastCommitAt: "2026-12-19T08:15:18Z"
 lastReleaseAt: "2026-12-14T06:34:43Z"
 status: "thriving"
 tags: ["solo_builder", "release_machine"]
@@ -37,8 +37,3 @@ Free and open source · Runs fully offline · Fast and accurate
   a brand-new formula recognition model for screenshots that is more powerful and faster.** It is
   already built into OpenMathpix as the default model. See the
   [Technical Report](https://github.com/JhuoW/OpenMathpix/blob/HEAD/TR/technical_report.pdf) for model details.
-- **Snip from anything.** PDFs, slides, web pages, videos, scanned notes. Press `Ctrl+Shift+S`, drag
-  around a formula, and the LaTeX is already on your clipboard. You can also paste or drop an image.
-- **Three local models.** The default, screen2tex, is fast and accurate on printed formulas and also
-  reads handwriting. MFR-1.5 is the smallest download, and TexTeller is for long, multi-line and
-  matrix-heavy formulas. Each downloads once with one click and then works offline.

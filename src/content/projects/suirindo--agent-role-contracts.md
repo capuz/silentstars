@@ -17,11 +17,11 @@ watchers: 0
 contributors: 3
 recentReleases: 5
 createdAt: "2026-09-30T06:35:51Z"
-lastCommitAt: "2026-11-29T00:46:56Z"
+lastCommitAt: "2026-12-19T01:46:55Z"
 lastReleaseAt: "2026-11-04T03:51:45Z"
-status: "quiet"
+status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "funded", "release_machine"]
-healthScore: 81
+healthScore: 88
 undervaluedScore: 55
 maintainers: ["suirindo", "claude"]
 openGraphImageUrl: "https://opengraph.githubassets.com/4d72c3c7fa9701f2f81f387b3bbbd36bb20420cda2d5b7d1a9125c6484c60b9a/suirindo/agent-role-contracts"
@@ -40,13 +40,4 @@ Choose a starting point: [run the demo](#quick-start--three-minutes), [use the c
 
 The checker validates declarations. A PASS does not grant execution permission.
 
-## Quick Start — three minutes
-
-**Requirements:** Git and **Node.js 22.5 or newer**, with npm. Clone once, then run the demo:
-
-```sh
-git clone https://github.com/suirindo/agent-role-contracts.git
-npm --prefix agent-role-contracts run demo --silent
-```
-
-No `npm install`, API key, agent runtime or account is needed. Only cloning uses the network; the demo runs offline. The commands use Git and npm and do not require Bash, Docker or OS-specific tools.
+In the [recorded T4 results](https://github.com/suirindo/agent-role-contracts/blob/HEAD/experiments/external-evaluation/acs-conformance/README.md), changing only a fictional tool definition left the declared subject unchanged. The binding check passed. As expected, it did not detect the external change (`EXPECTED_MISS`). At the resource server, compare the actual operation and parameters with what the user confirmed and the authorization permits. The offline example does not test that step.

@@ -9,7 +9,7 @@ language: "HTML"
 languages: ["HTML", "JavaScript"]
 languagePcts: [49, 35]
 topics: ["android-tv", "pwa", "streaming", "anime", "family", "fire-tv", "free", "home-cinema", "iptv", "live-tv"]
-stars: 81
+stars: 82
 forks: 6
 openIssues: 2
 closedIssues: 6
@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-16T02:50:06Z"
 lastReleaseAt: "2026-11-08T03:00:10Z"
 status: "newborn"
 tags: ["hidden_gem", "funded", "release_machine"]
-healthScore: 94
+healthScore: 93
 undervaluedScore: 39
 maintainers: ["claude", "itbelikethatbruh", "dependabot[bot]"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1433815400/6de89e92-1acb-478c-a252-47b9b228ac3a"

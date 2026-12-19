@@ -26,6 +26,7 @@ undervaluedScore: 16
 maintainers: ["ZEVIN17"]
 openGraphImageUrl: "https://opengraph.githubassets.com/fcc8010a469ae33d936d5977071b1688c921dafde3ef694e8a7760a9c628f1f2/ZEVIN17/Insight-skill"
 promoted: true
+postedAt: "2026-12-19T00:29:43.488Z"
 ---
 
 # Insight · 洞见

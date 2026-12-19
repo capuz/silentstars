@@ -6,7 +6,7 @@ readmeQualityOk: true
 url: "https://github.com/benelabs/crucible"
 language: "Rust"
 languages: ["Rust"]
-languagePcts: [66]
+languagePcts: [67]
 stars: 17
 forks: 147
 openIssues: 132

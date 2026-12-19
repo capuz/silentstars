@@ -16,13 +16,13 @@ watchers: 0
 contributors: 1
 recentReleases: 10
 createdAt: "2026-11-26T03:54:20Z"
-lastCommitAt: "2026-12-18T13:31:18Z"
+lastCommitAt: "2026-12-19T04:51:42Z"
 lastReleaseAt: "2026-11-29T16:04:17Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 90
 undervaluedScore: 64
-maintainers: ["zhexusun10"]
+maintainers: []
 openGraphImageUrl: "https://opengraph.githubassets.com/2e4821b4450be2889b4c42e71d7066181ce5e4d24cf57aae0f7a97a0ab5d6160/zhexusun10/Pi-n"
 promoted: true
 postedAt: "2026-12-18T00:35:23.272Z"

@@ -8,25 +8,26 @@ homepage: "https://jackpas23.github.io/pitstop/"
 language: "Python"
 languages: ["Python"]
 languagePcts: [86]
-topics: ["ai-agents", "claude-code", "coding-agent", "context-management", "context-window", "task-queue", "tmux", "anthropic", "auto-compact", "claude"]
+topics: ["ai-agents", "claude-code", "context-management", "context-window", "task-queue", "tmux", "anthropic", "auto-compact", "claude", "context-compaction"]
 stars: 2
 forks: 0
 openIssues: 0
 closedIssues: 0
 watchers: 1
 contributors: 1
-recentReleases: 9
+recentReleases: 10
 createdAt: "2026-12-17T18:06:16Z"
-lastCommitAt: "2026-12-18T22:17:46Z"
-lastReleaseAt: "2026-12-18T21:16:34Z"
+lastCommitAt: "2026-12-19T02:53:26Z"
+lastReleaseAt: "2026-12-18T23:55:52Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 88
-undervaluedScore: 62
+undervaluedScore: 63
 maintainers: ["jackpas23"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1501043348/9025e399-1c74-4e24-ad99-3f3bd9bd655b"
 discussionCount: 2
 promoted: true
+postedAt: "2026-12-19T00:29:55.090Z"
 ---
 
 # Pitstop for Claude Code

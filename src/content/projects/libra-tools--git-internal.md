@@ -21,7 +21,7 @@ lastReleaseAt: "2026-07-29T06:27:41Z"
 status: "quiet"
 tags: ["solo_builder", "hidden_gem", "fork_magnet"]
 healthScore: 74
-undervaluedScore: 53
+undervaluedScore: 51
 maintainers: ["genedna", "dependabot[bot]", "pollychen-lab"]
 openGraphImageUrl: "https://opengraph.githubassets.com/cc1779cb3fc5c00e4da9c2735abccb7e8d6e2b36987acd4b45188829ea3f2f22/libra-tools/git-internal"
 postedAt: "2026-07-29T06:18:55.015Z"

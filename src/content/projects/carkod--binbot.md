@@ -10,7 +10,7 @@ languagePcts: [70, 27]
 stars: 5
 forks: 8
 openIssues: 23
-closedIssues: 297
+closedIssues: 298
 watchers: 3
 contributors: 2
 recentReleases: 0

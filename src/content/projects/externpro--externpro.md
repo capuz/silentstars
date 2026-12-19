@@ -5,18 +5,18 @@ description: "A CMake build platform and dependency provider with reusable CI (c
 readmeQualityOk: true
 url: "https://github.com/externpro/externpro"
 language: "CMake"
-languages: ["CMake"]
-languagePcts: [63]
+languages: ["CMake", "Python"]
+languagePcts: [62, 20]
 topics: ["attestation", "build-pipelines", "cmake", "continuous-integration", "cross-platform", "dependency-graphs", "dev-container", "docker", "docker-compose", "extensible"]
 stars: 6
 forks: 6
-openIssues: 70
+openIssues: 71
 closedIssues: 308
 watchers: 4
 contributors: 2
 recentReleases: 0
 createdAt: "2024-01-18T22:02:49Z"
-lastCommitAt: "2026-12-18T21:38:36Z"
+lastCommitAt: "2026-12-19T05:41:33Z"
 lastReleaseAt: "2025-07-19T05:13:41Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "under_pressure", "fork_magnet"]

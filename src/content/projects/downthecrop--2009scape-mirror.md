@@ -5,9 +5,9 @@ description: "Mirror of 2009scape GitLab so I can get some nice little green box
 readmeQualityOk: true
 url: "https://github.com/downthecrop/2009scape-mirror"
 homepage: "https://gitlab.com/2009scape/2009scape"
-language: "Kotlin"
-languages: ["Kotlin", "Java"]
-languagePcts: [57, 43]
+language: "Java"
+languages: ["Java", "Kotlin"]
+languagePcts: [52, 48]
 topics: ["2009scape", "mirror", "runescape-server-emulator", "runescape", "kotlin", "osrs", "old-school-runescape", "emulation", "private-server"]
 stars: 13
 forks: 6
@@ -17,13 +17,13 @@ watchers: 1
 contributors: 82
 recentReleases: 0
 createdAt: "2021-08-18T19:03:16Z"
-lastCommitAt: "2026-12-18T22:25:02Z"
+lastCommitAt: "2026-12-19T09:35:05Z"
 status: "thriving"
 tags: ["hidden_gem", "legacy_hero"]
 healthScore: 78
 undervaluedScore: 72
 maintainers: ["sschiea956", "ovenbreado", "Magiepie"]
-openGraphImageUrl: "https://opengraph.githubassets.com/ae3850b2ac24ec022d91adf9ec11ed37ba6f6af9598c35dbee5231ef49006aa1/downthecrop/2009scape-mirror"
+openGraphImageUrl: "https://opengraph.githubassets.com/d998b0c99915eb88db526f1ad5038ad39e44fbd49706edbe426880e0710a838a/downthecrop/2009scape-mirror"
 postedAt: "2026-12-10T18:56:50.078Z"
 ---
 

@@ -23,7 +23,7 @@ status: "newborn"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 77
 undervaluedScore: 51
-maintainers: ["KPhanindraReddy", "durgesh1065"]
+maintainers: ["KPhanindraReddy", "durgeshmatam"]
 openGraphImageUrl: "https://opengraph.githubassets.com/e254a465cd4f2d2726ff4ee5595709d9bda198fbfe8be8741cdf849fc238c752/uniqueopensource/unique-sheetreview"
 promoted: true
 postedAt: "2026-12-14T09:54:54.239Z"

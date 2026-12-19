@@ -11,17 +11,17 @@ languagePcts: [96]
 topics: ["bittensor", "bittensor-subnets", "endpoint-monitoring", "metagraph", "openapi", "public-infrastructure", "registry", "schema-registry", "status-page", "subtensor"]
 stars: 11
 forks: 91
-openIssues: 26
-closedIssues: 4974
+openIssues: 30
+closedIssues: 4979
 watchers: 0
 contributors: 84
 recentReleases: 0
 createdAt: "2026-06-06T00:29:04Z"
-lastCommitAt: "2026-12-17T13:57:54Z"
+lastCommitAt: "2026-12-19T08:55:14Z"
 lastReleaseAt: "2026-06-16T01:40:07Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "funded", "fork_magnet"]
-healthScore: 99
+healthScore: 100
 undervaluedScore: 70
 maintainers: ["JSONbored", "github-actions[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/c7bae25b11a52f37fcd6e11d2503715d0e3f508d86d7c6356b5ee6b57a201d59/JSONbored/metagraphed"

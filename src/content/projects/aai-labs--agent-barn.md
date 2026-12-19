@@ -22,7 +22,7 @@ lastReleaseAt: "2026-09-08T16:32:14Z"
 status: "thriving"
 tags: []
 healthScore: 88
-undervaluedScore: 31
+undervaluedScore: 32
 maintainers: ["kalibetre", "AnaniyaT", "ddlaurin"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1229946638/86f3e469-7d92-4805-ae95-b4a638387c64"
 discussionCount: 0

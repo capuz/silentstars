@@ -11,19 +11,19 @@ languagePcts: [58, 37]
 topics: ["addons", "app", "custom-component", "home-assistant", "homeassistant"]
 stars: 11
 forks: 5
-openIssues: 8
+openIssues: 9
 closedIssues: 357
 watchers: 1
 contributors: 7
 recentReleases: 0
 createdAt: "2024-12-09T07:25:50Z"
-lastCommitAt: "2026-12-18T18:29:03Z"
+lastCommitAt: "2026-12-19T09:35:32Z"
 lastReleaseAt: "2026-05-27T16:50:52Z"
 status: "thriving"
 tags: ["hidden_gem", "funded"]
 healthScore: 99
 undervaluedScore: 81
-maintainers: ["renovate[bot]", "dianlight", "EmperorHeyman"]
+maintainers: ["renovate[bot]", "dianlight", "github-actions[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/d2ad7c223eba0137dadaa089d0b7c92b5825bd76389e963ac0678675eeb92ffd/dianlight/srat"
 fundingLinks: ["GITHUB:https://github.com/dianlight", "BUY_ME_A_COFFEE:https://buymeacoffee.com/ypKZ2I0"]
 discussionCount: 14

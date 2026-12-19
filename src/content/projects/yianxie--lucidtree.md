@@ -17,11 +17,11 @@ watchers: 1
 contributors: 5
 recentReleases: 0
 createdAt: "2025-12-15T11:04:12Z"
-lastCommitAt: "2026-12-16T13:05:12Z"
+lastCommitAt: "2026-12-19T03:22:05Z"
 lastReleaseAt: "2026-04-18T06:14:11Z"
 status: "thriving"
 tags: ["hidden_gem"]
-healthScore: 79
+healthScore: 90
 undervaluedScore: 72
 maintainers: ["YianXie", "claude"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1116771427/74e47a9a-106e-4112-a111-55d79accb23c"

@@ -7,23 +7,24 @@ url: "https://github.com/cixxwastaken/larp-rtx"
 homepage: "https://git.gtahub.st/github/cixxwastaken--larp-rtx"
 language: "HLSL"
 languages: ["HLSL", "Rust"]
-languagePcts: [71, 27]
+languagePcts: [74, 25]
 stars: 8
 forks: 0
 openIssues: 0
 closedIssues: 0
 watchers: 0
 contributors: 271
-recentReleases: 7
+recentReleases: 8
 createdAt: "2026-12-11T10:00:50Z"
-lastCommitAt: "2026-12-16T14:13:36Z"
-lastReleaseAt: "2026-12-16T15:16:10Z"
+lastCommitAt: "2026-12-18T23:01:47Z"
+lastReleaseAt: "2026-12-18T23:14:05Z"
 status: "newborn"
-tags: ["hidden_gem", "release_machine"]
-healthScore: 79
+tags: ["hidden_gem", "funded", "release_machine"]
+healthScore: 80
 undervaluedScore: 56
-maintainers: ["vanya890", "cixxwastaken", "Yahiake"]
+maintainers: ["cixxwastaken", "vanya890", "Yahiake"]
 openGraphImageUrl: "https://opengraph.githubassets.com/160c7d26fb332e68f35fdb3831863aac01f2fdfe32ca9d50e2dddbaa96052a15/cixxwastaken/larp-rtx"
+fundingLinks: ["KO_FI:https://ko-fi.com/gamingwithhomie"]
 discussionCount: 5
 promoted: true
 postedAt: "2026-12-16T01:15:25.487Z"
@@ -31,7 +32,7 @@ postedAt: "2026-12-16T01:15:25.487Z"
 
 # LarpRTX
 
-**LarpRTX** (`larp-rtx`) is a fork of [LarpCity's `larp`](https://github.com/larpcity/larp), the
+**LarpRTX** (`larp-rtx`) is a fork of LarpCity's `larp`, the
 compatibility layer that runs an Xbox Series title natively on Windows from files you supply. It
 is tuned for one target: **NVIDIA RTX cards with ray tracing on**, and its goal is hardware
 compatibility and real performance gains.
