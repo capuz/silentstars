@@ -12,12 +12,12 @@ topics: ["a2a", "agent-framework", "agent2agent", "ai-agent", "ai-agents", "auto
 stars: 20
 forks: 13
 openIssues: 4
-closedIssues: 1417
+closedIssues: 1418
 watchers: 0
 contributors: 5
 recentReleases: 0
 createdAt: "2026-04-17T16:45:59Z"
-lastCommitAt: "2026-12-19T04:26:37Z"
+lastCommitAt: "2026-12-20T04:07:36Z"
 lastReleaseAt: "2026-05-27T09:09:20Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "fork_magnet"]

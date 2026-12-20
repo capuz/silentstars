@@ -21,7 +21,7 @@ lastCommitAt: "2026-11-25T08:12:24Z"
 lastReleaseAt: "2026-11-10T19:20:07Z"
 status: "quiet"
 tags: ["needs_contributors", "hidden_gem", "funded", "release_machine"]
-healthScore: 78
+healthScore: 77
 undervaluedScore: 43
 maintainers: ["oneydef", "mendumohanpramodh-debug", "alevas"]
 openGraphImageUrl: "https://opengraph.githubassets.com/bb4f3c9f2debaffde177d484d84e04bfac51a13216ac8b32ca5e862b0ed5d393/oneydef/EarA-linux"

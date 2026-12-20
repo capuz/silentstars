@@ -19,7 +19,7 @@ recentReleases: 10
 createdAt: "2026-10-20T17:30:59Z"
 lastCommitAt: "2026-12-06T09:02:15Z"
 lastReleaseAt: "2026-10-26T08:07:54Z"
-status: "newborn"
+status: "quiet"
 tags: ["solo_builder", "release_machine"]
 healthScore: 87
 undervaluedScore: 30

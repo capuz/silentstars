@@ -23,7 +23,7 @@ lastCommitAt: "2026-12-18T07:05:15Z"
 lastReleaseAt: "2026-11-29T10:32:07Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 98
+healthScore: 97
 undervaluedScore: 45
 maintainers: ["dev-null-sec", "attack-delete"]
 openGraphImageUrl: "https://opengraph.githubassets.com/761fb39d9bcc247dbb88e58e86a60fc4cf587ab7a2dc9e24c403493b95360e12/dev-null-sec/bg3-save-workbench"

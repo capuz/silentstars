@@ -19,7 +19,7 @@ createdAt: "2023-12-04T09:43:01Z"
 lastCommitAt: "2026-12-17T13:45:03Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 98
+healthScore: 97
 undervaluedScore: 79
 maintainers: ["DevaOnBreaches"]
 openGraphImageUrl: "https://opengraph.githubassets.com/d76cee314f01c6a9a85d3e16d0ddac3b0a32f0d5fbd3753ddeaa1cc210bea9ad/XposedOrNot/XposedOrNot-Website"

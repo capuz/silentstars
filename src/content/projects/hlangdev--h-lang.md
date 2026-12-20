@@ -17,11 +17,11 @@ watchers: 0
 contributors: 1
 recentReleases: 9
 createdAt: "2026-12-01T02:56:35Z"
-lastCommitAt: "2026-12-18T10:52:03Z"
+lastCommitAt: "2026-12-20T03:41:44Z"
 lastReleaseAt: "2026-12-17T11:27:32Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 89
+healthScore: 90
 undervaluedScore: 49
 maintainers: ["buntatoes"]
 openGraphImageUrl: "https://opengraph.githubassets.com/63ecfa7109ca485a7b9ac12a9f7c62fa3b700809b6e8cc6e462fc7031ab61a3d/hlangdev/h-lang"

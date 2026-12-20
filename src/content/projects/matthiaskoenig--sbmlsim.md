@@ -10,17 +10,17 @@ languages: ["Python"]
 languagePcts: [99]
 topics: ["sbml", "sbml-simulation"]
 stars: 16
-forks: 8
+forks: 9
 openIssues: 6
 closedIssues: 301
 watchers: 1
 contributors: 6
 recentReleases: 0
 createdAt: "2019-10-02T11:24:50Z"
-lastCommitAt: "2026-12-19T14:21:57Z"
+lastCommitAt: "2026-12-20T03:11:49Z"
 lastReleaseAt: "2020-11-11T22:00:57Z"
 status: "thriving"
-tags: ["solo_builder", "hidden_gem", "legacy_hero"]
+tags: ["solo_builder", "hidden_gem", "legacy_hero", "fork_magnet"]
 healthScore: 99
 undervaluedScore: 77
 maintainers: ["matthiaskoenig", "dependabot[bot]"]

@@ -8,7 +8,7 @@ language: "Python"
 languages: ["Python", "JavaScript"]
 languagePcts: [55, 45]
 stars: 17
-forks: 10
+forks: 9
 openIssues: 1
 closedIssues: 48
 watchers: 3
@@ -19,8 +19,8 @@ lastCommitAt: "2026-12-19T10:43:21Z"
 lastReleaseAt: "2022-06-12T04:16:32Z"
 status: "thriving"
 tags: ["legacy_hero", "fork_magnet"]
-healthScore: 99
-undervaluedScore: 72
+healthScore: 98
+undervaluedScore: 71
 maintainers: ["github-actions[bot]", "Maaaaaarrk", "claude"]
 openGraphImageUrl: "https://opengraph.githubassets.com/c84995d814a7258b36619fefc5db02bec4b2776db6d188db2d23f698b73643f7/Maaaaaarrk/HiimFilter-PD2-Filter"
 postedAt: "2026-11-23T13:41:07.202Z"

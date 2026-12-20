@@ -12,12 +12,12 @@ topics: ["ansible", "mailinabox", "nginx", "postfix", "ubuntu", "wordpress", "em
 stars: 6
 forks: 1
 openIssues: 5
-closedIssues: 284
+closedIssues: 285
 watchers: 1
 contributors: 2
 recentReleases: 0
 createdAt: "2024-06-04T23:55:48Z"
-lastCommitAt: "2026-12-19T14:12:57Z"
+lastCommitAt: "2026-12-20T01:02:35Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 99

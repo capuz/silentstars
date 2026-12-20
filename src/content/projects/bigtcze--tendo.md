@@ -10,13 +10,13 @@ languagePcts: [47, 44]
 stars: 2
 forks: 0
 openIssues: 1
-closedIssues: 113
+closedIssues: 115
 watchers: 0
 contributors: 3
-recentReleases: 8
+recentReleases: 9
 createdAt: "2026-10-05T14:51:33Z"
-lastCommitAt: "2026-12-19T14:29:59Z"
-lastReleaseAt: "2026-12-18T21:58:33Z"
+lastCommitAt: "2026-12-19T23:07:06Z"
+lastReleaseAt: "2026-12-20T06:37:01Z"
 status: "thriving"
 tags: ["hidden_gem", "release_machine"]
 healthScore: 100

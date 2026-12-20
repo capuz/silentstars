@@ -10,19 +10,19 @@ languagePcts: [62, 20]
 topics: ["attestation", "build-pipelines", "cmake", "continuous-integration", "cross-platform", "dependency-graphs", "dev-container", "docker", "docker-compose", "extensible"]
 stars: 6
 forks: 6
-openIssues: 71
-closedIssues: 308
+openIssues: 69
+closedIssues: 312
 watchers: 4
 contributors: 2
 recentReleases: 0
 createdAt: "2024-01-18T22:02:49Z"
-lastCommitAt: "2026-12-19T05:41:33Z"
+lastCommitAt: "2026-12-20T08:11:44Z"
 lastReleaseAt: "2025-07-19T05:13:41Z"
 status: "thriving"
-tags: ["solo_builder", "hidden_gem", "under_pressure", "fork_magnet"]
+tags: ["hidden_gem", "under_pressure", "fork_magnet"]
 healthScore: 96
 undervaluedScore: 86
-maintainers: ["smanders", "github-actions[bot]"]
+maintainers: ["github-actions[bot]", "smanders"]
 openGraphImageUrl: "https://opengraph.githubassets.com/019f1b07c83bfae90c737009691a62ff48c40bf757d69edeaa20077229dcc4cd/externpro/externpro"
 postedAt: "2026-12-03T03:06:46.744Z"
 ---

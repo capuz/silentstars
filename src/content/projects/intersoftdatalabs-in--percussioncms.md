@@ -11,19 +11,19 @@ languagePcts: [56]
 topics: ["cm1", "cmsystem", "content-creation", "content-generation", "content-management", "content-management-system", "content-marketing", "content-platform", "percussion", "percussioncms"]
 stars: 10
 forks: 2
-openIssues: 28
-closedIssues: 3814
+openIssues: 33
+closedIssues: 3841
 watchers: 0
 contributors: 16
 recentReleases: 1
 createdAt: "2023-09-27T14:06:28Z"
-lastCommitAt: "2026-12-19T15:33:29Z"
+lastCommitAt: "2026-12-20T08:43:55Z"
 lastReleaseAt: "2026-11-30T19:43:52Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors"]
 healthScore: 100
 undervaluedScore: 82
-maintainers: ["natechadwick-intsof", "dependabot[bot]"]
+maintainers: ["natechadwick-intsof", "natechadwick"]
 openGraphImageUrl: "https://opengraph.githubassets.com/38081e934568bbe3eeaac44e35c3deda5efb64253fb5859ad01354b26af20246/intersoftdatalabs-in/percussioncms"
 discussionCount: 2
 postedAt: "2026-08-15T04:08:55.111Z"

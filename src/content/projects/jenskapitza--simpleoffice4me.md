@@ -13,12 +13,12 @@ openIssues: 43
 closedIssues: 121
 watchers: 1
 contributors: 2
-recentReleases: 4
+recentReleases: 5
 createdAt: "2021-05-17T22:00:40Z"
-lastCommitAt: "2026-12-19T16:40:13Z"
-lastReleaseAt: "2026-12-19T03:50:44Z"
+lastCommitAt: "2026-12-20T09:25:46Z"
+lastReleaseAt: "2026-12-20T00:51:26Z"
 status: "thriving"
-tags: ["solo_builder", "hidden_gem", "legacy_hero", "funded", "under_pressure"]
+tags: ["solo_builder", "hidden_gem", "legacy_hero", "funded", "release_machine", "under_pressure"]
 healthScore: 94
 undervaluedScore: 83
 maintainers: ["JensKapitza"]

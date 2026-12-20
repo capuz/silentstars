@@ -11,13 +11,13 @@ languagePcts: [61, 28]
 topics: ["ai", "ai-assistant", "electron", "game-development", "game-engine", "gamedev", "jrpg", "level-editor", "phaser", "pixel-art"]
 stars: 12
 forks: 3
-openIssues: 42
+openIssues: 43
 closedIssues: 9
 watchers: 0
 contributors: 7
 recentReleases: 3
 createdAt: "2026-06-22T19:14:44Z"
-lastCommitAt: "2026-12-18T08:43:14Z"
+lastCommitAt: "2026-12-20T09:09:01Z"
 lastReleaseAt: "2026-09-24T01:00:10Z"
 status: "thriving"
 tags: ["solo_builder"]

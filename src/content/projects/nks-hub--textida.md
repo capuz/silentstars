@@ -9,7 +9,7 @@ language: "C#"
 languages: ["C#"]
 languagePcts: [99]
 topics: ["avalonia", "code-editor", "csharp", "dotnet", "encoding", "hex-editor", "large-files", "macos", "nativeaot", "notepad-alternative"]
-stars: 38
+stars: 39
 forks: 1
 openIssues: 0
 closedIssues: 2
@@ -22,9 +22,9 @@ lastReleaseAt: "2026-11-24T20:45:57Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 88
-undervaluedScore: 48
+undervaluedScore: 47
 maintainers: ["lukyrys"]
-openGraphImageUrl: "https://opengraph.githubassets.com/85f75a94c8e283de4ce8526737f3882b67d214f3aac693fa7164444d6a0c10d8/nks-hub/textida"
+openGraphImageUrl: "https://opengraph.githubassets.com/7b8cd3b44c14ba7889b3a645aaa7b319918e731ac2830ee1e903ca99a090666d/nks-hub/textida"
 promoted: true
 postedAt: "2026-12-18T00:35:28.732Z"
 ---

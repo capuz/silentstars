@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-17T07:44:16Z"
 status: "thriving"
 tags: ["hidden_gem", "fork_magnet"]
 healthScore: 93
-undervaluedScore: 70
+undervaluedScore: 69
 maintainers: ["koushik369mondal", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/6f0d7ec7efe71183376297e6d44a5a148635abb3a88cba7e22623e15cadc468e/koushik369mondal/WanderLust"
 discussionCount: 1
