@@ -190,5 +190,9 @@
   {
     "repo": "Octosift/OctoSift",
     "until": "2027-01-18"
+  },
+  {
+    "repo": "bosbase/bosbase",
+    "until": "2027-01-19"
   }
 ]
