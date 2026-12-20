@@ -3751,5 +3751,29 @@
         "postedAt": "2026-12-20T09:50:58.466Z"
       }
     }
+  },
+  {
+    "repo": "Octosift/OctoSift",
+    "slug": "octosift--octosift",
+    "postedAt": "2026-12-20T15:06:48.413Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n54cfkwl4j2f",
+        "postedAt": "2026-12-20T15:06:48.413Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "bosbase/bosbase",
+    "slug": "bosbase--bosbase",
+    "postedAt": "2026-12-20T15:06:53.704Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n54cfpwpyu2g",
+        "postedAt": "2026-12-20T15:06:53.704Z"
+      }
+    },
+    "communityPick": true
   }
 ]
