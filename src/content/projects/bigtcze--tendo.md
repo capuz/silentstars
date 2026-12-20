@@ -19,7 +19,7 @@ lastCommitAt: "2026-12-19T23:07:06Z"
 lastReleaseAt: "2026-12-20T06:37:01Z"
 status: "thriving"
 tags: ["hidden_gem", "release_machine"]
-healthScore: 100
+healthScore: 99
 undervaluedScore: 69
 maintainers: ["renovate[bot]", "bigtcze"]
 openGraphImageUrl: "https://opengraph.githubassets.com/825822f72462443bb5e9f8827a41fd042267e188138272713212f3aa6d7f8ae7/bigtcze/tendo"

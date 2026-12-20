@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-19T22:11:08Z"
 lastReleaseAt: "2026-09-22T21:57:50Z"
 status: "thriving"
 tags: ["hidden_gem"]
-healthScore: 100
+healthScore: 99
 undervaluedScore: 71
 maintainers: ["renovate[bot]", "denisvmedia", "ptah-automation[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/4d6f704cb8c9bbf80f461538fc84f6b4ee5a257af368e91917ec5f72d433d218/stokaro/ptah"

@@ -11,18 +11,18 @@ languagePcts: [98]
 topics: ["payloadcms", "portal", "react", "typescript", "website"]
 stars: 7
 forks: 0
-openIssues: 38
-closedIssues: 982
+openIssues: 75
+closedIssues: 993
 watchers: 0
 contributors: 4
 recentReleases: 0
 createdAt: "2025-02-14T21:56:07Z"
-lastCommitAt: "2026-12-18T20:50:07Z"
+lastCommitAt: "2026-12-20T14:41:32Z"
 lastReleaseAt: "2025-07-04T06:43:15Z"
 status: "thriving"
 tags: ["solo_builder"]
 healthScore: 98
-undervaluedScore: 81
+undervaluedScore: 80
 maintainers: ["SebastianSchuetze", "dependabot[bot]", "github-actions[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/ecde98f4b686273a5b7d5c24af698a391714147fa2f77d6e2b2a55d2d2f3f0dd/findmydoc-platform/website"
 discussionCount: 17

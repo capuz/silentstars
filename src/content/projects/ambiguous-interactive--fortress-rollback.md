@@ -24,6 +24,7 @@ healthScore: 96
 undervaluedScore: 83
 maintainers: ["wallstop", "dependabot[bot]", "bot-auto-commit[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/7f39e58a6daafe052574b410234f5f8fa9e089794562d5ee9c43895922f3234c/Ambiguous-Interactive/fortress-rollback"
+postedAt: "2026-12-20T09:50:58.466Z"
 ---
 
 # Fortress Rollback

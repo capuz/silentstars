@@ -8,8 +8,8 @@ language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [93]
 topics: ["codex", "codex-plugin", "context-management", "mcp", "claude-code", "claude-code-plugin", "ai-agents", "multimodal", "codex-cli", "context-engineering"]
-stars: 859
-forks: 86
+stars: 864
+forks: 87
 openIssues: 2
 closedIssues: 19
 watchers: 1

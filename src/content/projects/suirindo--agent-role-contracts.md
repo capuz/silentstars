@@ -17,11 +17,11 @@ watchers: 0
 contributors: 3
 recentReleases: 5
 createdAt: "2026-09-30T06:35:51Z"
-lastCommitAt: "2026-12-19T01:46:55Z"
+lastCommitAt: "2026-12-20T14:26:25Z"
 lastReleaseAt: "2026-11-04T03:51:45Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "funded", "release_machine"]
-healthScore: 87
+healthScore: 88
 undervaluedScore: 53
 maintainers: ["suirindo", "claude"]
 openGraphImageUrl: "https://opengraph.githubassets.com/e711c574502648df749a5becd004ba12e654f6eca108d9bee6c944932dd1641d/suirindo/agent-role-contracts"
@@ -36,8 +36,8 @@ postedAt: "2026-10-31T07:53:30.293Z"
 
 **Catch out-of-scope agent tasks, self-review, and stale handoffs before execution.**
 
-Choose a starting point: [run the demo](#quick-start--three-minutes), [use the checker in your own repository](https://github.com/suirindo/agent-role-contracts/tree/main/experiments/adoption), or [evaluate a real workflow](https://github.com/suirindo/agent-role-contracts/blob/HEAD/experiments/external-evaluation/README.md).
+Choose a starting point: [run the demo](#quick-start--three-minutes), [use the checker in your own repository](https://github.com/suirindo/agent-role-contracts/tree/main/experiments/adoption), or [evaluate a real workflow](https://github.com/suirindo/agent-role-contracts/blob/e84a5a19063bd7bde031dd021da845ec128586a2/experiments/external-evaluation/README.md).
 
 The checker validates declarations. A PASS does not grant execution permission.
 
-In the [recorded T4 results](https://github.com/suirindo/agent-role-contracts/blob/HEAD/experiments/external-evaluation/acs-conformance/README.md), changing only a fictional tool definition left the declared subject unchanged. The binding check passed. As expected, it did not detect the external change (`EXPECTED_MISS`). At the resource server, compare the actual operation and parameters with what the user confirmed and the authorization permits. The offline example does not test that step.
+In the [recorded T4 results](https://github.com/suirindo/agent-role-contracts/blob/e84a5a19063bd7bde031dd021da845ec128586a2/experiments/external-evaluation/acs-conformance/README.md), changing only a fictional tool definition left the declared subject unchanged. The binding check passed. As expected, it did not detect the external change (`EXPECTED_MISS`). At the resource server, compare the actual operation and parameters with what the user confirmed and the authorization permits. The offline example does not test that step.

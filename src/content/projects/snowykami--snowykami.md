@@ -15,11 +15,11 @@ watchers: 1
 contributors: 1
 recentReleases: 0
 createdAt: "2024-02-04T11:54:02Z"
-lastCommitAt: "2026-12-05T14:56:03Z"
-status: "quiet"
+lastCommitAt: "2026-12-20T11:55:23Z"
+status: "thriving"
 tags: ["solo_builder"]
-healthScore: 70
-undervaluedScore: 52
+healthScore: 76
+undervaluedScore: 53
 maintainers: ["github-actions[bot]", "snowykami"]
 openGraphImageUrl: "https://opengraph.githubassets.com/cd81a767bec43607f4581c496e35f6bf74c395698509cc2ae994db0c1954ac8c/snowykami/snowykami"
 postedAt: "2026-07-11T06:04:09.099Z"
@@ -43,3 +43,7 @@ postedAt: "2026-07-11T06:04:09.099Z"
 - 📧 Email: [snowykami@outlook.com](mailto:snowykami@outlook.com)
 - 🏡 主页：[https://www.sfkm.me](https://www.sfkm.me)
 - ✍️ 博客：[https://blog.sfkm.me](https://blog.sfkm.me)
+
+## 过时项目
+
+[snowykami-archived](https://github.com/snowykami-archived)

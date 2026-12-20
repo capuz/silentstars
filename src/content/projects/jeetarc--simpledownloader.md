@@ -4,6 +4,7 @@ name: "SimpleDownloader"
 description: "A modern Android download manager library designed to simplify complex file downloading behind a simple API"
 readmeQualityOk: true
 url: "https://github.com/jeetarc/SimpleDownloader"
+homepage: "https://jeetarc.github.io/SimpleDownloader"
 language: "Java"
 languages: ["Java"]
 languagePcts: [94]
@@ -16,14 +17,14 @@ watchers: 0
 contributors: 1
 recentReleases: 2
 createdAt: "2026-05-17T17:14:05Z"
-lastCommitAt: "2026-12-20T09:38:24Z"
+lastCommitAt: "2026-12-20T14:50:57Z"
 lastReleaseAt: "2026-12-07T13:34:38Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 89
-undervaluedScore: 64
+healthScore: 90
+undervaluedScore: 68
 maintainers: ["jeet-012"]
-openGraphImageUrl: "https://opengraph.githubassets.com/122befc782c7fcb7859134a9c21973970a94763c5e3a1aaf9932b2d99b77be62/jeetarc/SimpleDownloader"
+openGraphImageUrl: "https://opengraph.githubassets.com/3d15750fc454bd1149891fe53b5e5c2116f5ff083503b1b59b1dc6828a941540/jeetarc/SimpleDownloader"
 discussionCount: 9
 promoted: true
 postedAt: "2026-12-08T13:56:08.127Z"

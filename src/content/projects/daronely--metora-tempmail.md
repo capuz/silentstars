@@ -24,7 +24,7 @@ tags: ["hidden_gem"]
 healthScore: 71
 undervaluedScore: 18
 maintainers: ["Daronely"]
-openGraphImageUrl: "https://opengraph.githubassets.com/7d25b9535f564fd63260353beae1c4324aca9199874196f7ef4d87be83bcae98/Daronely/metora-tempmail"
+openGraphImageUrl: "https://opengraph.githubassets.com/609ed5a6b00b36ad8cecf2848fb9a4b927c223c7ea30788d151dc46f06d75f74/Daronely/metora-tempmail"
 postedAt: "2026-11-17T14:56:18.760Z"
 ---
 

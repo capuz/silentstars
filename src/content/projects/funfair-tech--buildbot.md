@@ -10,19 +10,19 @@ languagePcts: [99]
 topics: ["discord-bot", "buildbot", "discord"]
 stars: 7
 forks: 2
-openIssues: 5
-closedIssues: 29
+openIssues: 4
+closedIssues: 30
 watchers: 5
 contributors: 12
 recentReleases: 0
 createdAt: "2017-08-08T10:07:18Z"
-lastCommitAt: "2026-12-16T23:26:38Z"
+lastCommitAt: "2026-12-20T13:27:42Z"
 lastReleaseAt: "2023-06-22T19:19:27Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "legacy_hero"]
-healthScore: 95
+healthScore: 97
 undervaluedScore: 73
-maintainers: ["credfeto"]
+maintainers: ["credfeto", "dnyw4l3n13"]
 openGraphImageUrl: "https://opengraph.githubassets.com/0ebf4a8cbf2101771af217b52971e1cda9115c0b2f6afca89c14793856c775c1/funfair-tech/BuildBot"
 postedAt: "2026-09-01T08:56:05.310Z"
 ---

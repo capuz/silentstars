@@ -8,18 +8,18 @@ language: "Python"
 languages: ["Python"]
 languagePcts: [95]
 stars: 14
-forks: 2
+forks: 3
 openIssues: 0
 closedIssues: 0
 watchers: 0
 contributors: 3
 recentReleases: 0
 createdAt: "2025-03-10T21:08:04Z"
-lastCommitAt: "2026-12-20T04:43:52Z"
+lastCommitAt: "2026-12-20T14:21:51Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 80
-undervaluedScore: 64
+undervaluedScore: 65
 maintainers: ["actions-user"]
 openGraphImageUrl: "https://opengraph.githubassets.com/1455c2adf547f7953d12d22551461435d8bce1860a53e8e8a1267c84173fd2ed/myfriendqaz/LiveTVCollector"
 postedAt: "2026-06-28T02:10:40.289Z"
