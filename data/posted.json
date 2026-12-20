@@ -3740,5 +3740,16 @@
         "postedAt": "2026-12-19T09:45:10.458Z"
       }
     }
+  },
+  {
+    "repo": "Ambiguous-Interactive/fortress-rollback",
+    "slug": "ambiguous-interactive--fortress-rollback",
+    "postedAt": "2026-12-20T09:50:58.466Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n53qqsytpz2y",
+        "postedAt": "2026-12-20T09:50:58.466Z"
+      }
+    }
   }
 ]
