@@ -190,5 +190,9 @@
   {
     "repo": "bosbase/bosbase",
     "until": "2027-01-19"
+  },
+  {
+    "repo": "TheGaf/GafBrain",
+    "until": "2027-01-20"
   }
 ]
