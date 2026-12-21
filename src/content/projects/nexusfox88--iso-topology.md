@@ -4,7 +4,7 @@ name: "iso-topology"
 description: "Create, inspect and continuously edit beautiful 2.5D isometric architecture diagrams with coding agents. Official Skill, local CLI, MCP server and Studio editor. Open source, Apache-2.0."
 readmeQualityOk: true
 url: "https://github.com/NexusFox88/iso-topology"
-homepage: "https://iso-topology.mintlify.site/"
+homepage: "https://iso-topology.beauty/"
 language: "Go"
 languages: ["Go"]
 languagePcts: [86]
