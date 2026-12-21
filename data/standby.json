@@ -112,5 +112,11 @@
     "issue": 199,
     "since": "2026-12-21",
     "until": "2027-03-21"
+  },
+  {
+    "repo": "BigTiger12688/BatteryHub",
+    "issue": 201,
+    "since": "2026-12-21",
+    "until": "2027-03-21"
   }
 ]
