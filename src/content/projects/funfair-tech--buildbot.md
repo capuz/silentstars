@@ -10,13 +10,13 @@ languagePcts: [99]
 topics: ["discord-bot", "buildbot", "discord"]
 stars: 7
 forks: 2
-openIssues: 4
+openIssues: 5
 closedIssues: 30
 watchers: 5
 contributors: 12
 recentReleases: 0
 createdAt: "2017-08-08T10:07:18Z"
-lastCommitAt: "2026-12-20T13:27:42Z"
+lastCommitAt: "2026-12-21T05:10:38Z"
 lastReleaseAt: "2023-06-22T19:19:27Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "legacy_hero"]

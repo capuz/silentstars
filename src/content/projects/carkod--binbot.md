@@ -15,11 +15,11 @@ watchers: 3
 contributors: 2
 recentReleases: 0
 createdAt: "2019-10-31T18:44:44Z"
-lastCommitAt: "2026-12-17T14:28:29Z"
+lastCommitAt: "2026-12-20T15:15:42Z"
 lastReleaseAt: "2025-02-07T00:01:32Z"
 status: "thriving"
 tags: ["solo_builder", "legacy_hero", "under_pressure", "fork_magnet"]
-healthScore: 96
+healthScore: 97
 undervaluedScore: 90
 maintainers: ["carkod", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/1f72e874113a658664252432122f8d4250c9e206a199430c593e773b70837c3e/carkod/binbot"

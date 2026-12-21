@@ -7,16 +7,16 @@ url: "https://github.com/Ambiguous-Interactive/fortress-rollback"
 homepage: "https://ambiguous-interactive.github.io/fortress-rollback/"
 language: "Rust"
 languages: ["Rust", "Python"]
-languagePcts: [72, 20]
+languagePcts: [71, 21]
 stars: 5
 forks: 1
-openIssues: 67
-closedIssues: 306
+openIssues: 70
+closedIssues: 309
 watchers: 0
 contributors: 15
 recentReleases: 0
 createdAt: "2025-12-06T03:59:42Z"
-lastCommitAt: "2026-12-20T09:29:58Z"
+lastCommitAt: "2026-12-20T23:47:19Z"
 lastReleaseAt: "2026-02-07T19:16:08Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]

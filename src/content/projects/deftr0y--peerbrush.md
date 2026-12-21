@@ -16,11 +16,11 @@ watchers: 1
 contributors: 1
 recentReleases: 8
 createdAt: "2026-10-06T16:50:56Z"
-lastCommitAt: "2026-12-20T14:37:01Z"
+lastCommitAt: "2026-12-21T09:14:05Z"
 lastReleaseAt: "2026-11-05T18:59:50Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 79
+healthScore: 78
 undervaluedScore: 44
 maintainers: ["Deftr0y"]
 openGraphImageUrl: "https://opengraph.githubassets.com/739a2f789755f5c0d08aede00babbe0a834a50a614c8f53788c8981ee5f95406/Deftr0y/PeerBrush"

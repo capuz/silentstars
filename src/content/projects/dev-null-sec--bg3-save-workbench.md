@@ -9,33 +9,35 @@ url: "https://github.com/dev-null-sec/bg3-save-workbench"
 homepage: "https://dev-null-sec.github.io/bg3-save-workbench/"
 language: "JavaScript"
 languages: ["JavaScript", "HTML"]
-languagePcts: [57, 31]
+languagePcts: [57, 30]
 topics: ["baldurs-gate-3", "bg3", "game-companion", "honour-mode", "larian", "save-analyzer", "save-inspector", "vue3"]
-stars: 50
+stars: 51
 forks: 3
 openIssues: 1
-closedIssues: 12
+closedIssues: 13
 watchers: 0
 contributors: 3
 recentReleases: 10
 createdAt: "2026-11-27T09:53:00Z"
-lastCommitAt: "2026-12-18T07:05:15Z"
+lastCommitAt: "2026-12-21T10:11:05Z"
 lastReleaseAt: "2026-11-29T10:32:07Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 97
+healthScore: 98
 undervaluedScore: 45
-maintainers: ["dev-null-sec", "attack-delete"]
-openGraphImageUrl: "https://opengraph.githubassets.com/761fb39d9bcc247dbb88e58e86a60fc4cf587ab7a2dc9e24c403493b95360e12/dev-null-sec/bg3-save-workbench"
+maintainers: ["dev-null-sec", "luo-5", "attack-delete"]
+openGraphImageUrl: "https://opengraph.githubassets.com/d74629b785234dd49870872503399e475d80a8e57b2ec6719e2a0c5a3b9f5b95/dev-null-sec/bg3-save-workbench"
 promoted: true
 postedAt: "2026-12-05T19:49:39.033Z"
 ---
 
-Import a local <code>.lsv</code> save file (the Windows version supports automatic refresh by pressing <code>F5</code> in-game) to view the current act's equipment collection progress, map locations, quest critical points, long rest story queue, achievement conditions, and four-character build plans.</p>
+Drag in a local <code>.lsv</code> save file to see which equipment you have missed in the current act, where map markers are, how many story segments are queued in the long-rest queue, what will become permanently unavailable before crossing into the next act, and party leveling and gear build comparisons.<br/>
+All processing is read-only on your local save. It does not modify the game or the original file, and it does not affect Honour Mode or achievements. If you don't have a save file, you can try the built-in sample save on the website first.</p>
 
   &nbsp;&nbsp;|&nbsp;&nbsp;
   &nbsp;&nbsp;|&nbsp;&nbsp;
   &nbsp;&nbsp;|&nbsp;&nbsp;
+  &nbsp;&nbsp;·&nbsp;&nbsp;
   &nbsp;&nbsp;·&nbsp;&nbsp;
   &nbsp;&nbsp;·&nbsp;&nbsp;
   &nbsp;&nbsp;·&nbsp;&nbsp;
@@ -43,8 +45,7 @@ Import a local <code>.lsv</code> save file (the Windows version supports automat
 
 ---
 
-> **Important**
->
-> **Save file safety note**: This tool only reads the contents of `.lsv` save files throughout. It does not modify the game program, write to the game directory or original saves, and will not trigger the `Modded` flag; Honor Mode and vanilla achievements remain fully usable. The Windows local version backs up manual checkmarks, build plans, and anti-spoiler settings in the local `data/user_profile.json`, without relying on browser cache.
+## 🎬 Usage Demo
 
----
+### 1. Save Reading, Gap Checking & Map Locating
+On the overview page, open the current act to filter out equipment you haven't obtained yet. Click a coordinate to jump directly to the matching original minimap location and view its acquisition conditions.

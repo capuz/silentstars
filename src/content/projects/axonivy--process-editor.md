@@ -6,21 +6,21 @@ readmeQualityOk: true
 url: "https://github.com/axonivy/process-editor"
 language: "TypeScript"
 languages: ["TypeScript"]
-languagePcts: [79]
+languagePcts: [80]
 stars: 5
 forks: 6
 openIssues: 1
 closedIssues: 0
 watchers: 3
-contributors: 20
+contributors: 23
 recentReleases: 0
 createdAt: "2021-05-03T12:09:20Z"
-lastCommitAt: "2026-09-22T07:32:54Z"
-status: "at_risk"
+lastCommitAt: "2026-12-21T09:13:35Z"
+status: "thriving"
 tags: ["hidden_gem", "legacy_hero", "fork_magnet"]
-healthScore: 45
-undervaluedScore: 43
-maintainers: ["ivy-lli", "renovate[bot]", "ivy-team"]
+healthScore: 79
+undervaluedScore: 76
+maintainers: ["ivy-lli", "ivy-team", "renovate[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/d858fcf5f51eb9cc03501dcc8b3d3924ef72b952268eb50f3838cdc45d6ac52e/axonivy/process-editor"
 postedAt: "2026-06-22T08:57:21.717Z"
 ---

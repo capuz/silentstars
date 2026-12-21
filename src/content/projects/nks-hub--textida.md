@@ -1,7 +1,7 @@
 ---
 repo: "nks-hub/textida"
 name: "textida"
-description: "A text editor for developers working with large logs, code and structured data on Windows, macOS and Linux, built with C# on .NET 10 and Avalonia 12."
+description: "A text editor for developers working with large logs, structured data, Git changes and Markdown on Windows, macOS and Linux, built with C#, .NET 10 and Avalonia 12."
 readmeQualityOk: true
 url: "https://github.com/nks-hub/textida"
 homepage: "https://textida.nks-hub.cz/"
@@ -21,10 +21,10 @@ lastCommitAt: "2026-12-17T17:22:33Z"
 lastReleaseAt: "2026-11-24T20:45:57Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 88
+healthScore: 87
 undervaluedScore: 47
 maintainers: ["lukyrys"]
-openGraphImageUrl: "https://opengraph.githubassets.com/7b8cd3b44c14ba7889b3a645aaa7b319918e731ac2830ee1e903ca99a090666d/nks-hub/textida"
+openGraphImageUrl: "https://opengraph.githubassets.com/0db243df459641e957948a3151eff5029e20b3a37e77860ea1c6516cca2546e3/nks-hub/textida"
 promoted: true
 postedAt: "2026-12-18T00:35:28.732Z"
 ---

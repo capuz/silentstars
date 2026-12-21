@@ -17,12 +17,12 @@ watchers: 0
 contributors: 3
 recentReleases: 0
 createdAt: "2026-02-07T09:58:26Z"
-lastCommitAt: "2026-12-20T13:18:19Z"
+lastCommitAt: "2026-12-21T10:18:45Z"
 status: "thriving"
 tags: ["solo_builder"]
 healthScore: 80
-undervaluedScore: 65
-maintainers: ["s0914712", "github-actions[bot]", "actions-user"]
+undervaluedScore: 66
+maintainers: ["s0914712", "claude", "github-actions[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/ddb780e035288cf6f5cdb7de53040570ebbe1526bf447d0f6f83ef7efe24ae0c/s0914712/taiwan-grayzone-monitor"
 postedAt: "2026-12-13T18:26:48.919Z"
 ---

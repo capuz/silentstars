@@ -7,7 +7,7 @@ url: "https://github.com/Daronely/FJRoom"
 homepage: "https://fj.jx3.ir/"
 language: "JavaScript"
 languages: ["JavaScript"]
-languagePcts: [46]
+languagePcts: [45]
 topics: ["javascript", "persian", "php", "rtl", "sqlite", "voice-chat", "webrtc", "collaboration", "cpanel", "pair-programming"]
 stars: 2
 forks: 0
@@ -17,11 +17,11 @@ watchers: 0
 contributors: 2
 recentReleases: 10
 createdAt: "2026-12-13T09:15:20Z"
-lastCommitAt: "2026-12-18T13:54:50Z"
+lastCommitAt: "2026-12-21T05:13:40Z"
 lastReleaseAt: "2026-12-18T10:40:38Z"
 status: "newborn"
 tags: ["hidden_gem", "release_machine"]
-healthScore: 89
+healthScore: 90
 undervaluedScore: 65
 maintainers: ["Daronely", "codex"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1494834452/8962fe71-9f40-487a-9735-111ee9aa9ee7"
@@ -30,7 +30,9 @@ promoted: true
 postedAt: "2026-12-17T01:47:36.926Z"
 ---
 
-## FJRoom 9.6.2
+## FJRoom 9.6.3
+
+The installed app hides installer controls. Browser downloads still follow the device platform.
 
 Android browsers offer [Standard 1.0.1](https://github.com/Daronely/FJRoom/releases/tag/android-1.0.1) with Telegram orders and [Myket 1.0.2](https://github.com/Daronely/FJRoom/releases/tag/android-myket-1.0.2) with Myket checkout. The editions share a package ID and replace each other. Both native clients show connection progress and a retry screen. Download links appear only in the browser.
 

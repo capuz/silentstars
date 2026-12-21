@@ -9,22 +9,22 @@ language: "Python"
 languages: ["Python"]
 languagePcts: [71]
 topics: ["ai-agent", "fingerprint-browser", "anti-detect-browser", "browser-automation", "claude-code", "mcp", "multi-profile", "mcp-server"]
-stars: 243
-forks: 63
-openIssues: 21
+stars: 258
+forks: 65
+openIssues: 22
 closedIssues: 35
 watchers: 4
 contributors: 6
 recentReleases: 10
 createdAt: "2026-10-25T15:39:06Z"
-lastCommitAt: "2026-12-20T13:45:27Z"
+lastCommitAt: "2026-12-20T22:28:26Z"
 lastReleaseAt: "2026-12-01T12:48:27Z"
 status: "newborn"
 tags: ["solo_builder", "release_machine"]
-healthScore: 90
+healthScore: 89
 undervaluedScore: 32
 maintainers: ["yushui2022", "Yeadon8888", "xwhder"]
-openGraphImageUrl: "https://opengraph.githubassets.com/edb900325dea490c89a582d2a249f12132d8fa25614dcf601b8e72234c5f3db2/yushui2022/Moltskin-Browser"
+openGraphImageUrl: "https://opengraph.githubassets.com/e02aeeeaa107ac1deae21d83b0b605277ddc666c1678bad101c24fc1004effbf/yushui2022/Moltskin-Browser"
 discussionCount: 2
 promoted: true
 postedAt: "2026-12-16T01:15:19.618Z"

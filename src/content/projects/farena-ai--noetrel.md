@@ -17,7 +17,7 @@ watchers: 1
 contributors: 5
 recentReleases: 10
 createdAt: "2026-10-28T03:17:03Z"
-lastCommitAt: "2026-12-20T14:48:33Z"
+lastCommitAt: "2026-12-21T08:57:16Z"
 lastReleaseAt: "2026-10-29T02:48:43Z"
 status: "newborn"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine"]
@@ -36,7 +36,7 @@ Run local models (Ollama, vLLM, llama.cpp), cloud APIs, or the Claude, ChatGPT, 
 git clone https://github.com/farena-ai/noetrel && cd noetrel && sudo docker compose up -d
 ```
 
-> **Status:** 7.13.0 — **Agent isolation & Settings** · Switch companions inside Settings with clear scope badges, per-agent isolation and workflow timing controls. [See what changed](#whats-new)
+> **Status:** 7.15.0 — **Living Companion Community & Studio** · One-on-one guest personas, Room Director mode with Mind X-Ray, Continuous Inner Mind & Relationship Graph, Co-Dev Work Studios, Blinded Council and opt-in Glass House autonomous life. [See what changed](#whats-new)
 >
 > See the [latest release](https://github.com/farena-ai/noetrel/releases/latest) for available installers and signing details. [Android](https://play.google.com/store/apps/details?id=com.backstagecoding.sara) · [iPhone](https://github.com/farena-ai/noetrel/blob/HEAD/docs/PHONE.md).
 

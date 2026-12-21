@@ -9,7 +9,7 @@ language: "Ruby"
 languages: ["Ruby"]
 languagePcts: [72]
 stars: 5
-forks: 8
+forks: 9
 openIssues: 0
 closedIssues: 1
 watchers: 4

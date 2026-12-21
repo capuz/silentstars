@@ -10,7 +10,7 @@ languages: ["Go"]
 languagePcts: [82]
 topics: ["ai-driven-development", "large-scale", "pocketbase-alternative", "supabase-alternative", "supports-commercial-use"]
 stars: 33
-forks: 4
+forks: 5
 openIssues: 0
 closedIssues: 0
 watchers: 0
@@ -20,11 +20,12 @@ createdAt: "2025-12-26T20:37:11Z"
 lastCommitAt: "2026-12-20T13:42:38Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 62
-undervaluedScore: 43
+healthScore: 52
+undervaluedScore: 44
 maintainers: ["wmydz1", "ohwola"]
 openGraphImageUrl: "https://opengraph.githubassets.com/3ab8a436a528ae00d84f658b988c130ea1088fd66a448203e887cd81f2dd6b49/bosbase/bosbase"
 promoted: true
+postedAt: "2026-12-20T15:06:53.704Z"
 ---
 
 # BosBase

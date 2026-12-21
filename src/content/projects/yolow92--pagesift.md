@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-06T09:02:15Z"
 lastReleaseAt: "2026-10-26T08:07:54Z"
 status: "quiet"
 tags: ["solo_builder", "release_machine"]
-healthScore: 87
+healthScore: 86
 undervaluedScore: 30
 maintainers: ["YOLOW92"]
 openGraphImageUrl: "https://opengraph.githubassets.com/ff6329b499f875733e8c01e560d3a5dd50bce17f379d62aa57e7329ac0b38fbb/YOLOW92/pagesift"

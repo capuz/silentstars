@@ -11,17 +11,17 @@ languagePcts: [65, 27]
 topics: ["cefr", "education", "language-learning", "open-source", "ukrainian", "ukrainian-state-standard-2024"]
 stars: 12
 forks: 5
-openIssues: 99
-closedIssues: 4739
+openIssues: 109
+closedIssues: 4740
 watchers: 0
 contributors: 6
 recentReleases: 2
 createdAt: "2025-12-21T16:34:27Z"
-lastCommitAt: "2026-12-20T14:09:56Z"
+lastCommitAt: "2026-12-21T10:09:24Z"
 lastReleaseAt: "2026-10-20T12:59:47Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 100
+healthScore: 99
 undervaluedScore: 82
 maintainers: ["krisztiankoos"]
 openGraphImageUrl: "https://opengraph.githubassets.com/37e7cbe9b8ea91c24bfdc1f7b12db2f3f55daaeea76427fe35eb26bdcf7317ae/learn-ukrainian/learn-ukrainian.github.io"

@@ -8,7 +8,7 @@ language: "Rust"
 languages: ["Rust"]
 languagePcts: [100]
 topics: ["rust", "git", "vcs"]
-stars: 14
+stars: 15
 forks: 112
 openIssues: 0
 closedIssues: 18
@@ -21,9 +21,9 @@ lastReleaseAt: "2026-07-29T06:27:41Z"
 status: "quiet"
 tags: ["solo_builder", "hidden_gem", "fork_magnet"]
 healthScore: 73
-undervaluedScore: 51
+undervaluedScore: 50
 maintainers: ["genedna", "dependabot[bot]", "pollychen-lab"]
-openGraphImageUrl: "https://opengraph.githubassets.com/cc1779cb3fc5c00e4da9c2735abccb7e8d6e2b36987acd4b45188829ea3f2f22/libra-tools/git-internal"
+openGraphImageUrl: "https://opengraph.githubassets.com/dd9fd89928385350c3bdf4b49d066eee8b0803c21c0be50f4bcb86842e36a6de/libra-tools/git-internal"
 postedAt: "2026-07-29T06:18:55.015Z"
 ---
 

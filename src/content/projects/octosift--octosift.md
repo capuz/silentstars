@@ -25,6 +25,7 @@ undervaluedScore: 22
 maintainers: ["lordexa"]
 openGraphImageUrl: "https://opengraph.githubassets.com/a4d939dd4c5a043003da93fcddd4bb19b0be9ea2dc46c097c44a69a1fea50a24/Octosift/OctoSift"
 promoted: true
+postedAt: "2026-12-20T15:06:48.413Z"
 ---
 
 # Octosift

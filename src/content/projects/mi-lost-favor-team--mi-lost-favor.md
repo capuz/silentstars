@@ -16,10 +16,10 @@ watchers: 2
 contributors: 10
 recentReleases: 1
 createdAt: "2025-05-10T13:44:11Z"
-lastCommitAt: "2026-12-20T08:22:08Z"
+lastCommitAt: "2026-12-21T09:27:56Z"
 lastReleaseAt: "2026-11-06T16:21:45Z"
 status: "thriving"
-tags: ["solo_builder", "hidden_gem", "fork_magnet"]
+tags: ["hidden_gem", "fork_magnet"]
 healthScore: 98
 undervaluedScore: 81
 maintainers: ["Kisuny", "saeta-hmm", "WhitePhant0m"]

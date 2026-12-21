@@ -7,28 +7,34 @@ url: "https://github.com/thinpack-js/thinpack.js"
 homepage: "https://thinpack.dev"
 language: "JavaScript"
 languages: ["JavaScript", "Rust"]
-languagePcts: [52, 46]
+languagePcts: [51, 47]
 topics: ["bundler", "executable", "nodejs", "quickjs", "rust", "single-file", "cli", "typescript", "vercel-pkg-alternative"]
 stars: 13
 forks: 3
-openIssues: 0
-closedIssues: 128
+openIssues: 1
+closedIssues: 167
 watchers: 1
 contributors: 3
 recentReleases: 10
 createdAt: "2026-11-17T07:28:20Z"
-lastCommitAt: "2026-12-17T10:29:42Z"
+lastCommitAt: "2026-12-21T10:47:08Z"
 lastReleaseAt: "2026-12-17T10:45:55Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 98
+healthScore: 99
 undervaluedScore: 61
-maintainers: ["0x5457", "dependabot[bot]", "buttercannfly"]
+maintainers: ["0x5457", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/848b8a00b5df92d4f3197efc5e2f4f326fc38b715f2f99c931b82463e8ba1047/thinpack-js/thinpack.js"
 discussionCount: 0
 promoted: true
 postedAt: "2026-11-27T16:38:49.629Z"
 ---
+
+On Linux x86_64, <code>tsc</code> packs to 4.62 MiB versus 109.6 MiB with Bun 1.4.4 <code>--compile</code>
+  and 149.7 MiB with Node.js 26.12.0 SEA — about 24× and 32× smaller — while preserving per-file
+  ESM/CJS and <code>import.meta</code> semantics. Startup and memory are lower than Node.js;
+  compute-heavy JavaScript is slower (QuickJS, no JIT). Thinpack ships pure-JS/TS CLIs and developer
+  tools; it is <b>not</b> a drop-in Node.js replacement.
 
 ## Quick start
 
@@ -48,11 +54,3 @@ On Windows x64, extract the [matching release archive](https://github.com/thinpa
 .\thinpack.exe pack hello.js -o hello.exe
 .\hello.exe
 ```
-
-Both print `Hello from Thinpack!`. Replace `hello.js` with your app's entry point. Pack on
-the target OS and architecture, keep Thinpack beside its link kit, and distribute the
-output executable.
-
-A release includes a [link kit](https://github.com/thinpack-js/thinpack.js/blob/HEAD/docs/link-kit.md) for its target and JavaScript engine.
-Plain `thinpack pack` links the built-ins your app uses. Linux GNU releases specify a
-glibc minimum, and the installer selects the static QuickJS release on older Linux systems.

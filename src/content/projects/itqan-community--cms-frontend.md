@@ -9,20 +9,20 @@ languages: ["TypeScript"]
 languagePcts: [76]
 stars: 18
 forks: 34
-openIssues: 9
-closedIssues: 73
+openIssues: 2
+closedIssues: 80
 watchers: 0
 contributors: 20
 recentReleases: 0
 createdAt: "2025-08-26T17:37:40Z"
-lastCommitAt: "2026-12-20T14:17:38Z"
+lastCommitAt: "2026-12-20T20:30:18Z"
 lastReleaseAt: "2026-06-22T13:06:06Z"
 status: "thriving"
-tags: ["solo_builder", "needs_contributors", "hidden_gem", "fork_magnet"]
-healthScore: 97
-undervaluedScore: 78
+tags: ["solo_builder", "hidden_gem", "fork_magnet"]
+healthScore: 99
+undervaluedScore: 79
 maintainers: ["hassaanalansary"]
-openGraphImageUrl: "https://opengraph.githubassets.com/7929aa3e64dcfdcf93d9bf16293aa6771d4115b2898fbc58f3666bde642bdd51/Itqan-community/cms-frontend"
+openGraphImageUrl: "https://opengraph.githubassets.com/18f0bfe4e252bf01413f25f55045c2c1c8aff1d8d6174c7eaa0e4e4c3c451a0a/Itqan-community/cms-frontend"
 postedAt: "2026-07-05T21:04:50.552Z"
 ---
 

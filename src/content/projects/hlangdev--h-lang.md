@@ -7,24 +7,24 @@ url: "https://github.com/hlangdev/h-lang"
 homepage: "https://h-lang.dev"
 language: "Ruby"
 languages: ["Ruby", "C"]
-languagePcts: [53, 31]
+languagePcts: [61, 34]
 topics: ["compiler", "linux", "llvm", "programming-language", "self-hosted", "systems-programming", "windows", "freebsd", "macos", "ai"]
-stars: 19
+stars: 28
 forks: 1
 openIssues: 0
 closedIssues: 0
 watchers: 0
 contributors: 1
-recentReleases: 9
+recentReleases: 10
 createdAt: "2026-12-01T02:56:35Z"
-lastCommitAt: "2026-12-20T03:41:44Z"
-lastReleaseAt: "2026-12-17T11:27:32Z"
+lastCommitAt: "2026-12-21T09:59:13Z"
+lastReleaseAt: "2026-12-20T21:18:07Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 90
-undervaluedScore: 49
+undervaluedScore: 45
 maintainers: ["buntatoes"]
-openGraphImageUrl: "https://opengraph.githubassets.com/63ecfa7109ca485a7b9ac12a9f7c62fa3b700809b6e8cc6e462fc7031ab61a3d/hlangdev/h-lang"
+openGraphImageUrl: "https://opengraph.githubassets.com/c7e60a447bfbdea6fdcb3c1cc8e2b6e81bc55335737f0c1ec5af293913462135/hlangdev/h-lang"
 discussionCount: 0
 postedAt: "2026-12-11T02:38:24.581Z"
 ---

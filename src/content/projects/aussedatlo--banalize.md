@@ -13,13 +13,14 @@ openIssues: 0
 closedIssues: 9
 watchers: 1
 contributors: 5
-recentReleases: 0
+recentReleases: 2
 createdAt: "2024-08-31T20:29:49Z"
-lastCommitAt: "2026-12-18T08:10:59Z"
+lastCommitAt: "2026-12-21T09:08:36Z"
+lastReleaseAt: "2026-12-21T09:13:29Z"
 status: "thriving"
 tags: []
-healthScore: 99
-undervaluedScore: 79
+healthScore: 100
+undervaluedScore: 84
 maintainers: ["aussedatlo-bot", "dependabot[bot]", "aussedatlo"]
 openGraphImageUrl: "https://opengraph.githubassets.com/5c56795096c3d2c7b57c16f0c391a56ec8a54b9004d0992d96bf6dabca395b30/aussedatlo/banalize"
 postedAt: "2026-09-13T08:33:41.998Z"

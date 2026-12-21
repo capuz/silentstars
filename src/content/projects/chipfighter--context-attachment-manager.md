@@ -1,14 +1,14 @@
 ---
 repo: "chipfighter/context-attachment-manager"
 name: "context-attachment-manager"
-description: "Multimodal context management for AI agents. In long chats, Codex and Claude Code can retrieve original screenshots and video keyframes after context compaction. Reuse a Codex draft in Gemini (Google Antigravity App) without uploading it again. Node.js SDK in preview."
+description: "Multimodal context management for long AI agent tasks. Codex and Claude Code can retrieve original images after compaction. Codex can also look up exact tool log lines. Reuse selected drafts across agents. Node.js SDK in preview."
 readmeQualityOk: true
 url: "https://github.com/chipfighter/context-attachment-manager"
 language: "TypeScript"
 languages: ["TypeScript"]
-languagePcts: [93]
+languagePcts: [95]
 topics: ["codex", "codex-plugin", "context-management", "mcp", "claude-code", "claude-code-plugin", "ai-agents", "multimodal", "codex-cli", "context-engineering"]
-stars: 864
+stars: 880
 forks: 87
 openIssues: 2
 closedIssues: 19
@@ -16,19 +16,19 @@ watchers: 1
 contributors: 10
 recentReleases: 10
 createdAt: "2026-09-24T05:00:09Z"
-lastCommitAt: "2026-12-19T07:33:33Z"
+lastCommitAt: "2026-12-20T16:56:47Z"
 lastReleaseAt: "2026-10-21T13:07:33Z"
 status: "thriving"
 tags: ["solo_builder", "release_machine"]
-healthScore: 97
-undervaluedScore: 26
+healthScore: 98
+undervaluedScore: 25
 maintainers: ["chipfighter", "Mqhong", "lin-coco"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1384702527/6eb1460c-2d64-4c28-a917-848d562824d6"
 discussionCount: 2
 postedAt: "2026-10-24T08:14:50.030Z"
 ---
 
-**CAM** gives AI agents visual memory. Revisit screenshots, video keyframes and design drafts without uploading them again. Codex and Claude Code can fetch originals even after context compaction. [Switch agents](#handoff) and keep the draft you chose.
+**CAM** helps AI agents work through long tasks without repeatedly sending every screenshot, video keyframe or design draft. Codex and Claude Code can retrieve originals even after context compaction. Codex can also look up exact lines from earlier tool logs. [Switch agents](#handoff) and keep the draft you chose.
 
 ## How does CAM retrieve screenshots after context compaction?
 

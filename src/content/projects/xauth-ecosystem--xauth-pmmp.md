@@ -17,10 +17,10 @@ watchers: 0
 contributors: 6
 recentReleases: 0
 createdAt: "2025-07-30T16:46:08Z"
-lastCommitAt: "2026-12-15T20:31:59Z"
+lastCommitAt: "2026-12-21T05:00:10Z"
 status: "thriving"
 tags: ["hidden_gem"]
-healthScore: 77
+healthScore: 78
 undervaluedScore: 80
 maintainers: ["ChernegaSergiy", "ChernegaVitaliy", "claude"]
 openGraphImageUrl: "https://opengraph.githubassets.com/9616491a7ebcf5aa24eff14dc5c6367dce511f336d0ca0356e6303e517107e25/xauth-ecosystem/xauth-pmmp"
@@ -33,9 +33,9 @@ postedAt: "2026-12-14T20:04:36.504Z"
 >
 > **Experimental Software Notice**
 >
-> `xauth-pmmp` v2.0 is a rewrite of XAuth designed to operate as a thin PocketMine-MP 5 client plugin for the centralized [`xauthd`](https://github.com/xauth-ecosystem/xauthd) authentication daemon over gRPC.
+> `xauth-pmmp` v2.0 is a rewrite of XAuth designed to operate as a thin PocketMine-MP / Axolotl-PM 5 client plugin for the centralized [`xauthd`](https://github.com/xauth-ecosystem/xauthd) authentication daemon over a single persistent TCP/TLS NDJSON-RPC socket.
 >
-> - **Requires a custom PHP binary** with `ext-grpc` and `ext-protobuf` enabled.
+> - **Works out of the box** on standard PocketMine-MP / Axolotl-PM PHP binaries — no `ext-grpc` or `ext-protobuf` required.
 > - Backward compatibility with v1.x local SQLite/MySQL storage is **not** provided; accounts, password hashes, brute-force lockouts, TOTP secrets, and sessions live in `xauthd`.
 
-PocketMine-MP 5 authentication plugin powered by the centralized [`xauthd`](https://github.com/xauth-ecosystem/xauthd) Rust daemon.
+PocketMine-MP / Axolotl-PM 5 authentication plugin powered by the centralized [`xauthd`](https://github.com/xauth-ecosystem/xauthd) Rust daemon.

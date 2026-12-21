@@ -4,12 +4,12 @@ name: "iso-topology"
 description: "Create, inspect and continuously edit beautiful 2.5D isometric architecture diagrams with coding agents. Official Skill, local CLI, MCP server and Studio editor. Open source, Apache-2.0."
 readmeQualityOk: true
 url: "https://github.com/NexusFox88/iso-topology"
-homepage: "https://iso-topology.mintlify.site/"
+homepage: "https://iso-topology.beauty/"
 language: "Go"
 languages: ["Go"]
 languagePcts: [86]
 topics: ["agent", "d2", "diagram", "dsl", "go", "iso", "isometric", "svg", "topology", "yaml"]
-stars: 308
+stars: 313
 forks: 3
 openIssues: 9
 closedIssues: 3
@@ -17,14 +17,14 @@ watchers: 3
 contributors: 2
 recentReleases: 0
 createdAt: "2026-06-09T14:00:17Z"
-lastCommitAt: "2026-12-16T01:25:05Z"
+lastCommitAt: "2026-12-21T05:56:32Z"
 lastReleaseAt: "2026-06-16T23:44:53Z"
 status: "thriving"
 tags: []
-healthScore: 83
+healthScore: 84
 undervaluedScore: 23
 maintainers: ["NexusFox88", "claude"]
-openGraphImageUrl: "https://opengraph.githubassets.com/43547eec43495df9e5ecb8bc17ec5b1ba0c51338ec6c51ce80cdca5d213b8693/NexusFox88/iso-topology"
+openGraphImageUrl: "https://opengraph.githubassets.com/d759e70c3d159c184a44fc656f4b903166050ba610d1a4804e599c5041fa2bec/NexusFox88/iso-topology"
 discussionCount: 0
 promoted: true
 postedAt: "2026-12-07T10:46:05.858Z"

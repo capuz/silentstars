@@ -24,7 +24,6 @@ healthScore: 60
 undervaluedScore: 16
 maintainers: ["NexusFox88"]
 openGraphImageUrl: "https://opengraph.githubassets.com/b88ffdd037a88dc5cb23eeb7873b4521108b079494276ea75e1f2b3ef34fd5fe/NexusFox88/Hexagon"
-promoted: true
 postedAt: "2026-11-22T02:21:53.340Z"
 ---
 

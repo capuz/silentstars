@@ -1,12 +1,12 @@
 ---
 repo: "zhexusun10/pi-n"
 name: "pi-n"
-description: "Powered by Pi. A local-first desktop coding workbench with low harness tax. In our first-turn “Hi” test on GPT-6 Luna (max), Piⁿ Direct used 1.17k context tokens vs. 18k in Codex. Native GUI, bundled extensions and deterministic multi-agent orchestration."
+description: "Powered by Pi. A local-first coding workbench with low harness tax. First-turn context in our GPT-6 Luna (max) test with “Hi” was 1.17k tokens in pi-n Direct vs. 18k in Codex. ChatGPT sign-in, Code Mode, and Rust scheduling for parallel Pi agents with Git handoffs."
 readmeQualityOk: true
 url: "https://github.com/zhexusun10/pi-n"
 language: "Rust"
 languages: ["Rust", "TypeScript", "JavaScript"]
-languagePcts: [48, 27, 20]
+languagePcts: [47, 28, 20]
 topics: ["agent-harness", "ai-coding", "coding-agent", "desktop-app", "developer-tools", "local-first", "multi-agent", "pi-agent", "pi-coding-agent", "acp"]
 stars: 3
 forks: 1
@@ -16,14 +16,14 @@ watchers: 0
 contributors: 1
 recentReleases: 10
 createdAt: "2026-11-26T03:54:20Z"
-lastCommitAt: "2026-12-20T14:47:09Z"
+lastCommitAt: "2026-12-21T09:33:04Z"
 lastReleaseAt: "2026-11-29T16:04:17Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 90
 undervaluedScore: 64
 maintainers: []
-openGraphImageUrl: "https://opengraph.githubassets.com/092915016b83e7ad8d566b5246f093634a20299525cdb135624ce12d36e004de/zhexusun10/pi-n"
+openGraphImageUrl: "https://opengraph.githubassets.com/2fa803efe75fabac9b4399931d649d91b301811ecad966dc20efa0d957753013/zhexusun10/pi-n"
 promoted: true
 postedAt: "2026-12-18T00:35:23.272Z"
 ---

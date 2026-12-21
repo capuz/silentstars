@@ -23,7 +23,7 @@ tags: ["solo_builder", "hidden_gem", "fork_magnet"]
 healthScore: 83
 undervaluedScore: 87
 maintainers: ["NikKurkov", "0xJoba", "rpuls"]
-openGraphImageUrl: "https://opengraph.githubassets.com/99b0cc107938bbc17454e5014dbcc9c93d22181bef1b76abaa38938384c7fbc4/NikKurkov/sitewatcher"
+openGraphImageUrl: "https://opengraph.githubassets.com/6fa7d3c5ca7a6750570becd6b765a469acaea8542b86715fcf094439456c1efe/NikKurkov/sitewatcher"
 promoted: true
 postedAt: "2026-11-26T23:45:57.074Z"
 ---
