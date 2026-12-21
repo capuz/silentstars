@@ -3801,5 +3801,17 @@
       }
     },
     "communityPick": true
+  },
+  {
+    "repo": "xcxlang-org/xcx",
+    "slug": "xcxlang-org--xcx",
+    "postedAt": "2026-12-21T20:00:09.201Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n57dazurck2d",
+        "postedAt": "2026-12-21T20:00:09.201Z"
+      }
+    },
+    "communityPick": true
   }
 ]
