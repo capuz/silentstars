@@ -15,10 +15,10 @@ openIssues: 0
 closedIssues: 1
 watchers: 0
 contributors: 4
-recentReleases: 5
+recentReleases: 6
 createdAt: "2026-07-14T09:55:32Z"
-lastCommitAt: "2026-12-21T10:55:12Z"
-lastReleaseAt: "2026-12-17T15:26:20Z"
+lastCommitAt: "2026-12-21T11:12:54Z"
+lastReleaseAt: "2026-12-21T11:57:29Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 100

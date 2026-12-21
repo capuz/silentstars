@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-20T22:41:01Z"
 lastReleaseAt: "2026-07-09T13:38:36Z"
 status: "thriving"
 tags: []
-healthScore: 87
+healthScore: 86
 undervaluedScore: 17
 maintainers: ["vaintwyt", "VarIntCheck", "BlueSkyID666"]
 openGraphImageUrl: "https://opengraph.githubassets.com/64c3257430ac8694f45d6d70140552283d921b6f059b4b577aad0f361c63e85a/Orkas-AI/Orkas"

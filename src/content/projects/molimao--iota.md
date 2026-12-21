@@ -19,10 +19,10 @@ watchers: 0
 contributors: 3
 recentReleases: 0
 createdAt: "2026-09-12T02:21:10Z"
-lastCommitAt: "2026-12-18T07:51:23Z"
+lastCommitAt: "2026-12-21T13:13:46Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 78
+healthScore: 79
 undervaluedScore: 58
 maintainers: ["molimao", "lovable-dev[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/785bf16fe47a69962263bcd26e8644b228759b072ebdc780f8c35475b3aa954d/molimao/iota"

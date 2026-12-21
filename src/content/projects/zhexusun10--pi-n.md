@@ -6,7 +6,7 @@ readmeQualityOk: true
 url: "https://github.com/zhexusun10/pi-n"
 language: "Rust"
 languages: ["Rust", "TypeScript", "JavaScript"]
-languagePcts: [47, 28, 20]
+languagePcts: [47, 29, 20]
 topics: ["agent-harness", "ai-coding", "coding-agent", "desktop-app", "developer-tools", "local-first", "multi-agent", "pi-agent", "pi-coding-agent", "acp"]
 stars: 3
 forks: 1
@@ -16,7 +16,7 @@ watchers: 0
 contributors: 1
 recentReleases: 10
 createdAt: "2026-11-26T03:54:20Z"
-lastCommitAt: "2026-12-21T09:33:04Z"
+lastCommitAt: "2026-12-21T13:33:16Z"
 lastReleaseAt: "2026-11-29T16:04:17Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]

@@ -19,7 +19,7 @@ recentReleases: 3
 createdAt: "2026-06-27T20:19:36Z"
 lastCommitAt: "2026-12-07T13:47:24Z"
 lastReleaseAt: "2026-12-04T18:03:02Z"
-status: "thriving"
+status: "quiet"
 tags: []
 healthScore: 89
 undervaluedScore: 58

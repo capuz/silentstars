@@ -17,13 +17,13 @@ watchers: 0
 contributors: 84
 recentReleases: 0
 createdAt: "2026-06-06T00:29:04Z"
-lastCommitAt: "2026-12-21T10:03:27Z"
+lastCommitAt: "2026-12-21T14:37:28Z"
 lastReleaseAt: "2026-06-16T01:40:07Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "funded", "fork_magnet"]
 healthScore: 100
 undervaluedScore: 70
-maintainers: ["JSONbored"]
+maintainers: ["JSONbored", "github-actions[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/c7bae25b11a52f37fcd6e11d2503715d0e3f508d86d7c6356b5ee6b57a201d59/JSONbored/metagraphed"
 fundingLinks: ["GITHUB:https://github.com/JSONbored", "KO_FI:https://ko-fi.com/jsonbored", "BUY_ME_A_COFFEE:https://buymeacoffee.com/jsonbored"]
 postedAt: "2026-06-30T06:57:31.003Z"

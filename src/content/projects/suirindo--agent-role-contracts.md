@@ -11,7 +11,7 @@ languagePcts: [98]
 topics: ["agent-governance", "ai-agents", "cli", "developer-tools", "multi-agent", "nodejs", "validation", "workflow", "agent-handoffs", "coding-agents"]
 stars: 11
 forks: 0
-openIssues: 19
+openIssues: 20
 closedIssues: 18
 watchers: 0
 contributors: 3

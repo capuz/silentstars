@@ -6,16 +6,16 @@ readmeQualityOk: true
 url: "https://github.com/schubergphilis/claude-docker"
 language: "Shell"
 languages: ["Shell", "Python"]
-languagePcts: [76, 21]
+languagePcts: [77, 20]
 stars: 10
 forks: 10
-openIssues: 31
-closedIssues: 70
+openIssues: 30
+closedIssues: 71
 watchers: 0
 contributors: 16
 recentReleases: 10
 createdAt: "2026-07-13T11:55:02Z"
-lastCommitAt: "2026-12-21T08:08:31Z"
+lastCommitAt: "2026-12-21T13:35:58Z"
 lastReleaseAt: "2026-10-08T16:53:24Z"
 status: "thriving"
 tags: ["hidden_gem", "release_machine", "fork_magnet"]

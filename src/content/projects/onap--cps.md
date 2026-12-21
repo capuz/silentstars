@@ -15,13 +15,14 @@ watchers: 3
 contributors: 42
 recentReleases: 0
 createdAt: "2020-10-29T17:48:52Z"
-lastCommitAt: "2026-12-21T10:58:08Z"
+lastCommitAt: "2026-12-21T11:47:01Z"
 status: "thriving"
 tags: ["legacy_hero", "fork_magnet"]
-healthScore: 69
+healthScore: 79
 undervaluedScore: 84
 maintainers: ["leeanjellamacabuhay", "egernug", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/d0b45152e762da669654e2d0b2218470c44775704bbe38a0d777d16936a7ca9a/onap/cps"
+postedAt: "2026-12-21T11:14:51.259Z"
 ---
 
 # Configuration Persistence Service

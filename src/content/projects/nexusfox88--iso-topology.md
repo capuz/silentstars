@@ -1,15 +1,15 @@
 ---
 repo: "NexusFox88/iso-topology"
 name: "iso-topology"
-description: "Create, inspect and continuously edit beautiful 2.5D isometric architecture diagrams with coding agents. Official Skill, local CLI, MCP server and Studio editor. Open source, Apache-2.0."
+description: "Draw and edit isometric cloud architecture diagrams with a coding agent. Local CLI, MCP server and Studio editor. Keep the source and layout in Git and export SVG."
 readmeQualityOk: true
 url: "https://github.com/NexusFox88/iso-topology"
 homepage: "https://iso-topology.beauty/"
 language: "Go"
 languages: ["Go"]
 languagePcts: [86]
-topics: ["agent", "d2", "diagram", "dsl", "go", "iso", "isometric", "svg", "topology", "yaml"]
-stars: 313
+topics: ["d2", "diagram", "dsl", "go", "isometric", "svg", "topology", "yaml", "ai-agents", "architecture-diagram"]
+stars: 314
 forks: 3
 openIssues: 9
 closedIssues: 3
@@ -17,32 +17,23 @@ watchers: 3
 contributors: 2
 recentReleases: 0
 createdAt: "2026-06-09T14:00:17Z"
-lastCommitAt: "2026-12-21T05:56:32Z"
+lastCommitAt: "2026-12-21T14:36:39Z"
 lastReleaseAt: "2026-06-16T23:44:53Z"
 status: "thriving"
 tags: []
-healthScore: 84
+healthScore: 85
 undervaluedScore: 23
 maintainers: ["NexusFox88", "claude"]
-openGraphImageUrl: "https://opengraph.githubassets.com/d759e70c3d159c184a44fc656f4b903166050ba610d1a4804e599c5041fa2bec/NexusFox88/iso-topology"
+openGraphImageUrl: "https://opengraph.githubassets.com/2536ba6a936b18ef6fc40156d7381cdad65f6ac6448807ed1e024ad4596d82c3/NexusFox88/iso-topology"
 discussionCount: 0
 promoted: true
 postedAt: "2026-12-07T10:46:05.858Z"
 ---
 
-**iso-topology is an open-source diagramming tool built for agentic workflows: create, inspect and continuously edit 2.5D isometric architecture diagrams through a local CLI, MCP server and Studio editor.** Turn a system description into a diagram for your README, a design review or a teammate's first day. Keep the source and layout in an editable project, ready for the next change.
+**iso-topology is an open-source editor for isometric architecture diagrams.** Your coding agent can draw services and data flows through the CLI or MCP. Drag a node or reroute a connection in local Studio. Publish the SVG and keep the editable project in Git for the next change.
 
-Your agent authors the diagram. The local engine renders it. You can refine it through conversation or open Studio to adjust it yourself.
+[Move reporting reads to a replica](https://iso-topology.beauty/guides/open-source-architecture-diagram-tools#move-just-the-reporting-query) · [Draw ECS and SQS with AWS icons](https://iso-topology.beauty/guides/agent-isometric-cloud-architecture) · [Watch Claude Code trace a Python app](https://iso-topology.beauty/guides/claude-code-architecture-diagram)
 
 ## Give your agent a diagramming skill
 
 `draw-iso-diagram` teaches your agent to create, inspect and continuously edit 2.5D isometric architecture diagrams. Paste this into your existing coding agent:
-
-```text
-Install the draw-iso-diagram skill and its complete references from:
-https://github.com/NexusFox88/iso-topology-skills/tree/main/skills/draw-iso-diagram
-Use it to draw a 2.5D document Q&A system: import documents, chunk and
-index them; retrieve passages and generate answers with citations.
-Inspect the drawing. Save an SVG and an editable project in this folder,
-and give me links to both plus the command to open the project in Studio.
-```

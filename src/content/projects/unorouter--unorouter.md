@@ -11,7 +11,7 @@ languagePcts: [99]
 topics: ["ai-marketplace", "nextjs", "react", "storefront", "tailwind", "unorouter", "ai-api", "character-ai", "llm-gateway", "llm-router"]
 stars: 28
 forks: 14
-openIssues: 1
+openIssues: 2
 closedIssues: 0
 watchers: 2
 contributors: 2

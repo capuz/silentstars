@@ -11,13 +11,13 @@ languagePcts: [58]
 topics: ["cortex-m", "cyclonedds", "dds", "embedded", "esp32", "freertos", "micro-ros", "microcontroller", "middleware", "no-std"]
 stars: 20
 forks: 3
-openIssues: 519
-closedIssues: 551
+openIssues: 509
+closedIssues: 562
 watchers: 1
 contributors: 3
 recentReleases: 10
 createdAt: "2026-01-17T09:32:50Z"
-lastCommitAt: "2026-12-21T09:52:37Z"
+lastCommitAt: "2026-12-21T13:24:26Z"
 lastReleaseAt: "2026-11-07T04:08:20Z"
 status: "thriving"
 tags: ["solo_builder", "release_machine"]
@@ -30,29 +30,21 @@ postedAt: "2026-11-26T13:11:12.893Z"
 
 # nano-ros
 
-**ROS 2 nodes on microcontrollers and real-time operating systems.** You write
-a node in Rust, C or C++, nano-ros builds it into firmware for your board, and
-it joins your ROS 2 graph like any other node: `ros2 topic echo` on your
-computer sees what the board publishes.
+**ROS 2 nodes on microcontrollers and real-time operating systems.**
 
-It runs with no operating system or on Zephyr, FreeRTOS, NuttX and ThreadX,
-talks over Zenoh, Cyclone DDS or XRCE-DDS, and sizes its node, topic and
-message pools when you build. Whether an image needs a heap depends on the
-middleware you pick.
+You write a node in Rust, C or C++. nano-ros builds it into firmware for your
+board, and the board joins your ROS 2 graph like any other node: `ros2 topic
+echo` on your computer sees what it publishes, and a ROS 2 launch file can
+bring it up.
 
-## Who it is for
+**[Read the book](https://nano-ros-project.github.io/nano-ros-book/)** to install nano-ros, run your first node and pick a
+board.
 
-- **Teaching**: robotics and embedded courses that need the same result on
-  every seat, with no hardware.
-- **Field work**: engineers who get a board and need its data in ROS 2 the
-  same day.
-- **Products**: teams who need reproducible images, offline builds and every
-  board fact on a page.
+## Seen in a real system: RTSS@Work 2026
 
-[Choose your path](https://newslabntu.github.io/nano-ros-book/start/choose-your-path.html) gives each a route
-through the book.
-
-## Try it on your machine
-
-On Ubuntu 22.04 with [ROS 2 Humble installed](https://newslabntu.github.io/nano-ros-book/start/install.html), a C++
-talker runs as a program on your machine, no board or emulator needed:
+At RTSS@Work 2026, a small NXP S32K344 board running nano-ros on Zephyr served
+as the **safety island** of an automated car. It ran Autoware's own
+minimal-risk-maneuver nodes, ported with their upstream sources, launch files
+and messages nearly unchanged. It watched an NVIDIA AGX Orin running Autoware
+2.1.0 while that computer drove a car in the CARLA simulator, and it stopped
+the car by itself when the main computer failed:

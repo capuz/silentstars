@@ -13,14 +13,14 @@ forks: 97
 openIssues: 1
 closedIssues: 6
 watchers: 3
-contributors: 127
+contributors: 129
 recentReleases: 0
 createdAt: "2024-07-01T17:38:28Z"
-lastCommitAt: "2026-12-18T22:04:00Z"
+lastCommitAt: "2026-12-21T14:40:21Z"
 lastReleaseAt: "2026-06-15T18:35:17Z"
 status: "thriving"
 tags: ["hidden_gem", "funded", "fork_magnet"]
-healthScore: 95
+healthScore: 96
 undervaluedScore: 79
 maintainers: ["jrasm91", "renovate[bot]", "danieldietzler"]
 openGraphImageUrl: "https://opengraph.githubassets.com/a306a1243c874f2b2a50e798ce1164ef1739fe6452907a4d8f94980d27ee224c/immich-app/static-pages"
