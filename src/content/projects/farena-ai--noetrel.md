@@ -17,7 +17,7 @@ watchers: 1
 contributors: 5
 recentReleases: 10
 createdAt: "2026-10-28T03:17:03Z"
-lastCommitAt: "2026-12-21T08:57:16Z"
+lastCommitAt: "2026-12-21T15:04:36Z"
 lastReleaseAt: "2026-10-29T02:48:43Z"
 status: "newborn"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine"]
@@ -36,7 +36,7 @@ Run local models (Ollama, vLLM, llama.cpp), cloud APIs, or the Claude, ChatGPT, 
 git clone https://github.com/farena-ai/noetrel && cd noetrel && sudo docker compose up -d
 ```
 
-> **Status:** 7.15.0 — **Living Companion Community & Studio** · One-on-one guest personas, Room Director mode with Mind X-Ray, Continuous Inner Mind & Relationship Graph, Co-Dev Work Studios, Blinded Council and opt-in Glass House autonomous life. [See what changed](#whats-new)
+> **Status:** 7.15.1 — **Living Community Polish & Hangout Reader** · Live Guardrails model picker & test, full own-memory/People hydration across hangouts, Council & Director rooms, split Hangout Reader with Continue (+4 turns), calibrated relationship impressions and reliable IPv4 Telegram startup. [See what changed](#whats-new)
 >
 > See the [latest release](https://github.com/farena-ai/noetrel/releases/latest) for available installers and signing details. [Android](https://play.google.com/store/apps/details?id=com.backstagecoding.sara) · [iPhone](https://github.com/farena-ai/noetrel/blob/HEAD/docs/PHONE.md).
 

@@ -9,7 +9,7 @@ language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [99]
 topics: ["brand-monitoring", "f5bot-alternative", "gummysearch-alternative", "lead-generation", "open-source", "reddit", "reddit-marketing", "reddit-monitoring", "self-hosted", "social-listening"]
-stars: 203
+stars: 204
 forks: 7
 openIssues: 1
 closedIssues: 0
@@ -20,10 +20,10 @@ createdAt: "2026-11-19T01:39:36Z"
 lastCommitAt: "2026-12-14T23:31:51Z"
 status: "newborn"
 tags: ["solo_builder"]
-healthScore: 66
+healthScore: 65
 undervaluedScore: 22
 maintainers: ["lordexa"]
-openGraphImageUrl: "https://opengraph.githubassets.com/a4d939dd4c5a043003da93fcddd4bb19b0be9ea2dc46c097c44a69a1fea50a24/Octosift/OctoSift"
+openGraphImageUrl: "https://opengraph.githubassets.com/b6b83bd85cdd81ff2b6fecc2824be226b3824c8e9504cd467e875ba654ec6914/Octosift/OctoSift"
 promoted: true
 postedAt: "2026-12-20T15:06:48.413Z"
 ---

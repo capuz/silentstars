@@ -10,13 +10,13 @@ languagePcts: [35, 29, 28]
 topics: ["ai-agents", "claude-code", "developer-tools", "linter", "mcp", "mise", "monorepo", "oxlint", "pnpm", "wayland"]
 stars: 7
 forks: 5
-openIssues: 801
-closedIssues: 6296
+openIssues: 806
+closedIssues: 6302
 watchers: 1
 contributors: 5
 recentReleases: 0
 createdAt: "2023-10-26T09:53:10Z"
-lastCommitAt: "2026-12-21T13:08:52Z"
+lastCommitAt: "2026-12-21T19:50:29Z"
 lastReleaseAt: "2026-05-17T22:06:10Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "fork_magnet"]

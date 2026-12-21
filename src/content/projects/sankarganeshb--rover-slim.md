@@ -19,7 +19,7 @@ recentReleases: 4
 createdAt: "2026-10-02T19:16:05Z"
 lastCommitAt: "2026-12-07T18:06:39Z"
 lastReleaseAt: "2026-10-13T05:47:28Z"
-status: "thriving"
+status: "quiet"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "funded", "under_pressure"]
 healthScore: 68
 undervaluedScore: 78

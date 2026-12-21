@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-21T14:47:56.984Z",
+  "collectedAt": "2026-12-21T19:53:32.445Z",
   "projects": [
     {
       "repo": "sTUNTOW/openhalal",
@@ -160,218 +160,9 @@
       ]
     },
     {
-      "repo": "ErBharatMalhotra/open-source-ai-radar",
-      "slug": "erbharatmalhotra--open-source-ai-radar",
-      "lastCommitAt": "2026-12-21T14:40:21Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true,
-        "approxKloc": 16
-      },
-      "goodFirstIssueCount": 6,
-      "issues": [
-        {
-          "number": 6,
-          "title": "Add CONTRIBUTING.md with setup and PR guidelines",
-          "url": "https://github.com/ErBharatMalhotra/open-source-ai-radar/issues/6",
-          "kind": "good first issue",
-          "createdAt": "2026-11-02T08:12:50Z",
-          "comments": 0
-        },
-        {
-          "number": 5,
-          "title": "Add FAQ documentation covering common contributor questions",
-          "url": "https://github.com/ErBharatMalhotra/open-source-ai-radar/issues/5",
-          "kind": "good first issue",
-          "createdAt": "2026-11-02T08:12:23Z",
-          "comments": 0
-        },
-        {
-          "number": 4,
-          "title": "Document scoring formula with a real worked example",
-          "url": "https://github.com/ErBharatMalhotra/open-source-ai-radar/issues/4",
-          "kind": "good first issue",
-          "createdAt": "2026-11-02T08:12:16Z",
-          "comments": 0
-        },
-        {
-          "number": 3,
-          "title": "Add velocity-only badge variant generator",
-          "url": "https://github.com/ErBharatMalhotra/open-source-ai-radar/issues/3",
-          "kind": "good first issue",
-          "createdAt": "2026-11-02T08:12:09Z",
-          "comments": 0
-        },
-        {
-          "number": 2,
-          "title": "Improve MCP category keywords and topics in config",
-          "url": "https://github.com/ErBharatMalhotra/open-source-ai-radar/issues/2",
-          "kind": "good first issue",
-          "createdAt": "2026-11-02T08:11:12Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "fathom-lab/styxx",
-      "slug": "fathom-lab--styxx",
-      "lastCommitAt": "2026-12-21T14:42:13Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true
-      },
-      "goodFirstIssueCount": 3,
-      "issues": [
-        {
-          "number": 38,
-          "title": "Replicate: the mutual-legibility matrix (CPU-only, no GPU, committed data)",
-          "url": "https://github.com/fathom-lab/styxx/issues/38",
-          "kind": "good first issue",
-          "createdAt": "2026-08-05T16:57:11Z",
-          "comments": 2
-        },
-        {
-          "number": 44,
-          "title": "Replicate the collateral census (public corpus, CPU-only, deterministic)",
-          "url": "https://github.com/fathom-lab/styxx/issues/44",
-          "kind": "good first issue",
-          "createdAt": "2026-09-01T02:05:33Z",
-          "comments": 0
-        },
-        {
-          "number": 43,
-          "title": "Re-adjudicate our failure: 130 sealed items, our answers are already committed",
-          "url": "https://github.com/fathom-lab/styxx/issues/43",
-          "kind": "good first issue",
-          "createdAt": "2026-09-01T02:05:32Z",
-          "comments": 0
-        },
-        {
-          "number": 40,
-          "title": "Open problem: a direction-sensitive cross-model discovery method",
-          "url": "https://github.com/fathom-lab/styxx/issues/40",
-          "kind": "help wanted",
-          "createdAt": "2026-08-05T16:57:12Z",
-          "comments": 1
-        },
-        {
-          "number": 39,
-          "title": "OATH verifier: close the trigger-recall gap (52% of decimals sit on unbound lines)",
-          "url": "https://github.com/fathom-lab/styxx/issues/39",
-          "kind": "help wanted",
-          "createdAt": "2026-08-05T16:57:12Z",
-          "comments": 2
-        }
-      ]
-    },
-    {
-      "repo": "Flurit/applygate",
-      "slug": "flurit--applygate",
-      "lastCommitAt": "2026-12-21T14:41:07Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true
-      },
-      "goodFirstIssueCount": 3,
-      "issues": [
-        {
-          "number": 50,
-          "title": "docs/ci.md: add a GitLab CI example",
-          "url": "https://github.com/Flurit/applygate/issues/50",
-          "kind": "good first issue",
-          "createdAt": "2026-10-30T10:50:53Z",
-          "comments": 0
-        },
-        {
-          "number": 49,
-          "title": "Recognise Google Cloud and Azure SDKs in Python and Node bodies",
-          "url": "https://github.com/Flurit/applygate/issues/49",
-          "kind": "good first issue",
-          "createdAt": "2026-10-30T10:50:51Z",
-          "comments": 0
-        },
-        {
-          "number": 48,
-          "title": "Add missing AWS stateful resource types to the plan gate",
-          "url": "https://github.com/Flurit/applygate/issues/48",
-          "kind": "good first issue",
-          "createdAt": "2026-10-30T10:50:47Z",
-          "comments": 0
-        },
-        {
-          "number": 54,
-          "title": "Package applygate for the AUR",
-          "url": "https://github.com/Flurit/applygate/issues/54",
-          "kind": "help wanted",
-          "createdAt": "2026-10-30T10:51:01Z",
-          "comments": 0
-        },
-        {
-          "number": 53,
-          "title": "Package applygate for Nix",
-          "url": "https://github.com/Flurit/applygate/issues/53",
-          "kind": "help wanted",
-          "createdAt": "2026-10-30T10:50:59Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "KeeperHub/keeperhub",
-      "slug": "keeperhub--keeperhub",
-      "lastCommitAt": "2026-12-21T13:46:43Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true
-      },
-      "goodFirstIssueCount": 3,
-      "issues": [
-        {
-          "number": 2895,
-          "title": "refactor(core): shared constants, AppError model and response envelope with client compatibility",
-          "url": "https://github.com/KeeperHub/keeperhub/issues/2895",
-          "kind": "help wanted",
-          "createdAt": "2026-12-02T18:48:19Z",
-          "comments": 2
-        },
-        {
-          "number": 2918,
-          "title": "refactor: enforce module boundaries globally and remove legacy helpers",
-          "url": "https://github.com/KeeperHub/keeperhub/issues/2918",
-          "kind": "help wanted",
-          "createdAt": "2026-12-02T18:49:12Z",
-          "comments": 0
-        },
-        {
-          "number": 2917,
-          "title": "refactor(api): migrate remaining routes, server components and MCP modules",
-          "url": "https://github.com/KeeperHub/keeperhub/issues/2917",
-          "kind": "help wanted",
-          "createdAt": "2026-12-02T18:49:09Z",
-          "comments": 0
-        },
-        {
-          "number": 2916,
-          "title": "refactor(admin): migrate admin, internal, cron, analytics, earnings and metrics routes",
-          "url": "https://github.com/KeeperHub/keeperhub/issues/2916",
-          "kind": "help wanted",
-          "createdAt": "2026-12-02T18:49:07Z",
-          "comments": 0
-        },
-        {
-          "number": 2915,
-          "title": "refactor(identity): migrate integrations, auth and OAuth routes",
-          "url": "https://github.com/KeeperHub/keeperhub/issues/2915",
-          "kind": "help wanted",
-          "createdAt": "2026-12-02T18:49:05Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "Human-Cognome-Project/human-cognome-project",
       "slug": "human-cognome-project--human-cognome-project",
-      "lastCommitAt": "2026-12-21T13:20:51Z",
+      "lastCommitAt": "2026-12-21T18:02:35Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true
@@ -397,9 +188,9 @@
       ]
     },
     {
-      "repo": "hebbianai/dure",
-      "slug": "hebbianai--dure",
-      "lastCommitAt": "2026-12-21T14:40:57Z",
+      "repo": "0x000NULL/vicehook",
+      "slug": "0x000null--vicehook",
+      "lastCommitAt": "2026-12-21T19:44:11Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true
@@ -407,124 +198,19 @@
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 2252,
-          "title": "Windows: desktop notifications for team chat and agent alerts",
-          "url": "https://github.com/hebbianai/dure/issues/2252",
+          "number": 69,
+          "title": "Compatibility reports wanted: run the self-test on your layer",
+          "url": "https://github.com/0x000NULL/vicehook/issues/69",
           "kind": "help wanted",
-          "createdAt": "2026-12-15T16:12:07Z",
-          "comments": 0
+          "createdAt": "2026-12-16T17:53:37Z",
+          "comments": 4
         },
         {
-          "number": 2086,
-          "title": "Linux: check a real Claude account sign-in in the desktop app",
-          "url": "https://github.com/hebbianai/dure/issues/2086",
+          "number": 70,
+          "title": "Docs: playing an animation clip from a plugin",
+          "url": "https://github.com/0x000NULL/vicehook/issues/70",
           "kind": "help wanted",
-          "createdAt": "2026-12-14T20:34:17Z",
-          "comments": 0
-        },
-        {
-          "number": 2062,
-          "title": "Conversation resume follow-ups: Chat mode, one registration owner for the app and CLI, subfolder conversations",
-          "url": "https://github.com/hebbianai/dure/issues/2062",
-          "kind": "help wanted",
-          "createdAt": "2026-12-14T17:51:30Z",
-          "comments": 0
-        },
-        {
-          "number": 253,
-          "title": "[feedback] Live managed session can't be reattached to a pane after app state loss (hmux writer_conflict)",
-          "url": "https://github.com/hebbianai/dure/issues/253",
-          "kind": "help wanted",
-          "createdAt": "2026-10-19T08:03:21Z",
-          "comments": 7
-        },
-        {
-          "number": 310,
-          "title": "Run the macOS release build on GitHub-hosted runners instead of the self-hosted Mac",
-          "url": "https://github.com/hebbianai/dure/issues/310",
-          "kind": "help wanted",
-          "createdAt": "2026-11-01T04:51:41Z",
-          "comments": 2
-        }
-      ]
-    },
-    {
-      "repo": "agentproto/ts",
-      "slug": "agentproto--ts",
-      "lastCommitAt": "2026-12-21T14:42:28Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 186,
-          "title": "Adapter reliability: mastracode-print ENOBUFS crash, claude-code model-param reject, usage_update coverage gaps",
-          "url": "https://github.com/agentproto/ts/issues/186",
-          "kind": "help wanted",
-          "createdAt": "2026-07-03T21:24:31Z",
-          "comments": 3
-        },
-        {
-          "number": 344,
-          "title": "Auto-merge: close the ci.yml self-edit hole (a required status check, not CODEOWNERS)",
-          "url": "https://github.com/agentproto/ts/issues/344",
-          "kind": "help wanted",
-          "createdAt": "2026-07-15T16:16:12Z",
-          "comments": 2
-        }
-      ]
-    },
-    {
-      "repo": "hannahro15/Musical-Match-Saga",
-      "slug": "hannahro15--musical-match-saga",
-      "lastCommitAt": "2026-12-21T14:43:26Z",
-      "signals": {
-        "outsidePRsMerged": 28,
-        "outsidePRsCapped": false,
-        "approxKloc": 17
-      },
-      "goodFirstIssueCount": 53,
-      "issues": [
-        {
-          "number": 662,
-          "title": "Make How to Play and Achievements two short buttons side by side, lined up with the other buttons",
-          "url": "https://github.com/hannahro15/Musical-Match-Saga/issues/662",
-          "kind": "good first issue",
-          "createdAt": "2026-12-21T10:06:52Z",
-          "comments": 0
-        },
-        {
-          "number": 656,
-          "title": "Give Zen mode, How to Play, Achievements and Leaderboard a darker purple fill with white text",
-          "url": "https://github.com/hannahro15/Musical-Match-Saga/issues/656",
-          "kind": "good first issue",
-          "createdAt": "2026-12-21T09:53:15Z",
-          "comments": 0
-        },
-        {
-          "number": 605,
-          "title": "Give Zen mode a mint-cream background",
-          "url": "https://github.com/hannahro15/Musical-Match-Saga/issues/605",
-          "kind": "good first issue",
-          "createdAt": "2026-12-17T23:21:19Z",
-          "comments": 0
-        },
-        {
-          "number": 553,
-          "title": "Make the tutorial dialog match the other dialogs and stop it covering the tiles",
-          "url": "https://github.com/hannahro15/Musical-Match-Saga/issues/553",
-          "kind": "good first issue",
-          "createdAt": "2026-12-14T17:21:13Z",
-          "comments": 0
-        },
-        {
-          "number": 561,
-          "title": "Add a roadmap explaining the MVP1, MVP2 and MVP3 stages",
-          "url": "https://github.com/hannahro15/Musical-Match-Saga/issues/561",
-          "kind": "good first issue",
-          "createdAt": "2026-12-15T12:04:30Z",
+          "createdAt": "2026-12-16T17:53:39Z",
           "comments": 0
         }
       ]
@@ -594,46 +280,55 @@
       ]
     },
     {
-      "repo": "bks-lab/open-bridge",
-      "slug": "bks-lab--open-bridge",
-      "lastCommitAt": "2026-12-21T14:33:20Z",
+      "repo": "TanbirRamim/open-source-radar",
+      "slug": "tanbirramim--open-source-radar",
+      "lastCommitAt": "2026-12-21T19:49:05Z",
       "signals": {
         "outsidePRsMerged": 27,
-        "outsidePRsCapped": false
+        "outsidePRsCapped": false,
+        "approxKloc": 27
       },
-      "goodFirstIssueCount": 2,
+      "goodFirstIssueCount": 8,
       "issues": [
         {
-          "number": 264,
-          "title": "Try the demo workspace in the Claude desktop app (Code tab) and check the skills",
-          "url": "https://github.com/bks-lab/open-bridge/issues/264",
+          "number": 988,
+          "title": "Welcomeness: explain the score in the README and FAQ",
+          "url": "https://github.com/TanbirRamim/open-source-radar/issues/988",
           "kind": "good first issue",
-          "createdAt": "2026-09-25T19:24:48Z",
+          "createdAt": "2026-12-21T19:50:23Z",
           "comments": 0
         },
         {
-          "number": 240,
-          "title": "Try the demo workspace in Gemini CLI and report what works",
-          "url": "https://github.com/bks-lab/open-bridge/issues/240",
+          "number": 961,
+          "title": "Tracker: add the tracker strings to every locale",
+          "url": "https://github.com/TanbirRamim/open-source-radar/issues/961",
           "kind": "good first issue",
-          "createdAt": "2026-09-24T14:21:58Z",
-          "comments": 0
+          "createdAt": "2026-12-18T11:32:13Z",
+          "comments": 4
         },
         {
-          "number": 316,
-          "title": "Briefing dashboard and agent tabs for other agents (Codex, Copilot CLI, Gemini CLI, OpenCode) and other terminals",
-          "url": "https://github.com/bks-lab/open-bridge/issues/316",
-          "kind": "help wanted",
-          "createdAt": "2026-10-09T12:41:00Z",
-          "comments": 0
+          "number": 975,
+          "title": "Translate chapter 6 (rules before you start) to Ukrainian",
+          "url": "https://github.com/TanbirRamim/open-source-radar/issues/975",
+          "kind": "good first issue",
+          "createdAt": "2026-12-19T12:57:22Z",
+          "comments": 1
         },
         {
-          "number": 277,
-          "title": "Record a short walkthrough video of the demo workspace",
-          "url": "https://github.com/bks-lab/open-bridge/issues/277",
-          "kind": "help wanted",
-          "createdAt": "2026-09-30T19:07:24Z",
-          "comments": 0
+          "number": 942,
+          "title": "Translate chapter 8 (reviews) to Polish",
+          "url": "https://github.com/TanbirRamim/open-source-radar/issues/942",
+          "kind": "good first issue",
+          "createdAt": "2026-12-17T09:04:51Z",
+          "comments": 2
+        },
+        {
+          "number": 974,
+          "title": "Translate chapter 2 (setup) to Thai",
+          "url": "https://github.com/TanbirRamim/open-source-radar/issues/974",
+          "kind": "good first issue",
+          "createdAt": "2026-12-19T12:57:22Z",
+          "comments": 1
         }
       ]
     },
@@ -686,6 +381,42 @@
       ]
     },
     {
+      "repo": "transit-audio/transit",
+      "slug": "transit-audio--transit",
+      "lastCommitAt": "2026-12-21T19:45:52Z",
+      "signals": {
+        "outsidePRsMerged": 19,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 834,
+          "title": "Help wanted: 60-second audio driver timing captures (Linux first)",
+          "url": "https://github.com/transit-audio/transit/issues/834",
+          "kind": "help wanted",
+          "createdAt": "2026-12-14T22:05:21Z",
+          "comments": 0
+        },
+        {
+          "number": 23,
+          "title": "Multi-device (aggregate) audio engine on Windows and Linux",
+          "url": "https://github.com/transit-audio/transit/issues/23",
+          "kind": "help wanted",
+          "createdAt": "2026-10-22T21:46:30Z",
+          "comments": 1
+        },
+        {
+          "number": 24,
+          "title": "Core Audio backend for macOS",
+          "url": "https://github.com/transit-audio/transit/issues/24",
+          "kind": "help wanted",
+          "createdAt": "2026-10-22T21:46:32Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
       "repo": "agentrail-co/agentrail",
       "slug": "agentrail-co--agentrail",
       "lastCommitAt": "2026-12-19T11:44:02Z",
@@ -717,26 +448,6 @@
           "url": "https://github.com/agentrail-co/agentrail/issues/12",
           "kind": "good first issue",
           "createdAt": "2026-12-15T05:07:16Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "EnzymeAD/Reactant.jl",
-      "slug": "enzymead--reactant-jl",
-      "lastCommitAt": "2026-12-21T13:40:24Z",
-      "signals": {
-        "outsidePRsMerged": 11,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 11,
-      "issues": [
-        {
-          "number": 273,
-          "title": "Tracking issue for shortcuts to MLIR ops",
-          "url": "https://github.com/EnzymeAD/Reactant.jl/issues/273",
-          "kind": "good first issue",
-          "createdAt": "2024-11-14T10:59:22Z",
           "comments": 0
         }
       ]
@@ -809,7 +520,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-21T13:08:52Z",
+      "lastCommitAt": "2026-12-21T19:50:29Z",
       "signals": {
         "outsidePRsMerged": 7,
         "outsidePRsCapped": false
@@ -829,7 +540,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-21T13:08:52Z",
+      "lastCommitAt": "2026-12-21T19:50:29Z",
       "signals": {
         "outsidePRsMerged": 7,
         "outsidePRsCapped": false
@@ -885,7 +596,7 @@
     {
       "repo": "farena-ai/noetrel",
       "slug": "farena-ai--noetrel",
-      "lastCommitAt": "2026-12-21T08:57:16Z",
+      "lastCommitAt": "2026-12-21T15:04:36Z",
       "signals": {
         "outsidePRsMerged": 5,
         "outsidePRsCapped": false
@@ -927,54 +638,105 @@
       ]
     },
     {
-      "repo": "neul-labs/rpytest",
-      "slug": "neul-labs--rpytest",
-      "lastCommitAt": "2026-12-21T14:43:51Z",
+      "repo": "JSONbored/metagraphed",
+      "slug": "jsonbored--metagraphed",
+      "lastCommitAt": "2026-12-21T18:14:57Z",
       "signals": {
         "outsidePRsMerged": 3,
-        "outsidePRsCapped": false,
-        "approxKloc": 22
+        "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 8,
+      "goodFirstIssueCount": 19,
       "issues": [
         {
-          "number": 54,
-          "title": "Add rpytest to ritwiktiwari/awesome-python-rs (Testing)",
-          "url": "https://github.com/neul-labs/rpytest/issues/54",
+          "number": 14192,
+          "title": "Enrich SN76 Ormas — add public API endpoint",
+          "url": "https://github.com/JSONbored/metagraphed/issues/14192",
           "kind": "good first issue",
-          "createdAt": "2026-12-20T21:46:34Z",
-          "comments": 2
-        },
-        {
-          "number": 56,
-          "title": "Submit rpytest to LibHunt's Python directory",
-          "url": "https://github.com/neul-labs/rpytest/issues/56",
-          "kind": "good first issue",
-          "createdAt": "2026-12-20T21:47:17Z",
+          "createdAt": "2026-12-16T18:58:30Z",
           "comments": 0
         },
         {
-          "number": 55,
-          "title": "Add rpytest to TaKO8Ki/awesome-alternatives-in-rust (as a pytest alternative)",
-          "url": "https://github.com/neul-labs/rpytest/issues/55",
+          "number": 14191,
+          "title": "Enrich SN26 Pocket — add public data artifact",
+          "url": "https://github.com/JSONbored/metagraphed/issues/14191",
           "kind": "good first issue",
-          "createdAt": "2026-12-20T21:46:56Z",
+          "createdAt": "2026-12-16T18:58:28Z",
           "comments": 0
         },
         {
-          "number": 47,
-          "title": "Add a CHANGELOG and a versioning / supported-versions policy (Python, pytest) for rpytest",
-          "url": "https://github.com/neul-labs/rpytest/issues/47",
+          "number": 14190,
+          "title": "Enrich SN113 Elo — add public data artifact",
+          "url": "https://github.com/JSONbored/metagraphed/issues/14190",
           "kind": "good first issue",
-          "createdAt": "2026-12-15T17:36:33Z",
+          "createdAt": "2026-12-16T18:58:27Z",
           "comments": 0
         },
         {
-          "number": 45,
-          "title": "pip and npm installers: support an internal mirror URL and corporate proxies for the binary download",
-          "url": "https://github.com/neul-labs/rpytest/issues/45",
+          "number": 14189,
+          "title": "Enrich SN99 Axonry — add public data artifact",
+          "url": "https://github.com/JSONbored/metagraphed/issues/14189",
           "kind": "good first issue",
-          "createdAt": "2026-12-15T17:34:16Z",
+          "createdAt": "2026-12-16T18:58:25Z",
+          "comments": 0
+        },
+        {
+          "number": 14188,
+          "title": "Enrich SN86 RacksDock — add public API endpoint + OpenAPI/Swagger spec",
+          "url": "https://github.com/JSONbored/metagraphed/issues/14188",
+          "kind": "good first issue",
+          "createdAt": "2026-12-16T18:58:24Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "DavidVoitenko/proxy-workbench",
+      "slug": "davidvoitenko--proxy-workbench",
+      "lastCommitAt": "2026-12-21T19:50:10Z",
+      "signals": {
+        "outsidePRsMerged": 2,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 24,
+      "issues": [
+        {
+          "number": 50,
+          "title": "Translate docs/vpn-platform-evidence.md into English (it is written in Russian)",
+          "url": "https://github.com/DavidVoitenko/proxy-workbench/issues/50",
+          "kind": "good first issue",
+          "createdAt": "2026-12-20T08:40:08Z",
+          "comments": 0
+        },
+        {
+          "number": 49,
+          "title": "Translate docs/team-access.md into English (it is written in Russian)",
+          "url": "https://github.com/DavidVoitenko/proxy-workbench/issues/49",
+          "kind": "good first issue",
+          "createdAt": "2026-12-20T08:40:06Z",
+          "comments": 0
+        },
+        {
+          "number": 77,
+          "title": "Add a test that every integrations/ folder has a README",
+          "url": "https://github.com/DavidVoitenko/proxy-workbench/issues/77",
+          "kind": "good first issue",
+          "createdAt": "2026-12-21T12:48:38Z",
+          "comments": 0
+        },
+        {
+          "number": 48,
+          "title": "Translate docs/gateway-lan.md into English (it is written in Russian)",
+          "url": "https://github.com/DavidVoitenko/proxy-workbench/issues/48",
+          "kind": "good first issue",
+          "createdAt": "2026-12-20T08:40:05Z",
+          "comments": 0
+        },
+        {
+          "number": 80,
+          "title": "Translate CONTRIBUTING into Ukrainian (CONTRIBUTING.uk.md)",
+          "url": "https://github.com/DavidVoitenko/proxy-workbench/issues/80",
+          "kind": "good first issue",
+          "createdAt": "2026-12-21T12:48:41Z",
           "comments": 0
         }
       ]
@@ -1029,102 +791,6 @@
       ]
     },
     {
-      "repo": "JSONbored/metagraphed",
-      "slug": "jsonbored--metagraphed",
-      "lastCommitAt": "2026-12-21T14:37:28Z",
-      "signals": {
-        "outsidePRsMerged": 1,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 19,
-      "issues": [
-        {
-          "number": 14192,
-          "title": "Enrich SN76 Ormas — add public API endpoint",
-          "url": "https://github.com/JSONbored/metagraphed/issues/14192",
-          "kind": "good first issue",
-          "createdAt": "2026-12-16T18:58:30Z",
-          "comments": 0
-        },
-        {
-          "number": 14191,
-          "title": "Enrich SN26 Pocket — add public data artifact",
-          "url": "https://github.com/JSONbored/metagraphed/issues/14191",
-          "kind": "good first issue",
-          "createdAt": "2026-12-16T18:58:28Z",
-          "comments": 0
-        },
-        {
-          "number": 14190,
-          "title": "Enrich SN113 Elo — add public data artifact",
-          "url": "https://github.com/JSONbored/metagraphed/issues/14190",
-          "kind": "good first issue",
-          "createdAt": "2026-12-16T18:58:27Z",
-          "comments": 0
-        },
-        {
-          "number": 14189,
-          "title": "Enrich SN99 Axonry — add public data artifact",
-          "url": "https://github.com/JSONbored/metagraphed/issues/14189",
-          "kind": "good first issue",
-          "createdAt": "2026-12-16T18:58:25Z",
-          "comments": 0
-        },
-        {
-          "number": 14188,
-          "title": "Enrich SN86 RacksDock — add public API endpoint + OpenAPI/Swagger spec",
-          "url": "https://github.com/JSONbored/metagraphed/issues/14188",
-          "kind": "good first issue",
-          "createdAt": "2026-12-16T18:58:24Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "crazy-goat/rabbit-stream",
-      "slug": "crazy-goat--rabbit-stream",
-      "lastCommitAt": "2026-12-21T14:40:34Z",
-      "signals": {
-        "outsidePRsMerged": 1,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 3,
-      "issues": [
-        {
-          "number": 1029,
-          "title": "tests: cover the unsolicited-response branch in StreamConnection::readResponse()",
-          "url": "https://github.com/crazy-goat/rabbit-stream/issues/1029",
-          "kind": "good first issue",
-          "createdAt": "2026-11-06T14:02:09Z",
-          "comments": 0
-        },
-        {
-          "number": 1095,
-          "title": "docs: the named-producer-resume page fence has drifted from examples/named_producer_resume.php",
-          "url": "https://github.com/crazy-goat/rabbit-stream/issues/1095",
-          "kind": "good first issue",
-          "createdAt": "2026-12-14T08:46:03Z",
-          "comments": 0
-        },
-        {
-          "number": 1105,
-          "title": "Consumer: one StreamStats probe per consumer per MetadataUpdate, and no retry after an inconclusive one",
-          "url": "https://github.com/crazy-goat/rabbit-stream/issues/1105",
-          "kind": "help wanted",
-          "createdAt": "2026-12-14T09:27:24Z",
-          "comments": 1
-        },
-        {
-          "number": 1123,
-          "title": "ServerInitiatedCloseTest: the post-snapshot connection heuristic can select another test class's connection and then wait for a close that never reaches its own socket",
-          "url": "https://github.com/crazy-goat/rabbit-stream/issues/1123",
-          "kind": "help wanted",
-          "createdAt": "2026-12-14T13:08:10Z",
-          "comments": 1
-        }
-      ]
-    },
-    {
       "repo": "HuggingMath/theorem-os-harness",
       "slug": "huggingmath--theorem-os-harness",
       "lastCommitAt": "2026-12-20T17:59:11Z",
@@ -1176,86 +842,6 @@
           "url": "https://github.com/HuggingMath/theorem-os-harness/issues/107",
           "kind": "good first issue",
           "createdAt": "2026-12-05T08:57:40Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "SpaRcle-Studio/SREngine",
-      "slug": "sparcle-studio--srengine",
-      "lastCommitAt": "2026-12-21T14:37:56Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 6,
-      "issues": [
-        {
-          "number": 279,
-          "title": "(Debug) Debug physics shape mode for game mode.",
-          "url": "https://github.com/SpaRcle-Studio/SREngine/issues/279",
-          "kind": "good first issue",
-          "createdAt": "2024-11-06T20:20:03Z",
-          "comments": 4
-        },
-        {
-          "number": 256,
-          "title": "(Debug) Add ability for multiple log files to exist simultaniously.",
-          "url": "https://github.com/SpaRcle-Studio/SREngine/issues/256",
-          "kind": "good first issue",
-          "createdAt": "2024-06-24T00:30:41Z",
-          "comments": 0
-        },
-        {
-          "number": 123,
-          "title": "(Render) Highlighting of selected objects.",
-          "url": "https://github.com/SpaRcle-Studio/SREngine/issues/123",
-          "kind": "good first issue",
-          "createdAt": "2024-02-08T12:21:24Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "zd87pl/loci-db",
-      "slug": "zd87pl--loci-db",
-      "lastCommitAt": "2026-12-20T06:37:51Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 5,
-      "issues": [
-        {
-          "number": 106,
-          "title": "good first issue: Habitat end-to-end example with real embeddings",
-          "url": "https://github.com/zd87pl/loci-db/issues/106",
-          "kind": "good first issue",
-          "createdAt": "2026-12-19T16:34:04Z",
-          "comments": 0
-        },
-        {
-          "number": 105,
-          "title": "good first issue: NVIDIA Isaac Sim end-to-end example with real embeddings",
-          "url": "https://github.com/zd87pl/loci-db/issues/105",
-          "kind": "good first issue",
-          "createdAt": "2026-12-19T16:34:03Z",
-          "comments": 0
-        },
-        {
-          "number": 104,
-          "title": "good first issue: LeRobot dataset loader and policy-memory example",
-          "url": "https://github.com/zd87pl/loci-db/issues/104",
-          "kind": "good first issue",
-          "createdAt": "2026-12-19T16:34:02Z",
-          "comments": 0
-        },
-        {
-          "number": 103,
-          "title": "good first issue: ROS 2 node that turns odometry + camera embeddings into LOCI memories",
-          "url": "https://github.com/zd87pl/loci-db/issues/103",
-          "kind": "good first issue",
-          "createdAt": "2026-12-19T16:34:00Z",
           "comments": 0
         }
       ]
@@ -1286,6 +872,43 @@
           "kind": "good first issue",
           "createdAt": "2026-11-08T09:56:41Z",
           "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "zayfod/pycozmo",
+      "slug": "zayfod--pycozmo",
+      "lastCommitAt": "2026-12-21T19:48:18Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false,
+        "approxKloc": 23
+      },
+      "goodFirstIssueCount": 2,
+      "issues": [
+        {
+          "number": 17,
+          "title": "Robot accelerometer and gyro use example",
+          "url": "https://github.com/zayfod/pycozmo/issues/17",
+          "kind": "good first issue",
+          "createdAt": "2020-01-01T23:42:48Z",
+          "comments": 2
+        },
+        {
+          "number": 35,
+          "title": "Method for cube marker recognition",
+          "url": "https://github.com/zayfod/pycozmo/issues/35",
+          "kind": "help wanted",
+          "createdAt": "2020-11-15T17:52:36Z",
+          "comments": 1
+        },
+        {
+          "number": 36,
+          "title": "Text-to-speech integration",
+          "url": "https://github.com/zayfod/pycozmo/issues/36",
+          "kind": "help wanted",
+          "createdAt": "2020-11-15T17:58:47Z",
+          "comments": 1
         }
       ]
     },
@@ -1494,34 +1117,6 @@
           "kind": "help wanted",
           "createdAt": "2026-12-15T00:41:19Z",
           "comments": 1
-        }
-      ]
-    },
-    {
-      "repo": "IHUI-INF-AI/IHUI-AI",
-      "slug": "ihui-inf-ai--ihui-ai",
-      "lastCommitAt": "2026-12-21T14:45:09Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 22,
-          "title": "🌟 Welcome new contributors! 5 good-first-issues ready",
-          "url": "https://github.com/IHUI-INF-AI/IHUI-AI/issues/22",
-          "kind": "help wanted",
-          "createdAt": "2026-07-27T11:34:04Z",
-          "comments": 2
-        },
-        {
-          "number": 31,
-          "title": "help wanted: 寻求 v2.0 AI 操作系统愿景的社区反馈",
-          "url": "https://github.com/IHUI-INF-AI/IHUI-AI/issues/31",
-          "kind": "help wanted",
-          "createdAt": "2026-08-01T05:44:49Z",
-          "comments": 0
         }
       ]
     }

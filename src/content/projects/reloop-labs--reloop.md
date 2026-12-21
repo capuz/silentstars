@@ -10,7 +10,7 @@ languages: ["TypeScript", "Rust"]
 languagePcts: [56, 30]
 topics: ["mailchimp-alternative", "resend-alternative", "self-hosted", "sendgrid-alternative", "smtp", "transactional-email", "bun", "developer-tools", "docker", "email-api"]
 stars: 226
-forks: 46
+forks: 45
 openIssues: 13
 closedIssues: 39
 watchers: 1
@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-19T08:12:10Z"
 lastReleaseAt: "2026-08-15T08:14:00Z"
 status: "thriving"
 tags: ["solo_builder", "funded"]
-healthScore: 92
+healthScore: 91
 undervaluedScore: 42
 maintainers: ["twinkalp10", "alecschmitzz", "starc007"]
 openGraphImageUrl: "https://opengraph.githubassets.com/791bde25fcf2899b4e641fa99a2df19a8f94bbe26e585eb9c20b2c6303eb348a/reloop-labs/reloop"

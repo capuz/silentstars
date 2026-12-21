@@ -20,7 +20,7 @@ lastCommitAt: "2026-12-09T12:15:13Z"
 lastReleaseAt: "2026-12-09T12:18:26Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 95
+healthScore: 94
 undervaluedScore: 83
 maintainers: ["duncan-m", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/09da73d0db66a93cd8585cf00c1e3197efac70fe3a4339f1e3a0d3418eb78944/duncan-m/auto-story-map"
