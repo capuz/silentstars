@@ -3789,5 +3789,17 @@
         "postedAt": "2026-12-21T11:14:51.259Z"
       }
     }
+  },
+  {
+    "repo": "TheGaf/GafBrain",
+    "slug": "thegaf--gafbrain",
+    "postedAt": "2026-12-21T14:53:43.319Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n56s53ouge2f",
+        "postedAt": "2026-12-21T14:53:43.319Z"
+      }
+    },
+    "communityPick": true
   }
 ]
