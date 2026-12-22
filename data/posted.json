@@ -3816,5 +3816,17 @@
       }
     },
     "communityPick": true
+  },
+  {
+    "repo": "mikrotik-mcp/mikrotik-mcp",
+    "slug": "mikrotik-mcp--mikrotik-mcp",
+    "postedAt": "2026-12-22T09:07:33.235Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5apazcn5g2h",
+        "postedAt": "2026-12-22T09:07:33.235Z"
+      }
+    },
+    "communityPick": true
   }
 ]
