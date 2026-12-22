@@ -202,5 +202,9 @@
   {
     "repo": "NikiTea/vpn-builder",
     "until": "2027-01-21"
+  },
+  {
+    "repo": "BigTiger12688/BatteryHub",
+    "until": "2027-01-21"
   }
 ]
