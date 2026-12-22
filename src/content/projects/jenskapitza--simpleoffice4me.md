@@ -9,8 +9,8 @@ languages: ["Python"]
 languagePcts: [72]
 stars: 5
 forks: 0
-openIssues: 52
-closedIssues: 122
+openIssues: 51
+closedIssues: 123
 watchers: 1
 contributors: 2
 recentReleases: 7

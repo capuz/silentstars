@@ -6,7 +6,7 @@ readmeQualityOk: true
 url: "https://github.com/healthvietnam/healthvietnam.com"
 homepage: "https://healthvietnam.com"
 topics: ["health", "health-check", "health-data", "health-tech", "healthcare-analytics", "healthcare-application", "healthkit", "healthtech", "medical", "medical-ai"]
-stars: 6
+stars: 7
 forks: 0
 openIssues: 0
 closedIssues: 0
@@ -21,7 +21,7 @@ tags: ["solo_builder", "hidden_gem"]
 healthScore: 78
 undervaluedScore: 24
 maintainers: []
-openGraphImageUrl: "https://opengraph.githubassets.com/e990044e5338e3a5b3ac18f2ca8cec0cee25506c048c58546404671cce9897d1/healthvietnam/healthvietnam.com"
+openGraphImageUrl: "https://opengraph.githubassets.com/746bc1012ca44c1b05bfce613a1a8080c6df1a4afefe724b3a3fb6db76db7382/healthvietnam/healthvietnam.com"
 promoted: true
 postedAt: "2026-12-18T00:35:17.679Z"
 ---

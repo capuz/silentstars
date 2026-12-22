@@ -7,9 +7,9 @@ url: "https://github.com/schubergphilis/claude-docker"
 language: "Shell"
 languages: ["Shell", "Python"]
 languagePcts: [77, 20]
-stars: 10
+stars: 11
 forks: 10
-openIssues: 30
+openIssues: 31
 closedIssues: 71
 watchers: 0
 contributors: 16
@@ -20,9 +20,9 @@ lastReleaseAt: "2026-10-08T16:53:24Z"
 status: "thriving"
 tags: ["hidden_gem", "release_machine", "fork_magnet"]
 healthScore: 92
-undervaluedScore: 68
+undervaluedScore: 66
 maintainers: ["stefanwb", "sbp-facial-good-petite", "sbp-bvanb-bot"]
-openGraphImageUrl: "https://opengraph.githubassets.com/b6f9fd355e168e2f245f0eb99746c282bbe48975d774653227e9f7c5326715f4/schubergphilis/claude-docker"
+openGraphImageUrl: "https://opengraph.githubassets.com/35e18a387f671e33355d165f3d7575cea55d794470783ed89ce03bcdbd4edff9/schubergphilis/claude-docker"
 postedAt: "2026-10-12T11:21:10.066Z"
 ---
 

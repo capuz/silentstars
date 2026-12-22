@@ -9,11 +9,11 @@ language: "Go"
 languages: ["Go"]
 languagePcts: [85]
 topics: ["api", "go", "public-api", "rdap", "whois", "self-hosted"]
-stars: 336
+stars: 337
 forks: 67
 openIssues: 0
 closedIssues: 8
-watchers: 6
+watchers: 7
 contributors: 7
 recentReleases: 0
 createdAt: "2024-01-05T15:53:18Z"

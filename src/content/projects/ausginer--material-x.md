@@ -10,13 +10,13 @@ languages: ["TypeScript"]
 languagePcts: [77]
 stars: 8
 forks: 0
-openIssues: 100
-closedIssues: 354
+openIssues: 99
+closedIssues: 363
 watchers: 0
 contributors: 3
 recentReleases: 0
 createdAt: "2025-07-11T16:25:36Z"
-lastCommitAt: "2026-12-22T07:41:39Z"
+lastCommitAt: "2026-12-22T08:32:28Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 95
@@ -28,28 +28,13 @@ postedAt: "2026-12-07T14:13:59.888Z"
 
 # material-x monorepo
 
-This repository contains four packages:
+This repository contains eleven packages. A private package isn't published:
 
 | Package | Description |
 | --- | --- |
 | [`@ydinjs/core`](https://github.com/ausginer/material-x/blob/HEAD/packages/core) | Framework-agnostic Web Components foundation, including the interim traits API |
+| [`@ydinjs/box-quad`](https://github.com/ausginer/material-x/blob/HEAD/packages/box-quad) | Border-box quads of transformed, zoomed and scrolled HTML elements |
+| [`@ydinjs/drag`](https://github.com/ausginer/material-x/blob/HEAD/packages/drag) | Private, until its first release: drag, sort and custom drag behaviors |
 | [`@ydinjs/tproc`](https://github.com/ausginer/material-x/blob/HEAD/packages/tproc) | Private Material token processor used during builds and tests |
-| [`@ydinjs/vite-traits-plugin`](https://github.com/ausginer/material-x/blob/HEAD/packages/vite-traits-plugin) | Vite/Rolldown build step that every trait composition requires |
-| [`@ydinjs/vite-custom-element-assets`](https://github.com/ausginer/material-x/blob/HEAD/packages/vite-custom-element-assets) | Private Vite plugins for custom-element CSS and HTML assets |
-| [`@ydinjs/material-x`](https://github.com/ausginer/material-x/blob/HEAD/packages/material-x) | Material Design 3 component library |
-
-## Development
-
-Node.js `>=24` is required.
-
-```bash
-aube install
-aube run build       # build all packages
-aube run typecheck   # type-check all packages
-aube run test        # run all tests
-aube run docs:dev    # start Storybook locally
-```
-
-## License
-
-Apache-2.0
+| [`@ydinjs/macros`](https://github.com/ausginer/material-x/blob/HEAD/packages/macros) | Private, until its first release: build-time macros for Vite and tsdown |
+| [`@ydinjs/vite-traits-plugin`](https://github.com/ausginer/material-x/blob/HEAD/packages/vite-traits-plugin) | Private, until its first release: Vite/Rolldown build step that every trait composition requires |

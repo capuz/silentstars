@@ -11,22 +11,23 @@ languagePcts: [68, 20]
 topics: ["ai", "mcp", "mikrotik", "mikrotik-mcp", "claude", "mikrotik-router", "mikrotik-routeros", "openai", "claude-code", "codex"]
 stars: 39
 forks: 9
-openIssues: 0
+openIssues: 12
 closedIssues: 27
 watchers: 0
 contributors: 4
 recentReleases: 0
 createdAt: "2026-06-19T12:54:59Z"
-lastCommitAt: "2026-12-21T21:51:07Z"
+lastCommitAt: "2026-12-22T09:50:55Z"
 lastReleaseAt: "2026-06-24T19:30:53Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 100
-undervaluedScore: 45
+healthScore: 94
+undervaluedScore: 41
 maintainers: ["ali-master"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1274373874/5f3496db-5a56-426b-9ab7-b4242ccf9bdf"
 discussionCount: 0
 promoted: true
+postedAt: "2026-12-22T09:07:33.235Z"
 ---
 
 RouterOS management, diagnostics and evidence for your AI assistant.</p>

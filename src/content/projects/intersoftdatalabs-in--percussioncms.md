@@ -11,13 +11,13 @@ languagePcts: [55]
 topics: ["cm1", "cmsystem", "content-creation", "content-generation", "content-management", "content-management-system", "content-marketing", "content-platform", "percussion", "percussioncms"]
 stars: 10
 forks: 2
-openIssues: 22
-closedIssues: 3946
+openIssues: 20
+closedIssues: 3948
 watchers: 0
 contributors: 16
 recentReleases: 1
 createdAt: "2023-09-27T14:06:28Z"
-lastCommitAt: "2026-12-22T08:01:26Z"
+lastCommitAt: "2026-12-22T09:39:54Z"
 lastReleaseAt: "2026-11-30T19:43:52Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors"]

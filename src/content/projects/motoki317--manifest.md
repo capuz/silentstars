@@ -16,10 +16,10 @@ watchers: 0
 contributors: 4
 recentReleases: 0
 createdAt: "2023-04-07T10:50:06Z"
-lastCommitAt: "2026-12-20T00:08:10Z"
+lastCommitAt: "2026-12-22T09:54:08Z"
 status: "thriving"
 tags: []
-healthScore: 97
+healthScore: 98
 undervaluedScore: 76
 maintainers: ["moto-renovate[bot]", "motoki317"]
 openGraphImageUrl: "https://opengraph.githubassets.com/351a3a00a068300054cea04d664ebb7b12c2e0c748645ea511a1c0891c49a0d5/motoki317/manifest"

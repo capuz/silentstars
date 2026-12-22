@@ -17,11 +17,11 @@ watchers: 1
 contributors: 1
 recentReleases: 10
 createdAt: "2026-10-26T11:29:30Z"
-lastCommitAt: "2026-12-17T17:22:33Z"
+lastCommitAt: "2026-12-22T09:58:47Z"
 lastReleaseAt: "2026-11-24T20:45:57Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 87
+healthScore: 90
 undervaluedScore: 47
 maintainers: ["lukyrys"]
 openGraphImageUrl: "https://opengraph.githubassets.com/0db243df459641e957948a3151eff5029e20b3a37e77860ea1c6516cca2546e3/nks-hub/textida"
@@ -35,7 +35,9 @@ postedAt: "2026-12-18T00:35:28.732Z"
 
 **Languages:** English · [Čeština](https://github.com/nks-hub/textida/blob/HEAD/README.cs.md) · [Slovenčina](https://github.com/nks-hub/textida/blob/HEAD/README.sk.md) · [Deutsch](https://github.com/nks-hub/textida/blob/HEAD/README.de.md)
 
-[Reading with the headings panel](https://github.com/nks-hub/textida/blob/HEAD/assets/screenshots/markdown-reading.png) · [Markdown source](https://github.com/nks-hub/textida/blob/HEAD/assets/screenshots/markdown-source.png)
+[Narrow window](https://github.com/nks-hub/textida/blob/HEAD/assets/screenshots/markdown-narrow.png) · [Search results](https://github.com/nks-hub/textida/blob/HEAD/assets/screenshots/search-results.png) · [Git changes](https://github.com/nks-hub/textida/blob/HEAD/assets/screenshots/git-changes.png) · [Symbols](https://github.com/nks-hub/textida/blob/HEAD/assets/screenshots/symbols.png)
+
+*Windows development build · 803b1638*
 
 [Product website](https://textida.nks-hub.cz/en/) · [Guides](https://textida.nks-hub.cz/en/wiki/guides) · [Screenshots](https://textida.nks-hub.cz/en/wiki/screenshots) · [NKS Hub project page](https://nks-hub.cz/en/reference/repo-textida)
 

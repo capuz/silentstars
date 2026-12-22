@@ -12,7 +12,7 @@ topics: ["backlog", "nulab-backlog", "backlog-client", "backlog-api"]
 stars: 5
 forks: 2
 openIssues: 7
-closedIssues: 385
+closedIssues: 386
 watchers: 0
 contributors: 5
 recentReleases: 0

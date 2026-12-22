@@ -11,7 +11,7 @@ languagePcts: [91]
 topics: ["ai-agents", "antigravity", "claude", "code-review", "codex", "coding-agent", "devtools", "github-automation", "github-bot", "mistral"]
 stars: 61
 forks: 19
-openIssues: 28
+openIssues: 29
 closedIssues: 1838
 watchers: 1
 contributors: 12
