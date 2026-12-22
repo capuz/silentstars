@@ -5,9 +5,9 @@ description: "Prevent Windows from sleeping with silent mouse and keyboard simul
 readmeQualityOk: true
 url: "https://github.com/opn-build/OpenAlive"
 homepage: "https://opn-build.github.io/"
-language: "Go"
-languages: ["Go"]
-languagePcts: [93]
+language: "C++"
+languages: ["C++"]
+languagePcts: [77]
 topics: ["anti-idle", "desktop-app", "golang", "keep-awake", "mouse-simulation", "system-tray", "windows", "keypress", "open-source"]
 stars: 3
 forks: 0
@@ -15,14 +15,14 @@ openIssues: 0
 closedIssues: 0
 watchers: 0
 contributors: 2
-recentReleases: 0
+recentReleases: 1
 createdAt: "2026-05-30T02:07:49Z"
-lastCommitAt: "2026-07-07T03:41:27Z"
-lastReleaseAt: "2026-07-02T19:50:26Z"
-status: "quiet"
-tags: ["solo_builder"]
-healthScore: 44
-undervaluedScore: 17
+lastCommitAt: "2026-12-22T01:47:18Z"
+lastReleaseAt: "2026-12-22T01:22:07Z"
+status: "thriving"
+tags: ["solo_builder", "hidden_gem"]
+healthScore: 56
+undervaluedScore: 41
 maintainers: ["opn-build"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1253973587/b9b71b37-48f0-43f4-bc50-9e74c2723c86"
 postedAt: "2026-06-25T22:59:39.704Z"
@@ -36,7 +36,7 @@ postedAt: "2026-06-25T22:59:39.704Z"
 
 OpenAlive prevents your workstation from going idle by simulating subtle mouse movements and optional keystrokes at configurable intervals — so your status stays green and your screen stays on while you work.
 
-No installation of runtimes required. Single `.exe` — ~4 MB installer, ~6.5 MB installed, ~5–15 MB of RAM at idle.
+No installation of runtimes required. Single `.exe` — 2.2 MB installer, 0.4 MB portable program, about 3 MB of memory in the tray.
 
 ---
 

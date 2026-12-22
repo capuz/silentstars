@@ -11,7 +11,7 @@ languagePcts: [83]
 topics: ["design-tool", "open-source", "pixel-art", "pixel-art-editor", "react", "svg", "typescript", "animation", "aseprite-alternative", "browser"]
 stars: 24
 forks: 18
-openIssues: 59
+openIssues: 60
 closedIssues: 342
 watchers: 1
 contributors: 17

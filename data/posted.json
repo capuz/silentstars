@@ -3499,15 +3499,18 @@
     "communityPick": true
   },
   {
-    "repo": "xauth-ecosystem/xauth-pmmp",
-    "slug": "xauth-ecosystem--xauth-pmmp",
+    "repo": "newlandpe/xauth-pmmp",
+    "slug": "newlandpe--xauth-pmmp",
     "postedAt": "2026-12-14T20:04:36.504Z",
     "platforms": {
       "bsky": {
         "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4nqakhvls2h",
         "postedAt": "2026-12-14T20:04:36.504Z"
       }
-    }
+    },
+    "previousSlugs": [
+      "xauth-ecosystem--xauth-pmmp"
+    ]
   },
   {
     "repo": "agentrail-co/software-factory",

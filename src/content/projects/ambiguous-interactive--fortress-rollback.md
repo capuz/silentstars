@@ -21,7 +21,7 @@ lastReleaseAt: "2026-02-07T19:16:08Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 96
-undervaluedScore: 83
+undervaluedScore: 84
 maintainers: ["wallstop", "dependabot[bot]", "bot-auto-commit[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/7f39e58a6daafe052574b410234f5f8fa9e089794562d5ee9c43895922f3234c/Ambiguous-Interactive/fortress-rollback"
 postedAt: "2026-12-20T09:50:58.466Z"

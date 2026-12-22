@@ -17,11 +17,11 @@ watchers: 0
 contributors: 3
 recentReleases: 0
 createdAt: "2025-12-26T20:37:11Z"
-lastCommitAt: "2026-12-21T16:36:05Z"
+lastCommitAt: "2026-12-22T08:10:19Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 53
-undervaluedScore: 46
+healthScore: 58
+undervaluedScore: 54
 maintainers: ["wmydz1", "ohwola"]
 openGraphImageUrl: "https://opengraph.githubassets.com/3ab8a436a528ae00d84f658b988c130ea1088fd66a448203e887cd81f2dd6b49/bosbase/bosbase"
 promoted: true

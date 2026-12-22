@@ -17,10 +17,10 @@ watchers: 0
 contributors: 8
 recentReleases: 2
 createdAt: "2026-10-08T09:03:59Z"
-lastCommitAt: "2026-12-20T17:59:11Z"
+lastCommitAt: "2026-12-22T08:52:07Z"
 lastReleaseAt: "2026-12-04T07:04:43Z"
 status: "thriving"
-tags: ["solo_builder", "needs_contributors", "hidden_gem"]
+tags: ["needs_contributors", "hidden_gem"]
 healthScore: 86
 undervaluedScore: 58
 maintainers: ["LikC1606", "codex", "o06660o"]

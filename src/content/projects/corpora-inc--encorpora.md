@@ -9,13 +9,13 @@ languages: ["TypeScript"]
 languagePcts: [81]
 stars: 5
 forks: 3
-openIssues: 246
-closedIssues: 503
+openIssues: 250
+closedIssues: 506
 watchers: 2
 contributors: 6
 recentReleases: 0
 createdAt: "2024-11-10T17:05:23Z"
-lastCommitAt: "2026-12-21T19:29:51Z"
+lastCommitAt: "2026-12-22T08:46:52Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 93
@@ -27,21 +27,13 @@ postedAt: "2026-07-04T19:31:10.093Z"
 
 # encorpora
 
-**encorpora** (“on corpora”) is Corpora Inc’s monorepo. Products, packs, content,
-infrastructure and the marketing site all live here and ship from one trunk.
+The public repository of [Corpora Inc](https://corpora.inc): learning apps, the content they teach, and the sites that present them.
 
-Development is trunk-based: short-lived branch → PR → automated adversarial review →
-squash-merge to `main`. See [AGENTS.md](https://github.com/corpora-inc/encorpora/blob/HEAD/AGENTS.md) for the worker loop and the gates.
+## Live products
 
-## What's in here
-
-- **Corpán** (`corpan/`) — the language-learning app. Tauri (Rust) + React,
-  shipping on iOS, Android and desktop. 54 interface locales
-  (`corpan/corpan-app/public/locales/`) over a corpus of narrated, translated content.
-- **Corpán Packs** (`corpan/packs/`) — the pack system and the packs themselves:
-  games, readers, an on-device LLM tutor, a multiplayer city. Packs deploy
-  over-the-air on merge to `main` and are versioned against app floors.
-- **Dynawalla: Apprentice of Numbers** (`dynawalla/`, planned — not yet on `main`)
-  — the newest product: children's mathematics, grades 1–6 plus an introduction
-  to pre-algebra, set in an ancient-futurist world of astrolabes, gears and
-  mechanical computers.
+| Product | What it is | Where | Source |
+|---|---|---|---|
+| AMP Mathematics | Adaptive math practice, counting to precalculus | [Web](https://amp.corpora.inc) | [`amp/`](https://github.com/corpora-inc/encorpora/blob/HEAD/amp/README.md) |
+| Corpán | Language learning with downloadable packs | [iOS](https://apps.apple.com/gb/app/corp%C3%A1n/id6746082061), [Android](https://play.google.com/store/apps/details?id=com.corpora.corpan) | [`corpan/`](https://github.com/corpora-inc/encorpora/blob/HEAD/corpan/) |
+| Dynawalla | Arcade games in which the arithmetic is the mechanic | [Android](https://play.google.com/store/apps/details?id=inc.corpora.dynawalla) | [`dynawalla/`](https://github.com/corpora-inc/encorpora/blob/HEAD/dynawalla/docs/README.md) |
+| Homeschool Offline | A private homeschool journal and calendar | [Android](https://play.google.com/store/apps/details?id=com.corpora.homeschool) | [`homeschool-offline/`](https://github.com/corpora-inc/encorpora/blob/HEAD/homeschool-offline/README.md) |

@@ -17,7 +17,7 @@ watchers: 2
 contributors: 1
 recentReleases: 0
 createdAt: "2026-03-17T19:30:33Z"
-lastCommitAt: "2026-12-20T19:25:07Z"
+lastCommitAt: "2026-12-21T21:28:24Z"
 lastReleaseAt: "2026-09-03T17:54:22Z"
 status: "thriving"
 tags: ["solo_builder"]
@@ -27,6 +27,7 @@ maintainers: ["Heisenberg7312"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1184637505/81e162c7-8b15-4dd3-9c0f-d3c496734ab4"
 discussionCount: 2
 promoted: true
+postedAt: "2026-12-21T20:00:09.201Z"
 ---
 
 XCX is a statically typed language for backend services and command-line tools.

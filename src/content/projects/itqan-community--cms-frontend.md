@@ -19,7 +19,7 @@ lastCommitAt: "2026-12-20T20:30:18Z"
 lastReleaseAt: "2026-06-22T13:06:06Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "fork_magnet"]
-healthScore: 99
+healthScore: 98
 undervaluedScore: 79
 maintainers: ["hassaanalansary"]
 openGraphImageUrl: "https://opengraph.githubassets.com/18f0bfe4e252bf01413f25f55045c2c1c8aff1d8d6174c7eaa0e4e4c3c451a0a/Itqan-community/cms-frontend"

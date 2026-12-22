@@ -10,7 +10,7 @@ languages: ["TypeScript"]
 languagePcts: [99]
 topics: ["brand-monitoring", "f5bot-alternative", "gummysearch-alternative", "lead-generation", "open-source", "reddit", "reddit-marketing", "reddit-monitoring", "self-hosted", "social-listening"]
 stars: 204
-forks: 7
+forks: 8
 openIssues: 1
 closedIssues: 0
 watchers: 1

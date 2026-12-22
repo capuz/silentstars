@@ -9,7 +9,7 @@ languages: ["Go"]
 languagePcts: [94]
 stars: 8
 forks: 14
-openIssues: 72
+openIssues: 74
 closedIssues: 165
 watchers: 1
 contributors: 89

@@ -15,7 +15,7 @@ watchers: 1
 contributors: 2
 recentReleases: 0
 createdAt: "2021-09-03T18:45:03Z"
-lastCommitAt: "2026-12-21T14:43:26Z"
+lastCommitAt: "2026-12-22T03:45:28Z"
 lastReleaseAt: "2026-05-04T16:57:41Z"
 status: "thriving"
 tags: ["solo_builder", "legacy_hero"]
@@ -28,13 +28,10 @@ postedAt: "2026-11-14T10:59:04.328Z"
 
 # QVideo: Qt framework for video cameras
 
-**QVideo** is a framework for integrating video cameras into Qt projects
-(PyQt6 or PyQt5; PySide6 is experimental) for scientific research.  It provides a unified, registration-based property
-system so that every camera backend is controlled through the same API.  Property
-trees, display widgets, and a digital video recorder are built on top of that
-abstraction and require no camera-specific code. Components plug together quickly
-and easily to create robust GUI-enabled machine-vision applications that "just work"
-out of the box. QVideo provides hassle-free support for high frame rates and extended
-bit depths, including pixel-accurate video recording with lossless compression.
-Optional Jupyter integration facilitates rapid prototyping. Web-enabled display and control
-supports remote interaction and collaboration.
+**QVideo** connects scientific cameras to Qt programs (PyQt6 or PyQt5; PySide6
+is experimental).  It shows live video, builds the controls of a camera from
+what the camera can do, filters the frames, records them without loss at high
+frame rates and bit depths, and draws the results of an analysis over them.  A
+program that is written for one camera runs with any other.  QVideo also works
+in a Jupyter notebook, and can show the video and the controls in a web
+browser.

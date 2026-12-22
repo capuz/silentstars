@@ -9,7 +9,7 @@ language: "Ruby"
 languages: ["Ruby", "C"]
 languagePcts: [61, 34]
 topics: ["compiler", "linux", "llvm", "programming-language", "self-hosted", "systems-programming", "windows", "freebsd", "macos", "ai"]
-stars: 31
+stars: 33
 forks: 1
 openIssues: 0
 closedIssues: 0
@@ -17,61 +17,27 @@ watchers: 0
 contributors: 1
 recentReleases: 10
 createdAt: "2026-12-01T02:56:35Z"
-lastCommitAt: "2026-12-21T11:35:06Z"
+lastCommitAt: "2026-12-22T05:02:14Z"
 lastReleaseAt: "2026-12-20T21:18:07Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 90
-undervaluedScore: 44
+undervaluedScore: 43
 maintainers: ["buntatoes"]
-openGraphImageUrl: "https://opengraph.githubassets.com/20cc9d7e418c3cb253993cf8e5a78ebb91920ce73558610d8fe4b8ad2c98a6ff/hlangdev/h-lang"
+openGraphImageUrl: "https://opengraph.githubassets.com/65579f987002c9a2fc6986b5eccf40936e9baaa45610ad1369f96cf6b218e9bd/hlangdev/h-lang"
 discussionCount: 0
 postedAt: "2026-12-11T02:38:24.581Z"
 ---
 
-# H (`.hln`)
+[h-lang.dev](https://h-lang.dev)
+| [Docs](https://github.com/hlangdev/h-lang/blob/HEAD/wiki/Home.md)
+| [Spec](https://github.com/hlangdev/h-lang/blob/HEAD/SPEC.md)
+| [Changelog](https://github.com/hlangdev/h-lang/blob/HEAD/CHANGELOG.md)
+| [Benchmarks](https://github.com/hlangdev/h-lang/blob/HEAD/BENCHMARKS.md)
+| [Contributing](https://github.com/hlangdev/h-lang/blob/HEAD/CONTRIBUTING.md)
 
-The **H** programming language ([h-lang.dev](https://h-lang.dev)). `h-lang` is the name of this repository.
+`h-lang` is the repository for the **H** programming language (`.hln`).
 
-H is a statically typed language that compiles ahead of time to native code through LLVM or C (`--backend c`). It uses Ruby-style block syntax, enforces compile-time `nil` checking, and combines default garbage collection with opt-in `@[nogc]`, scoped arena, `--no-gc`, and `--freestanding` modes.
-
-## Example
-
-```ruby
-struct Vec2
-  x: F64
-  y: F64
-
-  @[nogc]
-  def +(other: Vec2) -> Vec2
-    Vec2.new(@x + other.x, @y + other.y)
-  end
-
-  @[nogc]
-  def length_sq() -> F64
-    @x * @x + @y * @y
-  end
-end
-
-def find_label(id: I32) -> String?
-  if id == 1
-    return "player"
-  end
-  nil
-end
-
-def main() -> I32
-  pos = Vec2.new(3.0, 4.0) + Vec2.new(1.0, -1.0)
-  label = find_label(1) ?? "unknown"
-
-  total = 0
-  for i in 1..=5
-    total += i
-  end
-
-  puts("#{label}: pos=(#{pos.x}, #{pos.y}) len2=#{pos.length_sq} sum=#{total}")
-  0
-end
-```
-
-Run it with `hlc run sample.hln` (output: `player: pos=(4, 3) len2=25 sum=15`).
+## Key Features of H
+- **H is relatively stable now**
+- **Readable syntax:** `def ... end` blocks, `for ...

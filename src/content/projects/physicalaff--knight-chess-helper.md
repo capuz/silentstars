@@ -22,7 +22,7 @@ lastReleaseAt: "2026-07-06T22:37:18Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem"]
 healthScore: 50
-undervaluedScore: 42
+undervaluedScore: 43
 maintainers: ["physicalaff", "codex"]
 openGraphImageUrl: "https://opengraph.githubassets.com/05662b915f4cf50ea2e967fbd5e8df6495e365b7e5bbc3c3ee47fb1fb1c24946/physicalaff/Knight-Chess-Helper"
 discussionCount: 6

@@ -7,17 +7,17 @@ url: "https://github.com/learn-ukrainian/learn-ukrainian.github.io"
 homepage: "https://learn-ukrainian.github.io"
 language: "Python"
 languages: ["Python", "MDX"]
-languagePcts: [65, 27]
+languagePcts: [67, 24]
 topics: ["cefr", "education", "language-learning", "open-source", "ukrainian", "ukrainian-state-standard-2024"]
 stars: 12
 forks: 5
-openIssues: 110
-closedIssues: 4740
+openIssues: 117
+closedIssues: 4742
 watchers: 0
 contributors: 6
 recentReleases: 2
 createdAt: "2025-12-21T16:34:27Z"
-lastCommitAt: "2026-12-21T19:26:36Z"
+lastCommitAt: "2026-12-22T01:58:38Z"
 lastReleaseAt: "2026-10-20T12:59:47Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]

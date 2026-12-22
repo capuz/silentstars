@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-21T17:22:20Z"
 lastReleaseAt: "2026-08-31T11:32:14Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "under_pressure"]
-healthScore: 80
+healthScore: 79
 undervaluedScore: 28
 maintainers: ["haoming-luo"]
 openGraphImageUrl: "https://opengraph.githubassets.com/1f0733d1922243f8e29429f100d26fe5252d5437797816178506deddca0f0f8a/haoming-luo/agentfem"

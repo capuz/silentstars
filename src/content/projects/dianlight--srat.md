@@ -12,12 +12,12 @@ topics: ["addons", "app", "custom-component", "home-assistant", "homeassistant"]
 stars: 11
 forks: 5
 openIssues: 13
-closedIssues: 364
+closedIssues: 365
 watchers: 1
 contributors: 7
 recentReleases: 0
 createdAt: "2024-12-09T07:25:50Z"
-lastCommitAt: "2026-12-21T12:08:06Z"
+lastCommitAt: "2026-12-22T08:12:27Z"
 lastReleaseAt: "2026-05-27T16:50:52Z"
 status: "thriving"
 tags: ["hidden_gem", "funded"]

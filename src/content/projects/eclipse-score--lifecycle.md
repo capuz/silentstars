@@ -10,7 +10,7 @@ languages: ["C++"]
 languagePcts: [71]
 stars: 9
 forks: 44
-openIssues: 181
+openIssues: 182
 closedIssues: 337
 watchers: 1
 contributors: 67

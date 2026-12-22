@@ -1,7 +1,7 @@
 ---
 repo: "zhexusun10/pi-n"
 name: "pi-n"
-description: "Powered by Pi. A local-first coding workbench with low harness tax. First-turn context in our GPT-6 Luna (max) test with “Hi” was 1.17k tokens in pi-n Direct vs. 18k in Codex. ChatGPT sign-in, Code Mode, and Rust scheduling for parallel Pi agents with Git handoffs."
+description: "Powered by Pi. A local-first coding workbench with 15X lower harness tax than Codex. ChatGPT sign-in, Code Mode, and deterministic Rust scheduling for parallel Pi agents."
 readmeQualityOk: true
 url: "https://github.com/zhexusun10/pi-n"
 language: "Rust"
@@ -16,14 +16,14 @@ watchers: 0
 contributors: 1
 recentReleases: 10
 createdAt: "2026-11-26T03:54:20Z"
-lastCommitAt: "2026-12-21T15:30:10Z"
+lastCommitAt: "2026-12-22T04:39:58Z"
 lastReleaseAt: "2026-11-29T16:04:17Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 90
 undervaluedScore: 64
 maintainers: []
-openGraphImageUrl: "https://opengraph.githubassets.com/2fa803efe75fabac9b4399931d649d91b301811ecad966dc20efa0d957753013/zhexusun10/pi-n"
+openGraphImageUrl: "https://opengraph.githubassets.com/a69f4fee81adcbbdea7a32d203d807cd6924f4d37acd377326802aee8f35efdd/zhexusun10/pi-n"
 promoted: true
 postedAt: "2026-12-18T00:35:23.272Z"
 ---

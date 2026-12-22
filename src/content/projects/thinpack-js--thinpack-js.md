@@ -5,32 +5,32 @@ description: "Node.js apps as one executable. Hello World on Linux x64: 2.2 MiB 
 readmeQualityOk: true
 url: "https://github.com/thinpack-js/thinpack.js"
 homepage: "https://thinpack.dev"
-language: "JavaScript"
-languages: ["JavaScript", "Rust"]
-languagePcts: [49, 49]
+language: "Rust"
+languages: ["Rust", "JavaScript"]
+languagePcts: [50, 48]
 topics: ["bundler", "executable", "nodejs", "quickjs", "rust", "single-file", "cli", "typescript", "vercel-pkg-alternative"]
-stars: 13
+stars: 14
 forks: 3
-openIssues: 5
-closedIssues: 187
+openIssues: 7
+closedIssues: 230
 watchers: 1
 contributors: 3
 recentReleases: 10
 createdAt: "2026-11-17T07:28:20Z"
-lastCommitAt: "2026-12-21T16:45:04Z"
+lastCommitAt: "2026-12-22T07:40:43Z"
 lastReleaseAt: "2026-12-17T10:45:55Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 99
-undervaluedScore: 61
+undervaluedScore: 60
 maintainers: ["0x5457", "dependabot[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/848b8a00b5df92d4f3197efc5e2f4f326fc38b715f2f99c931b82463e8ba1047/thinpack-js/thinpack.js"
+openGraphImageUrl: "https://opengraph.githubassets.com/0b9de1755417c067b09b189c72f721ea59002cbad5b395847a2d0604294181ff/thinpack-js/thinpack.js"
 discussionCount: 0
 promoted: true
 postedAt: "2026-11-27T16:38:49.629Z"
 ---
 
-On Linux x86_64, <code>tsc</code> packs to 4.62 MiB versus 109.6 MiB with Bun 1.4.4 <code>--compile</code>
+On Linux x86_64, <code>tsc</code> packs to 5.05 MiB versus 109.6 MiB with Bun 1.4.4 <code>--compile</code>
   and 149.7 MiB with Node.js 26.12.0 SEA — about 24× and 32× smaller — while preserving per-file
   ESM/CJS and <code>import.meta</code> semantics. Startup and memory are lower than Node.js;
   compute-heavy JavaScript is slower (QuickJS, no JIT). Thinpack ships pure-JS/TS CLIs and developer

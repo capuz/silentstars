@@ -16,11 +16,11 @@ watchers: 27
 contributors: 1
 recentReleases: 7
 createdAt: "2026-03-23T12:59:26Z"
-lastCommitAt: "2026-12-19T08:15:18Z"
+lastCommitAt: "2026-12-22T03:06:13Z"
 lastReleaseAt: "2026-12-14T06:34:43Z"
 status: "thriving"
 tags: ["solo_builder", "release_machine"]
-healthScore: 82
+healthScore: 83
 undervaluedScore: 30
 maintainers: ["JhuoW"]
 openGraphImageUrl: "https://opengraph.githubassets.com/56dc376c9b2de62cdf7910bc4cca4b81b27ebb7aeb7c07e991174993c0b7b1ce/JhuoW/OpenMathpix"
@@ -36,4 +36,4 @@ Free and open source · Runs fully offline · Fast and accurate
 - 🚀 **New: we have released [screen2tex](https://huggingface.co/wei2hu0/screen2tex-student-104m),
   a brand-new formula recognition model for screenshots that is more powerful and faster.** It is
   already built into OpenMathpix as the default model. See the
-  [Technical Report](https://github.com/JhuoW/OpenMathpix/blob/HEAD/TR/technical_report.pdf) for model details.
+  [Technical Report](https://arxiv.org/abs/2612.32425) for model details.

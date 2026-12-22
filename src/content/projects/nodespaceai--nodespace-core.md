@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-18T07:27:26Z"
 lastReleaseAt: "2026-08-24T12:46:29Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 99
+healthScore: 98
 undervaluedScore: 84
 maintainers: ["malibio", "mstomar125"]
 openGraphImageUrl: "https://opengraph.githubassets.com/54f1e5c311a6f9a1f32dc9ed871f3254aeaf089d849c75fc9e4ee1ecf74a1b2c/NodeSpaceAI/nodespace-core"
