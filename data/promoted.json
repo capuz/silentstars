@@ -198,5 +198,9 @@
   {
     "repo": "mikrotik-mcp/mikrotik-mcp",
     "until": "2027-01-21"
+  },
+  {
+    "repo": "NikiTea/vpn-builder",
+    "until": "2027-01-21"
   }
 ]
