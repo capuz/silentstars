@@ -218,5 +218,9 @@
   {
     "repo": "DamienDrash/iphone-mcp",
     "until": "2027-01-21"
+  },
+  {
+    "repo": "DamienDrash/404me",
+    "until": "2027-01-21"
   }
 ]
