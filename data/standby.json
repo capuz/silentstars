@@ -106,5 +106,11 @@
     "issue": 196,
     "since": "2026-12-19",
     "until": "2027-03-19"
+  },
+  {
+    "repo": "DamienDrash/becomio",
+    "issue": 209,
+    "since": "2026-12-22",
+    "until": "2027-03-22"
   }
 ]
