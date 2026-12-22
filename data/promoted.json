@@ -210,5 +210,9 @@
   {
     "repo": "DamienDrash/ferris-idea",
     "until": "2027-01-21"
+  },
+  {
+    "repo": "DamienDrash/sayglyph",
+    "until": "2027-01-21"
   }
 ]
