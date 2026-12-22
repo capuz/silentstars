@@ -16,9 +16,9 @@ watchers: 4
 contributors: 25
 recentReleases: 0
 createdAt: "2023-11-30T11:30:20Z"
-lastCommitAt: "2026-12-22T11:50:47Z"
+lastCommitAt: "2026-12-22T14:21:15Z"
 status: "thriving"
-tags: ["fork_magnet"]
+tags: ["solo_builder", "fork_magnet"]
 healthScore: 100
 undervaluedScore: 94
 maintainers: ["Samuelfaure", "jbfeldis"]

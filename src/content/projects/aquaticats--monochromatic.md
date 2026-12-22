@@ -4,26 +4,26 @@ name: "Monochromatic"
 description: "TypeScript and Rust monorepo: Claude Code and Pi coding-agent plugins, a minimal MCP stdio server framework, custom oxlint plugins and a pluggable Rust linter, policy-aware git tooling, core TS libraries, Wayland desktop apps (GTK4 file manager, Slint terminal, true-peak music player), OpenTofu infra automation, and a personal site."
 readmeQualityOk: true
 url: "https://github.com/Aquaticats/Monochromatic"
-language: "HTML"
-languages: ["HTML", "Rust", "TypeScript"]
-languagePcts: [33, 33, 26]
+language: "Rust"
+languages: ["Rust", "HTML", "TypeScript"]
+languagePcts: [34, 33, 26]
 topics: ["ai-agents", "claude-code", "developer-tools", "linter", "mcp", "mise", "monorepo", "oxlint", "pnpm", "wayland"]
 stars: 7
 forks: 5
-openIssues: 813
-closedIssues: 6335
+openIssues: 827
+closedIssues: 6345
 watchers: 1
 contributors: 5
 recentReleases: 0
 createdAt: "2023-10-26T09:53:10Z"
-lastCommitAt: "2026-12-22T12:57:57Z"
+lastCommitAt: "2026-12-22T20:03:33Z"
 lastReleaseAt: "2026-05-17T22:06:10Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "fork_magnet"]
 healthScore: 97
 undervaluedScore: 85
-maintainers: ["Aquaticat", "github-actions[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/3065ce6ee5c7a1c7052bcaa19619c3cb4cfe3da1ed5b43e5fd48ed2f3b4dc87d/Aquaticats/Monochromatic"
+maintainers: ["Aquaticat"]
+openGraphImageUrl: "https://opengraph.githubassets.com/4b8bb835a277757ce548be151052c553496c0ce66177979981e6f273a8802a31/Aquaticats/Monochromatic"
 discussionCount: 0
 postedAt: "2026-11-05T11:34:14.162Z"
 ---

@@ -7,7 +7,7 @@ url: "https://github.com/jenssenc/Zelo"
 homepage: "https://jinpen-g.github.io/Zelo-website/"
 language: "TypeScript"
 languages: ["TypeScript"]
-languagePcts: [74]
+languagePcts: [81]
 topics: ["ai-agents", "mcp", "multi-tenant", "nestjs", "plugin-system", "react", "saas", "typescript", "admin-dashboard", "ai-native"]
 stars: 45
 forks: 11
@@ -17,19 +17,19 @@ watchers: 0
 contributors: 3
 recentReleases: 7
 createdAt: "2026-08-12T17:37:46Z"
-lastCommitAt: "2026-12-08T02:17:11Z"
+lastCommitAt: "2026-12-22T16:39:57Z"
 lastReleaseAt: "2026-11-27T16:22:22Z"
-status: "quiet"
-tags: ["needs_contributors", "hidden_gem", "release_machine"]
-healthScore: 73
+status: "thriving"
+tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine"]
+healthScore: 79
 undervaluedScore: 37
-maintainers: ["jenssenc"]
+maintainers: []
 openGraphImageUrl: "https://opengraph.githubassets.com/873c83c1338edfb66827fa559c51667def49109828051b95a1d8cf60f37f8270/jenssenc/Zelo"
 discussionCount: 3
 postedAt: "2026-11-30T12:50:21.420Z"
 ---
 
-# Zelo
+# Tandem
 
 **Open-source, Agent-first multi-tenant Business OS foundation for autonomous Business Cores.**
 
@@ -37,9 +37,9 @@ postedAt: "2026-11-30T12:50:21.420Z"
 
 ---
 
-Foundation models solve general reasoning; **Zelo** solves how reasoning executes safely inside real enterprise operations.
+Foundation models solve general reasoning; **Tandem** solves how reasoning executes safely inside real enterprise operations.
 
-Zelo provides an industry-agnostic multi-tenant kernel (identity, org RBAC, cross-Core object references, transactional events, Model Gateway, and shared UI shell) onto which vertical domains—Rental, CRM, Multimodal/TMS, Ticketing, or custom packages—mount as isolated **Business Cores**. Every installed Core acts simultaneously as:
+Tandem provides an industry-agnostic multi-tenant kernel (identity, org RBAC, cross-Core object references, transactional events, Model Gateway, and shared UI shell) onto which vertical domains—Rental, CRM, Multimodal/TMS, Ticketing, or custom packages—mount as isolated **Business Cores**. Every installed Core acts simultaneously as:
 
 1. **A structured capability pack for Agents** — exposing typed `read / simulate / draft / commit` capabilities, mandatory domain checkpoints, and versioned proposal targets under enterprise-governed templates.
 2. **A complete operational GUI for humans** — mounted in the same unified shell beneath the Agent Workbench for supervision, approval, manual takeover, or zero-AI operation without re-login.

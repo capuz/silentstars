@@ -15,12 +15,12 @@ watchers: 3
 contributors: 42
 recentReleases: 0
 createdAt: "2020-10-29T17:48:52Z"
-lastCommitAt: "2026-12-21T15:16:41Z"
+lastCommitAt: "2026-12-22T14:27:40Z"
 status: "thriving"
 tags: ["legacy_hero", "fork_magnet"]
 healthScore: 79
 undervaluedScore: 84
-maintainers: ["leeanjellamacabuhay", "egernug", "dependabot[bot]"]
+maintainers: ["leeanjellamacabuhay", "egernug", "toine-at-est"]
 openGraphImageUrl: "https://opengraph.githubassets.com/d0b45152e762da669654e2d0b2218470c44775704bbe38a0d777d16936a7ca9a/onap/cps"
 postedAt: "2026-12-21T11:14:51.259Z"
 ---

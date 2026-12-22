@@ -7,7 +7,7 @@ url: "https://github.com/Hugo0/voiceio"
 homepage: "https://voiceio.dev"
 language: "Python"
 languages: ["Python"]
-languagePcts: [84]
+languagePcts: [85]
 topics: ["asr", "dictation", "gnome", "ibus", "linux", "offline", "parakeet", "privacy", "python", "speech-to-text"]
 stars: 40
 forks: 6
@@ -17,7 +17,7 @@ watchers: 0
 contributors: 4
 recentReleases: 0
 createdAt: "2026-03-08T18:29:10Z"
-lastCommitAt: "2026-12-22T06:13:03Z"
+lastCommitAt: "2026-12-22T20:16:48Z"
 lastReleaseAt: "2026-04-08T20:44:43Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]

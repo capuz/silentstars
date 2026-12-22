@@ -7,50 +7,35 @@ url: "https://github.com/thinpack-js/thinpack.js"
 homepage: "https://thinpack.dev"
 language: "Rust"
 languages: ["Rust", "JavaScript"]
-languagePcts: [50, 48]
+languagePcts: [52, 46]
 topics: ["bundler", "executable", "nodejs", "quickjs", "rust", "single-file", "cli", "typescript", "vercel-pkg-alternative"]
-stars: 17
-forks: 3
-openIssues: 1
-closedIssues: 261
+stars: 30
+forks: 4
+openIssues: 0
+closedIssues: 262
 watchers: 1
 contributors: 3
 recentReleases: 10
 createdAt: "2026-11-17T07:28:20Z"
-lastCommitAt: "2026-12-22T12:53:19Z"
+lastCommitAt: "2026-12-22T18:00:28Z"
 lastReleaseAt: "2026-12-17T10:45:55Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 100
-undervaluedScore: 58
+undervaluedScore: 51
 maintainers: ["0x5457", "dependabot[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/219956b931ef8909d65d236f72f87fb451e0c6baba8ba6e5e2e40753c1d26a77/thinpack-js/thinpack.js"
+openGraphImageUrl: "https://opengraph.githubassets.com/63ccb248bd08dba9ab0d8072fbf327b278f35a5c589713fb42a7e8f1004c94e5/thinpack-js/thinpack.js"
 discussionCount: 0
 promoted: true
 postedAt: "2026-11-27T16:38:49.629Z"
 ---
 
-On Linux x86_64, <code>tsc</code> packs to 5.05 MiB versus 109.6 MiB with Bun 1.4.4 <code>--compile</code>
-  and 149.7 MiB with Node.js 26.12.0 SEA — about 24× and 32× smaller — while preserving per-file
-  ESM/CJS and <code>import.meta</code> semantics. Startup and memory are lower than Node.js;
-  compute-heavy JavaScript is slower (QuickJS, no JIT). Thinpack ships pure-JS/TS CLIs and developer
-  tools; it is <b>not</b> a drop-in Node.js replacement.
+Powered by QuickJS-NG with link-time standard library tree-shaking and on-demand engines.
+  Built for shipping pure-JS/TS CLIs and developer tools — <b>not</b> a drop-in Node.js replacement.
 
-## Quick start
+## Why Thinpack
 
-On macOS or Linux, run this in a new directory:
-
-```sh
-curl -fsSL https://raw.githubusercontent.com/thinpack-js/thinpack.js/main/scripts/install.sh | sh
-printf '%s\n' 'console.log("Hello from Thinpack!")' > hello.js
-"$HOME/.local/bin/thinpack" pack hello.js -o hello
-./hello
-```
-
-On Windows x64, extract the [matching release archive](https://github.com/thinpack-js/thinpack.js/releases/latest), then run this in the extracted directory:
-
-```powershell
-'console.log("Hello from Thinpack!")' | Set-Content -Encoding Ascii hello.js
-.\thinpack.exe pack hello.js -o hello.exe
-.\hello.exe
-```
+- **On-demand Node.js stdlib linking:** Static analysis (`oxc`) traces your module graph and computes the exact capability set your app uses. Using the shipped [link kit](https://github.com/thinpack-js/thinpack.js/blob/HEAD/docs/link-kit.md) and bundled `lld`, `thinpack pack` links *only* those built-in modules (`fs`, `crypto`, `http`, `tls`, `zlib`, `sqlite`, `worker_threads`, …) into a tailored runtime — no Rust or Cargo toolchain needed.
+- **Zero-cost heavy engines (`WebAssembly`, SWC, `fetch`):**
+  - **WebAssembly (WAMR 2.4.6):** Never linked into the base runtime. The WAMR shared library is embedded in the payload and loaded dynamically *only* when your app references `WebAssembly` (or `--with wasm`), adding 0 bytes to apps that don't use Wasm *(unsupported on static musl)*.
+  - **TypeScript stripping (SWC):** `.ts`/`.mts`/`.cts` types are stripped at pack time; runtime SWC stays out of the executable unless your code uses `module.stripTypeScriptTypes`.

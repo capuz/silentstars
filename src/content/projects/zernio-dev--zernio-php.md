@@ -15,7 +15,7 @@ watchers: 0
 contributors: 5
 recentReleases: 0
 createdAt: "2026-02-03T16:15:37Z"
-lastCommitAt: "2026-12-22T12:54:56Z"
+lastCommitAt: "2026-12-22T20:15:21Z"
 lastReleaseAt: "2026-02-09T12:28:09Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
@@ -28,8 +28,9 @@ postedAt: "2026-12-09T17:23:28.094Z"
 
 # Zernio
 
-Marketing infrastructure for agents: posting, DMs and comments inbox, ads,
-analytics, SMS/WhatsApp/calls and conversions, through one API and MCP.
+Marketing infrastructure for products and agents: posting, DMs and comments inbox,
+ads, analytics, white-label creator campaigns, SMS/WhatsApp/calls and conversions,
+through one API and MCP.
 
 API reference for Zernio. Authenticate with a Bearer API key, or with an
 OAuth 2.1 access token when your app acts on another Zernio user's workspace
@@ -44,8 +45,3 @@ existing versions keep working. Deprecated operations are marked
 
 Errors: every 4xx/5xx response is application/json with a machine-readable
 'code' and a human-readable 'error' message (see the ErrorResponse schema).
-
-Gates that run before an operation: 402 'PAYMENT_REQUIRED' while the
-account is paused, 402 'workspace_billing_required' on a write by an API
-key or OAuth token in a workspace with no billing set up, and 403
-'insufficient_permissions' when the key, OAuth grant or member may not do it.

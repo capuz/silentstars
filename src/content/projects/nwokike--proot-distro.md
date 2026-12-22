@@ -10,7 +10,7 @@ languages: ["Python"]
 languagePcts: [100]
 topics: ["alpine", "android", "debian", "docker", "flet", "flutter", "linux", "linux-on-android", "oci", "proot"]
 stars: 11
-forks: 3
+forks: 4
 openIssues: 1
 closedIssues: 0
 watchers: 1
@@ -22,7 +22,7 @@ lastReleaseAt: "2026-12-19T20:49:37Z"
 status: "thriving"
 tags: ["solo_builder", "release_machine"]
 healthScore: 78
-undervaluedScore: 46
+undervaluedScore: 47
 maintainers: ["Nwokike"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1422148008/22be78cb-7bcf-445a-8bbe-347f2b38e939"
 promoted: true

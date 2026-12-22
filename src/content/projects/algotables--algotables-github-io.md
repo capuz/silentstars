@@ -17,7 +17,7 @@ watchers: 1
 contributors: 3
 recentReleases: 0
 createdAt: "2022-05-20T22:00:21Z"
-lastCommitAt: "2026-12-22T11:47:28Z"
+lastCommitAt: "2026-12-22T19:38:16Z"
 status: "thriving"
 tags: ["solo_builder"]
 healthScore: 90
@@ -40,5 +40,4 @@ No accounts, no ads, no tracking beyond basic analytics. Every number is compute
 - **Stake**: every account that proposed a block, with its blocks against what its stake predicts, plus staking pools and liquid staking.
 - **Tokens** and **Apps**: activity per asset and per project, with daily charts and window tables.
 - **Accounts**: look up any address for balances, tokens, block proposals, Folks Finance loans, Haystack staking, Tardly lottery entries and the liquidity pools they are in, read live in your browser.
-- **Flows**: where ALGO and USDC moved, by window.
-- **Compare**: post-quantum status, cost and time to final on Algorand next to Bitcoin, Ethereum and Solana, and what banks and apps charge to send money abroad.
+- **Flows**: where ALGO and USDC moved, by window. **Other tokens** (`collect/tokenflows.mjs`, state `tokenflows.json.gz`, page `/flows/other/`): transfers worth 100,000 ALGO or more of tokens with 100,000 ALGO or more of pool depth, one indexer query a token about hourly.

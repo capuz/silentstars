@@ -9,7 +9,7 @@ language: "Shell"
 languages: ["Shell", "Python"]
 languagePcts: [68, 32]
 stars: 73
-forks: 178
+forks: 179
 openIssues: 1
 closedIssues: 1
 watchers: 1
@@ -20,7 +20,7 @@ lastCommitAt: "2026-11-17T01:26:14Z"
 lastReleaseAt: "2026-09-11T03:22:30Z"
 status: "quiet"
 tags: ["solo_builder", "hidden_gem", "fork_magnet"]
-healthScore: 71
+healthScore: 70
 undervaluedScore: 57
 maintainers: ["SN-Abdullah-Al-Noman", "AlfCraft07"]
 openGraphImageUrl: "https://opengraph.githubassets.com/03332022e3d0be5a9c84aa89a2f2670d6c26c0a6b833b202e72dc569fb24494a/SN-Abdullah-Al-Noman/QuantumROM"

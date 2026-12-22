@@ -24,7 +24,7 @@ tags: ["release_machine"]
 healthScore: 94
 undervaluedScore: 32
 maintainers: ["madebyzan", "dependabot[bot]", "ahmedrowaihi"]
-openGraphImageUrl: "https://opengraph.githubassets.com/89ce320fd76e22759b2bc149b1f79cf5b0723eb95d222e67273f781764bed0f2/madebyzan/knovum"
+openGraphImageUrl: "https://opengraph.githubassets.com/27e74e85e9ca64e0e16b2ee5aa17645648193bc1db52ff2f0efb38465f405244/madebyzan/knovum"
 discussionCount: 0
 promoted: true
 postedAt: "2026-12-08T13:56:01.458Z"

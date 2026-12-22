@@ -4,7 +4,7 @@ name: "xauth-pmmp"
 description: "A simple, secure, and extensible authentication plugin for PocketMine-MP, modernized for 2FA integration. Forked from LuthMC's XAuth."
 readmeQualityOk: true
 url: "https://github.com/newlandpe/xauth-pmmp"
-homepage: "https://xauth.fyennyi.pp.ua/"
+homepage: "https://newlandpe.github.io/docs/xauth/clients/pmmp/"
 language: "PHP"
 languages: ["PHP"]
 languagePcts: [100]
@@ -17,13 +17,13 @@ watchers: 0
 contributors: 7
 recentReleases: 0
 createdAt: "2025-07-30T16:46:08Z"
-lastCommitAt: "2026-12-22T00:09:43Z"
+lastCommitAt: "2026-12-22T13:26:37Z"
 status: "thriving"
 tags: ["hidden_gem"]
 healthScore: 89
 undervaluedScore: 80
 maintainers: ["ChernegaSergiy", "ChernegaVitaliy", "claude"]
-openGraphImageUrl: "https://opengraph.githubassets.com/8a2b397925846ff54b614e0dbbb6be5c50945b2526e1a8d563aeee3bb3a1cd12/newlandpe/xauth-pmmp"
+openGraphImageUrl: "https://opengraph.githubassets.com/8ad772c41132118f40fb14a2636b099ae3d3187dde8b7154f8ce3f37a076a61f/newlandpe/xauth-pmmp"
 postedAt: "2026-12-14T20:04:36.504Z"
 ---
 

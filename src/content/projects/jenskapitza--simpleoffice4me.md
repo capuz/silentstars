@@ -6,7 +6,7 @@ readmeQualityOk: true
 url: "https://github.com/JensKapitza/SimpleOffice4Me"
 language: "Python"
 languages: ["Python"]
-languagePcts: [72]
+languagePcts: [74]
 stars: 5
 forks: 0
 openIssues: 51
@@ -15,7 +15,7 @@ watchers: 1
 contributors: 2
 recentReleases: 7
 createdAt: "2021-05-17T22:00:40Z"
-lastCommitAt: "2026-12-22T05:40:20Z"
+lastCommitAt: "2026-12-22T20:10:20Z"
 lastReleaseAt: "2026-12-21T23:55:22Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "legacy_hero", "funded", "release_machine", "under_pressure"]

@@ -9,20 +9,20 @@ language: "Rust"
 languages: ["Rust", "TypeScript"]
 languagePcts: [72, 20]
 topics: ["airpods", "battery-history", "battery-level", "battery-monitor", "bluetooth", "bluetooth-battery", "bluetooth-le", "gamepad", "keychron", "low-battery-alert"]
-stars: 20
-forks: 1
+stars: 24
+forks: 2
 openIssues: 0
-closedIssues: 0
+closedIssues: 1
 watchers: 0
 contributors: 1
-recentReleases: 5
+recentReleases: 6
 createdAt: "2026-12-20T14:59:26Z"
-lastCommitAt: "2026-12-22T06:51:50Z"
-lastReleaseAt: "2026-12-22T01:06:00Z"
+lastCommitAt: "2026-12-22T20:06:41Z"
+lastReleaseAt: "2026-12-22T18:35:33Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 80
-undervaluedScore: 47
+undervaluedScore: 53
 maintainers: ["BigTiger12688"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1504490935/d5e8ba2d-078b-48a6-90b3-6a2d3d66298f"
 discussionCount: 2

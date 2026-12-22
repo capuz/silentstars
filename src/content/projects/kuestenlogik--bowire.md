@@ -12,20 +12,20 @@ topics: ["api-client", "api-testing", "api-workbench", "csharp", "developer-tool
 stars: 16
 forks: 1
 openIssues: 28
-closedIssues: 797
+closedIssues: 798
 watchers: 0
 contributors: 3
 recentReleases: 0
 createdAt: "2026-05-02T20:06:21Z"
-lastCommitAt: "2026-12-22T12:58:58Z"
+lastCommitAt: "2026-12-22T19:26:51Z"
 lastReleaseAt: "2026-05-04T21:44:30Z"
 status: "thriving"
 tags: ["hidden_gem", "community_hub"]
 healthScore: 99
 undervaluedScore: 55
-maintainers: ["claude", "github-actions[bot]", "dependabot[bot]"]
+maintainers: ["thomas-stegemann", "github-actions[bot]", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/74fbe5dae17e1310900b5380b69c78bac1200af61daf4e1a9d877f207bd9354b/Kuestenlogik/Bowire"
-discussionCount: 25
+discussionCount: 26
 postedAt: "2026-07-17T06:06:24.975Z"
 ---
 

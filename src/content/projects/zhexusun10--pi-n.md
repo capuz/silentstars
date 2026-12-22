@@ -8,7 +8,7 @@ language: "Rust"
 languages: ["Rust", "TypeScript", "JavaScript"]
 languagePcts: [47, 29, 20]
 topics: ["agent-harness", "ai-coding", "coding-agent", "desktop-app", "developer-tools", "local-first", "multi-agent", "pi-agent", "pi-coding-agent", "acp"]
-stars: 4
+stars: 8
 forks: 1
 openIssues: 0
 closedIssues: 0
@@ -16,14 +16,14 @@ watchers: 0
 contributors: 1
 recentReleases: 10
 createdAt: "2026-11-26T03:54:20Z"
-lastCommitAt: "2026-12-22T04:39:58Z"
+lastCommitAt: "2026-12-22T15:27:49Z"
 lastReleaseAt: "2026-11-29T16:04:17Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 90
-undervaluedScore: 61
+undervaluedScore: 54
 maintainers: []
-openGraphImageUrl: "https://opengraph.githubassets.com/e3ea7d4bd21b6d588513dc15b0b7f63dd2b8a1681ee6aa634fc821cf4898fb4f/zhexusun10/pi-n"
+openGraphImageUrl: "https://opengraph.githubassets.com/7a67b864c3b70d58cf1514694d728cfa71311b08eefe4f046ad9cec99a45e93c/zhexusun10/pi-n"
 promoted: true
 postedAt: "2026-12-18T00:35:23.272Z"
 ---
