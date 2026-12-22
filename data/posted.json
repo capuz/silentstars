@@ -3839,5 +3839,29 @@
         "postedAt": "2026-12-22T10:49:28.014Z"
       }
     }
+  },
+  {
+    "repo": "NikiTea/vpn-builder",
+    "slug": "nikitea--vpn-builder",
+    "postedAt": "2026-12-22T12:58:32.676Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5b462hmjk2a",
+        "postedAt": "2026-12-22T12:58:32.676Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "BigTiger12688/BatteryHub",
+    "slug": "bigtiger12688--batteryhub",
+    "postedAt": "2026-12-22T12:58:34.172Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5b46446x22v",
+        "postedAt": "2026-12-22T12:58:34.172Z"
+      }
+    },
+    "communityPick": true
   }
 ]
