@@ -198,5 +198,9 @@
   {
     "repo": "xcxlang-org/xcx",
     "until": "2027-01-20"
+  },
+  {
+    "repo": "mikrotik-mcp/mikrotik-mcp",
+    "until": "2027-01-21"
   }
 ]
