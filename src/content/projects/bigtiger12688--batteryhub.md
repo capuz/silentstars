@@ -27,6 +27,7 @@ maintainers: ["BigTiger12688"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1504490935/d5e8ba2d-078b-48a6-90b3-6a2d3d66298f"
 discussionCount: 2
 promoted: true
+postedAt: "2026-12-22T12:58:34.172Z"
 ---
 
 A free, open-source Windows battery monitor for Bluetooth and 2.4 GHz devices. <a href="docs/devices.en.md"><strong>500+ models and variants</strong></a> built in.<br>

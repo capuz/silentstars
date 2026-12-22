@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-22T12:54:15.945Z",
+  "checkedAt": "2026-12-22T13:04:29.948Z",
   "stars": {
     "0sec-labs/0sec": 2031,
-    "AgnesAI-Labs/agnes-harness": 4961,
-    "aliumutidiz/frame-rust": 1318,
+    "AgnesAI-Labs/agnes-harness": 4962,
+    "aliumutidiz/frame-rust": 1320,
     "autonomous-ai/autonomous-os": 672,
     "callstackincubator/simlock": 793,
     "ColinGPT9/clips-studio": 914,
@@ -16,14 +16,14 @@
     "justjake/fujimod": 540,
     "KunoLu/640-skills": 555,
     "LivXue/dsh-plugin-shop": 614,
-    "misakano7545/workbuddy2api-panel": 2193,
+    "misakano7545/workbuddy2api-panel": 2195,
     "OluOlus/ops-agent-controller": 587,
     "poco-ai/Agentero": 3335,
     "savannahfeder/agentbox": 502,
-    "smartdoca/doca": 713,
+    "smartdoca/doca": 714,
     "TubeLabHQ/youtube-research-skills": 1719,
     "webbrain-one/webbrain": 1925,
-    "wesmar/wsa-next": 2439,
+    "wesmar/wsa-next": 2440,
     "wuyoscar/AISafetyHot-Hub": 2037
   }
 }

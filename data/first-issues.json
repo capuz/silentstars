@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-22T12:52:59.956Z",
+  "collectedAt": "2026-12-22T13:03:13.719Z",
   "projects": [
     {
       "repo": "sTUNTOW/openhalal",
@@ -160,135 +160,55 @@
       ]
     },
     {
-      "repo": "Bash-Entertainment/bash-fighter",
-      "slug": "bash-entertainment--bash-fighter",
-      "lastCommitAt": "2026-12-22T12:51:23Z",
+      "repo": "sorotrail/SoroVista",
+      "slug": "sorotrail--sorovista",
+      "lastCommitAt": "2026-12-22T12:59:36Z",
       "signals": {
         "outsidePRsMerged": 30,
-        "outsidePRsCapped": true
+        "outsidePRsCapped": true,
+        "approxKloc": 14
       },
       "goodFirstIssueCount": 8,
       "issues": [
         {
-          "number": 294,
-          "title": "A name made of invisible characters gives a blank fighter label",
-          "url": "https://github.com/Bash-Entertainment/bash-fighter/issues/294",
+          "number": 87,
+          "title": "test: add unit tests for WithMetrics in internal/ingest",
+          "url": "https://github.com/sorotrail/SoroVista/issues/87",
           "kind": "good first issue",
-          "createdAt": "2026-12-22T12:51:23Z",
-          "comments": 0
-        },
-        {
-          "number": 293,
-          "title": "Render-resolution telemetry is logged but never stored",
-          "url": "https://github.com/Bash-Entertainment/bash-fighter/issues/293",
-          "kind": "good first issue",
-          "createdAt": "2026-12-22T12:51:22Z",
-          "comments": 0
-        },
-        {
-          "number": 292,
-          "title": "Reloading in the lobby sends a false match start and drops the invite code",
-          "url": "https://github.com/Bash-Entertainment/bash-fighter/issues/292",
-          "kind": "good first issue",
-          "createdAt": "2026-12-22T12:51:20Z",
-          "comments": 0
-        },
-        {
-          "number": 237,
-          "title": "Rate limiter Map never evicts addresses (unbounded growth)",
-          "url": "https://github.com/Bash-Entertainment/bash-fighter/issues/237",
-          "kind": "good first issue",
-          "createdAt": "2026-12-16T22:03:55Z",
+          "createdAt": "2026-11-15T13:58:56Z",
           "comments": 1
-        }
-      ]
-    },
-    {
-      "repo": "argyelan-ai/argyelan",
-      "slug": "argyelan-ai--argyelan",
-      "lastCommitAt": "2026-12-22T12:39:31Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true
-      },
-      "goodFirstIssueCount": 3,
-      "issues": [
-        {
-          "number": 10,
-          "title": "Slim the release image: drop test dependencies from requirements.lock",
-          "url": "https://github.com/argyelan-ai/argyelan/issues/10",
-          "kind": "good first issue",
-          "createdAt": "2026-07-03T12:46:19Z",
-          "comments": 0
         },
         {
-          "number": 4,
-          "title": "Self-host fonts (next/font/local) — remove Google Fonts fetch from the build",
-          "url": "https://github.com/argyelan-ai/argyelan/issues/4",
+          "number": 83,
+          "title": "test: add unit tests for BuildEmptyBuckets in internal/source",
+          "url": "https://github.com/sorotrail/SoroVista/issues/83",
           "kind": "good first issue",
-          "createdAt": "2026-07-03T08:36:25Z",
-          "comments": 0
+          "createdAt": "2026-11-15T13:58:38Z",
+          "comments": 1
         },
         {
-          "number": 3,
-          "title": "i18n: translate remaining German UI strings",
-          "url": "https://github.com/argyelan-ai/argyelan/issues/3",
+          "number": 82,
+          "title": "test: add unit tests for NetworkName in internal/rpc",
+          "url": "https://github.com/sorotrail/SoroVista/issues/82",
           "kind": "good first issue",
-          "createdAt": "2026-07-03T08:36:04Z",
-          "comments": 0
-        },
-        {
-          "number": 6,
-          "title": "Submit MC to self-hosting app stores (CasaOS, Umbrel, Runtipi)",
-          "url": "https://github.com/argyelan-ai/argyelan/issues/6",
-          "kind": "help wanted",
-          "createdAt": "2026-07-03T08:36:28Z",
+          "createdAt": "2026-11-15T13:58:33Z",
           "comments": 2
         },
         {
-          "number": 7,
-          "title": "Windows validation report wanted (WSL2 + native PowerShell path)",
-          "url": "https://github.com/argyelan-ai/argyelan/issues/7",
-          "kind": "help wanted",
-          "createdAt": "2026-07-03T08:36:29Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "CorpusIQ/corpusiq-docs",
-      "slug": "corpusiq--corpusiq-docs",
-      "lastCommitAt": "2026-12-22T12:46:15Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true,
-        "approxKloc": 40
-      },
-      "goodFirstIssueCount": 3,
-      "issues": [
-        {
-          "number": 45,
-          "title": "[good first issue] Fix broken links in documentation",
-          "url": "https://github.com/CorpusIQ/corpusiq-docs/issues/45",
+          "number": 86,
+          "title": "test: add unit tests for NormalizeLimit in internal/source",
+          "url": "https://github.com/sorotrail/SoroVista/issues/86",
           "kind": "good first issue",
-          "createdAt": "2026-06-25T00:35:30Z",
-          "comments": 0
+          "createdAt": "2026-11-15T13:58:52Z",
+          "comments": 2
         },
         {
-          "number": 44,
-          "title": "[good first issue] Add a new connector documentation page",
-          "url": "https://github.com/CorpusIQ/corpusiq-docs/issues/44",
+          "number": 85,
+          "title": "test: add unit tests for FormatBucketInterval in internal/source",
+          "url": "https://github.com/sorotrail/SoroVista/issues/85",
           "kind": "good first issue",
-          "createdAt": "2026-06-25T00:35:29Z",
-          "comments": 0
-        },
-        {
-          "number": 46,
-          "title": "[good first issue] Add table of contents to long documentation pages",
-          "url": "https://github.com/CorpusIQ/corpusiq-docs/issues/46",
-          "kind": "good first issue",
-          "createdAt": "2026-06-25T00:35:31Z",
-          "comments": 0
+          "createdAt": "2026-11-15T13:58:47Z",
+          "comments": 2
         }
       ]
     },
@@ -321,30 +241,30 @@
       ]
     },
     {
-      "repo": "openwaka/openwaka",
-      "slug": "openwaka--openwaka",
-      "lastCommitAt": "2026-12-22T12:44:53Z",
+      "repo": "dreamshiftdev/dreamshift",
+      "slug": "dreamshiftdev--dreamshift",
+      "lastCommitAt": "2026-12-22T12:23:50Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true
       },
-      "goodFirstIssueCount": 2,
+      "goodFirstIssueCount": 1,
       "issues": [
         {
-          "number": 7,
-          "title": "Add keyboard shortcuts (`Cmd/Ctrl+K` quick switcher & `Cmd/Ctrl+Enter` send) in Web Chat",
-          "url": "https://github.com/openwaka/openwaka/issues/7",
+          "number": 257,
+          "title": "Accessibility pass: pause control for the website animation, keyboard and screen reader check of the cards",
+          "url": "https://github.com/dreamshiftdev/dreamshift/issues/257",
           "kind": "good first issue",
-          "createdAt": "2026-12-14T07:26:33Z",
-          "comments": 1
+          "createdAt": "2026-12-07T10:20:52Z",
+          "comments": 6
         },
         {
-          "number": 10,
-          "title": "Support Light / Dark / System theme toggle with zero flash (FOUT)",
-          "url": "https://github.com/openwaka/openwaka/issues/10",
-          "kind": "good first issue",
-          "createdAt": "2026-12-14T07:26:39Z",
-          "comments": 1
+          "number": 1332,
+          "title": "Server setup: watch page says \"The user data for DigitalOcean\" when Hetzner was picked",
+          "url": "https://github.com/dreamshiftdev/dreamshift/issues/1332",
+          "kind": "help wanted",
+          "createdAt": "2026-12-11T01:05:23Z",
+          "comments": 3
         }
       ]
     },
@@ -409,6 +329,63 @@
           "kind": "good first issue",
           "createdAt": "2026-08-06T08:31:01Z",
           "comments": 1
+        }
+      ]
+    },
+    {
+      "repo": "Vorckea/yfinance-service",
+      "slug": "vorckea--yfinance-service",
+      "lastCommitAt": "2026-12-22T12:58:08Z",
+      "signals": {
+        "outsidePRsMerged": 28,
+        "outsidePRsCapped": false,
+        "approxKloc": 7
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 74,
+          "title": "Add batch test cleanups and remove duplicate tests",
+          "url": "https://github.com/Vorckea/yfinance-service/issues/74",
+          "kind": "good first issue",
+          "createdAt": "2025-11-07T15:22:11Z",
+          "comments": 4
+        }
+      ]
+    },
+    {
+      "repo": "ldbumble/taskuary",
+      "slug": "ldbumble--taskuary",
+      "lastCommitAt": "2026-12-22T12:58:05Z",
+      "signals": {
+        "outsidePRsMerged": 27,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 258,
+          "title": "Industry packs: write packs for more industries (legal, construction, accounting, ...)",
+          "url": "https://github.com/ldbumble/taskuary/issues/258",
+          "kind": "help wanted",
+          "createdAt": "2026-10-16T15:57:49Z",
+          "comments": 4
+        },
+        {
+          "number": 267,
+          "title": "Help wanted: new connectors and larger features",
+          "url": "https://github.com/ldbumble/taskuary/issues/267",
+          "kind": "help wanted",
+          "createdAt": "2026-10-21T19:21:18Z",
+          "comments": 0
+        },
+        {
+          "number": 171,
+          "title": "Zulip or Signal as a messaging connector",
+          "url": "https://github.com/ldbumble/taskuary/issues/171",
+          "kind": "help wanted",
+          "createdAt": "2026-10-12T01:58:12Z",
+          "comments": 3
         }
       ]
     },
@@ -505,6 +482,110 @@
       ]
     },
     {
+      "repo": "iamahsanmehmood/openskp",
+      "slug": "iamahsanmehmood--openskp",
+      "lastCommitAt": "2026-12-22T12:58:29Z",
+      "signals": {
+        "outsidePRsMerged": 15,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 4,
+      "issues": [
+        {
+          "number": 794,
+          "title": "Wanted: .skp files saved by SketchUp 3, 4 or 5 (no coding needed)",
+          "url": "https://github.com/iamahsanmehmood/openskp/issues/794",
+          "kind": "good first issue",
+          "createdAt": "2026-12-03T17:43:09Z",
+          "comments": 0
+        },
+        {
+          "number": 792,
+          "title": "Translate the README into French (README.fr.md)",
+          "url": "https://github.com/iamahsanmehmood/openskp/issues/792",
+          "kind": "good first issue",
+          "createdAt": "2026-12-03T17:43:06Z",
+          "comments": 0
+        },
+        {
+          "number": 791,
+          "title": "Translate the README into German (README.de.md)",
+          "url": "https://github.com/iamahsanmehmood/openskp/issues/791",
+          "kind": "good first issue",
+          "createdAt": "2026-12-03T17:43:04Z",
+          "comments": 0
+        },
+        {
+          "number": 789,
+          "title": "Translate the README into Simplified Chinese (README.zh-CN.md)",
+          "url": "https://github.com/iamahsanmehmood/openskp/issues/789",
+          "kind": "good first issue",
+          "createdAt": "2026-12-03T17:43:01Z",
+          "comments": 0
+        },
+        {
+          "number": 731,
+          "title": "Roadmap: AI training data toolkit, file provenance report, and other new tools",
+          "url": "https://github.com/iamahsanmehmood/openskp/issues/731",
+          "kind": "help wanted",
+          "createdAt": "2026-11-27T16:49:56Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "flitai-io/gpuworks",
+      "slug": "flitai-io--gpuworks",
+      "lastCommitAt": "2026-12-22T12:54:30Z",
+      "signals": {
+        "outsidePRsMerged": 14,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 678,
+          "title": "[模板] MOSS 语音三件套：H20 已验证可开图，补齐参数并在 A100 上补测后去掉 --enforce-eager",
+          "url": "https://github.com/flitai-io/gpuworks/issues/678",
+          "kind": "help wanted",
+          "createdAt": "2026-12-08T08:22:14Z",
+          "comments": 0
+        },
+        {
+          "number": 677,
+          "title": "[模板] jina-reranker-m0：H20 已验证可开图，需在 A100 上补测后去掉 --enforce-eager",
+          "url": "https://github.com/flitai-io/gpuworks/issues/677",
+          "kind": "help wanted",
+          "createdAt": "2026-12-08T08:22:08Z",
+          "comments": 0
+        },
+        {
+          "number": 680,
+          "title": "[模板] Mistral 系列的 A100 FP8 档在 A100 上实测后决定是否去掉 --enforce-eager",
+          "url": "https://github.com/flitai-io/gpuworks/issues/680",
+          "kind": "help wanted",
+          "createdAt": "2026-12-08T08:22:24Z",
+          "comments": 0
+        },
+        {
+          "number": 681,
+          "title": "[模板] ERNIE-4.5-300B 的 A100 档在 8 × A100 上实测后决定是否去掉 --enforce-eager",
+          "url": "https://github.com/flitai-io/gpuworks/issues/681",
+          "kind": "help wanted",
+          "createdAt": "2026-12-08T08:22:29Z",
+          "comments": 0
+        },
+        {
+          "number": 682,
+          "title": "[模板] MiniMax-H3 的 general / 4090 / 5090 / Blackwell 档实测后决定是否去掉 --enforce-eager",
+          "url": "https://github.com/flitai-io/gpuworks/issues/682",
+          "kind": "help wanted",
+          "createdAt": "2026-12-08T08:22:34Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
       "repo": "GRTLCollaboration/GRTeclyn",
       "slug": "grtlcollaboration--grteclyn",
       "lastCommitAt": "2026-12-03T13:54:38Z",
@@ -570,61 +651,9 @@
       ]
     },
     {
-      "repo": "josemalm32/bmw-cic-androidauto",
-      "slug": "josemalm32--bmw-cic-androidauto",
-      "lastCommitAt": "2026-12-21T21:23:29Z",
-      "signals": {
-        "outsidePRsMerged": 7,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 46,
-          "title": "Bmw e91 with retrofitted cic and combox",
-          "url": "https://github.com/josemalm32/bmw-cic-androidauto/issues/46",
-          "kind": "help wanted",
-          "createdAt": "2026-12-10T05:29:52Z",
-          "comments": 3
-        },
-        {
-          "number": 53,
-          "title": "e91 2011",
-          "url": "https://github.com/josemalm32/bmw-cic-androidauto/issues/53",
-          "kind": "help wanted",
-          "createdAt": "2026-12-14T13:05:26Z",
-          "comments": 8
-        },
-        {
-          "number": 61,
-          "title": "AAPlugin Compatibility and Installation Questions for 2011 BMW F10 520d CIC HIGH",
-          "url": "https://github.com/josemalm32/bmw-cic-androidauto/issues/61",
-          "kind": "help wanted",
-          "createdAt": "2026-12-16T06:25:50Z",
-          "comments": 4
-        },
-        {
-          "number": 62,
-          "title": "Compatibility question – 2012 BMW F07 535i GT (CIC / Android Auto)",
-          "url": "https://github.com/josemalm32/bmw-cic-androidauto/issues/62",
-          "kind": "help wanted",
-          "createdAt": "2026-12-16T09:17:51Z",
-          "comments": 3
-        },
-        {
-          "number": 64,
-          "title": "In my 2010 f10 the installations says that was completed but the menu just doens't appear. If i try to reeinstall it says that is already installed so i know that it was really installed. I dont know the firmware version... would it be an incompatible firmware ?",
-          "url": "https://github.com/josemalm32/bmw-cic-androidauto/issues/64",
-          "kind": "help wanted",
-          "createdAt": "2026-12-16T14:49:05Z",
-          "comments": 4
-        }
-      ]
-    },
-    {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-22T12:32:55Z",
+      "lastCommitAt": "2026-12-22T12:57:57Z",
       "signals": {
         "outsidePRsMerged": 7,
         "outsidePRsCapped": false
@@ -644,7 +673,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-22T12:32:55Z",
+      "lastCommitAt": "2026-12-22T12:57:57Z",
       "signals": {
         "outsidePRsMerged": 7,
         "outsidePRsCapped": false
@@ -794,54 +823,90 @@
       ]
     },
     {
-      "repo": "OpenAgentHQ/openagent-eval",
-      "slug": "openagenthq--openagent-eval",
-      "lastCommitAt": "2026-12-22T12:45:17Z",
+      "repo": "Harshul1484/out-of-windows",
+      "slug": "harshul1484--out-of-windows",
+      "lastCommitAt": "2026-12-22T12:58:47Z",
       "signals": {
-        "outsidePRsMerged": 3,
+        "outsidePRsMerged": 4,
         "outsidePRsCapped": false,
-        "approxKloc": 48
+        "approxKloc": 34
       },
-      "goodFirstIssueCount": 6,
+      "goodFirstIssueCount": 3,
       "issues": [
         {
-          "number": 433,
-          "title": "Test the edge cases in `ReportManager`",
-          "url": "https://github.com/OpenAgentHQ/openagent-eval/issues/433",
+          "number": 27,
+          "title": "Add a Troubleshooting section",
+          "url": "https://github.com/Harshul1484/out-of-windows/issues/27",
           "kind": "good first issue",
-          "createdAt": "2026-12-22T12:38:34Z",
+          "createdAt": "2026-10-21T10:03:33Z",
           "comments": 0
         },
         {
-          "number": 432,
-          "title": "Cover malformed-report branches in `diagnosis/analyzer.py`",
-          "url": "https://github.com/OpenAgentHQ/openagent-eval/issues/432",
+          "number": 26,
+          "title": "Document shell completion in the README",
+          "url": "https://github.com/Harshul1484/out-of-windows/issues/26",
           "kind": "good first issue",
-          "createdAt": "2026-12-22T12:38:33Z",
+          "createdAt": "2026-10-21T10:03:31Z",
           "comments": 0
         },
         {
-          "number": 431,
-          "title": "Add unit tests for topic clustering in `corpus/coverage.py`",
-          "url": "https://github.com/OpenAgentHQ/openagent-eval/issues/431",
+          "number": 25,
+          "title": "Add tests for internal/logging",
+          "url": "https://github.com/Harshul1484/out-of-windows/issues/25",
           "kind": "good first issue",
-          "createdAt": "2026-12-22T12:38:32Z",
+          "createdAt": "2026-10-21T10:03:28Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "midagedev/bloomery",
+      "slug": "midagedev--bloomery",
+      "lastCommitAt": "2026-12-22T12:55:24Z",
+      "signals": {
+        "outsidePRsMerged": 2,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 5,
+      "issues": [
+        {
+          "number": 865,
+          "title": "metal: point OpenAI-compatible clients at bloomery-serve-metal and report what breaks",
+          "url": "https://github.com/midagedev/bloomery/issues/865",
+          "kind": "good first issue",
+          "createdAt": "2026-10-27T04:12:09Z",
+          "comments": 4
+        },
+        {
+          "number": 11,
+          "title": "gpu-gates: 카드 이름 토큰 .replace(' ', \"_\")가 7곳에 복사됨",
+          "url": "https://github.com/midagedev/bloomery/issues/11",
+          "kind": "good first issue",
+          "createdAt": "2026-10-10T11:53:57Z",
+          "comments": 2
+        },
+        {
+          "number": 863,
+          "title": "metal: report what your Mac runs (Qwen3.6- and Qwen3-30B-shaped files, any RAM size)",
+          "url": "https://github.com/midagedev/bloomery/issues/863",
+          "kind": "good first issue",
+          "createdAt": "2026-10-27T03:55:34Z",
+          "comments": 4
+        },
+        {
+          "number": 866,
+          "title": "release: install the macOS build on a clean Mac and report (brew, installer, tarball)",
+          "url": "https://github.com/midagedev/bloomery/issues/866",
+          "kind": "good first issue",
+          "createdAt": "2026-10-27T04:12:11Z",
           "comments": 0
         },
         {
-          "number": 430,
-          "title": "Add unit tests for the Weaviate retriever with a mocked client",
-          "url": "https://github.com/OpenAgentHQ/openagent-eval/issues/430",
+          "number": 867,
+          "title": "docs: walk a clean clone to just lab-metal on your Mac and send the docs fixes",
+          "url": "https://github.com/midagedev/bloomery/issues/867",
           "kind": "good first issue",
-          "createdAt": "2026-12-22T12:38:32Z",
-          "comments": 0
-        },
-        {
-          "number": 429,
-          "title": "Test the word-overlap fallback in `semantic_similarity`",
-          "url": "https://github.com/OpenAgentHQ/openagent-eval/issues/429",
-          "kind": "good first issue",
-          "createdAt": "2026-12-22T12:38:31Z",
+          "createdAt": "2026-10-27T04:12:13Z",
           "comments": 0
         }
       ]
@@ -875,6 +940,27 @@
       ]
     },
     {
+      "repo": "kostyk348/mbscada-rs",
+      "slug": "kostyk348--mbscada-rs",
+      "lastCommitAt": "2026-12-22T12:58:03Z",
+      "signals": {
+        "outsidePRsMerged": 2,
+        "outsidePRsCapped": false,
+        "approxKloc": 32
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 30,
+          "title": "Add a ready-to-import example register map",
+          "url": "https://github.com/kostyk348/mbscada-rs/issues/30",
+          "kind": "good first issue",
+          "createdAt": "2026-11-16T09:41:39Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
       "repo": "oneydef/EarA-linux",
       "slug": "oneydef--eara-linux",
       "lastCommitAt": "2026-11-25T08:12:24Z",
@@ -896,146 +982,118 @@
       ]
     },
     {
-      "repo": "TeenBiscuits/Pasame-Examenes",
-      "slug": "teenbiscuits--pasame-examenes",
-      "lastCommitAt": "2026-12-22T12:49:05Z",
+      "repo": "HuggingMath/theorem-os-harness",
+      "slug": "huggingmath--theorem-os-harness",
+      "lastCommitAt": "2026-12-22T11:12:56Z",
       "signals": {
         "outsidePRsMerged": 1,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 4,
+      "goodFirstIssueCount": 2,
       "issues": [
         {
-          "number": 45,
-          "title": "Forma de puntuar preguntas",
-          "url": "https://github.com/TeenBiscuits/Pasame-Examenes/issues/45",
+          "number": 108,
+          "title": "examples: add a minimal M3 search-scheduling policy walkthrough & ablation template",
+          "url": "https://github.com/HuggingMath/theorem-os-harness/issues/108",
           "kind": "good first issue",
-          "createdAt": "2026-06-26T10:22:25Z",
-          "comments": 1
-        },
-        {
-          "number": 126,
-          "title": "[Nueva Asignatura] Informática Básica",
-          "url": "https://github.com/TeenBiscuits/Pasame-Examenes/issues/126",
-          "kind": "good first issue",
-          "createdAt": "2026-08-10T12:27:00Z",
+          "createdAt": "2026-12-05T08:57:41Z",
           "comments": 0
         },
         {
-          "number": 106,
-          "title": "Mostrar correctamente banderas en Windows",
-          "url": "https://github.com/TeenBiscuits/Pasame-Examenes/issues/106",
+          "number": 107,
+          "title": "docs: add macOS & Windows Quick Start notes (Docker / Linux VM / preflight checks)",
+          "url": "https://github.com/HuggingMath/theorem-os-harness/issues/107",
           "kind": "good first issue",
-          "createdAt": "2026-07-10T20:51:58Z",
-          "comments": 0
-        },
-        {
-          "number": 62,
-          "title": "Mejorar la instalación de PWA",
-          "url": "https://github.com/TeenBiscuits/Pasame-Examenes/issues/62",
-          "kind": "good first issue",
-          "createdAt": "2026-07-01T18:20:34Z",
+          "createdAt": "2026-12-05T08:57:40Z",
           "comments": 0
         }
       ]
     },
     {
-      "repo": "virtual-path/virtual-path-vision",
-      "slug": "virtual-path--virtual-path-vision",
-      "lastCommitAt": "2026-12-22T12:46:22Z",
+      "repo": "HuggingMath/theorem-os-harness",
+      "slug": "huggingmath--theorem-os-harness",
+      "lastCommitAt": "2026-12-22T11:12:56Z",
+      "signals": {
+        "outsidePRsMerged": 1,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 2,
+      "issues": [
+        {
+          "number": 108,
+          "title": "examples: add a minimal M3 search-scheduling policy walkthrough & ablation template",
+          "url": "https://github.com/HuggingMath/theorem-os-harness/issues/108",
+          "kind": "good first issue",
+          "createdAt": "2026-12-05T08:57:41Z",
+          "comments": 0
+        },
+        {
+          "number": 107,
+          "title": "docs: add macOS & Windows Quick Start notes (Docker / Linux VM / preflight checks)",
+          "url": "https://github.com/HuggingMath/theorem-os-harness/issues/107",
+          "kind": "good first issue",
+          "createdAt": "2026-12-05T08:57:40Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "InternLM/Sage-SciPerception",
+      "slug": "internlm--sage-sciperception",
+      "lastCommitAt": "2026-12-22T12:56:02Z",
       "signals": {
         "outsidePRsMerged": 1,
         "outsidePRsCapped": false,
-        "approxKloc": 34
+        "approxKloc": 21
       },
-      "goodFirstIssueCount": 2,
+      "goodFirstIssueCount": 1,
       "issues": [
         {
-          "number": 3,
-          "title": "docs: add a no-hardware 5-minute quickstart tour",
-          "url": "https://github.com/virtual-path/virtual-path-vision/issues/3",
-          "kind": "good first issue",
-          "createdAt": "2026-12-19T08:56:53Z",
-          "comments": 0
-        },
-        {
-          "number": 4,
-          "title": "test: add localization parity regression check for Strings.resx / Strings.en.resx",
-          "url": "https://github.com/virtual-path/virtual-path-vision/issues/4",
-          "kind": "good first issue",
-          "createdAt": "2026-12-19T08:56:56Z",
-          "comments": 0
-        },
-        {
-          "number": 7,
-          "title": "help wanted: validate S7 and Modbus RTU PLC adapters on real hardware or simulators",
-          "url": "https://github.com/virtual-path/virtual-path-vision/issues/7",
+          "number": 36,
+          "title": "feat(modality): support functional neuroimaging (fMRI / MEG)",
+          "url": "https://github.com/InternLM/Sage-SciPerception/issues/36",
           "kind": "help wanted",
-          "createdAt": "2026-12-19T08:57:03Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "HuggingMath/theorem-os-harness",
-      "slug": "huggingmath--theorem-os-harness",
-      "lastCommitAt": "2026-12-22T11:12:56Z",
-      "signals": {
-        "outsidePRsMerged": 1,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 2,
-      "issues": [
-        {
-          "number": 108,
-          "title": "examples: add a minimal M3 search-scheduling policy walkthrough & ablation template",
-          "url": "https://github.com/HuggingMath/theorem-os-harness/issues/108",
-          "kind": "good first issue",
-          "createdAt": "2026-12-05T08:57:41Z",
+          "createdAt": "2026-12-22T07:00:34Z",
           "comments": 0
         },
         {
-          "number": 107,
-          "title": "docs: add macOS & Windows Quick Start notes (Docker / Linux VM / preflight checks)",
-          "url": "https://github.com/HuggingMath/theorem-os-harness/issues/107",
-          "kind": "good first issue",
-          "createdAt": "2026-12-05T08:57:40Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "HuggingMath/theorem-os-harness",
-      "slug": "huggingmath--theorem-os-harness",
-      "lastCommitAt": "2026-12-22T11:12:56Z",
-      "signals": {
-        "outsidePRsMerged": 1,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 2,
-      "issues": [
-        {
-          "number": 108,
-          "title": "examples: add a minimal M3 search-scheduling policy walkthrough & ablation template",
-          "url": "https://github.com/HuggingMath/theorem-os-harness/issues/108",
-          "kind": "good first issue",
-          "createdAt": "2026-12-05T08:57:41Z",
+          "number": 35,
+          "title": "feat(modality): support whole-slide histopathology imaging (WSI)",
+          "url": "https://github.com/InternLM/Sage-SciPerception/issues/35",
+          "kind": "help wanted",
+          "createdAt": "2026-12-22T07:00:28Z",
           "comments": 0
         },
         {
-          "number": 107,
-          "title": "docs: add macOS & Windows Quick Start notes (Docker / Linux VM / preflight checks)",
-          "url": "https://github.com/HuggingMath/theorem-os-harness/issues/107",
-          "kind": "good first issue",
-          "createdAt": "2026-12-05T08:57:40Z",
+          "number": 34,
+          "title": "feat(modality): support high-energy physics particle jet point clouds",
+          "url": "https://github.com/InternLM/Sage-SciPerception/issues/34",
+          "kind": "help wanted",
+          "createdAt": "2026-12-22T07:00:21Z",
+          "comments": 0
+        },
+        {
+          "number": 33,
+          "title": "feat(modality): support catalyst & adsorbate-surface 3D atomic systems",
+          "url": "https://github.com/InternLM/Sage-SciPerception/issues/33",
+          "kind": "help wanted",
+          "createdAt": "2026-12-22T07:00:16Z",
+          "comments": 0
+        },
+        {
+          "number": 32,
+          "title": "feat(modality): support epigenomics & chromatin genomic tracks (ChIP-seq / ATAC-seq)",
+          "url": "https://github.com/InternLM/Sage-SciPerception/issues/32",
+          "kind": "help wanted",
+          "createdAt": "2026-12-22T07:00:11Z",
           "comments": 0
         }
       ]
     },
     {
-      "repo": "AhayriSG/Y2KBox",
-      "slug": "ahayrisg--y2kbox",
-      "lastCommitAt": "2026-12-22T12:47:31Z",
+      "repo": "PrimeBuild-pc/TweakHub",
+      "slug": "primebuild-pc--tweakhub",
+      "lastCommitAt": "2026-12-22T12:56:27Z",
       "signals": {
         "outsidePRsMerged": 1,
         "outsidePRsCapped": false
@@ -1043,125 +1101,56 @@
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 29,
-          "title": "Low performance (~12–17 FPS) in Hidden & Dangerous 2 and Crazy Taxi under Linux/KVM",
-          "url": "https://github.com/AhayriSG/Y2KBox/issues/29",
+          "number": 95,
+          "title": "Help wanted: check the USB map with an external USB 3 hub",
+          "url": "https://github.com/PrimeBuild-pc/TweakHub/issues/95",
           "kind": "help wanted",
-          "createdAt": "2026-12-11T20:43:55Z",
-          "comments": 4
+          "createdAt": "2026-12-10T15:01:47Z",
+          "comments": 0
         },
         {
-          "number": 9,
-          "title": "SDL Hell with Linux for getting 3d to work in an Xp guest.",
-          "url": "https://github.com/AhayriSG/Y2KBox/issues/9",
+          "number": 52,
+          "title": "Validate Windows Update driver detection on Intel chipset and Management Engine hardware",
+          "url": "https://github.com/PrimeBuild-pc/TweakHub/issues/52",
           "kind": "help wanted",
-          "createdAt": "2026-12-03T01:21:31Z",
-          "comments": 1
-        }
-      ]
-    },
-    {
-      "repo": "0xZeus1111/pi-coding-harness",
-      "slug": "0xzeus1111--pi-coding-harness",
-      "lastCommitAt": "2026-12-22T12:43:23Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false,
-        "approxKloc": 9
-      },
-      "goodFirstIssueCount": 4,
-      "issues": [
-        {
-          "number": 5,
-          "title": "Troubleshooting entry: `node --test .` is rejected by Node 24 (consumer paper-cut from real onboarding)",
-          "url": "https://github.com/0xZeus1111/pi-coding-harness/issues/5",
-          "kind": "good first issue",
-          "createdAt": "2026-12-11T16:18:16Z",
+          "createdAt": "2026-11-29T18:20:36Z",
           "comments": 0
         },
         {
-          "number": 4,
-          "title": "USAGE.md English version (Roadmap item)",
-          "url": "https://github.com/0xZeus1111/pi-coding-harness/issues/4",
-          "kind": "good first issue",
-          "createdAt": "2026-12-11T16:18:15Z",
-          "comments": 0
-        },
-        {
-          "number": 3,
-          "title": "Starter presets: checks.tsv baseline for Go projects (go test ./...)",
-          "url": "https://github.com/0xZeus1111/pi-coding-harness/issues/3",
-          "kind": "good first issue",
-          "createdAt": "2026-12-11T16:17:36Z",
-          "comments": 0
-        },
-        {
-          "number": 2,
-          "title": "Starter presets: checks.tsv baselines for Python projects (pytest/unittest)",
-          "url": "https://github.com/0xZeus1111/pi-coding-harness/issues/2",
-          "kind": "good first issue",
-          "createdAt": "2026-12-11T16:17:14Z",
-          "comments": 0
-        },
-        {
-          "number": 6,
-          "title": "📋 Feedback 使用反馈: install friction, gate misfires, doc gaps",
-          "url": "https://github.com/0xZeus1111/pi-coding-harness/issues/6",
+          "number": 51,
+          "title": "Validate a missing driver (Windows PnP Code 28) with Windows Update",
+          "url": "https://github.com/PrimeBuild-pc/TweakHub/issues/51",
           "kind": "help wanted",
-          "createdAt": "2026-12-21T05:51:55Z",
+          "createdAt": "2026-11-29T18:20:34Z",
           "comments": 0
         }
       ]
     },
     {
-      "repo": "firefly1office/whale-memory",
-      "slug": "firefly1office--whale-memory",
-      "lastCommitAt": "2026-12-22T12:41:32Z",
+      "repo": "Miracle656/veil",
+      "slug": "miracle656--veil",
+      "lastCommitAt": "2026-12-22T12:54:33Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 4,
+      "goodFirstIssueCount": 6,
       "issues": [
         {
-          "number": 14,
-          "title": "画一张英文版的「当时与后来」结构图 / Draw an English version of the then/later diagram",
-          "url": "https://github.com/firefly1office/whale-memory/issues/14",
-          "kind": "good first issue",
-          "createdAt": "2026-12-21T17:03:28Z",
-          "comments": 0
-        },
-        {
-          "number": 12,
-          "title": "在 mac 真机上试书桌一键接入包 / Try the whale-desk one-click setup on a real Mac",
-          "url": "https://github.com/firefly1office/whale-memory/issues/12",
-          "kind": "good first issue",
-          "createdAt": "2026-12-21T17:03:23Z",
-          "comments": 0
-        },
-        {
-          "number": 11,
-          "title": "把一份中文文档翻成英文（一人认领一份）/ Translate one Chinese doc into English (one per person)",
-          "url": "https://github.com/firefly1office/whale-memory/issues/11",
-          "kind": "good first issue",
-          "createdAt": "2026-12-21T17:03:20Z",
-          "comments": 0
-        },
-        {
-          "number": 10,
-          "title": "O7：从模型内部看「记忆推动选择」 / Looking inside a model at how memories push choices",
-          "url": "https://github.com/firefly1office/whale-memory/issues/10",
+          "number": 1132,
+          "title": "One bill flow, not five copies of `airtime.tsx`",
+          "url": "https://github.com/Miracle656/veil/issues/1132",
           "kind": "help wanted",
-          "createdAt": "2026-12-21T16:55:22Z",
-          "comments": 0
+          "createdAt": "2026-10-19T12:31:59Z",
+          "comments": 7
         },
         {
-          "number": 9,
-          "title": "O6：书桌——真实模型会不会隔天接着做 / Does a real model resume desk work the next day?",
-          "url": "https://github.com/firefly1office/whale-memory/issues/9",
+          "number": 1296,
+          "title": "Decide what restaking can mean on Stellar, given bTokens do not transfer",
+          "url": "https://github.com/Miracle656/veil/issues/1296",
           "kind": "help wanted",
-          "createdAt": "2026-12-21T16:55:19Z",
-          "comments": 0
+          "createdAt": "2026-11-02T09:01:48Z",
+          "comments": 5
         }
       ]
     },
@@ -1195,9 +1184,9 @@
       ]
     },
     {
-      "repo": "explorerTNT/RunX",
-      "slug": "explorertnt--runx",
-      "lastCommitAt": "2026-12-22T12:44:48Z",
+      "repo": "JoahanMorales/upiixia-agentic-kit",
+      "slug": "joahanmorales--upiixia-agentic-kit",
+      "lastCommitAt": "2026-12-22T11:55:30Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
@@ -1205,51 +1194,51 @@
       "goodFirstIssueCount": 2,
       "issues": [
         {
-          "number": 5,
-          "title": "Инструкция: запустить сервер локально / Document how to run the server locally",
-          "url": "https://github.com/explorerTNT/RunX/issues/5",
+          "number": 97,
+          "title": "Convert the browser test cases to the PASS (browser) / SKIP (no browser) convention",
+          "url": "https://github.com/JoahanMorales/upiixia-agentic-kit/issues/97",
           "kind": "good first issue",
-          "createdAt": "2026-12-19T11:43:45Z",
+          "createdAt": "2026-11-25T19:20:59Z",
           "comments": 0
         },
         {
-          "number": 3,
-          "title": "Панель: список аккаунтов показывает аккаунты RunX / Admin account list from RunX accounts",
-          "url": "https://github.com/explorerTNT/RunX/issues/3",
+          "number": 85,
+          "title": "Some test timing files are below what CI measures on macOS",
+          "url": "https://github.com/JoahanMorales/upiixia-agentic-kit/issues/85",
           "kind": "good first issue",
-          "createdAt": "2026-12-19T11:43:41Z",
+          "createdAt": "2026-11-25T02:16:32Z",
           "comments": 0
         },
         {
-          "number": 8,
-          "title": "Модуль: полный английский перевод README / Full English README for the console module",
-          "url": "https://github.com/explorerTNT/RunX/issues/8",
+          "number": 101,
+          "title": "Hook: an empty lock file read 200 times is judged stale while its owner is still writing it",
+          "url": "https://github.com/JoahanMorales/upiixia-agentic-kit/issues/101",
           "kind": "help wanted",
-          "createdAt": "2026-12-19T11:43:52Z",
+          "createdAt": "2026-11-25T19:21:35Z",
           "comments": 0
         },
         {
-          "number": 7,
-          "title": "Форматы ответов qrcode_param и authorize с токеном доступа / Response formats for qrcode_param and authorize",
-          "url": "https://github.com/explorerTNT/RunX/issues/7",
+          "number": 98,
+          "title": "Eleven test files take over four minutes on Windows and are never retried when they fail",
+          "url": "https://github.com/JoahanMorales/upiixia-agentic-kit/issues/98",
           "kind": "help wanted",
-          "createdAt": "2026-12-19T11:43:50Z",
+          "createdAt": "2026-11-25T19:21:29Z",
           "comments": 0
         },
         {
-          "number": 6,
-          "title": "Переводы: ROADMAP и CONNECTION_MODEL на английский / Translate ROADMAP and CONNECTION_MODEL",
-          "url": "https://github.com/explorerTNT/RunX/issues/6",
+          "number": 83,
+          "title": "Windows: a killed black-box flush sometimes leaves its clone directory (cause not found)",
+          "url": "https://github.com/JoahanMorales/upiixia-agentic-kit/issues/83",
           "kind": "help wanted",
-          "createdAt": "2026-12-19T11:43:47Z",
+          "createdAt": "2026-11-25T02:06:33Z",
           "comments": 0
         }
       ]
     },
     {
-      "repo": "chrraj7/S-Aloha",
-      "slug": "chrraj7--s-aloha",
-      "lastCommitAt": "2026-12-22T12:45:45Z",
+      "repo": "meichthys/churchit",
+      "slug": "meichthys--churchit",
+      "lastCommitAt": "2026-12-22T12:49:22Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
@@ -1257,28 +1246,44 @@
       "goodFirstIssueCount": 2,
       "issues": [
         {
-          "number": 503,
-          "title": "API : lever les avertissements CS0108 et CS8604 de la construction",
-          "url": "https://github.com/chrraj7/S-Aloha/issues/503",
+          "number": 118,
+          "title": "Make use of `Placeholder` doctype field setting",
+          "url": "https://github.com/meichthys/churchit/issues/118",
           "kind": "good first issue",
-          "createdAt": "2026-12-05T07:43:18Z",
-          "comments": 1
+          "createdAt": "2026-02-19T05:40:21Z",
+          "comments": 2
         },
         {
-          "number": 502,
-          "title": "Projets : statuts des registres par StatusBadge, sans assistant local",
-          "url": "https://github.com/chrraj7/S-Aloha/issues/502",
+          "number": 97,
+          "title": "Add feature comparison",
+          "url": "https://github.com/meichthys/churchit/issues/97",
           "kind": "good first issue",
-          "createdAt": "2026-12-05T07:43:16Z",
+          "createdAt": "2026-01-07T13:49:12Z",
+          "comments": 0
+        },
+        {
+          "number": 19,
+          "title": "End of year giving reports",
+          "url": "https://github.com/meichthys/churchit/issues/19",
+          "kind": "help wanted",
+          "createdAt": "2025-10-01T03:01:31Z",
+          "comments": 4
+        },
+        {
+          "number": 103,
+          "title": "Integrate ERPNext",
+          "url": "https://github.com/meichthys/churchit/issues/103",
+          "kind": "help wanted",
+          "createdAt": "2026-02-16T06:53:27Z",
           "comments": 3
         },
         {
-          "number": 531,
-          "title": "Découverte : valider l'inventaire WinRM (CFG-57) sur un Windows Server réel",
-          "url": "https://github.com/chrraj7/S-Aloha/issues/531",
+          "number": 166,
+          "title": "Allow document sharing/subscriptions",
+          "url": "https://github.com/meichthys/churchit/issues/166",
           "kind": "help wanted",
-          "createdAt": "2026-12-07T20:38:28Z",
-          "comments": 0
+          "createdAt": "2026-04-09T04:44:25Z",
+          "comments": 1
         }
       ]
     },
@@ -1384,43 +1389,6 @@
       ]
     },
     {
-      "repo": "marekstodolny/libre-tr8s",
-      "slug": "marekstodolny--libre-tr8s",
-      "lastCommitAt": "2026-12-21T14:49:30Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false,
-        "approxKloc": 29
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 3,
-          "title": "Make BYO artifact sources easier to find and fetch safely",
-          "url": "https://github.com/marekstodolny/libre-tr8s/issues/3",
-          "kind": "good first issue",
-          "createdAt": "2026-12-09T21:41:09Z",
-          "comments": 0
-        },
-        {
-          "number": 12,
-          "title": "Find an owner for TR-6S work and porting targets",
-          "url": "https://github.com/marekstodolny/libre-tr8s/issues/12",
-          "kind": "help wanted",
-          "createdAt": "2026-12-21T22:19:29Z",
-          "comments": 0
-        },
-        {
-          "number": 11,
-          "title": "Own the TR-8S kernel/RTOS strategy for custom firmware",
-          "url": "https://github.com/marekstodolny/libre-tr8s/issues/11",
-          "kind": "help wanted",
-          "createdAt": "2026-12-21T15:04:17Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "RishabhPande/memory-poison-lab",
       "slug": "rishabhpande--memory-poison-lab",
       "lastCommitAt": "2026-11-14T15:17:29Z",
@@ -1487,6 +1455,70 @@
           "url": "https://github.com/physicalaff/Knight-Chess-Helper/issues/12",
           "kind": "good first issue",
           "createdAt": "2026-12-18T15:11:38Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "soundsofthesir/AES67_macos_Driver",
+      "slug": "soundsofthesir--aes67-macos-driver",
+      "lastCommitAt": "2026-12-22T12:57:10Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 377,
+          "title": "Test with a Dante device",
+          "url": "https://github.com/soundsofthesir/AES67_macos_Driver/issues/377",
+          "kind": "help wanted",
+          "createdAt": "2026-12-19T20:04:23Z",
+          "comments": 0
+        },
+        {
+          "number": 28,
+          "title": "Long receive test with real AES67 hardware",
+          "url": "https://github.com/soundsofthesir/AES67_macos_Driver/issues/28",
+          "kind": "help wanted",
+          "createdAt": "2026-10-05T02:34:03Z",
+          "comments": 1
+        },
+        {
+          "number": 143,
+          "title": "Hardware test kit: checklist, capture recipe and compatibility-list template",
+          "url": "https://github.com/soundsofthesir/AES67_macos_Driver/issues/143",
+          "kind": "help wanted",
+          "createdAt": "2026-11-04T21:06:31Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
+      "repo": "piotrekno1/second-shift",
+      "slug": "piotrekno1--second-shift",
+      "lastCommitAt": "2026-12-22T12:57:10Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 52,
+          "title": "Support PagerDuty's MCP server (token auth and sign-in)",
+          "url": "https://github.com/piotrekno1/second-shift/issues/52",
+          "kind": "help wanted",
+          "createdAt": "2026-10-27T09:18:14Z",
+          "comments": 1
+        },
+        {
+          "number": 48,
+          "title": "Microsoft Teams delivery",
+          "url": "https://github.com/piotrekno1/second-shift/issues/48",
+          "kind": "help wanted",
+          "createdAt": "2026-10-27T09:18:07Z",
           "comments": 0
         }
       ]

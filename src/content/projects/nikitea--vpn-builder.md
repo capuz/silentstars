@@ -29,6 +29,7 @@ maintainers: ["NikiTea"]
 openGraphImageUrl: "https://opengraph.githubassets.com/a7497d1e524b985fd8800d0b3c1b0fb052bf49e7395d034c5cb222b6631c2098/NikiTea/vpn-builder"
 discussionCount: 1
 promoted: true
+postedAt: "2026-12-22T12:58:32.676Z"
 ---
 
 # VPN Builder
