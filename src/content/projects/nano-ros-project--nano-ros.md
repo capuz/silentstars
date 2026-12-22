@@ -9,22 +9,22 @@ language: "Rust"
 languages: ["Rust"]
 languagePcts: [58]
 topics: ["cortex-m", "cyclonedds", "dds", "embedded", "esp32", "freertos", "micro-ros", "microcontroller", "middleware", "no-std"]
-stars: 20
+stars: 21
 forks: 3
-openIssues: 520
-closedIssues: 592
+openIssues: 516
+closedIssues: 597
 watchers: 1
 contributors: 3
 recentReleases: 10
 createdAt: "2026-01-17T09:32:50Z"
-lastCommitAt: "2026-12-22T09:44:16Z"
+lastCommitAt: "2026-12-22T11:49:53Z"
 lastReleaseAt: "2026-11-07T04:08:20Z"
 status: "thriving"
 tags: ["solo_builder", "release_machine"]
-healthScore: 90
+healthScore: 91
 undervaluedScore: 64
 maintainers: ["jerry73204"]
-openGraphImageUrl: "https://opengraph.githubassets.com/85d808c65a612660b6102351f9c3b3ad542ff5742a66153da09b9f3071650105/nano-ros-project/nano-ros"
+openGraphImageUrl: "https://opengraph.githubassets.com/e81b8d0440855e87ef73194476cad4d1212d6ebb78b0e3f628bf81904508055e/nano-ros-project/nano-ros"
 postedAt: "2026-11-26T13:11:12.893Z"
 ---
 

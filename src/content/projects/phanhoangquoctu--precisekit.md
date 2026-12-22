@@ -7,7 +7,7 @@ url: "https://github.com/PhanHoangQuocTu/precisekit"
 homepage: "https://phanhoangquoctu.github.io/precisekit/"
 language: "TypeScript"
 languages: ["TypeScript"]
-languagePcts: [85]
+languagePcts: [81]
 topics: ["bigint", "bun", "date-utils", "nodejs", "timezone", "tree-shakeable", "typescript", "zero-dependency", "precisekit", "business-days"]
 stars: 11
 forks: 1
@@ -17,7 +17,7 @@ watchers: 0
 contributors: 2
 recentReleases: 10
 createdAt: "2025-08-29T04:07:59Z"
-lastCommitAt: "2026-12-22T10:39:32Z"
+lastCommitAt: "2026-12-22T10:48:11Z"
 lastReleaseAt: "2026-12-14T08:45:04Z"
 status: "thriving"
 tags: ["hidden_gem", "release_machine"]
@@ -26,6 +26,7 @@ undervaluedScore: 77
 maintainers: ["PhanHoangQuocTu", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/e9eb2d572a0a1543873b9d13f73ac6962a6591666b26446488740095d153bcf4/PhanHoangQuocTu/precisekit"
 discussionCount: 1
+postedAt: "2026-12-22T10:49:28.014Z"
 ---
 
 # PreciseKit

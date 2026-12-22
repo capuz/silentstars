@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-19T08:45:47Z"
 lastReleaseAt: "2026-03-31T16:33:14Z"
 status: "thriving"
 tags: ["solo_builder"]
-healthScore: 99
+healthScore: 98
 undervaluedScore: 50
 maintainers: ["martian56"]
 openGraphImageUrl: "https://opengraph.githubassets.com/901beb7c53b589c6cd74d62c5b2f513f276ff8da5e541033fee4c12e038f81b4/martian56/raven"

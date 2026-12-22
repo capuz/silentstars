@@ -6,7 +6,7 @@ readmeQualityOk: true
 url: "https://github.com/bigtcze/tendo"
 language: "Go"
 languages: ["Go", "TypeScript"]
-languagePcts: [47, 44]
+languagePcts: [48, 44]
 stars: 2
 forks: 0
 openIssues: 9

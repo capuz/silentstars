@@ -10,10 +10,10 @@ forks: 57
 openIssues: 0
 closedIssues: 1
 watchers: 6
-contributors: 53
+contributors: 55
 recentReleases: 2
 createdAt: "2025-12-16T13:19:26Z"
-lastCommitAt: "2026-12-22T08:13:54Z"
+lastCommitAt: "2026-12-22T12:20:59Z"
 lastReleaseAt: "2026-11-26T06:37:07Z"
 status: "thriving"
 tags: []

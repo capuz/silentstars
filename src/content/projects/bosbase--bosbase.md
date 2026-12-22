@@ -17,7 +17,7 @@ watchers: 0
 contributors: 3
 recentReleases: 0
 createdAt: "2025-12-26T20:37:11Z"
-lastCommitAt: "2026-12-22T09:10:00Z"
+lastCommitAt: "2026-12-22T12:45:21Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 58
@@ -34,4 +34,4 @@ postedAt: "2026-12-20T15:06:53.704Z"
 
 BosBase is open source and runs on your own server. Agents can manage knowledge, files, databases and email directly over HTTP or MCP. You decide what each agent can see, change and share.
 
-[Quick start](#quick-start) · [Try the HTTP API](#let-an-ai-assistant-use-bosbase) · [100 everyday examples](#100-bosbase-use-cases) · [Self-hosting](#running-your-server) · [Website](https://www.bosbase.com)
+[Quick start](#quick-start) · [Try the HTTP API](#let-an-ai-assistant-use-bosbase) · [100 everyday examples](#100-bosbase-use-cases) · [Self-hosting](#running-your-server) · [Website](https://www.bosbase.com) · [Video](https://www.youtube.com/watch?v=S6FWPP2gCWE)

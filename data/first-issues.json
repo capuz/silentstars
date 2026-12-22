@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-22T10:44:06.929Z",
+  "collectedAt": "2026-12-22T12:52:59.956Z",
   "projects": [
     {
       "repo": "sTUNTOW/openhalal",
@@ -51,58 +51,6 @@
           "kind": "good first issue",
           "createdAt": "2026-12-13T12:32:36Z",
           "comments": 2
-        }
-      ]
-    },
-    {
-      "repo": "akash-gupta343/Ai_Mentor",
-      "slug": "akash-gupta343--ai-mentor",
-      "lastCommitAt": "2026-12-22T10:36:24Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true
-      },
-      "goodFirstIssueCount": 22,
-      "issues": [
-        {
-          "number": 1076,
-          "title": "[REFACTOR] [AI Service] Document the GET /voices response with a FastAPI model",
-          "url": "https://github.com/akash-gupta343/Ai_Mentor/issues/1076",
-          "kind": "good first issue",
-          "createdAt": "2026-12-16T09:21:27Z",
-          "comments": 1
-        },
-        {
-          "number": 1077,
-          "title": "[FEATURE] [AI Service] Search the voice catalog by display name",
-          "url": "https://github.com/akash-gupta343/Ai_Mentor/issues/1077",
-          "kind": "good first issue",
-          "createdAt": "2026-12-16T09:21:28Z",
-          "comments": 1
-        },
-        {
-          "number": 1124,
-          "title": "[BUG] [backendAdmin] Return a clear error when the enrollment report type is unsupported",
-          "url": "https://github.com/akash-gupta343/Ai_Mentor/issues/1124",
-          "kind": "good first issue",
-          "createdAt": "2026-12-16T09:49:45Z",
-          "comments": 1
-        },
-        {
-          "number": 1071,
-          "title": "[BUG] [AI Service] Detect duplicate flashcard questions with different internal spacing",
-          "url": "https://github.com/akash-gupta343/Ai_Mentor/issues/1071",
-          "kind": "good first issue",
-          "createdAt": "2026-12-16T09:18:05Z",
-          "comments": 1
-        },
-        {
-          "number": 1109,
-          "title": "[BUG] [backend] Keep missing categories out of course recommendation text",
-          "url": "https://github.com/akash-gupta343/Ai_Mentor/issues/1109",
-          "kind": "good first issue",
-          "createdAt": "2026-12-16T09:35:47Z",
-          "comments": 0
         }
       ]
     },
@@ -170,22 +118,6 @@
       "goodFirstIssueCount": 8,
       "issues": [
         {
-          "number": 375,
-          "title": "Ship a built-in default model price table so `max_cost_usd` is enforced out of the box",
-          "url": "https://github.com/agentrail-co/software-factory/issues/375",
-          "kind": "good first issue",
-          "createdAt": "2026-12-22T02:41:09Z",
-          "comments": 1
-        },
-        {
-          "number": 382,
-          "title": "Evaluate `when` CEL expressions and PR metadata (`draft`, `base`, `isFork`) in `@agentrail/verify` intake",
-          "url": "https://github.com/agentrail-co/software-factory/issues/382",
-          "kind": "good first issue",
-          "createdAt": "2026-12-22T02:42:03Z",
-          "comments": 1
-        },
-        {
           "number": 95,
           "title": "Add digest-pinned starter offline verifier Dockerfiles for Rust, Java, and Ruby",
           "url": "https://github.com/agentrail-co/software-factory/issues/95",
@@ -199,7 +131,7 @@
           "url": "https://github.com/agentrail-co/software-factory/issues/379",
           "kind": "help wanted",
           "createdAt": "2026-12-22T02:41:37Z",
-          "comments": 1
+          "comments": 2
         },
         {
           "number": 381,
@@ -207,6 +139,155 @@
           "url": "https://github.com/agentrail-co/software-factory/issues/381",
           "kind": "help wanted",
           "createdAt": "2026-12-22T02:42:02Z",
+          "comments": 0
+        },
+        {
+          "number": 380,
+          "title": "Route `github.pull_request` intake to agent workflows and support `refs/pull/<n>/head` checkout in agent stages",
+          "url": "https://github.com/agentrail-co/software-factory/issues/380",
+          "kind": "help wanted",
+          "createdAt": "2026-12-22T02:41:38Z",
+          "comments": 0
+        },
+        {
+          "number": 376,
+          "title": "Add `resolve_gate` UI to `apps/web` and fix solo-mode deadlock on `fail_to_pass: inconclusive`",
+          "url": "https://github.com/agentrail-co/software-factory/issues/376",
+          "kind": "help wanted",
+          "createdAt": "2026-12-22T02:41:10Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "Bash-Entertainment/bash-fighter",
+      "slug": "bash-entertainment--bash-fighter",
+      "lastCommitAt": "2026-12-22T12:51:23Z",
+      "signals": {
+        "outsidePRsMerged": 30,
+        "outsidePRsCapped": true
+      },
+      "goodFirstIssueCount": 8,
+      "issues": [
+        {
+          "number": 294,
+          "title": "A name made of invisible characters gives a blank fighter label",
+          "url": "https://github.com/Bash-Entertainment/bash-fighter/issues/294",
+          "kind": "good first issue",
+          "createdAt": "2026-12-22T12:51:23Z",
+          "comments": 0
+        },
+        {
+          "number": 293,
+          "title": "Render-resolution telemetry is logged but never stored",
+          "url": "https://github.com/Bash-Entertainment/bash-fighter/issues/293",
+          "kind": "good first issue",
+          "createdAt": "2026-12-22T12:51:22Z",
+          "comments": 0
+        },
+        {
+          "number": 292,
+          "title": "Reloading in the lobby sends a false match start and drops the invite code",
+          "url": "https://github.com/Bash-Entertainment/bash-fighter/issues/292",
+          "kind": "good first issue",
+          "createdAt": "2026-12-22T12:51:20Z",
+          "comments": 0
+        },
+        {
+          "number": 237,
+          "title": "Rate limiter Map never evicts addresses (unbounded growth)",
+          "url": "https://github.com/Bash-Entertainment/bash-fighter/issues/237",
+          "kind": "good first issue",
+          "createdAt": "2026-12-16T22:03:55Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
+      "repo": "argyelan-ai/argyelan",
+      "slug": "argyelan-ai--argyelan",
+      "lastCommitAt": "2026-12-22T12:39:31Z",
+      "signals": {
+        "outsidePRsMerged": 30,
+        "outsidePRsCapped": true
+      },
+      "goodFirstIssueCount": 3,
+      "issues": [
+        {
+          "number": 10,
+          "title": "Slim the release image: drop test dependencies from requirements.lock",
+          "url": "https://github.com/argyelan-ai/argyelan/issues/10",
+          "kind": "good first issue",
+          "createdAt": "2026-07-03T12:46:19Z",
+          "comments": 0
+        },
+        {
+          "number": 4,
+          "title": "Self-host fonts (next/font/local) — remove Google Fonts fetch from the build",
+          "url": "https://github.com/argyelan-ai/argyelan/issues/4",
+          "kind": "good first issue",
+          "createdAt": "2026-07-03T08:36:25Z",
+          "comments": 0
+        },
+        {
+          "number": 3,
+          "title": "i18n: translate remaining German UI strings",
+          "url": "https://github.com/argyelan-ai/argyelan/issues/3",
+          "kind": "good first issue",
+          "createdAt": "2026-07-03T08:36:04Z",
+          "comments": 0
+        },
+        {
+          "number": 6,
+          "title": "Submit MC to self-hosting app stores (CasaOS, Umbrel, Runtipi)",
+          "url": "https://github.com/argyelan-ai/argyelan/issues/6",
+          "kind": "help wanted",
+          "createdAt": "2026-07-03T08:36:28Z",
+          "comments": 2
+        },
+        {
+          "number": 7,
+          "title": "Windows validation report wanted (WSL2 + native PowerShell path)",
+          "url": "https://github.com/argyelan-ai/argyelan/issues/7",
+          "kind": "help wanted",
+          "createdAt": "2026-07-03T08:36:29Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "CorpusIQ/corpusiq-docs",
+      "slug": "corpusiq--corpusiq-docs",
+      "lastCommitAt": "2026-12-22T12:46:15Z",
+      "signals": {
+        "outsidePRsMerged": 30,
+        "outsidePRsCapped": true,
+        "approxKloc": 40
+      },
+      "goodFirstIssueCount": 3,
+      "issues": [
+        {
+          "number": 45,
+          "title": "[good first issue] Fix broken links in documentation",
+          "url": "https://github.com/CorpusIQ/corpusiq-docs/issues/45",
+          "kind": "good first issue",
+          "createdAt": "2026-06-25T00:35:30Z",
+          "comments": 0
+        },
+        {
+          "number": 44,
+          "title": "[good first issue] Add a new connector documentation page",
+          "url": "https://github.com/CorpusIQ/corpusiq-docs/issues/44",
+          "kind": "good first issue",
+          "createdAt": "2026-06-25T00:35:29Z",
+          "comments": 0
+        },
+        {
+          "number": 46,
+          "title": "[good first issue] Add table of contents to long documentation pages",
+          "url": "https://github.com/CorpusIQ/corpusiq-docs/issues/46",
+          "kind": "good first issue",
+          "createdAt": "2026-06-25T00:35:31Z",
           "comments": 0
         }
       ]
@@ -236,6 +317,34 @@
           "kind": "good first issue",
           "createdAt": "2026-08-30T19:17:03Z",
           "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "openwaka/openwaka",
+      "slug": "openwaka--openwaka",
+      "lastCommitAt": "2026-12-22T12:44:53Z",
+      "signals": {
+        "outsidePRsMerged": 30,
+        "outsidePRsCapped": true
+      },
+      "goodFirstIssueCount": 2,
+      "issues": [
+        {
+          "number": 7,
+          "title": "Add keyboard shortcuts (`Cmd/Ctrl+K` quick switcher & `Cmd/Ctrl+Enter` send) in Web Chat",
+          "url": "https://github.com/openwaka/openwaka/issues/7",
+          "kind": "good first issue",
+          "createdAt": "2026-12-14T07:26:33Z",
+          "comments": 1
+        },
+        {
+          "number": 10,
+          "title": "Support Light / Dark / System theme toggle with zero flash (FOUT)",
+          "url": "https://github.com/openwaka/openwaka/issues/10",
+          "kind": "good first issue",
+          "createdAt": "2026-12-14T07:26:39Z",
+          "comments": 1
         }
       ]
     },
@@ -304,42 +413,6 @@
       ]
     },
     {
-      "repo": "cslib-community/cslib-frontier",
-      "slug": "cslib-community--cslib-frontier",
-      "lastCommitAt": "2026-12-22T10:30:13Z",
-      "signals": {
-        "outsidePRsMerged": 25,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 17581,
-          "title": "Key-value variant of arXiv 2612.15100 (Yingchareonthawornchai–Zuzic): conditional Lean reduction",
-          "url": "https://github.com/cslib-community/cslib-frontier/issues/17581",
-          "kind": "help wanted",
-          "createdAt": "2026-12-15T23:21:21Z",
-          "comments": 2
-        },
-        {
-          "number": 19505,
-          "title": "Formalize a native monotone-hard seed for the HALF-CLIQUE negation bound",
-          "url": "https://github.com/cslib-community/cslib-frontier/issues/19505",
-          "kind": "help wanted",
-          "createdAt": "2026-12-20T15:21:40Z",
-          "comments": 0
-        },
-        {
-          "number": 20324,
-          "title": "Proposal (Probability): separate the entropy and polymatroid cones using only pairs and singletons on five variables",
-          "url": "https://github.com/cslib-community/cslib-frontier/issues/20324",
-          "kind": "help wanted",
-          "createdAt": "2026-12-21T08:22:24Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "rajudandigam/agent-inspect",
       "slug": "rajudandigam--agent-inspect",
       "lastCommitAt": "2026-12-20T19:20:14Z",
@@ -368,34 +441,6 @@
       ]
     },
     {
-      "repo": "Agent-Threat-Rule/agent-threat-rules",
-      "slug": "agent-threat-rule--agent-threat-rules",
-      "lastCommitAt": "2026-12-22T10:38:21Z",
-      "signals": {
-        "outsidePRsMerged": 21,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 3,
-      "issues": [
-        {
-          "number": 2,
-          "title": "Add multilingual prompt injection patterns (Chinese, Japanese, Korean)",
-          "url": "https://github.com/Agent-Threat-Rule/agent-threat-rules/issues/2",
-          "kind": "good first issue",
-          "createdAt": "2026-03-14T11:50:16Z",
-          "comments": 2
-        },
-        {
-          "number": 3,
-          "title": "GitHub Action: ATR scan in CI/CD pipelines",
-          "url": "https://github.com/Agent-Threat-Rule/agent-threat-rules/issues/3",
-          "kind": "good first issue",
-          "createdAt": "2026-03-14T11:50:34Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "anubhab7105/Assembly",
       "slug": "anubhab7105--assembly",
       "lastCommitAt": "2026-12-20T06:11:51Z",
@@ -405,6 +450,14 @@
       },
       "goodFirstIssueCount": 1,
       "issues": [
+        {
+          "number": 170,
+          "title": "Add component tests for the landing-page FAQ accordion",
+          "url": "https://github.com/anubhab7105/Assembly/issues/170",
+          "kind": "good first issue",
+          "createdAt": "2026-12-13T08:41:25Z",
+          "comments": 3
+        },
         {
           "number": 171,
           "title": "Add offline tests for the GitHub Contributors API-fetching flow",
@@ -452,168 +505,6 @@
       ]
     },
     {
-      "repo": "scribe-org/Scribe-Data",
-      "slug": "scribe-org--scribe-data",
-      "lastCommitAt": "2026-12-22T10:40:25Z",
-      "signals": {
-        "outsidePRsMerged": 15,
-        "outsidePRsCapped": false,
-        "approxKloc": 16
-      },
-      "goodFirstIssueCount": 3,
-      "issues": [
-        {
-          "number": 703,
-          "title": "[Epic] [Multiple Assignees Possible] Scribe-Data complexipy refactors",
-          "url": "https://github.com/scribe-org/Scribe-Data/issues/703",
-          "kind": "good first issue",
-          "createdAt": "2026-06-26T17:57:24Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "DiffCI/core",
-      "slug": "diffci--core",
-      "lastCommitAt": "2026-12-22T10:37:42Z",
-      "signals": {
-        "outsidePRsMerged": 14,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 3,
-      "issues": [
-        {
-          "number": 89,
-          "title": "Maven adapter: fewer full-suite fallbacks (tracking issue)",
-          "url": "https://github.com/DiffCI/core/issues/89",
-          "kind": "help wanted",
-          "createdAt": "2026-11-09T09:10:37Z",
-          "comments": 1
-        },
-        {
-          "number": 68,
-          "title": "Gradle (Java/Kotlin) support: tracking issue",
-          "url": "https://github.com/DiffCI/core/issues/68",
-          "kind": "help wanted",
-          "createdAt": "2026-10-31T08:52:32Z",
-          "comments": 0
-        },
-        {
-          "number": 76,
-          "title": "Go adapter: fewer full-suite fallbacks (tracking issue)",
-          "url": "https://github.com/DiffCI/core/issues/76",
-          "kind": "help wanted",
-          "createdAt": "2026-11-09T03:48:28Z",
-          "comments": 1
-        },
-        {
-          "number": 502,
-          "title": "Test DiffCI behind the Claude, Codex and Gemini GitHub Actions",
-          "url": "https://github.com/DiffCI/core/issues/502",
-          "kind": "help wanted",
-          "createdAt": "2026-12-16T12:39:16Z",
-          "comments": 0
-        },
-        {
-          "number": 61,
-          "title": "Python (pytest) support: tracking issue",
-          "url": "https://github.com/DiffCI/core/issues/61",
-          "kind": "help wanted",
-          "createdAt": "2026-10-29T17:22:02Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "Opencomplai/opencomplai",
-      "slug": "opencomplai--opencomplai",
-      "lastCommitAt": "2026-12-22T10:37:36Z",
-      "signals": {
-        "outsidePRsMerged": 13,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 5,
-      "issues": [
-        {
-          "number": 63,
-          "title": "repo: add a root `.editorconfig`",
-          "url": "https://github.com/Opencomplai/opencomplai/issues/63",
-          "kind": "good first issue",
-          "createdAt": "2026-09-15T18:25:36Z",
-          "comments": 0
-        },
-        {
-          "number": 60,
-          "title": "docs: `tools/verify-ledger/` has no README",
-          "url": "https://github.com/Opencomplai/opencomplai/issues/60",
-          "kind": "good first issue",
-          "createdAt": "2026-09-15T18:23:24Z",
-          "comments": 0
-        },
-        {
-          "number": 154,
-          "title": "NIST AI RMF: native evaluators for measures that do not come from EU AI Act evidence (epic)",
-          "url": "https://github.com/Opencomplai/opencomplai/issues/154",
-          "kind": "help wanted",
-          "createdAt": "2026-10-28T08:56:08Z",
-          "comments": 2
-        },
-        {
-          "number": 147,
-          "title": "install: publish the Homebrew tap and keep the formula current",
-          "url": "https://github.com/Opencomplai/opencomplai/issues/147",
-          "kind": "help wanted",
-          "createdAt": "2026-10-28T08:52:55Z",
-          "comments": 1
-        },
-        {
-          "number": 86,
-          "title": "feat(cli): easier install on macOS, Linux and Windows (uv, one-liners, Homebrew, binaries)",
-          "url": "https://github.com/Opencomplai/opencomplai/issues/86",
-          "kind": "help wanted",
-          "createdAt": "2026-09-25T09:24:24Z",
-          "comments": 4
-        }
-      ]
-    },
-    {
-      "repo": "dewet22/givenergy-hass",
-      "slug": "dewet22--givenergy-hass",
-      "lastCommitAt": "2026-12-22T10:37:26Z",
-      "signals": {
-        "outsidePRsMerged": 12,
-        "outsidePRsCapped": false,
-        "approxKloc": 28
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 273,
-          "title": "Suppress Smart Load slot controls where the feature is unsupported (AIO, Gateway, older-firmware hybrids)",
-          "url": "https://github.com/dewet22/givenergy-hass/issues/273",
-          "kind": "help wanted",
-          "createdAt": "2026-07-09T13:13:48Z",
-          "comments": 2
-        },
-        {
-          "number": 217,
-          "title": "EMS dashboard: surface per-battery SOC and charge/discharge status",
-          "url": "https://github.com/dewet22/givenergy-hass/issues/217",
-          "kind": "help wanted",
-          "createdAt": "2026-06-24T20:46:55Z",
-          "comments": 3
-        },
-        {
-          "number": 271,
-          "title": "Solar Diverter Energy sensor: confirm the register (GivEnergy EV charger / inverter-integrated diverter)",
-          "url": "https://github.com/dewet22/givenergy-hass/issues/271",
-          "kind": "help wanted",
-          "createdAt": "2026-07-09T11:22:03Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "GRTLCollaboration/GRTeclyn",
       "slug": "grtlcollaboration--grteclyn",
       "lastCommitAt": "2026-12-03T13:54:38Z",
@@ -630,50 +521,6 @@
           "url": "https://github.com/GRTLCollaboration/GRTeclyn/issues/199",
           "kind": "help wanted",
           "createdAt": "2026-08-11T11:30:43Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "scribe-org/Scribe-Android",
-      "slug": "scribe-org--scribe-android",
-      "lastCommitAt": "2026-12-22T10:39:12Z",
-      "signals": {
-        "outsidePRsMerged": 9,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 2,
-      "issues": [
-        {
-          "number": 889,
-          "title": "refactor(settings): decompose LanguageSettingsScreen.kt state and list builders",
-          "url": "https://github.com/scribe-org/Scribe-Android/issues/889",
-          "kind": "help wanted",
-          "createdAt": "2026-12-18T18:31:32Z",
-          "comments": 1
-        },
-        {
-          "number": 894,
-          "title": "[Discussion] What parts of the Android and iOS apps could be shared between them",
-          "url": "https://github.com/scribe-org/Scribe-Android/issues/894",
-          "kind": "help wanted",
-          "createdAt": "2026-12-19T18:30:50Z",
-          "comments": 7
-        },
-        {
-          "number": 876,
-          "title": "Support inserting copied images from the keyboard",
-          "url": "https://github.com/scribe-org/Scribe-Android/issues/876",
-          "kind": "help wanted",
-          "createdAt": "2026-12-16T12:19:58Z",
-          "comments": 3
-        },
-        {
-          "number": 901,
-          "title": "Add glide typing (swipe typing) support",
-          "url": "https://github.com/scribe-org/Scribe-Android/issues/901",
-          "kind": "help wanted",
-          "createdAt": "2026-12-20T07:26:21Z",
           "comments": 0
         }
       ]
@@ -723,9 +570,61 @@
       ]
     },
     {
+      "repo": "josemalm32/bmw-cic-androidauto",
+      "slug": "josemalm32--bmw-cic-androidauto",
+      "lastCommitAt": "2026-12-21T21:23:29Z",
+      "signals": {
+        "outsidePRsMerged": 7,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 46,
+          "title": "Bmw e91 with retrofitted cic and combox",
+          "url": "https://github.com/josemalm32/bmw-cic-androidauto/issues/46",
+          "kind": "help wanted",
+          "createdAt": "2026-12-10T05:29:52Z",
+          "comments": 3
+        },
+        {
+          "number": 53,
+          "title": "e91 2011",
+          "url": "https://github.com/josemalm32/bmw-cic-androidauto/issues/53",
+          "kind": "help wanted",
+          "createdAt": "2026-12-14T13:05:26Z",
+          "comments": 8
+        },
+        {
+          "number": 61,
+          "title": "AAPlugin Compatibility and Installation Questions for 2011 BMW F10 520d CIC HIGH",
+          "url": "https://github.com/josemalm32/bmw-cic-androidauto/issues/61",
+          "kind": "help wanted",
+          "createdAt": "2026-12-16T06:25:50Z",
+          "comments": 4
+        },
+        {
+          "number": 62,
+          "title": "Compatibility question – 2012 BMW F07 535i GT (CIC / Android Auto)",
+          "url": "https://github.com/josemalm32/bmw-cic-androidauto/issues/62",
+          "kind": "help wanted",
+          "createdAt": "2026-12-16T09:17:51Z",
+          "comments": 3
+        },
+        {
+          "number": 64,
+          "title": "In my 2010 f10 the installations says that was completed but the menu just doens't appear. If i try to reeinstall it says that is already installed so i know that it was really installed. I dont know the firmware version... would it be an incompatible firmware ?",
+          "url": "https://github.com/josemalm32/bmw-cic-androidauto/issues/64",
+          "kind": "help wanted",
+          "createdAt": "2026-12-16T14:49:05Z",
+          "comments": 4
+        }
+      ]
+    },
+    {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-22T10:37:26Z",
+      "lastCommitAt": "2026-12-22T12:32:55Z",
       "signals": {
         "outsidePRsMerged": 7,
         "outsidePRsCapped": false
@@ -745,7 +644,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-22T10:37:26Z",
+      "lastCommitAt": "2026-12-22T12:32:55Z",
       "signals": {
         "outsidePRsMerged": 7,
         "outsidePRsCapped": false
@@ -895,53 +794,54 @@
       ]
     },
     {
-      "repo": "xianyu-sheng/SmartBench",
-      "slug": "xianyu-sheng--smartbench",
-      "lastCommitAt": "2026-12-22T10:40:50Z",
+      "repo": "OpenAgentHQ/openagent-eval",
+      "slug": "openagenthq--openagent-eval",
+      "lastCommitAt": "2026-12-22T12:45:17Z",
       "signals": {
         "outsidePRsMerged": 3,
-        "outsidePRsCapped": false
+        "outsidePRsCapped": false,
+        "approxKloc": 48
       },
-      "goodFirstIssueCount": 1,
+      "goodFirstIssueCount": 6,
       "issues": [
         {
-          "number": 21,
-          "title": "[good first issue] Progress reporter for long tasks (rich Live single-line status)",
-          "url": "https://github.com/xianyu-sheng/SmartBench/issues/21",
+          "number": 433,
+          "title": "Test the edge cases in `ReportManager`",
+          "url": "https://github.com/OpenAgentHQ/openagent-eval/issues/433",
           "kind": "good first issue",
-          "createdAt": "2026-08-21T13:29:17Z",
+          "createdAt": "2026-12-22T12:38:34Z",
           "comments": 0
         },
         {
-          "number": 45,
-          "title": "[help wanted] Learning from adjudication: turn human confirm/reject into policy feedback",
-          "url": "https://github.com/xianyu-sheng/SmartBench/issues/45",
-          "kind": "help wanted",
-          "createdAt": "2026-10-17T13:12:13Z",
-          "comments": 2
-        },
-        {
-          "number": 33,
-          "title": "[help wanted] Python semantics: lower exception paths and async/await into the IR",
-          "url": "https://github.com/xianyu-sheng/SmartBench/issues/33",
-          "kind": "help wanted",
-          "createdAt": "2026-10-13T09:16:53Z",
-          "comments": 1
-        },
-        {
-          "number": 34,
-          "title": "[help wanted] JavaScript/TypeScript: promote the frontend from partial to semantic (async, exceptions, dynamic dispatch)",
-          "url": "https://github.com/xianyu-sheng/SmartBench/issues/34",
-          "kind": "help wanted",
-          "createdAt": "2026-10-13T09:16:54Z",
+          "number": 432,
+          "title": "Cover malformed-report branches in `diagnosis/analyzer.py`",
+          "url": "https://github.com/OpenAgentHQ/openagent-eval/issues/432",
+          "kind": "good first issue",
+          "createdAt": "2026-12-22T12:38:33Z",
           "comments": 0
         },
         {
-          "number": 32,
-          "title": "[help wanted] Go semantics: prove goroutine termination (happens-before, channel aliases, select/timeout)",
-          "url": "https://github.com/xianyu-sheng/SmartBench/issues/32",
-          "kind": "help wanted",
-          "createdAt": "2026-10-13T09:16:52Z",
+          "number": 431,
+          "title": "Add unit tests for topic clustering in `corpus/coverage.py`",
+          "url": "https://github.com/OpenAgentHQ/openagent-eval/issues/431",
+          "kind": "good first issue",
+          "createdAt": "2026-12-22T12:38:32Z",
+          "comments": 0
+        },
+        {
+          "number": 430,
+          "title": "Add unit tests for the Weaviate retriever with a mocked client",
+          "url": "https://github.com/OpenAgentHQ/openagent-eval/issues/430",
+          "kind": "good first issue",
+          "createdAt": "2026-12-22T12:38:32Z",
+          "comments": 0
+        },
+        {
+          "number": 429,
+          "title": "Test the word-overlap fallback in `semantic_similarity`",
+          "url": "https://github.com/OpenAgentHQ/openagent-eval/issues/429",
+          "kind": "good first issue",
+          "createdAt": "2026-12-22T12:38:31Z",
           "comments": 0
         }
       ]
@@ -996,38 +896,82 @@
       ]
     },
     {
-      "repo": "fpawel/kudoretro",
-      "slug": "fpawel--kudoretro",
-      "lastCommitAt": "2026-12-22T10:40:04Z",
+      "repo": "TeenBiscuits/Pasame-Examenes",
+      "slug": "teenbiscuits--pasame-examenes",
+      "lastCommitAt": "2026-12-22T12:49:05Z",
+      "signals": {
+        "outsidePRsMerged": 1,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 4,
+      "issues": [
+        {
+          "number": 45,
+          "title": "Forma de puntuar preguntas",
+          "url": "https://github.com/TeenBiscuits/Pasame-Examenes/issues/45",
+          "kind": "good first issue",
+          "createdAt": "2026-06-26T10:22:25Z",
+          "comments": 1
+        },
+        {
+          "number": 126,
+          "title": "[Nueva Asignatura] Informática Básica",
+          "url": "https://github.com/TeenBiscuits/Pasame-Examenes/issues/126",
+          "kind": "good first issue",
+          "createdAt": "2026-08-10T12:27:00Z",
+          "comments": 0
+        },
+        {
+          "number": 106,
+          "title": "Mostrar correctamente banderas en Windows",
+          "url": "https://github.com/TeenBiscuits/Pasame-Examenes/issues/106",
+          "kind": "good first issue",
+          "createdAt": "2026-07-10T20:51:58Z",
+          "comments": 0
+        },
+        {
+          "number": 62,
+          "title": "Mejorar la instalación de PWA",
+          "url": "https://github.com/TeenBiscuits/Pasame-Examenes/issues/62",
+          "kind": "good first issue",
+          "createdAt": "2026-07-01T18:20:34Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "virtual-path/virtual-path-vision",
+      "slug": "virtual-path--virtual-path-vision",
+      "lastCommitAt": "2026-12-22T12:46:22Z",
       "signals": {
         "outsidePRsMerged": 1,
         "outsidePRsCapped": false,
-        "approxKloc": 44
+        "approxKloc": 34
       },
-      "goodFirstIssueCount": 3,
+      "goodFirstIssueCount": 2,
       "issues": [
         {
-          "number": 115,
-          "title": "Handle unknown translation keys without panicking",
-          "url": "https://github.com/fpawel/kudoretro/issues/115",
+          "number": 3,
+          "title": "docs: add a no-hardware 5-minute quickstart tour",
+          "url": "https://github.com/virtual-path/virtual-path-vision/issues/3",
           "kind": "good first issue",
-          "createdAt": "2026-12-16T13:55:08Z",
+          "createdAt": "2026-12-19T08:56:53Z",
           "comments": 0
         },
         {
-          "number": 114,
-          "title": "Keep column localization out of the domain",
-          "url": "https://github.com/fpawel/kudoretro/issues/114",
+          "number": 4,
+          "title": "test: add localization parity regression check for Strings.resx / Strings.en.resx",
+          "url": "https://github.com/virtual-path/virtual-path-vision/issues/4",
           "kind": "good first issue",
-          "createdAt": "2026-12-16T13:55:05Z",
+          "createdAt": "2026-12-19T08:56:56Z",
           "comments": 0
         },
         {
-          "number": 112,
-          "title": "Use one rune-safe email masking helper",
-          "url": "https://github.com/fpawel/kudoretro/issues/112",
-          "kind": "good first issue",
-          "createdAt": "2026-12-16T13:55:00Z",
+          "number": 7,
+          "title": "help wanted: validate S7 and Modbus RTU PLC adapters on real hardware or simulators",
+          "url": "https://github.com/virtual-path/virtual-path-vision/issues/7",
+          "kind": "help wanted",
+          "createdAt": "2026-12-19T08:57:03Z",
           "comments": 0
         }
       ]
@@ -1035,7 +979,7 @@
     {
       "repo": "HuggingMath/theorem-os-harness",
       "slug": "huggingmath--theorem-os-harness",
-      "lastCommitAt": "2026-12-22T08:52:07Z",
+      "lastCommitAt": "2026-12-22T11:12:56Z",
       "signals": {
         "outsidePRsMerged": 1,
         "outsidePRsCapped": false
@@ -1063,7 +1007,7 @@
     {
       "repo": "HuggingMath/theorem-os-harness",
       "slug": "huggingmath--theorem-os-harness",
-      "lastCommitAt": "2026-12-22T08:52:07Z",
+      "lastCommitAt": "2026-12-22T11:12:56Z",
       "signals": {
         "outsidePRsMerged": 1,
         "outsidePRsCapped": false
@@ -1089,54 +1033,134 @@
       ]
     },
     {
-      "repo": "scribe-org/Scribe-iOS",
-      "slug": "scribe-org--scribe-ios",
-      "lastCommitAt": "2026-12-22T10:39:46Z",
+      "repo": "AhayriSG/Y2KBox",
+      "slug": "ahayrisg--y2kbox",
+      "lastCommitAt": "2026-12-22T12:47:31Z",
+      "signals": {
+        "outsidePRsMerged": 1,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 29,
+          "title": "Low performance (~12–17 FPS) in Hidden & Dangerous 2 and Crazy Taxi under Linux/KVM",
+          "url": "https://github.com/AhayriSG/Y2KBox/issues/29",
+          "kind": "help wanted",
+          "createdAt": "2026-12-11T20:43:55Z",
+          "comments": 4
+        },
+        {
+          "number": 9,
+          "title": "SDL Hell with Linux for getting 3d to work in an Xp guest.",
+          "url": "https://github.com/AhayriSG/Y2KBox/issues/9",
+          "kind": "help wanted",
+          "createdAt": "2026-12-03T01:21:31Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
+      "repo": "0xZeus1111/pi-coding-harness",
+      "slug": "0xzeus1111--pi-coding-harness",
+      "lastCommitAt": "2026-12-22T12:43:23Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false,
-        "approxKloc": 18
+        "approxKloc": 9
       },
-      "goodFirstIssueCount": 7,
+      "goodFirstIssueCount": 4,
       "issues": [
         {
-          "number": 622,
-          "title": "Allow the user to filter for conjugations by tense",
-          "url": "https://github.com/scribe-org/Scribe-iOS/issues/622",
+          "number": 5,
+          "title": "Troubleshooting entry: `node --test .` is rejected by Node 24 (consumer paper-cut from real onboarding)",
+          "url": "https://github.com/0xZeus1111/pi-coding-harness/issues/5",
           "kind": "good first issue",
-          "createdAt": "2026-03-21T01:07:02Z",
+          "createdAt": "2026-12-11T16:18:16Z",
           "comments": 0
         },
         {
-          "number": 621,
-          "title": "Populate verb conjugations in UI from the database",
-          "url": "https://github.com/scribe-org/Scribe-iOS/issues/621",
-          "kind": "help wanted",
-          "createdAt": "2026-03-21T01:05:29Z",
+          "number": 4,
+          "title": "USAGE.md English version (Roadmap item)",
+          "url": "https://github.com/0xZeus1111/pi-coding-harness/issues/4",
+          "kind": "good first issue",
+          "createdAt": "2026-12-11T16:18:15Z",
           "comments": 0
         },
         {
-          "number": 620,
-          "title": "Add clear all button for the recently conjugated verbs view",
-          "url": "https://github.com/scribe-org/Scribe-iOS/issues/620",
-          "kind": "help wanted",
-          "createdAt": "2026-03-21T01:02:02Z",
+          "number": 3,
+          "title": "Starter presets: checks.tsv baseline for Go projects (go test ./...)",
+          "url": "https://github.com/0xZeus1111/pi-coding-harness/issues/3",
+          "kind": "good first issue",
+          "createdAt": "2026-12-11T16:17:36Z",
           "comments": 0
         },
         {
-          "number": 619,
-          "title": "Creation of recently conjgated verbs UI",
-          "url": "https://github.com/scribe-org/Scribe-iOS/issues/619",
-          "kind": "help wanted",
-          "createdAt": "2026-03-21T01:00:45Z",
+          "number": 2,
+          "title": "Starter presets: checks.tsv baselines for Python projects (pytest/unittest)",
+          "url": "https://github.com/0xZeus1111/pi-coding-harness/issues/2",
+          "kind": "good first issue",
+          "createdAt": "2026-12-11T16:17:14Z",
           "comments": 0
         },
         {
-          "number": 618,
-          "title": "Create conjugation selection UI page",
-          "url": "https://github.com/scribe-org/Scribe-iOS/issues/618",
+          "number": 6,
+          "title": "📋 Feedback 使用反馈: install friction, gate misfires, doc gaps",
+          "url": "https://github.com/0xZeus1111/pi-coding-harness/issues/6",
           "kind": "help wanted",
-          "createdAt": "2026-03-21T00:58:46Z",
+          "createdAt": "2026-12-21T05:51:55Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "firefly1office/whale-memory",
+      "slug": "firefly1office--whale-memory",
+      "lastCommitAt": "2026-12-22T12:41:32Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 4,
+      "issues": [
+        {
+          "number": 14,
+          "title": "画一张英文版的「当时与后来」结构图 / Draw an English version of the then/later diagram",
+          "url": "https://github.com/firefly1office/whale-memory/issues/14",
+          "kind": "good first issue",
+          "createdAt": "2026-12-21T17:03:28Z",
+          "comments": 0
+        },
+        {
+          "number": 12,
+          "title": "在 mac 真机上试书桌一键接入包 / Try the whale-desk one-click setup on a real Mac",
+          "url": "https://github.com/firefly1office/whale-memory/issues/12",
+          "kind": "good first issue",
+          "createdAt": "2026-12-21T17:03:23Z",
+          "comments": 0
+        },
+        {
+          "number": 11,
+          "title": "把一份中文文档翻成英文（一人认领一份）/ Translate one Chinese doc into English (one per person)",
+          "url": "https://github.com/firefly1office/whale-memory/issues/11",
+          "kind": "good first issue",
+          "createdAt": "2026-12-21T17:03:20Z",
+          "comments": 0
+        },
+        {
+          "number": 10,
+          "title": "O7：从模型内部看「记忆推动选择」 / Looking inside a model at how memories push choices",
+          "url": "https://github.com/firefly1office/whale-memory/issues/10",
+          "kind": "help wanted",
+          "createdAt": "2026-12-21T16:55:22Z",
+          "comments": 0
+        },
+        {
+          "number": 9,
+          "title": "O6：书桌——真实模型会不会隔天接着做 / Does a real model resume desk work the next day?",
+          "url": "https://github.com/firefly1office/whale-memory/issues/9",
+          "kind": "help wanted",
+          "createdAt": "2026-12-21T16:55:19Z",
           "comments": 0
         }
       ]
@@ -1171,9 +1195,9 @@
       ]
     },
     {
-      "repo": "Ling-ye/AgentStrata",
-      "slug": "ling-ye--agentstrata",
-      "lastCommitAt": "2026-12-22T10:37:10Z",
+      "repo": "explorerTNT/RunX",
+      "slug": "explorertnt--runx",
+      "lastCommitAt": "2026-12-22T12:44:48Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
@@ -1181,73 +1205,80 @@
       "goodFirstIssueCount": 2,
       "issues": [
         {
-          "number": 63,
-          "title": "[Docs] 为 Live2D 动作回执补充简短英文排障说明",
-          "url": "https://github.com/Ling-ye/AgentStrata/issues/63",
-          "kind": "good first issue",
-          "createdAt": "2026-10-27T08:58:01Z",
-          "comments": 0
-        },
-        {
-          "number": 62,
-          "title": "[Docs] 补充 QQ / OneBot 配置错误的排障速查表",
-          "url": "https://github.com/Ling-ye/AgentStrata/issues/62",
-          "kind": "good first issue",
-          "createdAt": "2026-10-27T08:57:56Z",
-          "comments": 0
-        },
-        {
-          "number": 65,
-          "title": "[Eval] 补齐自有 Agent A 阶段六个现有场景的基线操作指引",
-          "url": "https://github.com/Ling-ye/AgentStrata/issues/65",
-          "kind": "help wanted",
-          "createdAt": "2026-10-27T08:58:11Z",
-          "comments": 0
-        },
-        {
-          "number": 64,
-          "title": "[Integration] 提供无需账号的本地只读 MCP 接入示例",
-          "url": "https://github.com/Ling-ye/AgentStrata/issues/64",
-          "kind": "help wanted",
-          "createdAt": "2026-10-27T08:58:05Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "luckberonne/rewrite-it-in-rust",
-      "slug": "luckberonne--rewrite-it-in-rust",
-      "lastCommitAt": "2026-12-22T10:41:46Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false,
-        "approxKloc": 14
-      },
-      "goodFirstIssueCount": 2,
-      "issues": [
-        {
           "number": 5,
-          "title": "Translate the README (日本語, 한국어, Português, Français, Deutsch…)",
-          "url": "https://github.com/luckberonne/rewrite-it-in-rust/issues/5",
+          "title": "Инструкция: запустить сервер локально / Document how to run the server locally",
+          "url": "https://github.com/explorerTNT/RunX/issues/5",
           "kind": "good first issue",
-          "createdAt": "2026-12-17T00:13:12Z",
-          "comments": 0
-        },
-        {
-          "number": 2,
-          "title": "Crate map: Ruby gems coverage",
-          "url": "https://github.com/luckberonne/rewrite-it-in-rust/issues/2",
-          "kind": "good first issue",
-          "createdAt": "2026-12-17T00:13:06Z",
+          "createdAt": "2026-12-19T11:43:45Z",
           "comments": 0
         },
         {
           "number": 3,
-          "title": "Tribunal: more defendants from ansuz/RIIR",
-          "url": "https://github.com/luckberonne/rewrite-it-in-rust/issues/3",
+          "title": "Панель: список аккаунтов показывает аккаунты RunX / Admin account list from RunX accounts",
+          "url": "https://github.com/explorerTNT/RunX/issues/3",
+          "kind": "good first issue",
+          "createdAt": "2026-12-19T11:43:41Z",
+          "comments": 0
+        },
+        {
+          "number": 8,
+          "title": "Модуль: полный английский перевод README / Full English README for the console module",
+          "url": "https://github.com/explorerTNT/RunX/issues/8",
           "kind": "help wanted",
-          "createdAt": "2026-12-17T00:13:08Z",
+          "createdAt": "2026-12-19T11:43:52Z",
+          "comments": 0
+        },
+        {
+          "number": 7,
+          "title": "Форматы ответов qrcode_param и authorize с токеном доступа / Response formats for qrcode_param and authorize",
+          "url": "https://github.com/explorerTNT/RunX/issues/7",
+          "kind": "help wanted",
+          "createdAt": "2026-12-19T11:43:50Z",
+          "comments": 0
+        },
+        {
+          "number": 6,
+          "title": "Переводы: ROADMAP и CONNECTION_MODEL на английский / Translate ROADMAP and CONNECTION_MODEL",
+          "url": "https://github.com/explorerTNT/RunX/issues/6",
+          "kind": "help wanted",
+          "createdAt": "2026-12-19T11:43:47Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "chrraj7/S-Aloha",
+      "slug": "chrraj7--s-aloha",
+      "lastCommitAt": "2026-12-22T12:45:45Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 2,
+      "issues": [
+        {
+          "number": 503,
+          "title": "API : lever les avertissements CS0108 et CS8604 de la construction",
+          "url": "https://github.com/chrraj7/S-Aloha/issues/503",
+          "kind": "good first issue",
+          "createdAt": "2026-12-05T07:43:18Z",
           "comments": 1
+        },
+        {
+          "number": 502,
+          "title": "Projets : statuts des registres par StatusBadge, sans assistant local",
+          "url": "https://github.com/chrraj7/S-Aloha/issues/502",
+          "kind": "good first issue",
+          "createdAt": "2026-12-05T07:43:16Z",
+          "comments": 3
+        },
+        {
+          "number": 531,
+          "title": "Découverte : valider l'inventaire WinRM (CFG-57) sur un Windows Server réel",
+          "url": "https://github.com/chrraj7/S-Aloha/issues/531",
+          "kind": "help wanted",
+          "createdAt": "2026-12-07T20:38:28Z",
+          "comments": 0
         }
       ]
     },
@@ -1303,34 +1334,6 @@
           "url": "https://github.com/jenssenc/Zelo/issues/5",
           "kind": "good first issue",
           "createdAt": "2026-11-26T05:49:29Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "ynnickw/adport",
-      "slug": "ynnickw--adport",
-      "lastCommitAt": "2026-12-22T10:38:51Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 2,
-      "issues": [
-        {
-          "number": 277,
-          "title": "Document isolated local CLI profiles across operating systems",
-          "url": "https://github.com/ynnickw/adport/issues/277",
-          "kind": "good first issue",
-          "createdAt": "2026-12-05T07:26:26Z",
-          "comments": 0
-        },
-        {
-          "number": 276,
-          "title": "Validate Markdown section anchors in repository checks",
-          "url": "https://github.com/ynnickw/adport/issues/276",
-          "kind": "good first issue",
-          "createdAt": "2026-12-05T07:26:15Z",
           "comments": 0
         }
       ]
@@ -1376,6 +1379,43 @@
           "url": "https://github.com/KaykCaputo/Whats3DS/issues/3",
           "kind": "help wanted",
           "createdAt": "2026-12-01T14:14:06Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "marekstodolny/libre-tr8s",
+      "slug": "marekstodolny--libre-tr8s",
+      "lastCommitAt": "2026-12-21T14:49:30Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false,
+        "approxKloc": 29
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 3,
+          "title": "Make BYO artifact sources easier to find and fetch safely",
+          "url": "https://github.com/marekstodolny/libre-tr8s/issues/3",
+          "kind": "good first issue",
+          "createdAt": "2026-12-09T21:41:09Z",
+          "comments": 0
+        },
+        {
+          "number": 12,
+          "title": "Find an owner for TR-6S work and porting targets",
+          "url": "https://github.com/marekstodolny/libre-tr8s/issues/12",
+          "kind": "help wanted",
+          "createdAt": "2026-12-21T22:19:29Z",
+          "comments": 0
+        },
+        {
+          "number": 11,
+          "title": "Own the TR-8S kernel/RTOS strategy for custom firmware",
+          "url": "https://github.com/marekstodolny/libre-tr8s/issues/11",
+          "kind": "help wanted",
+          "createdAt": "2026-12-21T15:04:17Z",
           "comments": 0
         }
       ]
@@ -1431,27 +1471,6 @@
       ]
     },
     {
-      "repo": "electr1fy0/sorta",
-      "slug": "electr1fy0--sorta",
-      "lastCommitAt": "2026-12-22T10:34:15Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false,
-        "approxKloc": 8
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 2,
-          "title": "Automation",
-          "url": "https://github.com/electr1fy0/sorta/issues/2",
-          "kind": "help wanted",
-          "createdAt": "2025-11-30T05:11:50Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "physicalaff/Knight-Chess-Helper",
       "slug": "physicalaff--knight-chess-helper",
       "lastCommitAt": "2026-12-18T20:53:43Z",
@@ -1469,102 +1488,6 @@
           "kind": "good first issue",
           "createdAt": "2026-12-18T15:11:38Z",
           "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "quantum-php/framework",
-      "slug": "quantum-php--framework",
-      "lastCommitAt": "2026-12-22T10:36:45Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 388,
-          "title": "Introduce First-Party Authorization Library with Adapter-Based RBAC Support",
-          "url": "https://github.com/quantum-php/framework/issues/388",
-          "kind": "help wanted",
-          "createdAt": "2025-12-29T11:52:44Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "soundsofthesir/AES67_macos_Driver",
-      "slug": "soundsofthesir--aes67-macos-driver",
-      "lastCommitAt": "2026-12-22T10:40:25Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 377,
-          "title": "Test with a Dante device",
-          "url": "https://github.com/soundsofthesir/AES67_macos_Driver/issues/377",
-          "kind": "help wanted",
-          "createdAt": "2026-12-19T20:04:23Z",
-          "comments": 0
-        },
-        {
-          "number": 28,
-          "title": "Long receive test with real AES67 hardware",
-          "url": "https://github.com/soundsofthesir/AES67_macos_Driver/issues/28",
-          "kind": "help wanted",
-          "createdAt": "2026-10-05T02:34:03Z",
-          "comments": 1
-        },
-        {
-          "number": 143,
-          "title": "Hardware test kit: checklist, capture recipe and compatibility-list template",
-          "url": "https://github.com/soundsofthesir/AES67_macos_Driver/issues/143",
-          "kind": "help wanted",
-          "createdAt": "2026-11-04T21:06:31Z",
-          "comments": 1
-        }
-      ]
-    },
-    {
-      "repo": "Cassiiopeia/projectops",
-      "slug": "cassiiopeia--projectops",
-      "lastCommitAt": "2026-12-22T10:39:50Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 1228,
-          "title": "🔍[QA][remote-link] Check the Paseo CLI path on Windows and Linux",
-          "url": "https://github.com/Cassiiopeia/projectops/issues/1228",
-          "kind": "help wanted",
-          "createdAt": "2026-11-17T04:02:27Z",
-          "comments": 4
-        }
-      ]
-    },
-    {
-      "repo": "Developer1010x/open-play",
-      "slug": "developer1010x--open-play",
-      "lastCommitAt": "2026-12-22T10:39:34Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 66,
-          "title": "AirPlay mirroring after pairing: send video over the encrypted channel, and confirm on a FairPlay-free receiver",
-          "url": "https://github.com/Developer1010x/open-play/issues/66",
-          "kind": "help wanted",
-          "createdAt": "2026-12-12T19:32:09Z",
-          "comments": 1
         }
       ]
     },

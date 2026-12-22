@@ -14,13 +14,13 @@ forks: 5
 openIssues: 25
 closedIssues: 41
 watchers: 3
-contributors: 2
+contributors: 3
 recentReleases: 0
 createdAt: "2024-09-19T10:58:20Z"
-lastCommitAt: "2026-12-21T23:31:30Z"
+lastCommitAt: "2026-12-22T11:59:18Z"
 lastReleaseAt: "2025-07-06T00:41:20Z"
 status: "thriving"
-tags: ["funded", "under_pressure"]
+tags: ["funded"]
 healthScore: 91
 undervaluedScore: 43
 maintainers: ["macalbert", "dependabot[bot]"]

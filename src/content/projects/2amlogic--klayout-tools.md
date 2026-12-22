@@ -12,12 +12,12 @@ topics: ["asap7", "eda", "gf180mcu", "ic-design", "klayout", "open-silicon", "sg
 stars: 6
 forks: 2
 openIssues: 111
-closedIssues: 5059
+closedIssues: 5067
 watchers: 0
 contributors: 3
 recentReleases: 7
 createdAt: "2026-07-28T20:56:04Z"
-lastCommitAt: "2026-12-22T05:05:52Z"
+lastCommitAt: "2026-12-22T06:56:31Z"
 lastReleaseAt: "2026-12-05T04:30:12Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
