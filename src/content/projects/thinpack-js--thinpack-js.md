@@ -9,7 +9,7 @@ language: "Rust"
 languages: ["Rust", "JavaScript"]
 languagePcts: [52, 46]
 topics: ["bundler", "executable", "nodejs", "quickjs", "rust", "single-file", "cli", "typescript", "vercel-pkg-alternative"]
-stars: 30
+stars: 31
 forks: 4
 openIssues: 0
 closedIssues: 262
@@ -24,7 +24,7 @@ tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 100
 undervaluedScore: 51
 maintainers: ["0x5457", "dependabot[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/63ccb248bd08dba9ab0d8072fbf327b278f35a5c589713fb42a7e8f1004c94e5/thinpack-js/thinpack.js"
+openGraphImageUrl: "https://opengraph.githubassets.com/face5d1fd0b2fe66827c7e5db33f007696415dd626e71f6ea96f3aecaabffd38/thinpack-js/thinpack.js"
 discussionCount: 0
 promoted: true
 postedAt: "2026-11-27T16:38:49.629Z"
