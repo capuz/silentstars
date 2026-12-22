@@ -214,5 +214,9 @@
   {
     "repo": "DamienDrash/sayglyph",
     "until": "2027-01-21"
+  },
+  {
+    "repo": "DamienDrash/iphone-mcp",
+    "until": "2027-01-21"
   }
 ]
