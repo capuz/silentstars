@@ -3899,5 +3899,16 @@
       }
     },
     "communityPick": true
+  },
+  {
+    "repo": "thinksmart-systems/alan",
+    "slug": "thinksmart-systems--alan",
+    "postedAt": "2026-12-23T10:57:23.847Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5dfue4orh2l",
+        "postedAt": "2026-12-23T10:57:23.847Z"
+      }
+    }
   }
 ]
