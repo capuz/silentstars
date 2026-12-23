@@ -124,5 +124,11 @@
     "issue": 211,
     "since": "2026-12-23",
     "until": "2027-03-23"
+  },
+  {
+    "repo": "MERIESdatech/cloneX",
+    "issue": 212,
+    "since": "2026-12-23",
+    "until": "2027-03-23"
   }
 ]
