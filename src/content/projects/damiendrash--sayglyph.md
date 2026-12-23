@@ -17,16 +17,17 @@ watchers: 0
 contributors: 2
 recentReleases: 4
 createdAt: "2026-12-02T14:06:16Z"
-lastCommitAt: "2026-12-07T03:46:58Z"
+lastCommitAt: "2026-12-23T07:39:19Z"
 lastReleaseAt: "2026-12-07T03:37:36Z"
-status: "quiet"
+status: "thriving"
 tags: ["solo_builder"]
-healthScore: 79
+healthScore: 86
 undervaluedScore: 55
 maintainers: ["DamienDrash"]
 openGraphImageUrl: "https://opengraph.githubassets.com/2d190cdae333a314efef751c7d0a6acc5e9da016cec8f725ae6d15107f35c63c/DamienDrash/sayglyph"
 discussionCount: 0
 promoted: true
+postedAt: "2026-12-23T01:24:24.016Z"
 ---
 
 Hold <kbd>fn</kbd> (right <kbd>Ctrl</kbd> on Windows and Linux), speak, let go: your words are transcribed, cleaned up in the tone of the app you are in,<br>

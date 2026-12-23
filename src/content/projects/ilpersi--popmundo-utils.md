@@ -20,7 +20,7 @@ createdAt: "2022-10-20T20:16:10Z"
 lastCommitAt: "2026-12-22T13:53:48Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 97
+healthScore: 95
 undervaluedScore: 79
 maintainers: ["ilpersi"]
 openGraphImageUrl: "https://opengraph.githubassets.com/4fd6ec11473219e5cff5ad3a5087df859dacb0a64ed8d5e642342d26384fcd0a/ilpersi/Popmundo-Utils"

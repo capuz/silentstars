@@ -18,7 +18,7 @@ createdAt: "2026-01-18T19:12:01Z"
 lastCommitAt: "2026-12-21T18:02:35Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem"]
-healthScore: 90
+healthScore: 89
 undervaluedScore: 70
 maintainers: ["VagariesOfFate"]
 openGraphImageUrl: "https://opengraph.githubassets.com/61c27121263ce3a7e53a97bc7c9252309856f8f7c9b97346520c41d380e47170/Human-Cognome-Project/human-cognome-project"

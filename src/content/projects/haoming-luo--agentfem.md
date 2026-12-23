@@ -17,11 +17,11 @@ watchers: 1
 contributors: 1
 recentReleases: 0
 createdAt: "2026-07-23T02:43:51Z"
-lastCommitAt: "2026-12-22T16:23:48Z"
+lastCommitAt: "2026-12-23T10:43:13Z"
 lastReleaseAt: "2026-08-31T11:32:14Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "under_pressure"]
-healthScore: 79
+healthScore: 80
 undervaluedScore: 28
 maintainers: ["haoming-luo"]
 openGraphImageUrl: "https://opengraph.githubassets.com/1944e46972604ecdb0cc5581f82e8917d857777e7db29a49f68f9133b360d947/haoming-luo/agentfem"
@@ -32,25 +32,14 @@ postedAt: "2026-10-26T21:15:22.508Z"
 # AgentFEM
 
 AgentFEM is an open-source finite element platform for engineers and AI agents.
-One Python file, `case.py`, describes the model, loads, analysis steps and
-checks. Each run saves its results and verification records in a separate folder.
+You and your agent define materials, loads, boundary conditions and analysis
+steps in the same Python file, `case.py`. Each run saves its results and
+checks in a separate directory.
 
-**[New in 0.5.6](https://haoming-luo.github.io/agentfem/release_056/)** ·
-AgentFEM runs natively on Windows x64 without WSL. The same project runs
-on Linux and macOS.
+**[Native Windows x64 since 0.5.6](https://haoming-luo.github.io/agentfem/release_056/)** ·
+The solver and viewer run without WSL or a compiler. Use the same project
+on Linux and macOS. [Run on a workstation and bring back the results](https://github.com/haoming-luo/agentfem/blob/HEAD/docs/release_060.md).
 
-[Install](#install) · [First model](#run-your-first-model) · [Examples](#release-examples) · [Documentation](https://haoming-luo.github.io/agentfem/) · [中文快速入门](https://github.com/haoming-luo/agentfem/blob/HEAD/docs/get_started/zh.md)
+[Install with an agent](#install-with-an-ai-agent) · [Manual setup](#install) · [First model](#run-your-first-model) · [Examples](#release-examples) · [Documentation](https://haoming-luo.github.io/agentfem/) · [中文快速入门](https://github.com/haoming-luo/agentfem/blob/HEAD/docs/get_started/zh.md)
 
-## Install with an AI agent
-
-Copy this prompt into an agent that can run commands on your computer.
-
-```text
-Install AgentFEM using https://haoming-luo.github.io/agentfem/agentfem.json
-Reuse a compatible environment if available. For a new Windows x64 install,
-use native Conda. Run the health check and report the version, environment
-path and solver readiness. Stop before creating a project.
-```
-
-To use the Tsinghua University (TUNA) mirror, add **“Use the mirror channel.”**
-To use conda-forge directly, add **“No mirror.”**
+**Explore before installing** · [Replay steel springback](https://lab.haoming-luo.com/springback/?frame=71) · [Browser demos and datasets](https://lab.haoming-luo.com/open-science/) · [AI in finite element analysis](https://lab.haoming-luo.com/ai-finite-element/)

@@ -17,7 +17,7 @@ watchers: 0
 contributors: 1
 recentReleases: 10
 createdAt: "2026-12-01T02:56:35Z"
-lastCommitAt: "2026-12-22T05:02:14Z"
+lastCommitAt: "2026-12-23T08:50:54Z"
 lastReleaseAt: "2026-12-20T21:18:07Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
@@ -38,6 +38,6 @@ postedAt: "2026-12-11T02:38:24.581Z"
 
 `h-lang` is the repository for the **H** programming language (`.hln`).
 
-## Key Features of H
-- **H is relatively stable now**
-- **Readable syntax:** `def ... end` blocks, `for ...
+> **Warning**
+>
+> **H** is pre-1.0. It is in a relatively stable spot and used in my own projects, and its syntax, grammar, and features are frozen against breaking changes that would force rewrites of existing code. AI has been used for codegen/docs throughout the project, but it is routinely audited by humans.

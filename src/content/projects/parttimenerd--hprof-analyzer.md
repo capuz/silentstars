@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-22T14:43:54Z"
 lastReleaseAt: "2026-12-22T15:08:53Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 100
+healthScore: 99
 undervaluedScore: 63
 maintainers: ["parttimenerd"]
 openGraphImageUrl: "https://opengraph.githubassets.com/1e2e6ca64ce2f3a14f78fe94c85d243257d7e8ce76b70f6231ac0cc2c374b0b0/parttimenerd/hprof-analyzer"

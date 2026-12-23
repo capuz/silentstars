@@ -7,7 +7,7 @@ url: "https://github.com/soobujmiah/ternux"
 homepage: "https://soobujmiah.github.io/ternux/"
 language: "Shell"
 languages: ["Shell", "Python"]
-languagePcts: [52, 30]
+languagePcts: [53, 30]
 topics: ["adreno", "android", "debian", "gpu-acceleration", "no-root", "proot", "termux", "turnip", "vulkan", "xfce4"]
 stars: 12
 forks: 3
@@ -17,7 +17,7 @@ watchers: 0
 contributors: 4
 recentReleases: 4
 createdAt: "2026-08-13T01:02:33Z"
-lastCommitAt: "2026-12-22T20:15:59Z"
+lastCommitAt: "2026-12-23T10:22:37Z"
 lastReleaseAt: "2026-11-06T22:21:45Z"
 status: "thriving"
 tags: ["hidden_gem"]
@@ -34,4 +34,12 @@ postedAt: "2026-11-19T05:15:56.039Z"
 
 ### A Linux desktop for ARM64 Android — no root required
 
-[Website](https://soobujmiah.github.io/ternux/) · [বাংলা Origin Story](https://github.com/soobujmiah/ternux/blob/HEAD/bn/docs/ORIGIN.md) · [English Origin Story](https://github.com/soobujmiah/ternux/blob/main/docs/ORIGIN.md) · [Quick start](https://github.com/soobujmiah/ternux/blob/HEAD/docs/QUICK-START.md) · [All documentation](https://github.com/soobujmiah/ternux/blob/HEAD/docs/README.md) · [CLI guide](https://github.com/soobujmiah/ternux/blob/HEAD/docs/CLI.md) · [Benchmarks](https://github.com/soobujmiah/ternux/blob/HEAD/docs/BENCHMARKS.md) · [বাংলা](https://github.com/soobujmiah/ternux/blob/HEAD/bn/README.md) · [Source](https://github.com/soobujmiah/ternux)
+[Website](https://soobujmiah.github.io/ternux/) · [Quick start](https://github.com/soobujmiah/ternux/blob/HEAD/docs/QUICK-START.md) · [All documentation](https://github.com/soobujmiah/ternux/blob/HEAD/docs/README.md) · [CLI guide](https://github.com/soobujmiah/ternux/blob/HEAD/docs/CLI.md) · [All features](https://github.com/soobujmiah/ternux/blob/HEAD/docs/project/ALL-FEATURES.md) · [বাংলা](https://github.com/soobujmiah/ternux/blob/HEAD/bn/README.md) · [Source](https://github.com/soobujmiah/ternux)
+
+## About Ternux
+
+Ternux turns an ARM64 Android phone into a Linux workstation without rooting or
+replacing Android: a native Termux host runs PRoot-managed Linux guests,
+Termux:X11 displays an Xfce desktop, and PulseAudio routes guest audio to
+Android. Android keeps control of the kernel, drivers and power policy; PRoot
+is a user-space environment, not a VM or security boundary.

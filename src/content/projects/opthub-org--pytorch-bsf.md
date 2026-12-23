@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-16T01:33:08Z"
 lastReleaseAt: "2024-09-21T19:40:04Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "legacy_hero"]
-healthScore: 96
+healthScore: 95
 undervaluedScore: 79
 maintainers: ["NaokiHamada", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/59e9ff9f3810cfa47b4169813ecaff4b64f9241cca760fe80c0233451ae9082f/opthub-org/pytorch-bsf"

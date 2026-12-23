@@ -6,21 +6,21 @@ readmeQualityOk: true
 url: "https://github.com/corpora-inc/encorpora"
 language: "TypeScript"
 languages: ["TypeScript"]
-languagePcts: [81]
+languagePcts: [82]
 stars: 5
 forks: 3
-openIssues: 250
-closedIssues: 508
+openIssues: 287
+closedIssues: 509
 watchers: 2
 contributors: 6
 recentReleases: 0
 createdAt: "2024-11-10T17:05:23Z"
-lastCommitAt: "2026-12-22T18:07:49Z"
+lastCommitAt: "2026-12-23T10:30:11Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 93
-undervaluedScore: 82
-maintainers: ["skyl", "Umanistan"]
+undervaluedScore: 81
+maintainers: ["skyl"]
 openGraphImageUrl: "https://opengraph.githubassets.com/112b876cf4a5d027ee9d37d73ddb32694f3555303c6db2ee5a30c66a6b5a8601/corpora-inc/encorpora"
 postedAt: "2026-07-04T19:31:10.093Z"
 ---

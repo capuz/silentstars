@@ -9,16 +9,16 @@ languages: ["Go"]
 languagePcts: [75]
 stars: 8
 forks: 0
-openIssues: 3
-closedIssues: 320
+openIssues: 12
+closedIssues: 323
 watchers: 0
 contributors: 2
 recentReleases: 1
 createdAt: "2025-08-07T16:38:11Z"
-lastCommitAt: "2026-12-21T06:21:41Z"
+lastCommitAt: "2026-12-23T10:17:16Z"
 lastReleaseAt: "2026-11-24T08:28:53Z"
 status: "thriving"
-tags: ["hidden_gem"]
+tags: ["hidden_gem", "under_pressure"]
 healthScore: 98
 undervaluedScore: 78
 maintainers: ["srgvg", "dependabot[bot]"]

@@ -9,22 +9,22 @@ language: "Python"
 languages: ["Python"]
 languagePcts: [71]
 topics: ["ai-agent", "fingerprint-browser", "anti-detect-browser", "browser-automation", "claude-code", "mcp", "multi-profile", "mcp-server"]
-stars: 270
-forks: 68
-openIssues: 21
-closedIssues: 36
+stars: 295
+forks: 79
+openIssues: 5
+closedIssues: 65
 watchers: 4
 contributors: 6
 recentReleases: 10
 createdAt: "2026-10-25T15:39:06Z"
-lastCommitAt: "2026-12-22T14:17:01Z"
+lastCommitAt: "2026-12-23T10:20:25Z"
 lastReleaseAt: "2026-12-01T12:48:27Z"
 status: "newborn"
 tags: ["solo_builder", "release_machine"]
-healthScore: 92
-undervaluedScore: 32
+healthScore: 98
+undervaluedScore: 34
 maintainers: ["yushui2022", "Yeadon8888", "xwhder"]
-openGraphImageUrl: "https://opengraph.githubassets.com/5767ed502f49d98df0c79e64dae2282e9ddbf1ba41a8265a468cea2774ac09be/yushui2022/Moltskin-Browser"
+openGraphImageUrl: "https://opengraph.githubassets.com/6a368104b9de7ad82a7b213d57c5c261145694f784933effa286e1b638e035ad/yushui2022/Moltskin-Browser"
 discussionCount: 2
 promoted: true
 postedAt: "2026-12-16T01:15:19.618Z"
@@ -34,4 +34,4 @@ postedAt: "2026-12-16T01:15:19.618Z"
 
 ---
 
-**Moltskin** is an open-source **anti-detect fingerprint browser** built on 10 orthogonal C++ patches for Chromium `159`. Every profile runs in a physically isolated environment with its own hardware/Canvas/WebGL/WebRTC fingerprint, dedicated cookies, and per-profile proxy — usable both as a **visual desktop multi-account browser** and as a **profile-isolated stealth Chromium for Claude Code, Codex, Cursor, Playwright, and `browser-use` over MCP & CDP**.
+**Moltskin** is an open-source **anti-detect fingerprint browser** built on 10 orthogonal C++ patches for Chromium `159`. Every profile runs in a physically isolated environment with its own hardware/Canvas/WebGL/WebRTC fingerprint, dedicated cookies, and per-profile proxy — usable both as a **visual desktop multi-account browser** and as a **profile-isolated stealth Chromium for Antigravity, Claude Code, Codex, Cursor, Playwright, and `browser-use` over MCP & CDP**.

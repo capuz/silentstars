@@ -25,7 +25,6 @@ healthScore: 78
 undervaluedScore: 47
 maintainers: ["Nwokike"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1422148008/22be78cb-7bcf-445a-8bbe-347f2b38e939"
-promoted: true
 postedAt: "2026-11-23T10:30:24.972Z"
 ---
 

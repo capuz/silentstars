@@ -10,7 +10,7 @@ languages: ["Python"]
 languagePcts: [100]
 topics: ["bot", "matrix", "matrix-bot", "matrix-org", "python"]
 stars: 18
-forks: 10
+forks: 11
 openIssues: 19
 closedIssues: 14
 watchers: 1
@@ -22,7 +22,7 @@ lastReleaseAt: "2026-04-07T00:45:05Z"
 status: "thriving"
 tags: ["needs_contributors", "hidden_gem", "fork_magnet"]
 healthScore: 74
-undervaluedScore: 52
+undervaluedScore: 53
 maintainers: ["dependabot[bot]", "PenguinBoi12", "chrisdedman"]
 openGraphImageUrl: "https://opengraph.githubassets.com/cc078f36ec1608eff6b00fb1b02e57cdb68461262f881456bfe6be2c08eb761b/Code-Society-Lab/matrixpy"
 postedAt: "2026-08-30T01:01:32.547Z"

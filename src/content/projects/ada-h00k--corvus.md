@@ -19,7 +19,7 @@ lastCommitAt: "2026-12-22T18:45:46Z"
 lastReleaseAt: "2026-10-11T17:00:59Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 100
+healthScore: 99
 undervaluedScore: 69
 maintainers: ["ada-h00k", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/ba9af5603cf1315b74465b0e1c116ea9af0017716a43a5888db048d074d8436a/ada-h00k/Corvus"

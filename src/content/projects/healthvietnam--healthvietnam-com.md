@@ -18,7 +18,7 @@ lastCommitAt: "2026-12-21T09:48:28Z"
 lastReleaseAt: "2026-12-21T09:59:01Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 78
+healthScore: 77
 undervaluedScore: 24
 maintainers: []
 openGraphImageUrl: "https://opengraph.githubassets.com/746bc1012ca44c1b05bfce613a1a8080c6df1a4afefe724b3a3fb6db76db7382/healthvietnam/healthvietnam.com"

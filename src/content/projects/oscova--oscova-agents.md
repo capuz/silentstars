@@ -7,7 +7,7 @@ url: "https://github.com/oscova/oscova-agents"
 homepage: "https://oscova.ai"
 language: "C#"
 languages: ["C#"]
-languagePcts: [98]
+languagePcts: [97]
 topics: ["dotnet", "microsoft-agent-framework", "ollama", "private-ai", "self-hosted", "csharp", "hermes-agent", "openclaw", "personal-ai-assistant", "private-ai-assistant"]
 stars: 4
 forks: 0
@@ -17,11 +17,11 @@ watchers: 0
 contributors: 7
 recentReleases: 8
 createdAt: "2026-09-03T17:14:25Z"
-lastCommitAt: "2026-12-21T17:00:34Z"
+lastCommitAt: "2026-12-22T22:17:52Z"
 lastReleaseAt: "2026-12-11T14:11:25Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 96
+healthScore: 97
 undervaluedScore: 61
 maintainers: ["Leslie-Timmy"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1356234358/2948d238-40ac-4095-a7b1-4e0c45f60fb0"

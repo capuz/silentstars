@@ -17,10 +17,10 @@ watchers: 0
 contributors: 2
 recentReleases: 0
 createdAt: "2026-12-10T23:00:52Z"
-lastCommitAt: "2026-12-10T23:39:01Z"
+lastCommitAt: "2026-12-23T10:31:17Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 75
+healthScore: 88
 undervaluedScore: 46
 maintainers: ["DamienDrash"]
 openGraphImageUrl: "https://opengraph.githubassets.com/27a9c1f638353f9fa96fb17ab90b02d522def9e8559a719f61bbfbe9089cc402/DamienDrash/berlin-syndikat"

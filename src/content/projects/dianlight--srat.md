@@ -11,13 +11,13 @@ languagePcts: [58, 37]
 topics: ["addons", "app", "custom-component", "home-assistant", "homeassistant"]
 stars: 11
 forks: 5
-openIssues: 11
-closedIssues: 367
+openIssues: 10
+closedIssues: 368
 watchers: 1
 contributors: 7
 recentReleases: 0
 createdAt: "2024-12-09T07:25:50Z"
-lastCommitAt: "2026-12-22T11:17:22Z"
+lastCommitAt: "2026-12-23T05:41:19Z"
 lastReleaseAt: "2026-05-27T16:50:52Z"
 status: "thriving"
 tags: ["hidden_gem", "funded"]

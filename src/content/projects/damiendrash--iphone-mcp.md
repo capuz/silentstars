@@ -27,6 +27,7 @@ maintainers: ["DamienDrash", "dependabot[bot]", "Daytonrad"]
 openGraphImageUrl: "https://opengraph.githubassets.com/d10a3926dbd40b79a737ee32f57b57c389a762b2e48268d8b25def82d890f473/DamienDrash/iphone-mcp"
 fundingLinks: ["GITHUB:https://github.com/DamienDrash"]
 promoted: true
+postedAt: "2026-12-23T01:24:29.855Z"
 ---
 
 **An [MCP](https://modelcontextprotocol.io) server that gives Claude Code, OpenAI Codex and any other MCP client<br>eyes and hands on a real, physical iPhone – over a cable or Wi-Fi.**

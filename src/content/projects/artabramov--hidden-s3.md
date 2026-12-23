@@ -7,7 +7,7 @@ url: "https://github.com/artabramov/hidden-s3"
 homepage: "https://artabramov.github.io/hidden-s3/"
 language: "Python"
 languages: ["Python"]
-languagePcts: [97]
+languagePcts: [89]
 topics: ["self-hosted", "s3", "security"]
 stars: 63
 forks: 4
@@ -17,7 +17,7 @@ watchers: 3
 contributors: 4
 recentReleases: 3
 createdAt: "2026-06-07T05:35:30Z"
-lastCommitAt: "2026-12-22T04:45:02Z"
+lastCommitAt: "2026-12-23T04:55:05Z"
 lastReleaseAt: "2026-10-31T08:53:52Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]

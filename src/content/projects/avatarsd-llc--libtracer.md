@@ -7,16 +7,16 @@ url: "https://github.com/avatarsd-llc/libtracer"
 homepage: "https://libtracer.avatarsd.com/"
 language: "C++"
 languages: ["C++"]
-languagePcts: [82]
+languagePcts: [81]
 stars: 5
 forks: 0
-openIssues: 170
-closedIssues: 1034
+openIssues: 169
+closedIssues: 1037
 watchers: 1
 contributors: 2
 recentReleases: 0
 createdAt: "2025-03-03T13:50:36Z"
-lastCommitAt: "2026-12-21T16:41:57Z"
+lastCommitAt: "2026-12-23T09:33:09Z"
 lastReleaseAt: "2026-08-12T17:17:57Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "under_pressure"]

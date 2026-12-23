@@ -13,10 +13,10 @@ forks: 98
 openIssues: 1
 closedIssues: 6
 watchers: 3
-contributors: 130
+contributors: 131
 recentReleases: 0
 createdAt: "2024-07-01T17:38:28Z"
-lastCommitAt: "2026-12-22T20:21:57Z"
+lastCommitAt: "2026-12-22T22:48:49Z"
 lastReleaseAt: "2026-06-15T18:35:17Z"
 status: "thriving"
 tags: ["hidden_gem", "funded", "fork_magnet"]

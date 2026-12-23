@@ -17,7 +17,7 @@ watchers: 1
 contributors: 5
 recentReleases: 10
 createdAt: "2026-10-28T03:17:03Z"
-lastCommitAt: "2026-12-22T17:25:21Z"
+lastCommitAt: "2026-12-23T10:28:56Z"
 lastReleaseAt: "2026-10-29T02:48:43Z"
 status: "newborn"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine"]
@@ -36,8 +36,6 @@ Run local models (Ollama, vLLM, llama.cpp), cloud APIs, or the Claude, ChatGPT, 
 git clone https://github.com/farena-ai/noetrel && cd noetrel && sudo docker compose up -d
 ```
 
-> **Status:** 7.16.2 — **Universal Chat Link, Embed & Media Perception + Security Patch** · Safe public link, shortlink, social/video oEmbed, GIF, image, audio & PDF perception across Discord, Telegram and linked rooms, full Discord embed card text & extensionless CDN proxies, and `parse5` 8.1.1 security patch (CVE-2026-133245). [See what changed](#whats-new)
+> **Status:** 7.18.0 — **Multi-Companion Voice Hangouts, Morning Podcast, Scenario Lab, War Room & First-Time Setup** · Multi-companion Discord Voice Broker & streaming sentence-chunked TTS, two-companion Morning House Podcast, Autonomous NPC Guest Lab & Timeline Forking with Inner Mind diffs, Companion Genesis Studio & gossip physics, Live Watch Party, Living Visual Identity, Adversarial Engineering War Room, Stream Deck ambient triggers and a [5-Minute First-Time Setup Guide](https://github.com/farena-ai/noetrel/blob/HEAD/docs/FIRST_TIME_SETUP.md). [See what changed](#whats-new)
 >
-> See the [latest release](https://github.com/farena-ai/noetrel/releases/latest) for available installers and signing details. [Android](https://play.google.com/store/apps/details?id=com.backstagecoding.sara) · [iPhone](https://github.com/farena-ai/noetrel/blob/HEAD/docs/PHONE.md).
-
----
+> See the [latest release](https://github.com/farena-ai/noetrel/releases/latest) for available installers and signing details.

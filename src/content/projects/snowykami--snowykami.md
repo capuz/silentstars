@@ -18,7 +18,7 @@ createdAt: "2024-02-04T11:54:02Z"
 lastCommitAt: "2026-12-20T11:55:23Z"
 status: "thriving"
 tags: ["solo_builder"]
-healthScore: 75
+healthScore: 74
 undervaluedScore: 53
 maintainers: ["github-actions[bot]", "snowykami"]
 openGraphImageUrl: "https://opengraph.githubassets.com/cd81a767bec43607f4581c496e35f6bf74c395698509cc2ae994db0c1954ac8c/snowykami/snowykami"

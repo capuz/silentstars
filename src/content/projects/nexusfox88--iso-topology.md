@@ -7,9 +7,9 @@ url: "https://github.com/NexusFox88/iso-topology"
 homepage: "https://iso-topology.beauty/"
 language: "Go"
 languages: ["Go"]
-languagePcts: [84]
+languagePcts: [83]
 topics: ["d2", "diagram", "dsl", "go", "isometric", "svg", "topology", "yaml", "ai-agents", "architecture-diagram"]
-stars: 327
+stars: 328
 forks: 3
 openIssues: 10
 closedIssues: 5
@@ -17,14 +17,14 @@ watchers: 3
 contributors: 2
 recentReleases: 0
 createdAt: "2026-06-09T14:00:17Z"
-lastCommitAt: "2026-12-22T10:52:43Z"
+lastCommitAt: "2026-12-23T05:28:50Z"
 lastReleaseAt: "2026-06-16T23:44:53Z"
 status: "thriving"
 tags: []
 healthScore: 86
 undervaluedScore: 23
 maintainers: ["NexusFox88", "claude"]
-openGraphImageUrl: "https://opengraph.githubassets.com/d45a7d19483651faffd33fc3c965a3878f82f460ad2e1fcb3a1dfab22b5e64cb/NexusFox88/iso-topology"
+openGraphImageUrl: "https://opengraph.githubassets.com/d14d3060de829ac58740d769121dd02d52bf2ce07999562b7eeb36f0eeb0cee1/NexusFox88/iso-topology"
 discussionCount: 0
 promoted: true
 postedAt: "2026-12-07T10:46:05.858Z"

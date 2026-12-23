@@ -7,22 +7,22 @@ url: "https://github.com/BigTiger12688/BatteryHub"
 homepage: "https://bigtiger12688.github.io/BatteryHub/"
 language: "Rust"
 languages: ["Rust", "TypeScript"]
-languagePcts: [71, 20]
+languagePcts: [70, 20]
 topics: ["airpods", "battery-history", "battery-level", "battery-monitor", "bluetooth", "bluetooth-battery", "bluetooth-le", "gamepad", "keychron", "low-battery-alert"]
-stars: 24
+stars: 29
 forks: 2
 openIssues: 0
 closedIssues: 1
 watchers: 0
 contributors: 1
-recentReleases: 6
+recentReleases: 7
 createdAt: "2026-12-20T14:59:26Z"
-lastCommitAt: "2026-12-22T20:06:41Z"
-lastReleaseAt: "2026-12-22T18:35:33Z"
+lastCommitAt: "2026-12-23T10:30:53Z"
+lastReleaseAt: "2026-12-22T21:34:05Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 90
-undervaluedScore: 53
+undervaluedScore: 51
 maintainers: ["BigTiger12688"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1504490935/d5e8ba2d-078b-48a6-90b3-6a2d3d66298f"
 discussionCount: 2
@@ -30,12 +30,15 @@ promoted: true
 postedAt: "2026-12-22T12:58:34.172Z"
 ---
 
-A free, open-source Windows battery monitor for Bluetooth and 2.4 GHz devices. <a href="docs/devices.en.md"><strong>500+ models and variants</strong></a> built in.<br>
-  Can’t find your model? Try a community profile or <strong>create your own</strong> for a USB device that reports battery levels.<br>
-  From a keyboard and mouse combo to a set of wireless mics, name, reorder and track each battery separately.
+See which Bluetooth or 2.4 GHz device needs charging right from the Windows tray.<br>
+  BatteryHub learns how each battery charges and drains. See <a href="#-battery-analysis-adaptive-learning-and-smart-calibration"><strong>why the level changed</strong></a> and <a href="#-alerts-and-battery-life"><strong>how much time you have left</strong></a>.<br>
 
-## 🌟 Highlights
+## 🧩 Custom devices and community profiles
 
-- 🧩 **[Add custom devices](https://github.com/BigTiger12688/BatteryHub/blob/HEAD/docs/custom-devices.en.md)**　Let your AI client capture vendor traffic, analyze reports and test a profile. Export and share it as a JSON file. Track up to eight batteries per receiver.
-- 🔋 **Lowest battery first**　The tray icon tracks the lowest current reading among visible, connected devices. Old readings never trigger a low battery warning.
-- 🌐 **[26 interface languages](https://github.com/BigTiger12688/BatteryHub/blob/HEAD/src/lang/README.en.md)**　Switch between English, Chinese, Japanese, Korean, German, French, Spanish and more in Settings. [See the Chinese interface](https://github.com/BigTiger12688/BatteryHub/blob/HEAD/docs/dashboard.png).
+**Set it up once. Share it with anyone who owns the same model.** A profile is a small JSON file that tells BatteryHub how to read a device’s battery. You can try it without rebuilding or reinstalling the app.
+
+### Find a profile for your model
+
+1. Search [Community profiles](https://github.com/BigTiger12688/BatteryHub/discussions/categories/show-and-tell) for your model. Check the receiver revision and connection type, then download the attached `.json` file.
+2. Go to **Custom devices → Import profile → Choose file**. Select **Validate and import**, review any device queries, then choose **Save and test**.
+3. Compare the readings with the device or vendor app as the battery level and charging state change. Enable monitoring once they match.

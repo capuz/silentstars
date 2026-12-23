@@ -21,7 +21,6 @@ healthScore: 65
 undervaluedScore: 44
 maintainers: ["waynehamadi", "datacircle-wayne"]
 openGraphImageUrl: "https://opengraph.githubassets.com/4e76e8b3b04c391f29ecb1bc3c96012753540cb91c0f7fb525817bee2f24370d/waynehamadi/datacircle"
-promoted: true
 postedAt: "2026-11-23T12:33:01.896Z"
 ---
 
