@@ -3863,5 +3863,41 @@
       }
     },
     "communityPick": true
+  },
+  {
+    "repo": "DamienDrash/ferris-idea",
+    "slug": "damiendrash--ferris-idea",
+    "postedAt": "2026-12-23T01:24:16.424Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5cftjopjv2d",
+        "postedAt": "2026-12-23T01:24:16.424Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "DamienDrash/sayglyph",
+    "slug": "damiendrash--sayglyph",
+    "postedAt": "2026-12-23T01:24:24.016Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5cftqvodd26",
+        "postedAt": "2026-12-23T01:24:24.016Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "DamienDrash/iphone-mcp",
+    "slug": "damiendrash--iphone-mcp",
+    "postedAt": "2026-12-23T01:24:29.855Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5cftwf3im2f",
+        "postedAt": "2026-12-23T01:24:29.855Z"
+      }
+    },
+    "communityPick": true
   }
 ]
