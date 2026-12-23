@@ -118,5 +118,11 @@
     "issue": 210,
     "since": "2026-12-22",
     "until": "2027-03-22"
+  },
+  {
+    "repo": "AryanPatelx/free-model-aggregator",
+    "issue": 211,
+    "since": "2026-12-23",
+    "until": "2027-03-23"
   }
 ]
