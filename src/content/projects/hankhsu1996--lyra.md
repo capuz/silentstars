@@ -6,17 +6,17 @@ readmeQualityOk: true
 url: "https://github.com/hankhsu1996/lyra"
 language: "C++"
 languages: ["C++", "SystemVerilog"]
-languagePcts: [74, 22]
+languagePcts: [74, 23]
 topics: ["compiler", "simulation", "simulator", "systemverilog", "verilog", "eda", "hdl", "llvm", "verification"]
 stars: 8
 forks: 1
-openIssues: 542
-closedIssues: 407
+openIssues: 544
+closedIssues: 415
 watchers: 1
 contributors: 4
 recentReleases: 0
 createdAt: "2025-04-22T05:42:03Z"
-lastCommitAt: "2026-12-23T10:06:21Z"
+lastCommitAt: "2026-12-24T05:10:01Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 88

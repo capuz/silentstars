@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-14T14:11:46Z"
 lastReleaseAt: "2026-12-04T19:21:17Z"
 status: "newborn"
 tags: ["hidden_gem", "release_machine"]
-healthScore: 76
+healthScore: 75
 undervaluedScore: 56
 maintainers: ["Daronely"]
 openGraphImageUrl: "https://opengraph.githubassets.com/3c05ec20a784fc05ea16a81a2dd9922870f3cd99444b2f0f43262130647eb942/Daronely/JarBrowser"

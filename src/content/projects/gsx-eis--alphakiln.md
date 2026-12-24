@@ -13,16 +13,16 @@ forks: 6
 openIssues: 0
 closedIssues: 0
 watchers: 1
-contributors: 2
-recentReleases: 6
+contributors: 3
+recentReleases: 7
 createdAt: "2026-11-10T13:31:37Z"
-lastCommitAt: "2026-12-22T14:35:29Z"
-lastReleaseAt: "2026-12-22T14:35:43Z"
+lastCommitAt: "2026-12-24T05:20:37Z"
+lastReleaseAt: "2026-12-24T05:20:56Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 87
+healthScore: 89
 undervaluedScore: 41
-maintainers: ["GSX-Eis", "lianghua1"]
+maintainers: ["GSX-Eis"]
 openGraphImageUrl: "https://opengraph.githubassets.com/813a06452819a74dbab62115dd0fb8de3c6eb0ae59dbbb8d212358687946cafc/GSX-Eis/alphakiln"
 postedAt: "2026-11-16T04:39:55.630Z"
 ---

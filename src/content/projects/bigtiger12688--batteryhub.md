@@ -6,23 +6,23 @@ readmeQualityOk: true
 url: "https://github.com/BigTiger12688/BatteryHub"
 homepage: "https://bigtiger12688.github.io/BatteryHub/"
 language: "Rust"
-languages: ["Rust", "TypeScript"]
-languagePcts: [70, 20]
+languages: ["Rust"]
+languagePcts: [72]
 topics: ["airpods", "battery-history", "battery-level", "battery-monitor", "bluetooth", "bluetooth-battery", "bluetooth-le", "gamepad", "keychron", "low-battery-alert"]
-stars: 29
+stars: 43
 forks: 2
 openIssues: 0
 closedIssues: 1
 watchers: 0
 contributors: 1
-recentReleases: 7
+recentReleases: 9
 createdAt: "2026-12-20T14:59:26Z"
-lastCommitAt: "2026-12-23T10:30:53Z"
-lastReleaseAt: "2026-12-22T21:34:05Z"
+lastCommitAt: "2026-12-24T10:34:51Z"
+lastReleaseAt: "2026-12-24T10:43:50Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 90
-undervaluedScore: 51
+undervaluedScore: 47
 maintainers: ["BigTiger12688"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1504490935/d5e8ba2d-078b-48a6-90b3-6a2d3d66298f"
 discussionCount: 2
@@ -31,14 +31,12 @@ postedAt: "2026-12-22T12:58:34.172Z"
 ---
 
 See which Bluetooth or 2.4 GHz device needs charging right from the Windows tray.<br>
-  BatteryHub learns how each battery charges and drains. See <a href="#-battery-analysis-adaptive-learning-and-smart-calibration"><strong>why the level changed</strong></a> and <a href="#-alerts-and-battery-life"><strong>how much time you have left</strong></a>.<br>
+  Find your device among <strong>1,500+ editable rules</strong>, see why the battery level changed and check how much time you have left.<br>
 
-## 🧩 Custom devices and community profiles
+## 🌟 Highlights
 
-**Set it up once. Share it with anyone who owns the same model.** A profile is a small JSON file that tells BatteryHub how to read a device’s battery. You can try it without rebuilding or reinstalling the app.
-
-### Find a profile for your model
-
-1. Search [Community profiles](https://github.com/BigTiger12688/BatteryHub/discussions/categories/show-and-tell) for your model. Check the receiver revision and connection type, then download the attached `.json` file.
-2. Go to **Custom devices → Import profile → Choose file**. Select **Validate and import**, review any device queries, then choose **Save and test**.
-3. Compare the readings with the device or vendor app as the battery level and charging state change. Enable monitoring once they match.
+| Feature | What you can do |
+| --- | --- |
+| 🗂️ **Editable device library** | Search 1,500+ rules by name or VID:PID. Adjust how a device is recognized and how its battery is read. Export one profile or restore the original. |
+| 🍃 **Lower power use while idle** | Cut back on active queries while devices are idle. BatteryHub still listens for incoming reports and resumes regular checks when you return, the battery runs low or charging starts. |
+| 🧩 **[Custom devices](https://github.com/BigTiger12688/BatteryHub/blob/HEAD/docs/custom-devices.en.md) and [profile sharing](https://github.com/BigTiger12688/BatteryHub/discussions/categories/show-and-tell)** | Import a profile for your receiver, test it on your hardware or create one with your local AI client. Share the working file with other owners. |

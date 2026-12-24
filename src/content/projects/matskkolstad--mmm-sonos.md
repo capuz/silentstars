@@ -13,14 +13,14 @@ openIssues: 0
 closedIssues: 2
 watchers: 0
 contributors: 4
-recentReleases: 2
+recentReleases: 0
 createdAt: "2025-10-06T11:46:35Z"
 lastCommitAt: "2026-12-18T09:57:06Z"
 lastReleaseAt: "2026-09-24T22:01:31Z"
 status: "thriving"
 tags: ["hidden_gem"]
-healthScore: 94
-undervaluedScore: 90
+healthScore: 93
+undervaluedScore: 62
 maintainers: ["claude", "matskkolstad", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/4dce468ecc84bcee3dfde95bec5fdb093d4225d608ce2aad2a7f21f24ad15db9/matskkolstad/MMM-Sonos"
 postedAt: "2026-12-18T10:09:46.077Z"

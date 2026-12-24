@@ -1,63 +1,63 @@
 {
-  "collectedAt": "2026-12-23T10:50:27.468Z",
+  "collectedAt": "2026-12-24T10:54:06.704Z",
   "projects": [
     {
       "repo": "sTUNTOW/openhalal",
       "slug": "stuntow--openhalal",
-      "lastCommitAt": "2026-12-23T04:18:53Z",
+      "lastCommitAt": "2026-12-24T06:09:14Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true,
-        "approxKloc": 5
+        "approxKloc": 6
       },
-      "goodFirstIssueCount": 22,
+      "goodFirstIssueCount": 21,
       "issues": [
-        {
-          "number": 30,
-          "title": "Add Swedish, Danish and Norwegian",
-          "url": "https://github.com/sTUNTOW/openhalal/issues/30",
-          "kind": "good first issue",
-          "createdAt": "2026-12-11T20:48:05Z",
-          "comments": 1
-        },
-        {
-          "number": 82,
-          "title": "Czech, Slovak, Polish: gelatin (želatina) and spirit (líh, etylalkohol, spirytus) are missed",
-          "url": "https://github.com/sTUNTOW/openhalal/issues/82",
-          "kind": "good first issue",
-          "createdAt": "2026-12-13T12:32:36Z",
-          "comments": 5
-        },
-        {
-          "number": 73,
-          "title": "Add Romanian: lard, beer, spirits (and a wine-vinegar false alarm)",
-          "url": "https://github.com/sTUNTOW/openhalal/issues/73",
-          "kind": "good first issue",
-          "createdAt": "2026-12-13T09:38:04Z",
-          "comments": 3
-        },
         {
           "number": 5,
           "title": "Translate the explanations",
           "url": "https://github.com/sTUNTOW/openhalal/issues/5",
           "kind": "good first issue",
           "createdAt": "2026-12-11T12:51:29Z",
+          "comments": 2
+        },
+        {
+          "number": 3,
+          "title": "Add Portuguese",
+          "url": "https://github.com/sTUNTOW/openhalal/issues/3",
+          "kind": "good first issue",
+          "createdAt": "2026-12-11T12:51:14Z",
           "comments": 1
         },
         {
-          "number": 77,
-          "title": "French wine names used as ingredients: Sauternes, Jurançon, Floc de Gascogne, chouchen…",
-          "url": "https://github.com/sTUNTOW/openhalal/issues/77",
-          "kind": "good first issue",
-          "createdAt": "2026-12-13T12:30:10Z",
+          "number": 34,
+          "title": "Telegram bot: send a barcode, get the verdict",
+          "url": "https://github.com/sTUNTOW/openhalal/issues/34",
+          "kind": "help wanted",
+          "createdAt": "2026-12-11T20:49:15Z",
           "comments": 2
+        },
+        {
+          "number": 32,
+          "title": "Go port",
+          "url": "https://github.com/sTUNTOW/openhalal/issues/32",
+          "kind": "help wanted",
+          "createdAt": "2026-12-11T20:48:57Z",
+          "comments": 1
+        },
+        {
+          "number": 33,
+          "title": "PHP package and WooCommerce plugin",
+          "url": "https://github.com/sTUNTOW/openhalal/issues/33",
+          "kind": "help wanted",
+          "createdAt": "2026-12-11T20:49:04Z",
+          "comments": 1
         }
       ]
     },
     {
       "repo": "Code-Society-Lab/matrixpy",
       "slug": "code-society-lab--matrixpy",
-      "lastCommitAt": "2026-12-10T00:16:25Z",
+      "lastCommitAt": "2026-12-23T22:03:14Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true,
@@ -66,12 +66,12 @@
       "goodFirstIssueCount": 9,
       "issues": [
         {
-          "number": 106,
-          "title": "Check: `can_invite`",
-          "url": "https://github.com/Code-Society-Lab/matrixpy/issues/106",
+          "number": 75,
+          "title": "Room: Add leave method",
+          "url": "https://github.com/Code-Society-Lab/matrixpy/issues/75",
           "kind": "good first issue",
-          "createdAt": "2026-07-04T22:17:17Z",
-          "comments": 1
+          "createdAt": "2026-07-01T05:55:37Z",
+          "comments": 2
         },
         {
           "number": 78,
@@ -90,27 +90,27 @@
           "comments": 1
         },
         {
-          "number": 68,
-          "title": "Message: Add forward method",
-          "url": "https://github.com/Code-Society-Lab/matrixpy/issues/68",
-          "kind": "good first issue",
-          "createdAt": "2026-07-01T03:22:03Z",
-          "comments": 0
-        },
-        {
           "number": 96,
           "title": "Pre-defined Checks",
           "url": "https://github.com/Code-Society-Lab/matrixpy/issues/96",
           "kind": "good first issue",
           "createdAt": "2026-07-04T07:51:29Z",
           "comments": 0
+        },
+        {
+          "number": 105,
+          "title": "Check: `has_power_level`",
+          "url": "https://github.com/Code-Society-Lab/matrixpy/issues/105",
+          "kind": "good first issue",
+          "createdAt": "2026-07-04T09:03:38Z",
+          "comments": 0
         }
       ]
     },
     {
-      "repo": "A79-ai/ampup-memory",
-      "slug": "a79-ai--ampup-memory",
-      "lastCommitAt": "2026-12-23T10:43:03Z",
+      "repo": "ThinkFlowLab/openSkydive",
+      "slug": "thinkflowlab--openskydive",
+      "lastCommitAt": "2026-12-24T10:46:53Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true
@@ -118,57 +118,65 @@
       "goodFirstIssueCount": 8,
       "issues": [
         {
-          "number": 636,
-          "title": "Studio: link a git commit to GitHub, and give it the code icon",
-          "url": "https://github.com/A79-ai/ampup-memory/issues/636",
+          "number": 83,
+          "title": "Ask before risky steps in more languages",
+          "url": "https://github.com/ThinkFlowLab/openSkydive/issues/83",
           "kind": "good first issue",
-          "createdAt": "2026-12-22T20:05:42Z",
-          "comments": 0
+          "createdAt": "2026-12-17T09:18:42Z",
+          "comments": 3
         },
         {
-          "number": 554,
-          "title": "A weekly digest people act on",
-          "url": "https://github.com/A79-ai/ampup-memory/issues/554",
+          "number": 56,
+          "title": "Choose the speech language in Settings",
+          "url": "https://github.com/ThinkFlowLab/openSkydive/issues/56",
           "kind": "good first issue",
-          "createdAt": "2026-12-20T20:39:13Z",
-          "comments": 0
+          "createdAt": "2026-12-17T09:05:32Z",
+          "comments": 1
         },
         {
-          "number": 553,
-          "title": "\"What did memory do in this session?\" from inside the agent",
-          "url": "https://github.com/A79-ai/ampup-memory/issues/553",
+          "number": 59,
+          "title": "Translate the README into Chinese",
+          "url": "https://github.com/ThinkFlowLab/openSkydive/issues/59",
           "kind": "good first issue",
-          "createdAt": "2026-12-20T20:39:12Z",
-          "comments": 0
+          "createdAt": "2026-12-17T09:05:37Z",
+          "comments": 1
         },
         {
-          "number": 552,
-          "title": "Let a person disagree with a lesson",
-          "url": "https://github.com/A79-ai/ampup-memory/issues/552",
-          "kind": "good first issue",
-          "createdAt": "2026-12-20T20:39:10Z",
-          "comments": 0
+          "number": 74,
+          "title": "Run one task from the command line",
+          "url": "https://github.com/ThinkFlowLab/openSkydive/issues/74",
+          "kind": "help wanted",
+          "createdAt": "2026-12-17T09:06:34Z",
+          "comments": 1
         },
         {
-          "number": 551,
-          "title": "What should Studio show in your first days, before memory has learned anything?",
-          "url": "https://github.com/A79-ai/ampup-memory/issues/551",
-          "kind": "good first issue",
-          "createdAt": "2026-12-20T20:39:09Z",
-          "comments": 0
+          "number": 78,
+          "title": "MCP: let another agent draw rings and labels on the screen",
+          "url": "https://github.com/ThinkFlowLab/openSkydive/issues/78",
+          "kind": "help wanted",
+          "createdAt": "2026-12-17T09:06:39Z",
+          "comments": 1
         }
       ]
     },
     {
       "repo": "benelabs/crucible",
       "slug": "benelabs--crucible",
-      "lastCommitAt": "2026-12-23T02:23:45Z",
+      "lastCommitAt": "2026-12-24T09:13:39Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true
       },
-      "goodFirstIssueCount": 8,
+      "goodFirstIssueCount": 3,
       "issues": [
+        {
+          "number": 1400,
+          "title": "[PROD-READY 048/120] Remove duplicate EventListenerDashboard render in the app shell",
+          "url": "https://github.com/benelabs/crucible/issues/1400",
+          "kind": "good first issue",
+          "createdAt": "2026-11-21T02:41:25Z",
+          "comments": 1
+        },
         {
           "number": 1393,
           "title": "[PROD-READY 043/120] Implement the 'Custom Address...' option in the transaction simulator",
@@ -190,59 +198,7 @@
     {
       "repo": "agentrail-co/software-factory",
       "slug": "agentrail-co--software-factory",
-      "lastCommitAt": "2026-12-23T07:16:58Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true
-      },
-      "goodFirstIssueCount": 4,
-      "issues": [
-        {
-          "number": 95,
-          "title": "Add digest-pinned starter offline verifier Dockerfiles for Rust, Java, and Ruby",
-          "url": "https://github.com/agentrail-co/software-factory/issues/95",
-          "kind": "good first issue",
-          "createdAt": "2026-12-13T21:52:28Z",
-          "comments": 2
-        },
-        {
-          "number": 94,
-          "title": "Wire GitLab and Forgejo adapters from @agentrail/forges into factory up",
-          "url": "https://github.com/agentrail-co/software-factory/issues/94",
-          "kind": "help wanted",
-          "createdAt": "2026-12-13T21:52:07Z",
-          "comments": 7
-        },
-        {
-          "number": 374,
-          "title": "Auto-wire `llm_judge` to the embedded `model-proxy` in `factory up --agents` and allow local `factory gate run`",
-          "url": "https://github.com/agentrail-co/software-factory/issues/374",
-          "kind": "help wanted",
-          "createdAt": "2026-12-22T02:41:08Z",
-          "comments": 1
-        },
-        {
-          "number": 380,
-          "title": "Route `github.pull_request` intake to agent workflows and support `refs/pull/<n>/head` checkout in agent stages",
-          "url": "https://github.com/agentrail-co/software-factory/issues/380",
-          "kind": "help wanted",
-          "createdAt": "2026-12-22T02:41:38Z",
-          "comments": 2
-        },
-        {
-          "number": 376,
-          "title": "Add `resolve_gate` UI to `apps/web` and fix solo-mode deadlock on `fail_to_pass: inconclusive`",
-          "url": "https://github.com/agentrail-co/software-factory/issues/376",
-          "kind": "help wanted",
-          "createdAt": "2026-12-22T02:41:10Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "nxtg-ai/forge-ui",
-      "slug": "nxtg-ai--forge-ui",
-      "lastCommitAt": "2026-12-23T10:45:11Z",
+      "lastCommitAt": "2026-12-24T06:51:08Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true
@@ -250,35 +206,27 @@
       "goodFirstIssueCount": 3,
       "issues": [
         {
-          "number": 146,
-          "title": "Add a header button that opens the changelog dialog",
-          "url": "https://github.com/nxtg-ai/forge-ui/issues/146",
-          "kind": "good first issue",
-          "createdAt": "2026-12-23T02:30:24Z",
-          "comments": 0
+          "number": 374,
+          "title": "Auto-wire `llm_judge` to the embedded `model-proxy` in `factory up --agents` and allow local `factory gate run`",
+          "url": "https://github.com/agentrail-co/software-factory/issues/374",
+          "kind": "help wanted",
+          "createdAt": "2026-12-22T02:41:08Z",
+          "comments": 2
         },
         {
-          "number": 86,
-          "title": "Clear no-unused-vars lint warnings, one folder at a time",
-          "url": "https://github.com/nxtg-ai/forge-ui/issues/86",
-          "kind": "good first issue",
-          "createdAt": "2026-11-05T19:00:43Z",
-          "comments": 0
-        },
-        {
-          "number": 84,
-          "title": "Rename internal \"beta\" names to match the public-preview stage",
-          "url": "https://github.com/nxtg-ai/forge-ui/issues/84",
-          "kind": "good first issue",
-          "createdAt": "2026-11-05T19:00:40Z",
-          "comments": 1
+          "number": 103,
+          "title": "Wire Bitbucket and Azure DevOps adapters from `@agentrail/forges` into `factory up`",
+          "url": "https://github.com/agentrail-co/software-factory/issues/103",
+          "kind": "help wanted",
+          "createdAt": "2026-12-14T02:06:46Z",
+          "comments": 4
         }
       ]
     },
     {
       "repo": "Human-Cognome-Project/human-cognome-project",
       "slug": "human-cognome-project--human-cognome-project",
-      "lastCommitAt": "2026-12-21T18:02:35Z",
+      "lastCommitAt": "2026-12-23T12:00:13Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true
@@ -304,91 +252,9 @@
       ]
     },
     {
-      "repo": "meltano/sdk",
-      "slug": "meltano--sdk",
-      "lastCommitAt": "2026-12-23T10:43:49Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true,
-        "approxKloc": 40
-      },
-      "goodFirstIssueCount": 2,
-      "issues": [
-        {
-          "number": 1663,
-          "title": "feat: Add built-in paginator classes for date and datetime ranges",
-          "url": "https://github.com/meltano/sdk/issues/1663",
-          "kind": "help wanted",
-          "createdAt": "2023-05-03T17:52:51Z",
-          "comments": 5
-        },
-        {
-          "number": 1627,
-          "title": "feat: Track memory usage in targets and drain record batch if a treshold is passed",
-          "url": "https://github.com/meltano/sdk/issues/1627",
-          "kind": "help wanted",
-          "createdAt": "2023-04-20T18:19:28Z",
-          "comments": 7
-        }
-      ]
-    },
-    {
-      "repo": "aakash1552005/rerunner",
-      "slug": "aakash1552005--rerunner",
-      "lastCommitAt": "2026-12-23T10:42:47Z",
-      "signals": {
-        "outsidePRsMerged": 28,
-        "outsidePRsCapped": false,
-        "approxKloc": 27
-      },
-      "goodFirstIssueCount": 10,
-      "issues": [
-        {
-          "number": 170,
-          "title": "feat(cli): Export cassettes to interactive HTML playback viewer with search & syntax highlighting",
-          "url": "https://github.com/aakash1552005/rerunner/issues/170",
-          "kind": "good first issue",
-          "createdAt": "2026-11-27T08:49:12Z",
-          "comments": 0
-        },
-        {
-          "number": 164,
-          "title": "feat(storage): Cloudflare R2 and MinIO compatible S3 backend presets",
-          "url": "https://github.com/aakash1552005/rerunner/issues/164",
-          "kind": "good first issue",
-          "createdAt": "2026-11-27T08:48:51Z",
-          "comments": 0
-        },
-        {
-          "number": 161,
-          "title": "feat(security): Automated PII leak scan pre-push Git hook installer",
-          "url": "https://github.com/aakash1552005/rerunner/issues/161",
-          "kind": "good first issue",
-          "createdAt": "2026-11-27T08:48:41Z",
-          "comments": 0
-        },
-        {
-          "number": 155,
-          "title": "feat(integrations): Add DeepSeek API client wrapper with reasoning token capture",
-          "url": "https://github.com/aakash1552005/rerunner/issues/155",
-          "kind": "good first issue",
-          "createdAt": "2026-11-27T08:48:22Z",
-          "comments": 0
-        },
-        {
-          "number": 149,
-          "title": "feat(security): Format-preserving IPv6 and MAC address pseudonymization",
-          "url": "https://github.com/aakash1552005/rerunner/issues/149",
-          "kind": "good first issue",
-          "createdAt": "2026-11-27T08:43:55Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "eclipse-score/lifecycle",
       "slug": "eclipse-score--lifecycle",
-      "lastCommitAt": "2026-12-22T08:45:55Z",
+      "lastCommitAt": "2026-12-23T11:01:42Z",
       "signals": {
         "outsidePRsMerged": 28,
         "outsidePRsCapped": false
@@ -422,88 +288,64 @@
       ]
     },
     {
-      "repo": "DefuzeX-AI/KUMA-DefuzeX",
-      "slug": "defuzex-ai--kuma-defuzex",
-      "lastCommitAt": "2026-12-23T10:43:48Z",
+      "repo": "erkamyaman/blood-native",
+      "slug": "erkamyaman--blood-native",
+      "lastCommitAt": "2026-12-24T10:45:41Z",
       "signals": {
-        "outsidePRsMerged": 28,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 94,
-          "title": "examples: community contributions welcome — better runnable sample code",
-          "url": "https://github.com/DefuzeX-AI/KUMA-DefuzeX/issues/94",
-          "kind": "help wanted",
-          "createdAt": "2026-09-15T21:39:48Z",
-          "comments": 2
-        }
-      ]
-    },
-    {
-      "repo": "OCA/bank-payment",
-      "slug": "oca--bank-payment",
-      "lastCommitAt": "2026-12-23T10:41:52Z",
-      "signals": {
-        "outsidePRsMerged": 23,
+        "outsidePRsMerged": 21,
         "outsidePRsCapped": false,
-        "approxKloc": 15
+        "approxKloc": 4
       },
-      "goodFirstIssueCount": 0,
+      "goodFirstIssueCount": 8,
       "issues": [
         {
-          "number": 1503,
-          "title": "Migration to version 19.0",
-          "url": "https://github.com/OCA/bank-payment/issues/1503",
-          "kind": "help wanted",
-          "createdAt": "2025-09-29T13:55:00Z",
-          "comments": 2
-        },
-        {
-          "number": 1632,
-          "title": "Migration to version 20.0",
-          "url": "https://github.com/OCA/bank-payment/issues/1632",
-          "kind": "help wanted",
-          "createdAt": "2026-10-05T09:15:55Z",
-          "comments": 4
-        }
-      ]
-    },
-    {
-      "repo": "rajudandigam/agent-inspect",
-      "slug": "rajudandigam--agent-inspect",
-      "lastCommitAt": "2026-12-20T19:20:14Z",
-      "signals": {
-        "outsidePRsMerged": 22,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 65,
-          "title": "VS Code extension onboarding screenshots/GIF",
-          "url": "https://github.com/rajudandigam/agent-inspect/issues/65",
+          "number": 62,
+          "title": "A checkbox can't say that it is checked",
+          "url": "https://github.com/erkamyaman/blood-native/issues/62",
           "kind": "good first issue",
-          "createdAt": "2026-06-30T21:16:52Z",
-          "comments": 3
+          "createdAt": "2026-12-24T09:42:11Z",
+          "comments": 0
         },
         {
-          "number": 66,
-          "title": "VS Code: open sample trace command",
-          "url": "https://github.com/rajudandigam/agent-inspect/issues/66",
-          "kind": "help wanted",
-          "createdAt": "2026-06-30T21:16:53Z",
-          "comments": 1
+          "number": 61,
+          "title": "Let small buttons be pressed a bit outside of them",
+          "url": "https://github.com/erkamyaman/blood-native/issues/61",
+          "kind": "good first issue",
+          "createdAt": "2026-12-24T09:42:08Z",
+          "comments": 0
+        },
+        {
+          "number": 60,
+          "title": "Let people select and copy a text",
+          "url": "https://github.com/erkamyaman/blood-native/issues/60",
+          "kind": "good first issue",
+          "createdAt": "2026-12-24T09:42:05Z",
+          "comments": 0
+        },
+        {
+          "number": 59,
+          "title": "Saved passwords and one-time codes can't fill a field",
+          "url": "https://github.com/erkamyaman/blood-native/issues/59",
+          "kind": "good first issue",
+          "createdAt": "2026-12-24T09:42:02Z",
+          "comments": 0
+        },
+        {
+          "number": 58,
+          "title": "Read a saved text without writing JSON, and remove it",
+          "url": "https://github.com/erkamyaman/blood-native/issues/58",
+          "kind": "good first issue",
+          "createdAt": "2026-12-24T09:41:59Z",
+          "comments": 0
         }
       ]
     },
     {
       "repo": "anubhab7105/Assembly",
       "slug": "anubhab7105--assembly",
-      "lastCommitAt": "2026-12-20T06:11:51Z",
+      "lastCommitAt": "2026-12-23T18:13:16Z",
       "signals": {
-        "outsidePRsMerged": 19,
+        "outsidePRsMerged": 20,
         "outsidePRsCapped": false
       },
       "goodFirstIssueCount": 1,
@@ -563,50 +405,82 @@
       ]
     },
     {
-      "repo": "isaaclins/freefirewall",
-      "slug": "isaaclins--freefirewall",
-      "lastCommitAt": "2026-12-23T10:40:55Z",
+      "repo": "gbulleryahen-hash/copo",
+      "slug": "gbulleryahen-hash--copo",
+      "lastCommitAt": "2026-12-24T10:46:20Z",
       "signals": {
-        "outsidePRsMerged": 15,
+        "outsidePRsMerged": 17,
         "outsidePRsCapped": false
       },
       "goodFirstIssueCount": 1,
       "issues": [
         {
-          "number": 873,
-          "title": "Removing a name from a blocklist says a refresh puts it back, but it stays off",
-          "url": "https://github.com/isaaclins/freefirewall/issues/873",
+          "number": 114,
+          "title": "Catalogue de machines : ajouter les CNC de loisir (Genmitsu, Lunyee, FoxAlien…)",
+          "url": "https://github.com/gbulleryahen-hash/copo/issues/114",
           "kind": "good first issue",
-          "createdAt": "2026-12-23T10:27:12Z",
+          "createdAt": "2026-12-21T10:13:42Z",
           "comments": 0
         },
         {
-          "number": 394,
-          "title": "Check the whole app with VoiceOver and the keyboard only",
-          "url": "https://github.com/isaaclins/freefirewall/issues/394",
+          "number": 74,
+          "title": "[Aide bienvenue / Help wanted] STL tranché en épaisseurs de brut en gardant la forme 3D — Slice an STL into stock-thick 3D slices",
+          "url": "https://github.com/gbulleryahen-hash/copo/issues/74",
           "kind": "help wanted",
-          "createdAt": "2026-11-18T01:07:57Z",
-          "comments": 2
+          "createdAt": "2026-12-09T21:22:09Z",
+          "comments": 0
+        },
+        {
+          "number": 73,
+          "title": "[Aide bienvenue / Help wanted] STL découpé en couches à profil droit à empiler, avec tourillons — STL sliced into stacked straight-profile layers, with dowels",
+          "url": "https://github.com/gbulleryahen-hash/copo/issues/73",
+          "kind": "help wanted",
+          "createdAt": "2026-12-09T21:22:08Z",
+          "comments": 0
+        },
+        {
+          "number": 68,
+          "title": "[Aide bienvenue / Help wanted] Gravure et découpe laser",
+          "url": "https://github.com/gbulleryahen-hash/copo/issues/68",
+          "kind": "help wanted",
+          "createdAt": "2026-12-09T15:37:56Z",
+          "comments": 1
+        },
+        {
+          "number": 67,
+          "title": "[Aide bienvenue / Help wanted] Programmes à installer : .exe (Windows), .dmg (macOS), Flatpak (Linux)",
+          "url": "https://github.com/gbulleryahen-hash/copo/issues/67",
+          "kind": "help wanted",
+          "createdAt": "2026-12-09T15:37:55Z",
+          "comments": 1
         }
       ]
     },
     {
-      "repo": "silentsuite-io/silentsuite",
-      "slug": "silentsuite-io--silentsuite",
-      "lastCommitAt": "2026-12-23T10:41:53Z",
+      "repo": "rajudandigam/agent-inspect",
+      "slug": "rajudandigam--agent-inspect",
+      "lastCommitAt": "2026-12-24T08:04:12Z",
       "signals": {
-        "outsidePRsMerged": 12,
+        "outsidePRsMerged": 17,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 0,
+      "goodFirstIssueCount": 1,
       "issues": [
         {
-          "number": 986,
-          "title": "Looking for an experienced iOS contributor",
-          "url": "https://github.com/silentsuite-io/silentsuite/issues/986",
+          "number": 65,
+          "title": "VS Code extension onboarding screenshots/GIF",
+          "url": "https://github.com/rajudandigam/agent-inspect/issues/65",
+          "kind": "good first issue",
+          "createdAt": "2026-06-30T21:16:52Z",
+          "comments": 3
+        },
+        {
+          "number": 66,
+          "title": "VS Code: open sample trace command",
+          "url": "https://github.com/rajudandigam/agent-inspect/issues/66",
           "kind": "help wanted",
-          "createdAt": "2026-11-11T08:22:32Z",
-          "comments": 0
+          "createdAt": "2026-06-30T21:16:53Z",
+          "comments": 1
         }
       ]
     },
@@ -632,11 +506,48 @@
       ]
     },
     {
+      "repo": "DamienDrash/iphone-mcp",
+      "slug": "damiendrash--iphone-mcp",
+      "lastCommitAt": "2026-12-24T00:06:44Z",
+      "signals": {
+        "outsidePRsMerged": 9,
+        "outsidePRsCapped": false,
+        "approxKloc": 9
+      },
+      "goodFirstIssueCount": 2,
+      "issues": [
+        {
+          "number": 17,
+          "title": "`selftest --extended`: also exercise typing and URLs",
+          "url": "https://github.com/DamienDrash/iphone-mcp/issues/17",
+          "kind": "good first issue",
+          "createdAt": "2026-11-25T23:07:05Z",
+          "comments": 0
+        },
+        {
+          "number": 27,
+          "title": "Maintainers wanted – individuals and companies welcome",
+          "url": "https://github.com/DamienDrash/iphone-mcp/issues/27",
+          "kind": "help wanted",
+          "createdAt": "2026-11-30T22:16:51Z",
+          "comments": 0
+        },
+        {
+          "number": 18,
+          "title": "Compatibility reports wanted: Windows, iOS 17/18, Wi-Fi without a Mac",
+          "url": "https://github.com/DamienDrash/iphone-mcp/issues/18",
+          "kind": "help wanted",
+          "createdAt": "2026-11-25T23:07:07Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
       "repo": "baipix/baipix",
       "slug": "baipix--baipix",
-      "lastCommitAt": "2026-12-22T17:37:52Z",
+      "lastCommitAt": "2026-12-23T10:59:24Z",
       "signals": {
-        "outsidePRsMerged": 8,
+        "outsidePRsMerged": 7,
         "outsidePRsCapped": false
       },
       "goodFirstIssueCount": 2,
@@ -676,9 +587,30 @@
       ]
     },
     {
+      "repo": "masondelan/selvedge",
+      "slug": "masondelan--selvedge",
+      "lastCommitAt": "2026-12-24T04:14:23Z",
+      "signals": {
+        "outsidePRsMerged": 7,
+        "outsidePRsCapped": false,
+        "approxKloc": 46
+      },
+      "goodFirstIssueCount": 2,
+      "issues": [
+        {
+          "number": 110,
+          "title": "Validate the Decision Lab plain baseline in native Windows PowerShell",
+          "url": "https://github.com/masondelan/selvedge/issues/110",
+          "kind": "good first issue",
+          "createdAt": "2026-12-24T04:01:59Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-23T10:33:16Z",
+      "lastCommitAt": "2026-12-24T10:31:29Z",
       "signals": {
         "outsidePRsMerged": 7,
         "outsidePRsCapped": false
@@ -698,7 +630,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-23T10:33:16Z",
+      "lastCommitAt": "2026-12-24T10:31:29Z",
       "signals": {
         "outsidePRsMerged": 7,
         "outsidePRsCapped": false
@@ -754,7 +686,7 @@
     {
       "repo": "farena-ai/noetrel",
       "slug": "farena-ai--noetrel",
-      "lastCommitAt": "2026-12-23T10:28:56Z",
+      "lastCommitAt": "2026-12-24T10:38:27Z",
       "signals": {
         "outsidePRsMerged": 5,
         "outsidePRsCapped": false
@@ -796,66 +728,53 @@
       ]
     },
     {
-      "repo": "DamienDrash/iphone-mcp",
-      "slug": "damiendrash--iphone-mcp",
-      "lastCommitAt": "2026-12-03T12:28:00Z",
+      "repo": "JSONbored/metagraphed",
+      "slug": "jsonbored--metagraphed",
+      "lastCommitAt": "2026-12-24T10:42:21Z",
       "signals": {
-        "outsidePRsMerged": 5,
-        "outsidePRsCapped": false,
-        "approxKloc": 9
-      },
-      "goodFirstIssueCount": 2,
-      "issues": [
-        {
-          "number": 17,
-          "title": "`selftest --extended`: also exercise typing and URLs",
-          "url": "https://github.com/DamienDrash/iphone-mcp/issues/17",
-          "kind": "good first issue",
-          "createdAt": "2026-11-25T23:07:05Z",
-          "comments": 0
-        },
-        {
-          "number": 15,
-          "title": "Launch more built-in apps by name (Calculator, Books, …)",
-          "url": "https://github.com/DamienDrash/iphone-mcp/issues/15",
-          "kind": "good first issue",
-          "createdAt": "2026-11-25T23:07:00Z",
-          "comments": 0
-        },
-        {
-          "number": 27,
-          "title": "Maintainers wanted – individuals and companies welcome",
-          "url": "https://github.com/DamienDrash/iphone-mcp/issues/27",
-          "kind": "help wanted",
-          "createdAt": "2026-11-30T22:16:51Z",
-          "comments": 0
-        },
-        {
-          "number": 18,
-          "title": "Compatibility reports wanted: Windows, iOS 17/18, Wi-Fi without a Mac",
-          "url": "https://github.com/DamienDrash/iphone-mcp/issues/18",
-          "kind": "help wanted",
-          "createdAt": "2026-11-25T23:07:07Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "nilres/OpenECraft",
-      "slug": "nilres--openecraft",
-      "lastCommitAt": "2026-12-23T10:05:05Z",
-      "signals": {
-        "outsidePRsMerged": 3,
+        "outsidePRsMerged": 2,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 0,
+      "goodFirstIssueCount": 7,
       "issues": [
         {
-          "number": 1391,
-          "title": "Check the GB/T 7159, GOST 2.710 and JIS C 0401 letter codes",
-          "url": "https://github.com/nilres/OpenECraft/issues/1391",
-          "kind": "help wanted",
-          "createdAt": "2026-12-21T20:27:04Z",
+          "number": 14533,
+          "title": "Enrich SN137 Prexon AI — add OpenAPI/Swagger spec",
+          "url": "https://github.com/JSONbored/metagraphed/issues/14533",
+          "kind": "good first issue",
+          "createdAt": "2026-12-23T15:49:43Z",
+          "comments": 0
+        },
+        {
+          "number": 14532,
+          "title": "Enrich SN133 signet — add OpenAPI/Swagger spec",
+          "url": "https://github.com/JSONbored/metagraphed/issues/14532",
+          "kind": "good first issue",
+          "createdAt": "2026-12-23T15:49:42Z",
+          "comments": 0
+        },
+        {
+          "number": 14531,
+          "title": "Enrich SN76 Ormas — add OpenAPI/Swagger spec",
+          "url": "https://github.com/JSONbored/metagraphed/issues/14531",
+          "kind": "good first issue",
+          "createdAt": "2026-12-23T15:49:41Z",
+          "comments": 0
+        },
+        {
+          "number": 14530,
+          "title": "Enrich SN58 Attune — add OpenAPI/Swagger spec",
+          "url": "https://github.com/JSONbored/metagraphed/issues/14530",
+          "kind": "good first issue",
+          "createdAt": "2026-12-23T15:49:39Z",
+          "comments": 0
+        },
+        {
+          "number": 14529,
+          "title": "Enrich SN142 RADiant — add public API endpoint + OpenAPI/Swagger spec",
+          "url": "https://github.com/JSONbored/metagraphed/issues/14529",
+          "kind": "good first issue",
+          "createdAt": "2026-12-23T15:49:38Z",
           "comments": 0
         }
       ]
@@ -889,11 +808,88 @@
       ]
     },
     {
-      "repo": "DamienDrash/404me",
-      "slug": "damiendrash--404me",
-      "lastCommitAt": "2026-12-13T23:17:04Z",
+      "repo": "oneydef/EarA-linux",
+      "slug": "oneydef--eara-linux",
+      "lastCommitAt": "2026-11-25T08:12:24Z",
       "signals": {
         "outsidePRsMerged": 2,
+        "outsidePRsCapped": false,
+        "approxKloc": 13
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 1,
+          "title": "Supported devices — help us test",
+          "url": "https://github.com/oneydef/EarA-linux/issues/1",
+          "kind": "help wanted",
+          "createdAt": "2026-08-31T11:44:50Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "HuggingMath/theorem-os-harness",
+      "slug": "huggingmath--theorem-os-harness",
+      "lastCommitAt": "2026-12-24T07:52:27Z",
+      "signals": {
+        "outsidePRsMerged": 1,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 2,
+      "issues": [
+        {
+          "number": 108,
+          "title": "examples: add a minimal M3 search-scheduling policy walkthrough & ablation template",
+          "url": "https://github.com/HuggingMath/theorem-os-harness/issues/108",
+          "kind": "good first issue",
+          "createdAt": "2026-12-05T08:57:41Z",
+          "comments": 0
+        },
+        {
+          "number": 107,
+          "title": "docs: add macOS & Windows Quick Start notes (Docker / Linux VM / preflight checks)",
+          "url": "https://github.com/HuggingMath/theorem-os-harness/issues/107",
+          "kind": "good first issue",
+          "createdAt": "2026-12-05T08:57:40Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "HuggingMath/theorem-os-harness",
+      "slug": "huggingmath--theorem-os-harness",
+      "lastCommitAt": "2026-12-24T07:52:27Z",
+      "signals": {
+        "outsidePRsMerged": 1,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 2,
+      "issues": [
+        {
+          "number": 108,
+          "title": "examples: add a minimal M3 search-scheduling policy walkthrough & ablation template",
+          "url": "https://github.com/HuggingMath/theorem-os-harness/issues/108",
+          "kind": "good first issue",
+          "createdAt": "2026-12-05T08:57:41Z",
+          "comments": 0
+        },
+        {
+          "number": 107,
+          "title": "docs: add macOS & Windows Quick Start notes (Docker / Linux VM / preflight checks)",
+          "url": "https://github.com/HuggingMath/theorem-os-harness/issues/107",
+          "kind": "good first issue",
+          "createdAt": "2026-12-05T08:57:40Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "DamienDrash/404me",
+      "slug": "damiendrash--404me",
+      "lastCommitAt": "2026-12-23T15:21:12Z",
+      "signals": {
+        "outsidePRsMerged": 1,
         "outsidePRsCapped": false,
         "approxKloc": 38
       },
@@ -918,101 +914,16 @@
       ]
     },
     {
-      "repo": "oneydef/EarA-linux",
-      "slug": "oneydef--eara-linux",
-      "lastCommitAt": "2026-11-25T08:12:24Z",
+      "repo": "KaykCaputo/Whats3DS",
+      "slug": "kaykcaputo--whats3ds",
+      "lastCommitAt": "2026-12-23T14:32:43Z",
       "signals": {
-        "outsidePRsMerged": 2,
+        "outsidePRsMerged": 1,
         "outsidePRsCapped": false,
-        "approxKloc": 13
+        "approxKloc": 25
       },
       "goodFirstIssueCount": 0,
       "issues": [
-        {
-          "number": 1,
-          "title": "Supported devices — help us test",
-          "url": "https://github.com/oneydef/EarA-linux/issues/1",
-          "kind": "help wanted",
-          "createdAt": "2026-08-31T11:44:50Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "HuggingMath/theorem-os-harness",
-      "slug": "huggingmath--theorem-os-harness",
-      "lastCommitAt": "2026-12-22T11:12:56Z",
-      "signals": {
-        "outsidePRsMerged": 1,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 2,
-      "issues": [
-        {
-          "number": 108,
-          "title": "examples: add a minimal M3 search-scheduling policy walkthrough & ablation template",
-          "url": "https://github.com/HuggingMath/theorem-os-harness/issues/108",
-          "kind": "good first issue",
-          "createdAt": "2026-12-05T08:57:41Z",
-          "comments": 0
-        },
-        {
-          "number": 107,
-          "title": "docs: add macOS & Windows Quick Start notes (Docker / Linux VM / preflight checks)",
-          "url": "https://github.com/HuggingMath/theorem-os-harness/issues/107",
-          "kind": "good first issue",
-          "createdAt": "2026-12-05T08:57:40Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "HuggingMath/theorem-os-harness",
-      "slug": "huggingmath--theorem-os-harness",
-      "lastCommitAt": "2026-12-22T11:12:56Z",
-      "signals": {
-        "outsidePRsMerged": 1,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 2,
-      "issues": [
-        {
-          "number": 108,
-          "title": "examples: add a minimal M3 search-scheduling policy walkthrough & ablation template",
-          "url": "https://github.com/HuggingMath/theorem-os-harness/issues/108",
-          "kind": "good first issue",
-          "createdAt": "2026-12-05T08:57:41Z",
-          "comments": 0
-        },
-        {
-          "number": 107,
-          "title": "docs: add macOS & Windows Quick Start notes (Docker / Linux VM / preflight checks)",
-          "url": "https://github.com/HuggingMath/theorem-os-harness/issues/107",
-          "kind": "good first issue",
-          "createdAt": "2026-12-05T08:57:40Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "KaykCaputo/Whats3DS",
-      "slug": "kaykcaputo--whats3ds",
-      "lastCommitAt": "2026-12-22T22:32:27Z",
-      "signals": {
-        "outsidePRsMerged": 1,
-        "outsidePRsCapped": false,
-        "approxKloc": 24
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 2,
-          "title": "Document the 3DS controls in the README",
-          "url": "https://github.com/KaykCaputo/Whats3DS/issues/2",
-          "kind": "good first issue",
-          "createdAt": "2026-12-01T14:14:05Z",
-          "comments": 0
-        },
         {
           "number": 12,
           "title": "Play videos received in chat",
@@ -1028,21 +939,13 @@
           "kind": "help wanted",
           "createdAt": "2026-12-01T14:14:14Z",
           "comments": 0
-        },
-        {
-          "number": 3,
-          "title": "Keep a separate draft for each chat",
-          "url": "https://github.com/KaykCaputo/Whats3DS/issues/3",
-          "kind": "help wanted",
-          "createdAt": "2026-12-01T14:14:06Z",
-          "comments": 0
         }
       ]
     },
     {
-      "repo": "homeframe/homeframe",
-      "slug": "homeframe--homeframe",
-      "lastCommitAt": "2026-12-23T10:04:30Z",
+      "repo": "AhayriSG/Y2KBox",
+      "slug": "ahayrisg--y2kbox",
+      "lastCommitAt": "2026-12-24T10:50:25Z",
       "signals": {
         "outsidePRsMerged": 1,
         "outsidePRsCapped": false
@@ -1050,11 +953,115 @@
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 304,
-          "title": "Help wanted: device reports and translations",
-          "url": "https://github.com/homeframe/homeframe/issues/304",
+          "number": 9,
+          "title": "SDL Hell with Linux for getting 3d to work in an Xp guest.",
+          "url": "https://github.com/AhayriSG/Y2KBox/issues/9",
           "kind": "help wanted",
-          "createdAt": "2026-12-23T05:20:17Z",
+          "createdAt": "2026-12-03T01:21:31Z",
+          "comments": 2
+        }
+      ]
+    },
+    {
+      "repo": "ansvisor/ansvisor",
+      "slug": "ansvisor--ansvisor",
+      "lastCommitAt": "2026-12-24T10:48:03Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 30,
+      "issues": [
+        {
+          "number": 3442,
+          "title": "Add a Mermaid architecture diagram to the README and refresh the project tree",
+          "url": "https://github.com/ansvisor/ansvisor/issues/3442",
+          "kind": "good first issue",
+          "createdAt": "2026-12-21T11:13:23Z",
+          "comments": 1
+        },
+        {
+          "number": 3631,
+          "title": "n8n: ready-made workflow templates for Ansvisor",
+          "url": "https://github.com/ansvisor/ansvisor/issues/3631",
+          "kind": "good first issue",
+          "createdAt": "2026-12-22T22:24:13Z",
+          "comments": 0
+        },
+        {
+          "number": 3636,
+          "title": "Mentions › Perception: let users add their own attributes to track",
+          "url": "https://github.com/ansvisor/ansvisor/issues/3636",
+          "kind": "help wanted",
+          "createdAt": "2026-12-22T22:24:28Z",
+          "comments": 1
+        },
+        {
+          "number": 3539,
+          "title": "GitHub Action: check pages' AI readiness in CI with Ansvisor's open audit rules",
+          "url": "https://github.com/ansvisor/ansvisor/issues/3539",
+          "kind": "help wanted",
+          "createdAt": "2026-12-21T20:58:44Z",
+          "comments": 0
+        },
+        {
+          "number": 3531,
+          "title": "Embeddable AI visibility badge for a brand's site or README (opt-in)",
+          "url": "https://github.com/ansvisor/ansvisor/issues/3531",
+          "kind": "help wanted",
+          "createdAt": "2026-12-21T20:53:20Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "memrohq/memro",
+      "slug": "memrohq--memro",
+      "lastCommitAt": "2026-12-24T10:45:29Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 11,
+      "issues": [
+        {
+          "number": 83,
+          "title": "Connector: Height",
+          "url": "https://github.com/memrohq/memro/issues/83",
+          "kind": "good first issue",
+          "createdAt": "2026-11-15T23:22:51Z",
+          "comments": 0
+        },
+        {
+          "number": 82,
+          "title": "Connector: Productboard",
+          "url": "https://github.com/memrohq/memro/issues/82",
+          "kind": "good first issue",
+          "createdAt": "2026-11-15T23:22:49Z",
+          "comments": 0
+        },
+        {
+          "number": 81,
+          "title": "Connector: Bugsnag",
+          "url": "https://github.com/memrohq/memro/issues/81",
+          "kind": "good first issue",
+          "createdAt": "2026-11-15T23:22:47Z",
+          "comments": 0
+        },
+        {
+          "number": 80,
+          "title": "Connector: Rollbar",
+          "url": "https://github.com/memrohq/memro/issues/80",
+          "kind": "good first issue",
+          "createdAt": "2026-11-15T23:22:45Z",
+          "comments": 0
+        },
+        {
+          "number": 78,
+          "title": "Claude Code plugin: add tests for the SessionStart hook",
+          "url": "https://github.com/memrohq/memro/issues/78",
+          "kind": "good first issue",
+          "createdAt": "2026-11-15T23:22:41Z",
           "comments": 0
         }
       ]
@@ -1089,62 +1096,9 @@
       ]
     },
     {
-      "repo": "Aaqibhafeezkhan/Books-API",
-      "slug": "aaqibhafeezkhan--books-api",
-      "lastCommitAt": "2026-12-23T10:42:31Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false,
-        "approxKloc": 1
-      },
-      "goodFirstIssueCount": 3,
-      "issues": [
-        {
-          "number": 20,
-          "title": "fix(ui): show API errors instead of an empty book list",
-          "url": "https://github.com/Aaqibhafeezkhan/Books-API/issues/20",
-          "kind": "good first issue",
-          "createdAt": "2026-12-23T10:27:50Z",
-          "comments": 0
-        },
-        {
-          "number": 23,
-          "title": "feat(ui): show all book authors and the publication year",
-          "url": "https://github.com/Aaqibhafeezkhan/Books-API/issues/23",
-          "kind": "good first issue",
-          "createdAt": "2026-12-23T10:28:15Z",
-          "comments": 0
-        },
-        {
-          "number": 4,
-          "title": "refactor: Replace field injection with constructor injection",
-          "url": "https://github.com/Aaqibhafeezkhan/Books-API/issues/4",
-          "kind": "good first issue",
-          "createdAt": "2026-08-27T21:03:16Z",
-          "comments": 0
-        },
-        {
-          "number": 22,
-          "title": "feat(ui): add pagination controls to the book search playground",
-          "url": "https://github.com/Aaqibhafeezkhan/Books-API/issues/22",
-          "kind": "help wanted",
-          "createdAt": "2026-12-23T10:28:06Z",
-          "comments": 0
-        },
-        {
-          "number": 21,
-          "title": "fix(ui): prevent older book searches from replacing newer results",
-          "url": "https://github.com/Aaqibhafeezkhan/Books-API/issues/21",
-          "kind": "help wanted",
-          "createdAt": "2026-12-23T10:27:59Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "eyadsibai/beam-tv",
-      "slug": "eyadsibai--beam-tv",
-      "lastCommitAt": "2026-12-23T10:45:08Z",
+      "repo": "jenssenc/Zelo",
+      "slug": "jenssenc--zelo",
+      "lastCommitAt": "2026-12-23T12:26:00Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
@@ -1152,100 +1106,105 @@
       "goodFirstIssueCount": 2,
       "issues": [
         {
-          "number": 83,
-          "title": "Android TV emulator script: try it on macOS and arm64 Linux",
-          "url": "https://github.com/eyadsibai/beam-tv/issues/83",
+          "number": 6,
+          "title": "[good first issue] Add an English guide for the Tickets admin example / 补充工单后台英文说明",
+          "url": "https://github.com/jenssenc/Zelo/issues/6",
           "kind": "good first issue",
-          "createdAt": "2026-12-10T00:31:55Z",
-          "comments": 0
+          "createdAt": "2026-11-26T05:50:16Z",
+          "comments": 1
         },
         {
-          "number": 22,
-          "title": "Raycast extension (macOS)",
-          "url": "https://github.com/eyadsibai/beam-tv/issues/22",
+          "number": 5,
+          "title": "[good first issue] Clarify zero-Core MySQL setup / 补齐零 Core MySQL 配置说明",
+          "url": "https://github.com/jenssenc/Zelo/issues/5",
           "kind": "good first issue",
-          "createdAt": "2026-12-08T21:44:18Z",
+          "createdAt": "2026-11-26T05:49:29Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "jenssenc/Zelo",
+      "slug": "jenssenc--zelo",
+      "lastCommitAt": "2026-12-23T12:26:00Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 2,
+      "issues": [
+        {
+          "number": 6,
+          "title": "[good first issue] Add an English guide for the Tickets admin example / 补充工单后台英文说明",
+          "url": "https://github.com/jenssenc/Zelo/issues/6",
+          "kind": "good first issue",
+          "createdAt": "2026-11-26T05:50:16Z",
+          "comments": 1
+        },
+        {
+          "number": 5,
+          "title": "[good first issue] Clarify zero-Core MySQL setup / 补齐零 Core MySQL 配置说明",
+          "url": "https://github.com/jenssenc/Zelo/issues/5",
+          "kind": "good first issue",
+          "createdAt": "2026-11-26T05:49:29Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "mizchi/zust",
+      "slug": "mizchi--zust",
+      "lastCommitAt": "2026-12-24T10:44:07Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 2,
+      "issues": [
+        {
+          "number": 245,
+          "title": "E0080 in constants: a constant that reads a failing constant in an untaken branch reports its own error too",
+          "url": "https://github.com/mizchi/zust/issues/245",
+          "kind": "good first issue",
+          "createdAt": "2026-11-26T11:32:54Z",
           "comments": 2
         },
         {
-          "number": 82,
-          "title": "Android TV: confirm on a real TV what the emulator showed",
-          "url": "https://github.com/eyadsibai/beam-tv/issues/82",
-          "kind": "help wanted",
-          "createdAt": "2026-12-10T00:31:53Z",
-          "comments": 0
-        },
-        {
-          "number": 15,
-          "title": "Fire TV support",
-          "url": "https://github.com/eyadsibai/beam-tv/issues/15",
-          "kind": "help wanted",
-          "createdAt": "2026-12-08T21:44:04Z",
-          "comments": 3
-        },
-        {
-          "number": 14,
-          "title": "Apple TV support",
-          "url": "https://github.com/eyadsibai/beam-tv/issues/14",
-          "kind": "help wanted",
-          "createdAt": "2026-12-08T21:44:02Z",
-          "comments": 3
+          "number": 1289,
+          "title": "parses_like_syn counts the `let` that a destructuring assignment lowers to, so zust's own sources cannot use the form",
+          "url": "https://github.com/mizchi/zust/issues/1289",
+          "kind": "good first issue",
+          "createdAt": "2026-12-07T08:21:12Z",
+          "comments": 1
         }
       ]
     },
     {
-      "repo": "jenssenc/Zelo",
-      "slug": "jenssenc--zelo",
-      "lastCommitAt": "2026-12-22T16:39:57Z",
+      "repo": "CJNE/ha-myenergi",
+      "slug": "cjne--ha-myenergi",
+      "lastCommitAt": "2026-12-24T10:48:38Z",
       "signals": {
         "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
+        "outsidePRsCapped": false,
+        "approxKloc": 9
       },
-      "goodFirstIssueCount": 2,
+      "goodFirstIssueCount": 1,
       "issues": [
         {
-          "number": 6,
-          "title": "[good first issue] Add an English guide for the Tickets admin example / 补充工单后台英文说明",
-          "url": "https://github.com/jenssenc/Zelo/issues/6",
-          "kind": "good first issue",
-          "createdAt": "2026-11-26T05:50:16Z",
-          "comments": 1
+          "number": 760,
+          "title": "Feature request: add Boosting sensor states",
+          "url": "https://github.com/CJNE/ha-myenergi/issues/760",
+          "kind": "help wanted",
+          "createdAt": "2026-05-16T20:49:47Z",
+          "comments": 8
         },
         {
-          "number": 5,
-          "title": "[good first issue] Clarify zero-Core MySQL setup / 补齐零 Core MySQL 配置说明",
-          "url": "https://github.com/jenssenc/Zelo/issues/5",
-          "kind": "good first issue",
-          "createdAt": "2026-11-26T05:49:29Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "jenssenc/Zelo",
-      "slug": "jenssenc--zelo",
-      "lastCommitAt": "2026-12-22T16:39:57Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 2,
-      "issues": [
-        {
-          "number": 6,
-          "title": "[good first issue] Add an English guide for the Tickets admin example / 补充工单后台英文说明",
-          "url": "https://github.com/jenssenc/Zelo/issues/6",
-          "kind": "good first issue",
-          "createdAt": "2026-11-26T05:50:16Z",
-          "comments": 1
-        },
-        {
-          "number": 5,
-          "title": "[good first issue] Clarify zero-Core MySQL setup / 补齐零 Core MySQL 配置说明",
-          "url": "https://github.com/jenssenc/Zelo/issues/5",
-          "kind": "good first issue",
-          "createdAt": "2026-11-26T05:49:29Z",
-          "comments": 0
+          "number": 780,
+          "title": "Feature request Zappi 2.1: Add control of Export Margin setting",
+          "url": "https://github.com/CJNE/ha-myenergi/issues/780",
+          "kind": "help wanted",
+          "createdAt": "2026-07-17T08:59:26Z",
+          "comments": 7
         }
       ]
     },
@@ -1300,50 +1259,30 @@
       ]
     },
     {
-      "repo": "physicalaff/Knight-Chess-Helper",
-      "slug": "physicalaff--knight-chess-helper",
-      "lastCommitAt": "2026-12-18T20:53:43Z",
+      "repo": "superlucky84/fp-pack",
+      "slug": "superlucky84--fp-pack",
+      "lastCommitAt": "2026-12-24T10:49:24Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false,
-        "approxKloc": 8
+        "approxKloc": 22
       },
       "goodFirstIssueCount": 1,
       "issues": [
         {
-          "number": 12,
-          "title": "Clarify local analysis and optional network requests in the user guide",
-          "url": "https://github.com/physicalaff/Knight-Chess-Helper/issues/12",
+          "number": 3,
+          "title": "Feature request: \"reader\" composition",
+          "url": "https://github.com/superlucky84/fp-pack/issues/3",
           "kind": "good first issue",
-          "createdAt": "2026-12-18T15:11:38Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "Mantux775/NVAI-open",
-      "slug": "mantux775--nvai-open",
-      "lastCommitAt": "2026-12-23T10:43:34Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 2,
-          "title": "Testers wanted: AMD Radeon (ROCm) / Tester gesucht: AMD Radeon (ROCm)",
-          "url": "https://github.com/Mantux775/NVAI-open/issues/2",
-          "kind": "help wanted",
-          "createdAt": "2026-10-21T07:58:00Z",
-          "comments": 0
+          "createdAt": "2026-01-09T17:42:12Z",
+          "comments": 4
         }
       ]
     },
     {
       "repo": "nattokin/go-backlog",
       "slug": "nattokin--go-backlog",
-      "lastCommitAt": "2026-12-23T10:15:56Z",
+      "lastCommitAt": "2026-12-24T03:34:03Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false

@@ -5,17 +5,17 @@ description: "Hardened Docker container for running Claude Code"
 readmeQualityOk: true
 url: "https://github.com/schubergphilis/claude-docker"
 language: "Shell"
-languages: ["Shell", "Python"]
-languagePcts: [77, 20]
+languages: ["Shell"]
+languagePcts: [78]
 stars: 11
 forks: 10
-openIssues: 32
-closedIssues: 71
+openIssues: 31
+closedIssues: 72
 watchers: 0
 contributors: 16
 recentReleases: 9
 createdAt: "2026-07-13T11:55:02Z"
-lastCommitAt: "2026-12-23T08:43:19Z"
+lastCommitAt: "2026-12-24T09:36:55Z"
 lastReleaseAt: "2026-10-08T16:53:24Z"
 status: "thriving"
 tags: ["hidden_gem", "release_machine", "fork_magnet"]

@@ -10,7 +10,7 @@ languages: ["JavaScript"]
 languagePcts: [94]
 topics: ["chess", "chess-com", "chrome-extension", "javascript", "stockfish", "chess-ai", "chess-engine", "chess-game", "engine", "extension"]
 stars: 10
-forks: 5
+forks: 6
 openIssues: 1
 closedIssues: 4
 watchers: 3
@@ -20,9 +20,9 @@ createdAt: "2026-03-12T13:40:55Z"
 lastCommitAt: "2026-12-18T20:53:43Z"
 lastReleaseAt: "2026-07-06T22:37:18Z"
 status: "thriving"
-tags: ["solo_builder", "needs_contributors", "hidden_gem"]
+tags: ["solo_builder", "needs_contributors", "hidden_gem", "fork_magnet"]
 healthScore: 49
-undervaluedScore: 43
+undervaluedScore: 44
 maintainers: ["physicalaff", "codex"]
 openGraphImageUrl: "https://opengraph.githubassets.com/05662b915f4cf50ea2e967fbd5e8df6495e365b7e5bbc3c3ee47fb1fb1c24946/physicalaff/Knight-Chess-Helper"
 discussionCount: 6

@@ -24,7 +24,6 @@ healthScore: 93
 undervaluedScore: 36
 maintainers: ["Heming9", "BrethofAI"]
 openGraphImageUrl: "https://opengraph.githubassets.com/4a59bf7d1305d1146476b80aa1f13961233c19e5cc3132d3c7cfe2abfb0b1a59/Heming9/agenterm"
-promoted: true
 postedAt: "2026-11-25T03:28:53.300Z"
 ---
 

@@ -10,22 +10,23 @@ languagePcts: [57]
 topics: ["data-brokers", "dsgvo", "gdpr", "privacy", "rust", "tauri", "data-removal", "data-subject-request", "desktop-app", "local-first"]
 stars: 5
 forks: 0
-openIssues: 4
-closedIssues: 8
+openIssues: 3
+closedIssues: 9
 watchers: 0
 contributors: 2
 recentReleases: 3
 createdAt: "2026-11-30T11:17:07Z"
-lastCommitAt: "2026-12-13T23:17:04Z"
+lastCommitAt: "2026-12-23T15:21:12Z"
 lastReleaseAt: "2026-12-03T14:48:56Z"
 status: "thriving"
 tags: ["needs_contributors", "funded"]
-healthScore: 87
-undervaluedScore: 58
+healthScore: 92
+undervaluedScore: 60
 maintainers: ["DamienDrash", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/67d4b164b74d76470455166ab33d8c29e1cc7cc877f2c309cbb2cadcefcd7036/DamienDrash/404me"
 fundingLinks: ["GITHUB:https://github.com/DamienDrash"]
 promoted: true
+postedAt: "2026-12-24T01:29:02.091Z"
 ---
 
 Free software that lets anyone have their personal data deleted by data brokers, address traders and people-search sites –<br>

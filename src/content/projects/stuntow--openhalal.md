@@ -7,24 +7,24 @@ url: "https://github.com/sTUNTOW/openhalal"
 homepage: "https://stuntow.github.io/openhalal/"
 language: "Python"
 languages: ["Python"]
-languagePcts: [38]
+languagePcts: [33]
 topics: ["food", "food-additives", "good-first-issue", "halal", "ingredients", "javascript", "muslim", "open-food-facts", "python", "sdg-12"]
 stars: 5
-forks: 40
-openIssues: 38
-closedIssues: 60
+forks: 43
+openIssues: 35
+closedIssues: 64
 watchers: 0
-contributors: 37
+contributors: 39
 recentReleases: 6
 createdAt: "2026-12-11T12:40:43Z"
-lastCommitAt: "2026-12-23T04:18:53Z"
+lastCommitAt: "2026-12-24T06:09:14Z"
 lastReleaseAt: "2026-12-19T21:40:25Z"
 status: "newborn"
 tags: ["needs_contributors", "hidden_gem", "release_machine", "fork_magnet"]
-healthScore: 91
-undervaluedScore: 78
-maintainers: ["sTUNTOW", "elsayedelmandoh", "hunkyukang"]
-openGraphImageUrl: "https://opengraph.githubassets.com/6adfcbfb3a9724d70c5de33699991e6ec62e0fdf65fb4e3156b902336d63541b/sTUNTOW/openhalal"
+healthScore: 92
+undervaluedScore: 79
+maintainers: ["sTUNTOW", "Anushri488", "hunkyukang"]
+openGraphImageUrl: "https://opengraph.githubassets.com/062fca25a5a395f2a9de63395276315dfadb5139c60b5e0ca884942d90120d3f/sTUNTOW/openhalal"
 discussionCount: 0
 promoted: true
 postedAt: "2026-12-12T19:07:19.383Z"

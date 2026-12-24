@@ -7,7 +7,7 @@ url: "https://github.com/Ascend/docs"
 homepage: "https://ascend.github.io/docs/"
 language: "Python"
 languages: ["Python", "Shell"]
-languagePcts: [60, 37]
+languagePcts: [59, 38]
 topics: ["ascend", "docs", "npu", "pytorch"]
 stars: 18
 forks: 28
@@ -17,7 +17,7 @@ watchers: 4
 contributors: 29
 recentReleases: 0
 createdAt: "2024-05-24T11:19:03Z"
-lastCommitAt: "2026-12-21T02:10:50Z"
+lastCommitAt: "2026-12-24T03:40:19Z"
 status: "thriving"
 tags: ["fork_magnet"]
 healthScore: 96

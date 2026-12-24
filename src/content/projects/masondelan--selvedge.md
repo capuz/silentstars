@@ -7,25 +7,25 @@ url: "https://github.com/masondelan/selvedge"
 homepage: "https://selvedge.sh"
 language: "Python"
 languages: ["Python"]
-languagePcts: [98]
+languagePcts: [99]
 topics: ["agent-memory", "agent-trace", "ai-agent-reasoning", "ai-agents", "ai-code-provenance", "ai-codebase-memory", "ai-coding", "codebase-change-tracking", "decision-memory", "developer-tools"]
 stars: 30
 forks: 3
-openIssues: 3
+openIssues: 4
 closedIssues: 11
 watchers: 0
 contributors: 4
 recentReleases: 0
 createdAt: "2026-04-22T03:34:11Z"
-lastCommitAt: "2026-12-17T17:41:58Z"
+lastCommitAt: "2026-12-24T04:14:23Z"
 lastReleaseAt: "2026-06-17T03:54:28Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem"]
-healthScore: 90
-undervaluedScore: 48
+healthScore: 91
+undervaluedScore: 47
 maintainers: ["masondelan", "dependabot[bot]", "maintainer"]
 openGraphImageUrl: "https://opengraph.githubassets.com/15c2c17fa61b6273a5f8ef7516764ccb61fb0d15a6713f9307a825b084a2473c/masondelan/selvedge"
-discussionCount: 7
+discussionCount: 8
 postedAt: "2026-11-14T22:12:08.760Z"
 ---
 

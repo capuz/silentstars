@@ -9,13 +9,13 @@ languages: ["Go", "TypeScript"]
 languagePcts: [49, 43]
 stars: 2
 forks: 0
-openIssues: 3
-closedIssues: 126
+openIssues: 2
+closedIssues: 134
 watchers: 0
 contributors: 3
 recentReleases: 10
 createdAt: "2026-10-05T14:51:33Z"
-lastCommitAt: "2026-12-23T09:02:25Z"
+lastCommitAt: "2026-12-24T10:26:17Z"
 lastReleaseAt: "2026-12-22T07:26:36Z"
 status: "thriving"
 tags: ["hidden_gem", "release_machine"]

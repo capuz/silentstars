@@ -10,7 +10,7 @@ language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [77]
 topics: ["blog-automation", "content-automation", "electron", "generative-ai", "korean", "naver-blog", "openai", "playwright", "puppeteer", "typescript"]
-stars: 5
+stars: 6
 forks: 4
 openIssues: 1
 closedIssues: 1
@@ -18,14 +18,14 @@ watchers: 0
 contributors: 2
 recentReleases: 0
 createdAt: "2026-01-26T02:01:37Z"
-lastCommitAt: "2026-12-23T10:44:22Z"
+lastCommitAt: "2026-12-24T10:26:23Z"
 lastReleaseAt: "2026-09-04T10:31:34Z"
 status: "thriving"
 tags: ["hidden_gem"]
 healthScore: 83
-undervaluedScore: 78
-maintainers: ["cd000242-sudo", "github-actions[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/c6d83ffceff366ca0b3d233ce1b66553ba27619471fdb8053d3188e911744986/cd000242-sudo/naver"
+undervaluedScore: 74
+maintainers: ["github-actions[bot]"]
+openGraphImageUrl: "https://opengraph.githubassets.com/d74d249d613676dbe1230db060c13154564ba731798870242ec110ef9f5f212d/cd000242-sudo/naver"
 postedAt: "2026-12-06T12:36:55.514Z"
 ---
 

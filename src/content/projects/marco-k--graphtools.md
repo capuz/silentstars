@@ -14,12 +14,12 @@ openIssues: 0
 closedIssues: 3
 watchers: 1
 contributors: 1
-recentReleases: 7
+recentReleases: 4
 createdAt: "2024-12-20T12:30:03Z"
 lastCommitAt: "2026-10-19T08:12:06Z"
 lastReleaseAt: "2026-10-02T16:59:45Z"
 status: "at_risk"
-tags: ["hidden_gem", "release_machine"]
+tags: ["hidden_gem"]
 healthScore: 72
 undervaluedScore: 84
 maintainers: ["MARCO-K", "google-labs-jules[bot]", "Copilot"]

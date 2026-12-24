@@ -9,7 +9,7 @@ language: "TypeScript"
 languages: ["TypeScript", "HTML"]
 languagePcts: [50, 35]
 topics: ["backend", "dashboard", "debugging", "developer-tools", "express", "logging", "monitoring", "nodejs", "observability", "open-source"]
-stars: 10
+stars: 14
 forks: 0
 openIssues: 0
 closedIssues: 9
@@ -22,7 +22,7 @@ lastReleaseAt: "2026-12-03T15:28:59Z"
 status: "newborn"
 tags: ["hidden_gem", "funded", "release_machine"]
 healthScore: 99
-undervaluedScore: 61
+undervaluedScore: 58
 maintainers: ["ankit-kumar-khandelwal", "dependabot[bot]", "vishalnawal"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1461023285/e868f12a-9875-47d0-bda1-2a69315260b3"
 fundingLinks: ["GITHUB:https://github.com/ankit-kumar-khandelwal", "PATREON:https://patreon.com/AnkitKhandelwal"]

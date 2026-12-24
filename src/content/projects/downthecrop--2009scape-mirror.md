@@ -17,12 +17,12 @@ watchers: 1
 contributors: 82
 recentReleases: 0
 createdAt: "2021-08-18T19:03:16Z"
-lastCommitAt: "2026-12-23T10:45:02Z"
+lastCommitAt: "2026-12-24T10:50:02Z"
 status: "thriving"
 tags: ["hidden_gem", "legacy_hero"]
 healthScore: 78
 undervaluedScore: 72
-maintainers: ["sschiea956", "Magiepie", "ovenbreado"]
+maintainers: ["sschiea956", "ovenbreado", "Magiepie"]
 openGraphImageUrl: "https://opengraph.githubassets.com/d998b0c99915eb88db526f1ad5038ad39e44fbd49706edbe426880e0710a838a/downthecrop/2009scape-mirror"
 postedAt: "2026-12-10T18:56:50.078Z"
 ---

@@ -8,14 +8,14 @@ language: "JavaScript"
 languages: ["JavaScript"]
 languagePcts: [91]
 stars: 9
-forks: 57
+forks: 58
 openIssues: 68
-closedIssues: 138
+closedIssues: 141
 watchers: 9
 contributors: 294
 recentReleases: 10
 createdAt: "2025-02-20T23:58:56Z"
-lastCommitAt: "2026-12-22T20:24:48Z"
+lastCommitAt: "2026-12-23T19:22:40Z"
 lastReleaseAt: "2026-10-06T21:34:48Z"
 status: "thriving"
 tags: ["hidden_gem", "release_machine", "fork_magnet"]

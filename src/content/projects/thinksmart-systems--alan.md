@@ -17,14 +17,15 @@ watchers: 0
 contributors: 3
 recentReleases: 10
 createdAt: "2025-10-23T11:28:28Z"
-lastCommitAt: "2026-12-23T10:26:06Z"
+lastCommitAt: "2026-12-24T10:36:47Z"
 lastReleaseAt: "2026-11-24T07:06:46Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 100
 undervaluedScore: 80
-maintainers: ["realmorrisliu", "dependabot[bot]"]
+maintainers: ["realmorrisliu"]
 openGraphImageUrl: "https://opengraph.githubassets.com/cc7aa13eddb4ac1e5423920f26589310845c0ed1b5463011567676202901992c/thinksmart-systems/alan"
+postedAt: "2026-12-23T10:57:23.847Z"
 ---
 
 A programmable personal computing environment built on <code>alan9</code>.

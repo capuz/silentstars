@@ -6,23 +6,23 @@ readmeQualityOk: true
 url: "https://github.com/benelabs/crucible"
 language: "Rust"
 languages: ["Rust"]
-languagePcts: [66]
+languagePcts: [65]
 stars: 17
 forks: 166
-openIssues: 62
-closedIssues: 987
+openIssues: 31
+closedIssues: 1019
 watchers: 0
-contributors: 157
+contributors: 166
 recentReleases: 0
 createdAt: "2026-03-15T23:40:02Z"
-lastCommitAt: "2026-12-23T02:23:45Z"
+lastCommitAt: "2026-12-24T09:13:39Z"
 lastReleaseAt: "2026-08-29T19:57:01Z"
 status: "thriving"
 tags: ["needs_contributors", "hidden_gem", "fork_magnet"]
-healthScore: 95
+healthScore: 96
 undervaluedScore: 69
-maintainers: ["semantic-release-bot", "Dimank92", "adams813"]
-openGraphImageUrl: "https://opengraph.githubassets.com/91cdd11a840b3d71873e196bc80ce464faa67c690d53c636d9fbf3d26f1478cc/benelabs/crucible"
+maintainers: ["semantic-release-bot", "adams813", "Dimank92"]
+openGraphImageUrl: "https://opengraph.githubassets.com/2cd5170266e260f48ce937f9b2ec0642413b4d8faef7b3990bf9d09e91c9c4e4/benelabs/crucible"
 postedAt: "2026-11-21T11:46:31.167Z"
 ---
 

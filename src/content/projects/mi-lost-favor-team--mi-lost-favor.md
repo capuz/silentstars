@@ -12,18 +12,18 @@ stars: 14
 forks: 8
 openIssues: 0
 closedIssues: 4
-watchers: 2
+watchers: 3
 contributors: 10
 recentReleases: 1
 createdAt: "2025-05-10T13:44:11Z"
-lastCommitAt: "2026-12-23T05:30:02Z"
+lastCommitAt: "2026-12-24T08:42:22Z"
 lastReleaseAt: "2026-11-06T16:21:45Z"
 status: "thriving"
 tags: ["hidden_gem", "fork_magnet"]
 healthScore: 98
-undervaluedScore: 81
+undervaluedScore: 80
 maintainers: ["Kisuny", "saeta-hmm", "WhitePhant0m"]
-openGraphImageUrl: "https://opengraph.githubassets.com/1b0bef64579f17bd395e89b911db6ce4ec7b3f423cd7c90656705c1dcb1451d5/MI-Lost-Favor-Team/MI-Lost-Favor"
+openGraphImageUrl: "https://opengraph.githubassets.com/689f179d80384ee4a57010acec82ab038fcba25687f5ec5585e6cc3601a505b6/MI-Lost-Favor-Team/MI-Lost-Favor"
 postedAt: "2026-11-28T12:22:33.458Z"
 ---
 

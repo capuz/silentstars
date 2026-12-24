@@ -7,17 +7,17 @@ url: "https://github.com/findmydoc-platform/website"
 homepage: "https://findmydoc.eu"
 language: "TypeScript"
 languages: ["TypeScript"]
-languagePcts: [98]
+languagePcts: [97]
 topics: ["payloadcms", "portal", "react", "typescript", "website"]
 stars: 7
 forks: 0
-openIssues: 28
-closedIssues: 1057
+openIssues: 30
+closedIssues: 1060
 watchers: 0
 contributors: 4
 recentReleases: 0
 createdAt: "2025-02-14T21:56:07Z"
-lastCommitAt: "2026-12-23T10:42:57Z"
+lastCommitAt: "2026-12-24T08:21:41Z"
 lastReleaseAt: "2025-07-04T06:43:15Z"
 status: "thriving"
 tags: ["solo_builder"]

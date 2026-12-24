@@ -20,8 +20,8 @@ createdAt: "2025-12-18T15:03:32Z"
 lastCommitAt: "2026-11-03T10:57:55Z"
 status: "quiet"
 tags: ["solo_builder", "funded"]
-healthScore: 65
-undervaluedScore: 77
+healthScore: 64
+undervaluedScore: 70
 maintainers: ["SankarGaneshb"]
 openGraphImageUrl: "https://opengraph.githubassets.com/6fed66884b7c7da5adaedd9bd2c009087f774279e56dbe352f4adced08b13a69/SankarGaneshb/Market-Rover"
 fundingLinks: ["GITHUB:https://github.com/SankarGaneshb"]

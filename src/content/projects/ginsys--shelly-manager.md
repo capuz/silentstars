@@ -6,22 +6,22 @@ readmeQualityOk: true
 url: "https://github.com/ginsys/shelly-manager"
 language: "Go"
 languages: ["Go"]
-languagePcts: [75]
+languagePcts: [76]
 stars: 8
 forks: 0
-openIssues: 12
-closedIssues: 323
+openIssues: 8
+closedIssues: 333
 watchers: 0
 contributors: 2
-recentReleases: 1
+recentReleases: 2
 createdAt: "2025-08-07T16:38:11Z"
-lastCommitAt: "2026-12-23T10:17:16Z"
-lastReleaseAt: "2026-11-24T08:28:53Z"
+lastCommitAt: "2026-12-24T10:50:27Z"
+lastReleaseAt: "2026-12-24T10:13:39Z"
 status: "thriving"
-tags: ["hidden_gem", "under_pressure"]
-healthScore: 98
-undervaluedScore: 78
-maintainers: ["srgvg", "dependabot[bot]"]
+tags: ["solo_builder", "hidden_gem"]
+healthScore: 99
+undervaluedScore: 81
+maintainers: ["srgvg"]
 openGraphImageUrl: "https://opengraph.githubassets.com/a2dd7719b33583acf98cec5e2c636c4bb8fd5b2ca198fe2a23841079d78f4067/ginsys/shelly-manager"
 discussionCount: 0
 postedAt: "2026-11-20T12:12:55.935Z"
@@ -30,6 +30,8 @@ postedAt: "2026-11-20T12:12:55.935Z"
 # Shelly Device Manager
 
 A Golang application for managing Shelly smart home devices. **In development.**
+
+Documentation: <https://ginsys.github.io/shelly-manager/>
 
 ## Architecture
 
@@ -51,4 +53,4 @@ See [ARCHITECTURE.md](https://github.com/ginsys/shelly-manager/blob/HEAD/ARCHITE
 
 ## Export Formats
 
-Shelly Manager supports multiple export formats for backing up and sharing device configurations:
+Shelly Manager supports multiple export formats for backing up and sharing device configurations.
