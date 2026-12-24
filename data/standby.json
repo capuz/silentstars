@@ -130,5 +130,11 @@
     "issue": 212,
     "since": "2026-12-23",
     "until": "2027-03-23"
+  },
+  {
+    "repo": "pdffields/pdf-redaction-audit",
+    "issue": 213,
+    "since": "2026-12-24",
+    "until": "2027-03-24"
   }
 ]
