@@ -3910,5 +3910,29 @@
         "postedAt": "2026-12-23T10:57:23.847Z"
       }
     }
+  },
+  {
+    "repo": "DamienDrash/404me",
+    "slug": "damiendrash--404me",
+    "postedAt": "2026-12-24T01:29:02.091Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5ewkxln7e2i",
+        "postedAt": "2026-12-24T01:29:02.091Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "DamienDrash/berlin-syndikat",
+    "slug": "damiendrash--berlin-syndikat",
+    "postedAt": "2026-12-24T01:29:07.494Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5ewl4oo3g26",
+        "postedAt": "2026-12-24T01:29:07.494Z"
+      }
+    },
+    "communityPick": true
   }
 ]
