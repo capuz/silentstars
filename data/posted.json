@@ -3945,5 +3945,17 @@
         "postedAt": "2026-12-24T11:00:26.910Z"
       }
     }
+  },
+  {
+    "repo": "AryanPatelx/free-model-aggregator",
+    "slug": "aryanpatelx--free-model-aggregator",
+    "postedAt": "2026-12-24T12:45:15.280Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5g4e52btw2h",
+        "postedAt": "2026-12-24T12:45:15.280Z"
+      }
+    },
+    "communityPick": true
   }
 ]
