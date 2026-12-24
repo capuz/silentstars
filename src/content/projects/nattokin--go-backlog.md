@@ -11,13 +11,13 @@ languagePcts: [100]
 topics: ["backlog", "nulab-backlog", "backlog-client", "backlog-api"]
 stars: 5
 forks: 2
-openIssues: 6
-closedIssues: 393
+openIssues: 5
+closedIssues: 394
 watchers: 0
 contributors: 5
 recentReleases: 0
 createdAt: "2020-03-24T13:03:28Z"
-lastCommitAt: "2026-12-24T03:34:03Z"
+lastCommitAt: "2026-12-24T11:57:15Z"
 lastReleaseAt: "2026-04-17T15:51:01Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "legacy_hero"]

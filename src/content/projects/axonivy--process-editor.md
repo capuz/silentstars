@@ -12,13 +12,13 @@ forks: 6
 openIssues: 1
 closedIssues: 0
 watchers: 3
-contributors: 23
+contributors: 24
 recentReleases: 0
 createdAt: "2021-05-03T12:09:20Z"
-lastCommitAt: "2026-12-22T07:44:36Z"
+lastCommitAt: "2026-12-24T11:45:30Z"
 status: "thriving"
 tags: ["hidden_gem", "legacy_hero", "fork_magnet"]
-healthScore: 78
+healthScore: 79
 undervaluedScore: 76
 maintainers: ["ivy-lli", "ivy-team", "ivy-avi"]
 openGraphImageUrl: "https://opengraph.githubassets.com/d858fcf5f51eb9cc03501dcc8b3d3924ef72b952268eb50f3838cdc45d6ac52e/axonivy/process-editor"

@@ -4,25 +4,27 @@ name: "shelly-manager"
 description: "A comprehensive Golang application for managing Shelly smart home devices with CLI interface, REST API, WiFi provisioning, and DHCP integration."
 readmeQualityOk: true
 url: "https://github.com/ginsys/shelly-manager"
+homepage: "https://ginsys.github.io/shelly-manager/"
 language: "Go"
 languages: ["Go"]
 languagePcts: [76]
+topics: ["home-automation", "iot", "iot-device", "iot-platform", "managed", "management", "management-system", "self-hosted", "self-service", "shelly"]
 stars: 8
 forks: 0
-openIssues: 8
-closedIssues: 333
+openIssues: 10
+closedIssues: 334
 watchers: 0
 contributors: 2
 recentReleases: 2
 createdAt: "2025-08-07T16:38:11Z"
-lastCommitAt: "2026-12-24T10:50:27Z"
+lastCommitAt: "2026-12-24T12:26:24Z"
 lastReleaseAt: "2026-12-24T10:13:39Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 99
-undervaluedScore: 81
-maintainers: ["srgvg"]
-openGraphImageUrl: "https://opengraph.githubassets.com/a2dd7719b33583acf98cec5e2c636c4bb8fd5b2ca198fe2a23841079d78f4067/ginsys/shelly-manager"
+undervaluedScore: 85
+maintainers: ["srgvg", "dependabot[bot]"]
+openGraphImageUrl: "https://opengraph.githubassets.com/8def739d77358d7940681405fdd88312a9fd25a6a1c1de1b0f007e3919466294/ginsys/shelly-manager"
 discussionCount: 0
 postedAt: "2026-11-20T12:12:55.935Z"
 ---

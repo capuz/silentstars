@@ -17,13 +17,13 @@ watchers: 0
 contributors: 33
 recentReleases: 1
 createdAt: "2026-11-22T09:57:29Z"
-lastCommitAt: "2026-12-24T06:51:08Z"
+lastCommitAt: "2026-12-24T10:52:36Z"
 lastReleaseAt: "2026-12-13T08:34:44Z"
 status: "newborn"
 tags: ["needs_contributors"]
 healthScore: 90
 undervaluedScore: 33
-maintainers: ["rajharsh81070", "DibbayajyotiRoy", "5himq"]
+maintainers: ["rajharsh81070", "DibbayajyotiRoy", "purvanshjoshi"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1467419772/5e4f3d32-46d3-47de-8d27-98b87289b9f4"
 discussionCount: 2
 promoted: true

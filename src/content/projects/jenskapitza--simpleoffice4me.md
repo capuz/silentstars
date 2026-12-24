@@ -9,7 +9,7 @@ languages: ["Python"]
 languagePcts: [74]
 stars: 5
 forks: 0
-openIssues: 53
+openIssues: 54
 closedIssues: 123
 watchers: 1
 contributors: 2

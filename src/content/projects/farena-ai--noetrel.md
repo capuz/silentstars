@@ -17,7 +17,7 @@ watchers: 1
 contributors: 5
 recentReleases: 10
 createdAt: "2026-10-28T03:17:03Z"
-lastCommitAt: "2026-12-24T10:38:27Z"
+lastCommitAt: "2026-12-24T12:32:32Z"
 lastReleaseAt: "2026-10-29T02:48:43Z"
 status: "newborn"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine"]
@@ -36,4 +36,6 @@ Run local models (Ollama, vLLM, llama.cpp), cloud APIs, or the Claude, ChatGPT, 
 git clone https://github.com/farena-ai/noetrel && cd noetrel && sudo docker compose up -d
 ```
 
-> **Status:** 8.2.0 — **Noetrel Skill Superpowers, 27-Server MCP Catalog & Safe External Skill Importer** · Expanded built-in MIT AgentSkills from 6 to 30 across 5 one-click curated packs (Engineering Superpowers, Deep Research & Synthesis, Architecture & Diagrams, Security & DevSecOps, Founder/Creator/Daily Ops), expanded the built-in 1-click MCP catalog to 27 pinned servers (Context7, Chrome DevTools, draw.io, DBHub, Firecrawl, Tavily, Qdrant, Blender, Linear, Notion, Stripe, Cloudflare, Sentry, Figma, Vercel), and added direct GitHub/HTTPS `SKILL.md` URL importing with deep static security scanning on the review card.
+> **Status:** 8.3.0 — **Seven Flagship Native Power Plugins** · Ships seven original, local-first, MIT-licensed workflow plugins in Settings → Skills & tools → Plugins → Local workflow candidates: Deep Research Workbench (`research`), Trace & Observability Inspector (`trace`), Diagram Studio (`diagram`), Workspace Hygiene Doctor (`hygiene`), Meeting Action Extractor (`actions`), Social & Content Publisher (`compose`) and Subscription & Bill Drift Radar (`radar`) — each localized in 5 languages with zero unapproved network/filesystem/model access and explicit `Ask` approvals. [See what changed](#whats-new)
+>
+> See the [latest release](https://github.com/farena-ai/noetrel/releases/latest) for available installers and signing details.
