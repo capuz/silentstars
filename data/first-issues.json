@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-24T12:40:00.884Z",
+  "collectedAt": "2026-12-25T04:01:01.460Z",
   "projects": [
     {
       "repo": "sTUNTOW/openhalal",
@@ -12,6 +12,30 @@
       },
       "goodFirstIssueCount": 21,
       "issues": [
+        {
+          "number": 45,
+          "title": "Add Thai: pork, lard, gelatin, alcohol (no spaces between words)",
+          "url": "https://github.com/sTUNTOW/openhalal/issues/45",
+          "kind": "good first issue",
+          "createdAt": "2026-12-12T21:53:14Z",
+          "comments": 1
+        },
+        {
+          "number": 69,
+          "title": "Add Tagalog/Filipino: pork, lard, gelatin, alcohol (and fix the \"Magic Sarap\" false alarm)",
+          "url": "https://github.com/sTUNTOW/openhalal/issues/69",
+          "kind": "good first issue",
+          "createdAt": "2026-12-13T09:38:01Z",
+          "comments": 1
+        },
+        {
+          "number": 29,
+          "title": "Add Kurdish (Kurmanji and Sorani)",
+          "url": "https://github.com/sTUNTOW/openhalal/issues/29",
+          "kind": "good first issue",
+          "createdAt": "2026-12-11T20:47:57Z",
+          "comments": 1
+        },
         {
           "number": 5,
           "title": "Translate the explanations",
@@ -27,37 +51,66 @@
           "kind": "good first issue",
           "createdAt": "2026-12-11T12:51:14Z",
           "comments": 1
+        }
+      ]
+    },
+    {
+      "repo": "AryanPatelx/free-model-aggregator",
+      "slug": "aryanpatelx--free-model-aggregator",
+      "lastCommitAt": "2026-12-24T18:41:06Z",
+      "signals": {
+        "outsidePRsMerged": 30,
+        "outsidePRsCapped": true,
+        "approxKloc": 8
+      },
+      "goodFirstIssueCount": 12,
+      "issues": [
+        {
+          "number": 91,
+          "title": "Reject assistant tool_calls with missing or blank function.name in convertRequest",
+          "url": "https://github.com/AryanPatelx/free-model-aggregator/issues/91",
+          "kind": "good first issue",
+          "createdAt": "2026-12-24T18:06:52Z",
+          "comments": 0
         },
         {
-          "number": 34,
-          "title": "Telegram bot: send a barcode, get the verdict",
-          "url": "https://github.com/sTUNTOW/openhalal/issues/34",
-          "kind": "help wanted",
-          "createdAt": "2026-12-11T20:49:15Z",
-          "comments": 2
+          "number": 90,
+          "title": "Reject empty content arrays on anthropic-to-openai in convertRequest",
+          "url": "https://github.com/AryanPatelx/free-model-aggregator/issues/90",
+          "kind": "good first issue",
+          "createdAt": "2026-12-24T18:06:51Z",
+          "comments": 0
         },
         {
-          "number": 32,
-          "title": "Go port",
-          "url": "https://github.com/sTUNTOW/openhalal/issues/32",
-          "kind": "help wanted",
-          "createdAt": "2026-12-11T20:48:57Z",
-          "comments": 1
+          "number": 89,
+          "title": "Use \"toolu_unknown\" fallback when tool_calls[].id is empty or whitespace in openAIToAnthropic",
+          "url": "https://github.com/AryanPatelx/free-model-aggregator/issues/89",
+          "kind": "good first issue",
+          "createdAt": "2026-12-24T18:06:50Z",
+          "comments": 0
         },
         {
-          "number": 33,
-          "title": "PHP package and WooCommerce plugin",
-          "url": "https://github.com/sTUNTOW/openhalal/issues/33",
-          "kind": "help wanted",
-          "createdAt": "2026-12-11T20:49:04Z",
-          "comments": 1
+          "number": 88,
+          "title": "Reject bare \":free\" OpenRouter model IDs in router catalog() and createRouter()",
+          "url": "https://github.com/AryanPatelx/free-model-aggregator/issues/88",
+          "kind": "good first issue",
+          "createdAt": "2026-12-24T18:06:49Z",
+          "comments": 0
+        },
+        {
+          "number": 85,
+          "title": "Map OpenAI tool_choice to Gemini toolConfig.functionCallingConfig",
+          "url": "https://github.com/AryanPatelx/free-model-aggregator/issues/85",
+          "kind": "good first issue",
+          "createdAt": "2026-12-24T17:00:04Z",
+          "comments": 0
         }
       ]
     },
     {
       "repo": "Code-Society-Lab/matrixpy",
       "slug": "code-society-lab--matrixpy",
-      "lastCommitAt": "2026-12-23T22:03:14Z",
+      "lastCommitAt": "2026-12-24T19:10:59Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true,
@@ -65,6 +118,14 @@
       },
       "goodFirstIssueCount": 9,
       "issues": [
+        {
+          "number": 106,
+          "title": "Check: `can_invite`",
+          "url": "https://github.com/Code-Society-Lab/matrixpy/issues/106",
+          "kind": "good first issue",
+          "createdAt": "2026-07-04T22:17:17Z",
+          "comments": 2
+        },
         {
           "number": 75,
           "title": "Room: Add leave method",
@@ -96,102 +157,57 @@
           "kind": "good first issue",
           "createdAt": "2026-07-04T07:51:29Z",
           "comments": 0
-        },
-        {
-          "number": 105,
-          "title": "Check: `has_power_level`",
-          "url": "https://github.com/Code-Society-Lab/matrixpy/issues/105",
-          "kind": "good first issue",
-          "createdAt": "2026-07-04T09:03:38Z",
-          "comments": 0
         }
       ]
     },
     {
-      "repo": "AryanPatelx/free-model-aggregator",
-      "slug": "aryanpatelx--free-model-aggregator",
-      "lastCommitAt": "2026-12-24T12:23:04Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true,
-        "approxKloc": 4
-      },
-      "goodFirstIssueCount": 5,
-      "issues": [
-        {
-          "number": 11,
-          "title": "Keep Gemini thought summaries out of the final answer",
-          "url": "https://github.com/AryanPatelx/free-model-aggregator/issues/11",
-          "kind": "good first issue",
-          "createdAt": "2026-12-21T09:25:38Z",
-          "comments": 0
-        },
-        {
-          "number": 18,
-          "title": "Count Anthropic cache reads and writes in prompt usage",
-          "url": "https://github.com/AryanPatelx/free-model-aggregator/issues/18",
-          "kind": "good first issue",
-          "createdAt": "2026-12-21T09:25:52Z",
-          "comments": 0
-        },
-        {
-          "number": 61,
-          "title": "Reject an empty inline image instead of silently dropping it on the Gemini route",
-          "url": "https://github.com/AryanPatelx/free-model-aggregator/issues/61",
-          "kind": "good first issue",
-          "createdAt": "2026-12-22T12:07:09Z",
-          "comments": 0
-        },
-        {
-          "number": 57,
-          "title": "Keep a malformed capability field from breaking the whole model list",
-          "url": "https://github.com/AryanPatelx/free-model-aggregator/issues/57",
-          "kind": "good first issue",
-          "createdAt": "2026-12-22T12:07:00Z",
-          "comments": 0
-        },
-        {
-          "number": 56,
-          "title": "Report mid-stream Gemini errors instead of completing normally",
-          "url": "https://github.com/AryanPatelx/free-model-aggregator/issues/56",
-          "kind": "help wanted",
-          "createdAt": "2026-12-22T09:15:26Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "cuttlely/cuttlely",
-      "slug": "cuttlely--cuttlely",
-      "lastCommitAt": "2026-12-24T12:33:43Z",
+      "repo": "ThinkFlowLab/openSkydive",
+      "slug": "thinkflowlab--openskydive",
+      "lastCommitAt": "2026-12-25T03:44:10Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true
       },
-      "goodFirstIssueCount": 4,
+      "goodFirstIssueCount": 8,
       "issues": [
         {
-          "number": 691,
-          "title": "Label the chatflow configuration dialog's close button",
-          "url": "https://github.com/cuttlely/cuttlely/issues/691",
+          "number": 83,
+          "title": "Ask before risky steps in more languages",
+          "url": "https://github.com/ThinkFlowLab/openSkydive/issues/83",
           "kind": "good first issue",
-          "createdAt": "2026-12-13T18:48:01Z",
-          "comments": 0
+          "createdAt": "2026-12-17T09:18:42Z",
+          "comments": 3
         },
         {
-          "number": 690,
-          "title": "Make Clear Search in Add Nodes operable from the keyboard",
-          "url": "https://github.com/cuttlely/cuttlely/issues/690",
+          "number": 56,
+          "title": "Choose the speech language in Settings",
+          "url": "https://github.com/ThinkFlowLab/openSkydive/issues/56",
           "kind": "good first issue",
-          "createdAt": "2026-12-13T18:48:00Z",
-          "comments": 0
+          "createdAt": "2026-12-17T09:05:32Z",
+          "comments": 1
         },
         {
-          "number": 203,
-          "title": "Pre-push hook corrupts git state when run from a linked worktree",
-          "url": "https://github.com/cuttlely/cuttlely/issues/203",
+          "number": 59,
+          "title": "Translate the README into Chinese",
+          "url": "https://github.com/ThinkFlowLab/openSkydive/issues/59",
+          "kind": "good first issue",
+          "createdAt": "2026-12-17T09:05:37Z",
+          "comments": 1
+        },
+        {
+          "number": 82,
+          "title": "Roadmap: what we want to build next",
+          "url": "https://github.com/ThinkFlowLab/openSkydive/issues/82",
           "kind": "help wanted",
-          "createdAt": "2026-10-17T23:23:03Z",
+          "createdAt": "2026-12-17T09:06:45Z",
+          "comments": 2
+        },
+        {
+          "number": 69,
+          "title": "Run simple commands at once, with no model call",
+          "url": "https://github.com/ThinkFlowLab/openSkydive/issues/69",
+          "kind": "help wanted",
+          "createdAt": "2026-12-17T09:06:26Z",
           "comments": 1
         }
       ]
@@ -235,21 +251,13 @@
     {
       "repo": "agentrail-co/software-factory",
       "slug": "agentrail-co--software-factory",
-      "lastCommitAt": "2026-12-24T10:52:36Z",
+      "lastCommitAt": "2026-12-25T00:52:36Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true
       },
       "goodFirstIssueCount": 3,
       "issues": [
-        {
-          "number": 374,
-          "title": "Auto-wire `llm_judge` to the embedded `model-proxy` in `factory up --agents` and allow local `factory gate run`",
-          "url": "https://github.com/agentrail-co/software-factory/issues/374",
-          "kind": "help wanted",
-          "createdAt": "2026-12-22T02:41:08Z",
-          "comments": 2
-        },
         {
           "number": 103,
           "title": "Wire Bitbucket and Azure DevOps adapters from `@agentrail/forges` into `factory up`",
@@ -325,31 +333,11 @@
       ]
     },
     {
-      "repo": "constructorfabric/insight",
-      "slug": "constructorfabric--insight",
-      "lastCommitAt": "2026-12-24T12:08:12Z",
-      "signals": {
-        "outsidePRsMerged": 26,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 1689,
-          "title": "test(e2e): POST /v1/metric-results lacks a 200 happy-path contract test",
-          "url": "https://github.com/constructorfabric/insight/issues/1689",
-          "kind": "good first issue",
-          "createdAt": "2026-07-08T10:17:46Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "anubhab7105/Assembly",
       "slug": "anubhab7105--assembly",
-      "lastCommitAt": "2026-12-23T18:13:16Z",
+      "lastCommitAt": "2026-12-24T17:54:21Z",
       "signals": {
-        "outsidePRsMerged": 20,
+        "outsidePRsMerged": 19,
         "outsidePRsCapped": false
       },
       "goodFirstIssueCount": 1,
@@ -360,14 +348,6 @@
           "url": "https://github.com/anubhab7105/Assembly/issues/170",
           "kind": "good first issue",
           "createdAt": "2026-12-13T08:41:25Z",
-          "comments": 3
-        },
-        {
-          "number": 171,
-          "title": "Add offline tests for the GitHub Contributors API-fetching flow",
-          "url": "https://github.com/anubhab7105/Assembly/issues/171",
-          "kind": "help wanted",
-          "createdAt": "2026-12-13T08:41:27Z",
           "comments": 3
         }
       ]
@@ -409,11 +389,63 @@
       ]
     },
     {
+      "repo": "felipesauer/monitor-sefaz",
+      "slug": "felipesauer--monitor-sefaz",
+      "lastCommitAt": "2026-12-25T03:53:10Z",
+      "signals": {
+        "outsidePRsMerged": 14,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 9,
+      "issues": [
+        {
+          "number": 570,
+          "title": "Na impressão, as barras de Disponibilidade e as bolinhas da página do estado somem",
+          "url": "https://github.com/felipesauer/monitor-sefaz/issues/570",
+          "kind": "good first issue",
+          "createdAt": "2026-12-25T03:57:42Z",
+          "comments": 0
+        },
+        {
+          "number": 489,
+          "title": "CLI: aceitar mais de um documento e mais de uma UF no mesmo comando",
+          "url": "https://github.com/felipesauer/monitor-sefaz/issues/489",
+          "kind": "good first issue",
+          "createdAt": "2026-12-24T04:23:45Z",
+          "comments": 1
+        },
+        {
+          "number": 303,
+          "title": "docs: guia de deploy em painel Docker (EasyPanel, Coolify)",
+          "url": "https://github.com/felipesauer/monitor-sefaz/issues/303",
+          "kind": "help wanted",
+          "createdAt": "2026-12-21T21:35:07Z",
+          "comments": 1
+        },
+        {
+          "number": 290,
+          "title": "Pesquisa: fonte pública de status para a NF3e de MT",
+          "url": "https://github.com/felipesauer/monitor-sefaz/issues/290",
+          "kind": "help wanted",
+          "createdAt": "2026-12-21T17:51:38Z",
+          "comments": 1
+        },
+        {
+          "number": 288,
+          "title": "Notícias: hosts federais dão timeout no runner do GitHub (medir e propor)",
+          "url": "https://github.com/felipesauer/monitor-sefaz/issues/288",
+          "kind": "help wanted",
+          "createdAt": "2026-12-21T17:51:35Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
       "repo": "rajudandigam/agent-inspect",
       "slug": "rajudandigam--agent-inspect",
-      "lastCommitAt": "2026-12-24T08:04:12Z",
+      "lastCommitAt": "2026-12-24T19:58:25Z",
       "signals": {
-        "outsidePRsMerged": 17,
+        "outsidePRsMerged": 13,
         "outsidePRsCapped": false
       },
       "goodFirstIssueCount": 1,
@@ -437,79 +469,54 @@
       ]
     },
     {
-      "repo": "OWASP/www-project-agent-memory-guard",
-      "slug": "owasp--www-project-agent-memory-guard",
-      "lastCommitAt": "2026-12-24T12:32:44Z",
+      "repo": "betterlib/typescript-bridge",
+      "slug": "betterlib--typescript-bridge",
+      "lastCommitAt": "2026-12-25T03:51:33Z",
       "signals": {
-        "outsidePRsMerged": 17,
+        "outsidePRsMerged": 10,
         "outsidePRsCapped": false,
-        "approxKloc": 19
+        "approxKloc": 18
       },
-      "goodFirstIssueCount": 0,
+      "goodFirstIssueCount": 6,
       "issues": [
         {
-          "number": 5,
-          "title": "Add Redis backend for persistent memory storage",
-          "url": "https://github.com/OWASP/www-project-agent-memory-guard/issues/5",
-          "kind": "help wanted",
-          "createdAt": "2026-05-02T23:42:28Z",
-          "comments": 2
-        }
-      ]
-    },
-    {
-      "repo": "lucianosrp/nsh-py",
-      "slug": "lucianosrp--nsh-py",
-      "lastCommitAt": "2026-12-24T12:35:13Z",
-      "signals": {
-        "outsidePRsMerged": 11,
-        "outsidePRsCapped": false,
-        "approxKloc": 25
-      },
-      "goodFirstIssueCount": 3,
-      "issues": [
-        {
-          "number": 44,
-          "title": "Docs: a components reference",
-          "url": "https://github.com/lucianosrp/nsh-py/issues/44",
+          "number": 118,
+          "title": "classic: a CommonJS JavaScript file has no module symbol and its type is any",
+          "url": "https://github.com/betterlib/typescript-bridge/issues/118",
           "kind": "good first issue",
-          "createdAt": "2026-11-15T02:23:21Z",
+          "createdAt": "2026-12-22T11:37:38Z",
           "comments": 0
         },
         {
-          "number": 43,
-          "title": "Example: a timer/kanban/your idea",
-          "url": "https://github.com/lucianosrp/nsh-py/issues/43",
+          "number": 100,
+          "title": "Add a security policy",
+          "url": "https://github.com/betterlib/typescript-bridge/issues/100",
           "kind": "good first issue",
-          "createdAt": "2026-11-15T02:23:18Z",
+          "createdAt": "2026-12-22T08:37:03Z",
           "comments": 0
         },
         {
-          "number": 60,
-          "title": "Windows: Input component does not display entered text",
-          "url": "https://github.com/lucianosrp/nsh-py/issues/60",
-          "kind": "help wanted",
-          "createdAt": "2026-11-15T04:41:29Z",
-          "comments": 2
-        }
-      ]
-    },
-    {
-      "repo": "ulanpy/nuspace",
-      "slug": "ulanpy--nuspace",
-      "lastCommitAt": "2026-12-24T12:35:38Z",
-      "signals": {
-        "outsidePRsMerged": 11,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 452,
-          "title": "Isolate staging and production auth cookies",
-          "url": "https://github.com/ulanpy/nuspace/issues/452",
+          "number": 99,
+          "title": "State what is out of scope and how the package differs from similar ones",
+          "url": "https://github.com/betterlib/typescript-bridge/issues/99",
           "kind": "good first issue",
-          "createdAt": "2026-11-29T15:04:56Z",
+          "createdAt": "2026-12-22T08:36:59Z",
+          "comments": 0
+        },
+        {
+          "number": 72,
+          "title": "Export the type guard functions of TypeScript 7.1",
+          "url": "https://github.com/betterlib/typescript-bridge/issues/72",
+          "kind": "good first issue",
+          "createdAt": "2026-12-22T08:35:41Z",
+          "comments": 0
+        },
+        {
+          "number": 45,
+          "title": "classic: signatureToString omits `new` for construct signatures",
+          "url": "https://github.com/betterlib/typescript-bridge/issues/45",
+          "kind": "good first issue",
+          "createdAt": "2026-12-22T08:34:19Z",
           "comments": 0
         }
       ]
@@ -619,7 +626,7 @@
     {
       "repo": "masondelan/selvedge",
       "slug": "masondelan--selvedge",
-      "lastCommitAt": "2026-12-24T04:14:23Z",
+      "lastCommitAt": "2026-12-24T17:59:42Z",
       "signals": {
         "outsidePRsMerged": 7,
         "outsidePRsCapped": false,
@@ -640,7 +647,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-24T12:37:03Z",
+      "lastCommitAt": "2026-12-25T03:50:00Z",
       "signals": {
         "outsidePRsMerged": 7,
         "outsidePRsCapped": false
@@ -660,7 +667,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-24T12:37:03Z",
+      "lastCommitAt": "2026-12-25T03:50:00Z",
       "signals": {
         "outsidePRsMerged": 7,
         "outsidePRsCapped": false
@@ -716,7 +723,7 @@
     {
       "repo": "farena-ai/noetrel",
       "slug": "farena-ai--noetrel",
-      "lastCommitAt": "2026-12-24T12:32:32Z",
+      "lastCommitAt": "2026-12-25T03:56:39Z",
       "signals": {
         "outsidePRsMerged": 5,
         "outsidePRsCapped": false
@@ -758,31 +765,80 @@
       ]
     },
     {
-      "repo": "NathanNeurotic/RiptOPL",
-      "slug": "nathanneurotic--riptopl",
-      "lastCommitAt": "2026-12-24T11:35:21Z",
+      "repo": "Albeoris/Memoria.FF8",
+      "slug": "albeoris--memoria-ff8",
+      "lastCommitAt": "2026-12-25T03:47:14Z",
       "signals": {
         "outsidePRsMerged": 3,
         "outsidePRsCapped": false
       },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 49,
+          "title": "Offer the original Remastered party-menu layout in the Custom theme",
+          "url": "https://github.com/Albeoris/Memoria.FF8/issues/49",
+          "kind": "good first issue",
+          "createdAt": "2026-12-04T13:35:10Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "grelinfo/grelmicro",
+      "slug": "grelinfo--grelmicro",
+      "lastCommitAt": "2026-12-24T23:48:42Z",
+      "signals": {
+        "outsidePRsMerged": 2,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 1238,
+          "title": "✨ An SQLite backend for the outbox",
+          "url": "https://github.com/grelinfo/grelmicro/issues/1238",
+          "kind": "help wanted",
+          "createdAt": "2026-11-02T07:19:17Z",
+          "comments": 0
+        },
+        {
+          "number": 756,
+          "title": "🤝 Looking for a co-maintainer, and for contributors",
+          "url": "https://github.com/grelinfo/grelmicro/issues/756",
+          "kind": "help wanted",
+          "createdAt": "2026-08-16T14:22:14Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "oneydef/EarA-linux",
+      "slug": "oneydef--eara-linux",
+      "lastCommitAt": "2026-11-25T08:12:24Z",
+      "signals": {
+        "outsidePRsMerged": 2,
+        "outsidePRsCapped": false,
+        "approxKloc": 13
+      },
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 79,
-          "title": "[ISSUE]: Formula One 2003 with GSM only works time attack",
-          "url": "https://github.com/NathanNeurotic/RiptOPL/issues/79",
+          "number": 1,
+          "title": "Supported devices — help us test",
+          "url": "https://github.com/oneydef/EarA-linux/issues/1",
           "kind": "help wanted",
-          "createdAt": "2026-10-27T18:49:42Z",
-          "comments": 1
+          "createdAt": "2026-08-31T11:44:50Z",
+          "comments": 0
         }
       ]
     },
     {
       "repo": "JSONbored/metagraphed",
       "slug": "jsonbored--metagraphed",
-      "lastCommitAt": "2026-12-24T12:01:45Z",
+      "lastCommitAt": "2026-12-24T23:46:51Z",
       "signals": {
-        "outsidePRsMerged": 2,
+        "outsidePRsMerged": 1,
         "outsidePRsCapped": false
       },
       "goodFirstIssueCount": 7,
@@ -830,50 +886,53 @@
       ]
     },
     {
-      "repo": "grelinfo/grelmicro",
-      "slug": "grelinfo--grelmicro",
-      "lastCommitAt": "2026-12-18T10:11:31Z",
+      "repo": "wimo-dev/turno",
+      "slug": "wimo-dev--turno",
+      "lastCommitAt": "2026-12-25T03:55:56Z",
       "signals": {
-        "outsidePRsMerged": 2,
+        "outsidePRsMerged": 1,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 1,
+      "goodFirstIssueCount": 3,
       "issues": [
         {
-          "number": 1238,
-          "title": "✨ An SQLite backend for the outbox",
-          "url": "https://github.com/grelinfo/grelmicro/issues/1238",
-          "kind": "help wanted",
-          "createdAt": "2026-11-02T07:19:17Z",
+          "number": 3,
+          "title": "Benchmark results from your machine",
+          "url": "https://github.com/wimo-dev/turno/issues/3",
+          "kind": "good first issue",
+          "createdAt": "2026-11-16T15:12:05Z",
           "comments": 0
         },
         {
-          "number": 756,
-          "title": "🤝 Looking for a co-maintainer, and for contributors",
-          "url": "https://github.com/grelinfo/grelmicro/issues/756",
-          "kind": "help wanted",
-          "createdAt": "2026-08-16T14:22:14Z",
+          "number": 4,
+          "title": "Spanish translation of docs/agents.md",
+          "url": "https://github.com/wimo-dev/turno/issues/4",
+          "kind": "good first issue",
+          "createdAt": "2026-11-16T15:12:07Z",
           "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "oneydef/EarA-linux",
-      "slug": "oneydef--eara-linux",
-      "lastCommitAt": "2026-11-25T08:12:24Z",
-      "signals": {
-        "outsidePRsMerged": 2,
-        "outsidePRsCapped": false,
-        "approxKloc": 13
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
+        },
         {
-          "number": 1,
-          "title": "Supported devices — help us test",
-          "url": "https://github.com/oneydef/EarA-linux/issues/1",
+          "number": 2,
+          "title": "Keep comments when turno rewrites accounts.toml",
+          "url": "https://github.com/wimo-dev/turno/issues/2",
+          "kind": "good first issue",
+          "createdAt": "2026-11-16T15:12:03Z",
+          "comments": 0
+        },
+        {
+          "number": 8,
+          "title": "Verify resuming a Codex session from another profile",
+          "url": "https://github.com/wimo-dev/turno/issues/8",
           "kind": "help wanted",
-          "createdAt": "2026-08-31T11:44:50Z",
+          "createdAt": "2026-11-16T15:12:14Z",
+          "comments": 0
+        },
+        {
+          "number": 7,
+          "title": "Verify Copilot CLI profiles against the real CLI",
+          "url": "https://github.com/wimo-dev/turno/issues/7",
+          "kind": "help wanted",
+          "createdAt": "2026-11-16T15:12:12Z",
           "comments": 0
         }
       ]
@@ -881,7 +940,7 @@
     {
       "repo": "HuggingMath/theorem-os-harness",
       "slug": "huggingmath--theorem-os-harness",
-      "lastCommitAt": "2026-12-24T10:55:16Z",
+      "lastCommitAt": "2026-12-24T18:56:46Z",
       "signals": {
         "outsidePRsMerged": 1,
         "outsidePRsCapped": false
@@ -909,7 +968,7 @@
     {
       "repo": "HuggingMath/theorem-os-harness",
       "slug": "huggingmath--theorem-os-harness",
-      "lastCommitAt": "2026-12-24T10:55:16Z",
+      "lastCommitAt": "2026-12-24T18:56:46Z",
       "signals": {
         "outsidePRsMerged": 1,
         "outsidePRsCapped": false
@@ -993,37 +1052,53 @@
       ]
     },
     {
-      "repo": "SpaRcle-Studio/SREngine",
-      "slug": "sparcle-studio--srengine",
-      "lastCommitAt": "2026-12-24T12:13:31Z",
+      "repo": "Unknown-333/Lightpath",
+      "slug": "unknown-333--lightpath",
+      "lastCommitAt": "2026-12-25T03:16:10Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 6,
+      "goodFirstIssueCount": 9,
       "issues": [
         {
-          "number": 279,
-          "title": "(Debug) Debug physics shape mode for game mode.",
-          "url": "https://github.com/SpaRcle-Studio/SREngine/issues/279",
+          "number": 55,
+          "title": "Label 'I tried Lightpath on my app' reports automatically",
+          "url": "https://github.com/Unknown-333/Lightpath/issues/55",
           "kind": "good first issue",
-          "createdAt": "2024-11-06T20:20:03Z",
-          "comments": 4
-        },
-        {
-          "number": 256,
-          "title": "(Debug) Add ability for multiple log files to exist simultaniously.",
-          "url": "https://github.com/SpaRcle-Studio/SREngine/issues/256",
-          "kind": "good first issue",
-          "createdAt": "2024-06-24T00:30:41Z",
+          "createdAt": "2026-11-04T04:11:17Z",
           "comments": 0
         },
         {
-          "number": 123,
-          "title": "(Render) Highlighting of selected objects.",
-          "url": "https://github.com/SpaRcle-Studio/SREngine/issues/123",
+          "number": 54,
+          "title": "Docs: set up Lightpath by hand in another MCP client",
+          "url": "https://github.com/Unknown-333/Lightpath/issues/54",
           "kind": "good first issue",
-          "createdAt": "2024-02-08T12:21:24Z",
+          "createdAt": "2026-11-04T04:11:14Z",
+          "comments": 0
+        },
+        {
+          "number": 53,
+          "title": "Try Lightpath on an open-source Angular app with a Node API and report it",
+          "url": "https://github.com/Unknown-333/Lightpath/issues/53",
+          "kind": "good first issue",
+          "createdAt": "2026-11-04T04:11:12Z",
+          "comments": 0
+        },
+        {
+          "number": 52,
+          "title": "Try Lightpath on an open-source Svelte + Vite app and report it",
+          "url": "https://github.com/Unknown-333/Lightpath/issues/52",
+          "kind": "good first issue",
+          "createdAt": "2026-11-04T04:11:10Z",
+          "comments": 0
+        },
+        {
+          "number": 51,
+          "title": "Add a Hono (Node server) backend to pnpm e2e:api",
+          "url": "https://github.com/Unknown-333/Lightpath/issues/51",
+          "kind": "good first issue",
+          "createdAt": "2026-11-04T04:11:08Z",
           "comments": 0
         }
       ]
@@ -1058,38 +1133,89 @@
       ]
     },
     {
-      "repo": "littleshell112/MemDock",
-      "slug": "littleshell112--memdock",
-      "lastCommitAt": "2026-12-24T12:35:52Z",
+      "repo": "elsa-workflows/elsa-foundation",
+      "slug": "elsa-workflows--elsa-foundation",
+      "lastCommitAt": "2026-12-25T03:39:19Z",
       "signals": {
         "outsidePRsMerged": 0,
-        "outsidePRsCapped": false,
-        "approxKloc": 20
+        "outsidePRsCapped": false
       },
       "goodFirstIssueCount": 3,
       "issues": [
         {
-          "number": 5,
-          "title": "feat: Add new Space Presets (e.g., research-notes, indie-hacking, team-onboarding)",
-          "url": "https://github.com/littleshell112/MemDock/issues/5",
+          "number": 1918,
+          "title": "Share tooling exit diagnostics across migration tests",
+          "url": "https://github.com/elsa-workflows/elsa-foundation/issues/1918",
           "kind": "good first issue",
-          "createdAt": "2026-12-23T15:33:00Z",
+          "createdAt": "2026-09-21T12:32:34Z",
+          "comments": 5
+        },
+        {
+          "number": 1231,
+          "title": "U1: make SideEffectProfile discoverable to activity authors",
+          "url": "https://github.com/elsa-workflows/elsa-foundation/issues/1231",
+          "kind": "good first issue",
+          "createdAt": "2026-08-09T23:40:01Z",
+          "comments": 4
+        },
+        {
+          "number": 2445,
+          "title": "Task: Repair JavaScript rendering catalog navigation",
+          "url": "https://github.com/elsa-workflows/elsa-foundation/issues/2445",
+          "kind": "good first issue",
+          "createdAt": "2026-10-06T03:58:23Z",
+          "comments": 2
+        }
+      ]
+    },
+    {
+      "repo": "ClickHouse/loom",
+      "slug": "clickhouse--loom",
+      "lastCommitAt": "2026-12-25T03:52:17Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 2,
+      "issues": [
+        {
+          "number": 6366,
+          "title": "Add strict abstention option to omit below_threshold hits from memory.search and context.pack",
+          "url": "https://github.com/ClickHouse/loom/issues/6366",
+          "kind": "help wanted",
+          "createdAt": "2026-12-23T15:04:58Z",
+          "comments": 2
+        },
+        {
+          "number": 6429,
+          "title": "Expose opt-in source-span verification in context.pack and tighten source_message_indices grounding in memory.set_from_messages",
+          "url": "https://github.com/ClickHouse/loom/issues/6429",
+          "kind": "help wanted",
+          "createdAt": "2026-12-23T18:12:37Z",
           "comments": 0
         },
         {
-          "number": 4,
-          "title": "docs: Add dark-mode architecture diagram and logo variants for GitHub README",
-          "url": "https://github.com/littleshell112/MemDock/issues/4",
-          "kind": "good first issue",
-          "createdAt": "2026-12-23T15:27:42Z",
+          "number": 6430,
+          "title": "Add write-time extraction density profiles (balanced, quality, compact) to memory.set_from_messages",
+          "url": "https://github.com/ClickHouse/loom/issues/6430",
+          "kind": "help wanted",
+          "createdAt": "2026-12-23T18:12:37Z",
           "comments": 0
         },
         {
-          "number": 3,
-          "title": "docs: Add client setup guides for Windsurf, Cline, and Zed",
-          "url": "https://github.com/littleshell112/MemDock/issues/3",
-          "kind": "good first issue",
-          "createdAt": "2026-12-23T15:27:12Z",
+          "number": 6365,
+          "title": "Allow withholding changed and unresolved code-linked memories from recall and context.pack",
+          "url": "https://github.com/ClickHouse/loom/issues/6365",
+          "kind": "help wanted",
+          "createdAt": "2026-12-23T15:04:56Z",
+          "comments": 1
+        },
+        {
+          "number": 6380,
+          "title": "Add query-focused compact snippet mode to memory.search and context.pack for tight token budgets",
+          "url": "https://github.com/ClickHouse/loom/issues/6380",
+          "kind": "help wanted",
+          "createdAt": "2026-12-23T15:39:59Z",
           "comments": 0
         }
       ]
@@ -1097,7 +1223,7 @@
     {
       "repo": "jenssenc/Zelo",
       "slug": "jenssenc--zelo",
-      "lastCommitAt": "2026-12-23T12:26:00Z",
+      "lastCommitAt": "2026-12-25T03:48:45Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
@@ -1125,7 +1251,7 @@
     {
       "repo": "jenssenc/Zelo",
       "slug": "jenssenc--zelo",
-      "lastCommitAt": "2026-12-23T12:26:00Z",
+      "lastCommitAt": "2026-12-25T03:48:45Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
@@ -1201,63 +1327,23 @@
       ]
     },
     {
-      "repo": "IBRAHIMDANS/i18nSupportPlus",
-      "slug": "ibrahimdans--i18nsupportplus",
-      "lastCommitAt": "2026-12-24T12:35:08Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 364,
-          "title": "Replace isolated deprecated platform APIs flagged by the Plugin Verifier",
-          "url": "https://github.com/IBRAHIMDANS/i18nSupportPlus/issues/364",
-          "kind": "help wanted",
-          "createdAt": "2026-10-09T05:46:17Z",
-          "comments": 3
-        },
-        {
-          "number": 365,
-          "title": "Migrate ReadAction.compute usages (one file per PR)",
-          "url": "https://github.com/IBRAHIMDANS/i18nSupportPlus/issues/365",
-          "kind": "help wanted",
-          "createdAt": "2026-10-09T05:46:18Z",
-          "comments": 3
-        }
-      ]
-    },
-    {
-      "repo": "bluemoon-o2/TensorPlay",
-      "slug": "bluemoon-o2--tensorplay",
-      "lastCommitAt": "2026-12-24T12:31:28Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 175,
-          "title": "[FEAT] Intel GPU (XPU) backend: not implemented, approach still open",
-          "url": "https://github.com/bluemoon-o2/TensorPlay/issues/175",
-          "kind": "help wanted",
-          "createdAt": "2026-12-07T15:39:29Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "nattokin/go-backlog",
       "slug": "nattokin--go-backlog",
-      "lastCommitAt": "2026-12-24T11:57:15Z",
+      "lastCommitAt": "2026-12-24T16:50:50Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
       },
       "goodFirstIssueCount": 0,
       "issues": [
+        {
+          "number": 1101,
+          "title": "Add an option for useResolvedForChart of projects",
+          "url": "https://github.com/nattokin/go-backlog/issues/1101",
+          "kind": "help wanted",
+          "createdAt": "2026-12-24T16:39:36Z",
+          "comments": 0
+        },
         {
           "number": 1064,
           "title": "Check the content of the pull request deleted activity",

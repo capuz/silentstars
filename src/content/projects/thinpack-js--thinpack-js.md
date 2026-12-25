@@ -9,15 +9,15 @@ language: "Rust"
 languages: ["Rust", "JavaScript"]
 languagePcts: [51, 47]
 topics: ["bundler", "executable", "nodejs", "quickjs", "rust", "single-file", "cli", "typescript", "vercel-pkg-alternative", "build-tool"]
-stars: 45
+stars: 47
 forks: 5
-openIssues: 0
-closedIssues: 263
+openIssues: 1
+closedIssues: 276
 watchers: 1
 contributors: 3
 recentReleases: 10
 createdAt: "2026-11-17T07:28:20Z"
-lastCommitAt: "2026-12-24T12:21:25Z"
+lastCommitAt: "2026-12-25T03:27:12Z"
 lastReleaseAt: "2026-12-17T10:45:55Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]

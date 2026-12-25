@@ -7,17 +7,17 @@ url: "https://github.com/rajudandigam/agent-inspect"
 homepage: "https://agentinspect.vercel.app"
 language: "TypeScript"
 languages: ["TypeScript"]
-languagePcts: [90]
+languagePcts: [91]
 topics: ["observability", "typescript", "ai-agents", "cli", "debugging", "devtools", "evidence", "jsonl", "langchain", "langgraph"]
 stars: 227
-forks: 66
+forks: 67
 openIssues: 11
 closedIssues: 184
 watchers: 24
 contributors: 25
 recentReleases: 0
 createdAt: "2026-05-02T06:07:29Z"
-lastCommitAt: "2026-12-24T08:04:12Z"
+lastCommitAt: "2026-12-24T19:58:25Z"
 lastReleaseAt: "2026-06-24T19:23:03Z"
 status: "thriving"
 tags: ["needs_contributors"]

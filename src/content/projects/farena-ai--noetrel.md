@@ -17,7 +17,7 @@ watchers: 1
 contributors: 5
 recentReleases: 10
 createdAt: "2026-10-28T03:17:03Z"
-lastCommitAt: "2026-12-24T12:32:32Z"
+lastCommitAt: "2026-12-25T03:56:39Z"
 lastReleaseAt: "2026-10-29T02:48:43Z"
 status: "newborn"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine"]
@@ -25,7 +25,7 @@ healthScore: 92
 undervaluedScore: 61
 maintainers: ["farena-ai", "Daronely"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1436546177/8a88876e-93f4-4e38-aca3-ae53988c402f"
-discussionCount: 1
+discussionCount: 2
 postedAt: "2026-10-31T16:06:55.950Z"
 ---
 
@@ -36,6 +36,6 @@ Run local models (Ollama, vLLM, llama.cpp), cloud APIs, or the Claude, ChatGPT, 
 git clone https://github.com/farena-ai/noetrel && cd noetrel && sudo docker compose up -d
 ```
 
-> **Status:** 8.3.0 — **Seven Flagship Native Power Plugins** · Ships seven original, local-first, MIT-licensed workflow plugins in Settings → Skills & tools → Plugins → Local workflow candidates: Deep Research Workbench (`research`), Trace & Observability Inspector (`trace`), Diagram Studio (`diagram`), Workspace Hygiene Doctor (`hygiene`), Meeting Action Extractor (`actions`), Social & Content Publisher (`compose`) and Subscription & Bill Drift Radar (`radar`) — each localized in 5 languages with zero unapproved network/filesystem/model access and explicit `Ask` approvals. [See what changed](#whats-new)
+> **Status:** 8.3.2 — **Discord Continuity, Unified Model Routing & Local-GPU Stability** · Keeps Discord and Telegram free of web-only restate stalls, unsolicited Project Brief chatter and mirrored error lines, ensures Discord follows your modifiable app and companion models consistently across shared rooms, extends multi-companion coordination to 35s for local GPU/GB10 pacing, stops first-person remarks from hijacking the Research model, and rescues hard provider errors onto a proven healthy model. [See what changed](#whats-new)
 >
 > See the [latest release](https://github.com/farena-ai/noetrel/releases/latest) for available installers and signing details.

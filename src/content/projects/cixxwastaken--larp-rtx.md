@@ -20,7 +20,7 @@ lastCommitAt: "2026-12-21T20:30:30Z"
 lastReleaseAt: "2026-12-21T20:47:43Z"
 status: "newborn"
 tags: ["hidden_gem", "release_machine"]
-healthScore: 79
+healthScore: 78
 undervaluedScore: 55
 maintainers: ["cixxwastaken", "vanya890", "Yahiake"]
 openGraphImageUrl: "https://opengraph.githubassets.com/3ff0bf7cdb7d2301c89d08ed885dfef815aea32bfeb42ed8def2ef0d15abfc19/cixxwastaken/larp-rtx"

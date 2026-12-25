@@ -9,22 +9,22 @@ language: "Go"
 languages: ["Go"]
 languagePcts: [99]
 topics: ["database", "database-migrations", "database-schema", "database-tools", "mariadb", "migration-tool", "mysql", "sqlite", "clickhouse", "schema-migration"]
-stars: 22
-forks: 4
-openIssues: 9
-closedIssues: 2188
+stars: 23
+forks: 5
+openIssues: 600
+closedIssues: 2190
 watchers: 0
 contributors: 4
 recentReleases: 0
 createdAt: "2025-06-01T23:22:06Z"
-lastCommitAt: "2026-12-24T07:39:00Z"
+lastCommitAt: "2026-12-25T03:51:25Z"
 lastReleaseAt: "2026-09-22T21:57:50Z"
 status: "thriving"
 tags: ["hidden_gem"]
-healthScore: 100
-undervaluedScore: 69
+healthScore: 96
+undervaluedScore: 66
 maintainers: ["renovate[bot]", "denisvmedia", "ptah-automation[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/7a47863bbecc8c4d4c5c039901aa44834d166c82bac0e08093df94cfd75a8fee/stokaro/ptah"
+openGraphImageUrl: "https://opengraph.githubassets.com/280ee259ea833b8a81bc7526dd77f9b2fb60d2fe9d6379de8ef9db4d4c1ae26d/stokaro/ptah"
 discussionCount: 2
 postedAt: "2026-11-17T12:29:50.936Z"
 ---

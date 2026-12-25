@@ -13,15 +13,15 @@ openIssues: 31
 closedIssues: 72
 watchers: 0
 contributors: 16
-recentReleases: 9
+recentReleases: 8
 createdAt: "2026-07-13T11:55:02Z"
-lastCommitAt: "2026-12-24T09:36:55Z"
+lastCommitAt: "2026-12-24T14:32:03Z"
 lastReleaseAt: "2026-10-08T16:53:24Z"
 status: "thriving"
 tags: ["hidden_gem", "release_machine", "fork_magnet"]
-healthScore: 92
+healthScore: 93
 undervaluedScore: 66
-maintainers: ["stefanwb", "sbp-facial-good-petite", "sbp-bvanb-bot"]
+maintainers: ["stefanwb", "sbp-facial-good-petite", "dtump"]
 openGraphImageUrl: "https://opengraph.githubassets.com/35e18a387f671e33355d165f3d7575cea55d794470783ed89ce03bcdbd4edff9/schubergphilis/claude-docker"
 postedAt: "2026-10-12T11:21:10.066Z"
 ---

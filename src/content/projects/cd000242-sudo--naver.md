@@ -8,7 +8,7 @@ readmeQualityOk: true
 url: "https://github.com/cd000242-sudo/naver"
 language: "TypeScript"
 languages: ["TypeScript"]
-languagePcts: [77]
+languagePcts: [76]
 topics: ["blog-automation", "content-automation", "electron", "generative-ai", "korean", "naver-blog", "openai", "playwright", "puppeteer", "typescript"]
 stars: 6
 forks: 4
@@ -18,7 +18,7 @@ watchers: 0
 contributors: 2
 recentReleases: 0
 createdAt: "2026-01-26T02:01:37Z"
-lastCommitAt: "2026-12-24T12:31:24Z"
+lastCommitAt: "2026-12-25T03:41:11Z"
 lastReleaseAt: "2026-09-04T10:31:34Z"
 status: "thriving"
 tags: ["hidden_gem"]

@@ -20,7 +20,7 @@ lastCommitAt: "2026-12-23T15:21:12Z"
 lastReleaseAt: "2026-12-03T14:48:56Z"
 status: "thriving"
 tags: ["needs_contributors", "funded"]
-healthScore: 92
+healthScore: 91
 undervaluedScore: 60
 maintainers: ["DamienDrash", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/67d4b164b74d76470455166ab33d8c29e1cc7cc877f2c309cbb2cadcefcd7036/DamienDrash/404me"

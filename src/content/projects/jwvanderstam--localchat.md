@@ -6,7 +6,7 @@ readmeQualityOk: true
 url: "https://github.com/jwvanderstam/LocalChat"
 language: "Python"
 languages: ["Python"]
-languagePcts: [83]
+languagePcts: [84]
 stars: 7
 forks: 2
 openIssues: 0
@@ -15,7 +15,7 @@ watchers: 0
 contributors: 3
 recentReleases: 9
 createdAt: "2025-12-28T00:15:48Z"
-lastCommitAt: "2026-12-24T12:36:01Z"
+lastCommitAt: "2026-12-24T17:06:33Z"
 lastReleaseAt: "2026-12-20T15:56:37Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
