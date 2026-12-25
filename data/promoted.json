@@ -214,5 +214,9 @@
   {
     "repo": "AryanPatelx/free-model-aggregator",
     "until": "2027-01-23"
+  },
+  {
+    "repo": "hlangdev/hv-lang",
+    "until": "2027-01-24"
   }
 ]
