@@ -3957,5 +3957,17 @@
       }
     },
     "communityPick": true
+  },
+  {
+    "repo": "hlangdev/hv-lang",
+    "slug": "hlangdev--hv-lang",
+    "postedAt": "2026-12-25T04:07:27.453Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5hpv5zbwb26",
+        "postedAt": "2026-12-25T04:07:27.453Z"
+      }
+    },
+    "communityPick": true
   }
 ]
