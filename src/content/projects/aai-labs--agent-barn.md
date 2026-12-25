@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-24T06:32:48Z"
 lastReleaseAt: "2026-09-08T16:32:14Z"
 status: "thriving"
 tags: []
-healthScore: 85
+healthScore: 84
 undervaluedScore: 30
 maintainers: ["kalibetre", "dominykas-aai-labs", "ddlaurin"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1229946638/86f3e469-7d92-4805-ae95-b4a638387c64"

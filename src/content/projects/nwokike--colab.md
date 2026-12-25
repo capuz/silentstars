@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-07T13:47:24Z"
 lastReleaseAt: "2026-12-04T18:03:02Z"
 status: "quiet"
 tags: []
-healthScore: 88
+healthScore: 87
 undervaluedScore: 61
 maintainers: ["Nwokike", "GrCOTE7"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1282471700/377e67c7-8435-4bac-90c2-355168fa5a2a"

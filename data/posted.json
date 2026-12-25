@@ -3094,8 +3094,8 @@
     }
   },
   {
-    "repo": "jenssenc/Zelo",
-    "slug": "jenssenc--zelo",
+    "repo": "jenssenc/skylark-saas",
+    "slug": "jenssenc--skylark-saas",
     "postedAt": "2026-11-30T12:50:21.420Z",
     "platforms": {
       "bsky": {
@@ -3105,7 +3105,8 @@
     },
     "communityPick": true,
     "previousSlugs": [
-      "jinpen-g--zelo"
+      "jinpen-g--zelo",
+      "jenssenc--zelo"
     ]
   },
   {

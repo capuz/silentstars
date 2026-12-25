@@ -1,7 +1,7 @@
 ---
 repo: "DamienDrash/berlin-syndikat"
 name: "berlin-syndikat"
-description: "Isometric pixel-art underworld game on the real map of Berlin – runs in the browser (Three.js, OpenStreetMap). Community project: missions, easter eggs and features welcome. DE/EN, 18+."
+description: "Isometric pixel-art underworld game on the real map of Berlin: stories, heists, crew, rivals and four endings – runs in the browser (Three.js, OpenStreetMap). Community project: missions, easter eggs and features welcome. DE/EN, 18+."
 readmeQualityOk: true
 url: "https://github.com/DamienDrash/berlin-syndikat"
 homepage: "https://damiendrash.github.io/berlin-syndikat/"
@@ -24,7 +24,7 @@ tags: ["solo_builder", "hidden_gem"]
 healthScore: 89
 undervaluedScore: 63
 maintainers: ["DamienDrash"]
-openGraphImageUrl: "https://opengraph.githubassets.com/bb150f4426212f862d6fa8e7dfc36c96b290753c44adcd719a7a58b5f5423a68/DamienDrash/berlin-syndikat"
+openGraphImageUrl: "https://opengraph.githubassets.com/c7c3e4954d9c643e841c29b6743c51538dae0f2d104cd311875bb7e78d0e4b78/DamienDrash/berlin-syndikat"
 discussionCount: 0
 promoted: true
 postedAt: "2026-12-24T01:29:07.494Z"

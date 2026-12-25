@@ -15,14 +15,14 @@ openIssues: 0
 closedIssues: 0
 watchers: 2
 contributors: 1
-recentReleases: 2
+recentReleases: 3
 createdAt: "2024-12-29T10:06:18Z"
-lastCommitAt: "2026-12-11T12:23:28Z"
-lastReleaseAt: "2026-12-11T12:23:33Z"
+lastCommitAt: "2026-12-25T07:31:17Z"
+lastReleaseAt: "2026-12-25T07:31:21Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 69
-undervaluedScore: 49
+healthScore: 74
+undervaluedScore: 52
 maintainers: ["sjwright"]
 openGraphImageUrl: "https://opengraph.githubassets.com/fe76a3fede37c2f177120f814935f2f215323f25dd2209a7265e4034a90c0eb5/sjwright/zencontrol-python"
 postedAt: "2026-09-26T08:56:13.611Z"

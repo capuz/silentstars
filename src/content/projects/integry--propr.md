@@ -10,8 +10,8 @@ languages: ["TypeScript"]
 languagePcts: [91]
 topics: ["ai-agents", "antigravity", "claude", "code-review", "codex", "coding-agent", "devtools", "github-automation", "github-bot", "mistral"]
 stars: 62
-forks: 21
-openIssues: 36
+forks: 22
+openIssues: 60
 closedIssues: 1854
 watchers: 1
 contributors: 14

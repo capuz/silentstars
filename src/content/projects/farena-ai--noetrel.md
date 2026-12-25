@@ -17,7 +17,7 @@ watchers: 1
 contributors: 5
 recentReleases: 10
 createdAt: "2026-10-28T03:17:03Z"
-lastCommitAt: "2026-12-25T03:56:39Z"
+lastCommitAt: "2026-12-25T09:54:55Z"
 lastReleaseAt: "2026-10-29T02:48:43Z"
 status: "newborn"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine"]
@@ -36,6 +36,8 @@ Run local models (Ollama, vLLM, llama.cpp), cloud APIs, or the Claude, ChatGPT, 
 git clone https://github.com/farena-ai/noetrel && cd noetrel && sudo docker compose up -d
 ```
 
-> **Status:** 8.3.2 — **Discord Continuity, Unified Model Routing & Local-GPU Stability** · Keeps Discord and Telegram free of web-only restate stalls, unsolicited Project Brief chatter and mirrored error lines, ensures Discord follows your modifiable app and companion models consistently across shared rooms, extends multi-companion coordination to 35s for local GPU/GB10 pacing, stops first-person remarks from hijacking the Research model, and rescues hard provider errors onto a proven healthy model. [See what changed](#whats-new)
+> **Status:** 8.4.0 — **Multi-Node Compute Mesh, Two-Tier Factory & Overnight Realism Coach** · Adds live GPU node telemetry (5090, GB10, Ollama, Mac) with warm VRAM residency and local USD savings ledger, a Two-Tier Frontier-Architect → Local-Swarm execution factory, and an offline Overnight Realism Coach (0–100 score + 1-click fixes) with an autobiographical Life Timeline in Living Community → Mesh & Coach. [See what changed](#whats-new)
 >
-> See the [latest release](https://github.com/farena-ai/noetrel/releases/latest) for available installers and signing details.
+> See the [latest release](https://github.com/farena-ai/noetrel/releases/latest) for available installers and signing details. [Android](https://play.google.com/store/apps/details?id=com.backstagecoding.sara) · [iPhone](https://github.com/farena-ai/noetrel/blob/HEAD/docs/PHONE.md).
+
+---

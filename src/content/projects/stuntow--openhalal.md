@@ -10,7 +10,7 @@ languages: ["Python"]
 languagePcts: [33]
 topics: ["food", "food-additives", "good-first-issue", "halal", "ingredients", "javascript", "muslim", "open-food-facts", "python", "sdg-12"]
 stars: 5
-forks: 45
+forks: 44
 openIssues: 35
 closedIssues: 64
 watchers: 0

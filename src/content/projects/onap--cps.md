@@ -18,7 +18,7 @@ createdAt: "2020-10-29T17:48:52Z"
 lastCommitAt: "2026-12-23T10:15:05Z"
 status: "thriving"
 tags: ["legacy_hero", "fork_magnet"]
-healthScore: 79
+healthScore: 78
 undervaluedScore: 84
 maintainers: ["leeanjellamacabuhay", "egernug", "toine-at-est"]
 openGraphImageUrl: "https://opengraph.githubassets.com/d0b45152e762da669654e2d0b2218470c44775704bbe38a0d777d16936a7ca9a/onap/cps"

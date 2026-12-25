@@ -17,14 +17,14 @@ watchers: 1
 contributors: 1
 recentReleases: 0
 createdAt: "2026-07-23T02:43:51Z"
-lastCommitAt: "2026-12-25T02:53:47Z"
+lastCommitAt: "2026-12-25T04:28:50Z"
 lastReleaseAt: "2026-08-31T11:32:14Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "under_pressure"]
 healthScore: 80
 undervaluedScore: 28
 maintainers: ["haoming-luo"]
-openGraphImageUrl: "https://opengraph.githubassets.com/1944e46972604ecdb0cc5581f82e8917d857777e7db29a49f68f9133b360d947/haoming-luo/agentfem"
+openGraphImageUrl: "https://opengraph.githubassets.com/70faf47be0c0322610dad497b7c6134f6461868d90cb5230db8b323f481fcc45/haoming-luo/agentfem"
 discussionCount: 12
 postedAt: "2026-10-26T21:15:22.508Z"
 ---

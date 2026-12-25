@@ -17,7 +17,7 @@ watchers: 1
 contributors: 5
 recentReleases: 0
 createdAt: "2025-12-15T11:04:12Z"
-lastCommitAt: "2026-12-24T15:01:25Z"
+lastCommitAt: "2026-12-25T09:17:21Z"
 lastReleaseAt: "2026-04-18T06:14:11Z"
 status: "thriving"
 tags: ["hidden_gem"]
@@ -41,6 +41,8 @@ make setup       # install dependencies (uv), download the v1/v2/v3 checkpoints
 make runserver   # API at http://localhost:9000/api/
 ```
 
+The [lucidtree.org](https://lucidtree.org) landing page is the static site in [`docs/`](https://github.com/YianXie/LucidTree/blob/HEAD/docs), deployed to GitHub Pages by [`pages.yml`](https://github.com/YianXie/LucidTree/blob/HEAD/.github/workflows/pages.yml).
+
 ## Contents
 
 - [Data and Model Download](#data-and-model-download)
@@ -50,8 +52,3 @@ make runserver   # API at http://localhost:9000/api/
 - [Measuring Strength](#measuring-strength)
 - [Tests](#tests)
 - [CI/CD](#cicd)
-
-## Data and Model Download
-
-- Raw SGFs and processed shards: [YianXie/LucidTree](https://huggingface.co/datasets/YianXie/LucidTree) on Hugging Face
-- `.pt` checkpoints (v1, v2, v3) and model card: [YianXie/LucidTree](https://huggingface.co/YianXie/LucidTree) on Hugging Face

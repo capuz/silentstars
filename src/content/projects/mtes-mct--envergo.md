@@ -20,7 +20,7 @@ lastCommitAt: "2026-12-23T08:03:26Z"
 lastReleaseAt: "2026-12-17T05:30:26Z"
 status: "thriving"
 tags: ["hidden_gem", "legacy_hero", "release_machine", "fork_magnet"]
-healthScore: 99
+healthScore: 98
 undervaluedScore: 100
 maintainers: ["pyDez", "tut-tuuut", "samueldurante"]
 openGraphImageUrl: "https://opengraph.githubassets.com/4d2f40830fa37af89ccc107fe2b7615118d61052d7dd5e24e3f9295e25140e89/MTES-MCT/envergo"

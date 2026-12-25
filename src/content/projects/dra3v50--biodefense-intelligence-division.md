@@ -20,7 +20,7 @@ lastReleaseAt: "2026-08-25T23:07:54Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 80
-undervaluedScore: 49
+undervaluedScore: 50
 maintainers: ["github-actions[bot]", "DRA3V50"]
 openGraphImageUrl: "https://opengraph.githubassets.com/8ba9750768ef3c47dd9fa883053c2653d27a39ab5aaa01a8e21fbefe926fd599/DRA3V50/BioDefense-Intelligence-Division"
 postedAt: "2026-11-09T03:37:22.051Z"

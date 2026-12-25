@@ -17,15 +17,16 @@ watchers: 0
 contributors: 1
 recentReleases: 4
 createdAt: "2026-12-22T00:02:37Z"
-lastCommitAt: "2026-12-25T01:50:30Z"
+lastCommitAt: "2026-12-25T04:39:52Z"
 lastReleaseAt: "2026-12-25T02:23:57Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 80
-undervaluedScore: 50
+undervaluedScore: 51
 maintainers: ["buntatoes"]
 openGraphImageUrl: "https://opengraph.githubassets.com/860eb6a5f0c8333dd98d072ce6017445b0ef5feafcd2af001fe4cffeec61f9a1/hlangdev/hv-lang"
 promoted: true
+postedAt: "2026-12-25T04:07:27.453Z"
 ---
 
 [Spec](https://github.com/hlangdev/hv-lang/blob/HEAD/SPEC.md)

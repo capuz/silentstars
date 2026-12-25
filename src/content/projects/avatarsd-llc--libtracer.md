@@ -10,13 +10,13 @@ languages: ["C++"]
 languagePcts: [81]
 stars: 5
 forks: 0
-openIssues: 182
-closedIssues: 1047
+openIssues: 187
+closedIssues: 1048
 watchers: 1
 contributors: 2
 recentReleases: 0
 createdAt: "2025-03-03T13:50:36Z"
-lastCommitAt: "2026-12-25T02:01:16Z"
+lastCommitAt: "2026-12-25T06:19:06Z"
 lastReleaseAt: "2026-08-12T17:17:57Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "under_pressure"]

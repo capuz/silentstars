@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-25T04:01:01.460Z",
+  "collectedAt": "2026-12-25T11:03:08.142Z",
   "projects": [
     {
       "repo": "sTUNTOW/openhalal",
@@ -13,27 +13,11 @@
       "goodFirstIssueCount": 21,
       "issues": [
         {
-          "number": 45,
-          "title": "Add Thai: pork, lard, gelatin, alcohol (no spaces between words)",
-          "url": "https://github.com/sTUNTOW/openhalal/issues/45",
+          "number": 2,
+          "title": "Add Urdu and Persian",
+          "url": "https://github.com/sTUNTOW/openhalal/issues/2",
           "kind": "good first issue",
-          "createdAt": "2026-12-12T21:53:14Z",
-          "comments": 1
-        },
-        {
-          "number": 69,
-          "title": "Add Tagalog/Filipino: pork, lard, gelatin, alcohol (and fix the \"Magic Sarap\" false alarm)",
-          "url": "https://github.com/sTUNTOW/openhalal/issues/69",
-          "kind": "good first issue",
-          "createdAt": "2026-12-13T09:38:01Z",
-          "comments": 1
-        },
-        {
-          "number": 29,
-          "title": "Add Kurdish (Kurmanji and Sorani)",
-          "url": "https://github.com/sTUNTOW/openhalal/issues/29",
-          "kind": "good first issue",
-          "createdAt": "2026-12-11T20:47:57Z",
+          "createdAt": "2026-12-11T12:50:52Z",
           "comments": 1
         },
         {
@@ -51,59 +35,6 @@
           "kind": "good first issue",
           "createdAt": "2026-12-11T12:51:14Z",
           "comments": 1
-        }
-      ]
-    },
-    {
-      "repo": "AryanPatelx/free-model-aggregator",
-      "slug": "aryanpatelx--free-model-aggregator",
-      "lastCommitAt": "2026-12-24T18:41:06Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true,
-        "approxKloc": 8
-      },
-      "goodFirstIssueCount": 12,
-      "issues": [
-        {
-          "number": 91,
-          "title": "Reject assistant tool_calls with missing or blank function.name in convertRequest",
-          "url": "https://github.com/AryanPatelx/free-model-aggregator/issues/91",
-          "kind": "good first issue",
-          "createdAt": "2026-12-24T18:06:52Z",
-          "comments": 0
-        },
-        {
-          "number": 90,
-          "title": "Reject empty content arrays on anthropic-to-openai in convertRequest",
-          "url": "https://github.com/AryanPatelx/free-model-aggregator/issues/90",
-          "kind": "good first issue",
-          "createdAt": "2026-12-24T18:06:51Z",
-          "comments": 0
-        },
-        {
-          "number": 89,
-          "title": "Use \"toolu_unknown\" fallback when tool_calls[].id is empty or whitespace in openAIToAnthropic",
-          "url": "https://github.com/AryanPatelx/free-model-aggregator/issues/89",
-          "kind": "good first issue",
-          "createdAt": "2026-12-24T18:06:50Z",
-          "comments": 0
-        },
-        {
-          "number": 88,
-          "title": "Reject bare \":free\" OpenRouter model IDs in router catalog() and createRouter()",
-          "url": "https://github.com/AryanPatelx/free-model-aggregator/issues/88",
-          "kind": "good first issue",
-          "createdAt": "2026-12-24T18:06:49Z",
-          "comments": 0
-        },
-        {
-          "number": 85,
-          "title": "Map OpenAI tool_choice to Gemini toolConfig.functionCallingConfig",
-          "url": "https://github.com/AryanPatelx/free-model-aggregator/issues/85",
-          "kind": "good first issue",
-          "createdAt": "2026-12-24T17:00:04Z",
-          "comments": 0
         }
       ]
     },
@@ -161,54 +92,55 @@
       ]
     },
     {
-      "repo": "ThinkFlowLab/openSkydive",
-      "slug": "thinkflowlab--openskydive",
-      "lastCommitAt": "2026-12-25T03:44:10Z",
+      "repo": "AryanPatelx/free-model-aggregator",
+      "slug": "aryanpatelx--free-model-aggregator",
+      "lastCommitAt": "2026-12-25T10:58:50Z",
       "signals": {
         "outsidePRsMerged": 30,
-        "outsidePRsCapped": true
+        "outsidePRsCapped": true,
+        "approxKloc": 8
       },
       "goodFirstIssueCount": 8,
       "issues": [
         {
-          "number": 83,
-          "title": "Ask before risky steps in more languages",
-          "url": "https://github.com/ThinkFlowLab/openSkydive/issues/83",
+          "number": 100,
+          "title": "Follow Gemini nextPageToken pagination in adapters.mjs discoverModels()",
+          "url": "https://github.com/AryanPatelx/free-model-aggregator/issues/100",
           "kind": "good first issue",
-          "createdAt": "2026-12-17T09:18:42Z",
-          "comments": 3
+          "createdAt": "2026-12-25T04:06:10Z",
+          "comments": 0
         },
         {
-          "number": 56,
-          "title": "Choose the speech language in Settings",
-          "url": "https://github.com/ThinkFlowLab/openSkydive/issues/56",
+          "number": 90,
+          "title": "Reject empty content arrays on anthropic-to-openai in convertRequest",
+          "url": "https://github.com/AryanPatelx/free-model-aggregator/issues/90",
           "kind": "good first issue",
-          "createdAt": "2026-12-17T09:05:32Z",
-          "comments": 1
+          "createdAt": "2026-12-24T18:06:51Z",
+          "comments": 0
         },
         {
-          "number": 59,
-          "title": "Translate the README into Chinese",
-          "url": "https://github.com/ThinkFlowLab/openSkydive/issues/59",
+          "number": 89,
+          "title": "Use \"toolu_unknown\" fallback when tool_calls[].id is empty or whitespace in openAIToAnthropic",
+          "url": "https://github.com/AryanPatelx/free-model-aggregator/issues/89",
           "kind": "good first issue",
-          "createdAt": "2026-12-17T09:05:37Z",
-          "comments": 1
+          "createdAt": "2026-12-24T18:06:50Z",
+          "comments": 0
         },
         {
-          "number": 82,
-          "title": "Roadmap: what we want to build next",
-          "url": "https://github.com/ThinkFlowLab/openSkydive/issues/82",
-          "kind": "help wanted",
-          "createdAt": "2026-12-17T09:06:45Z",
-          "comments": 2
+          "number": 88,
+          "title": "Reject bare \":free\" OpenRouter model IDs in router catalog() and createRouter()",
+          "url": "https://github.com/AryanPatelx/free-model-aggregator/issues/88",
+          "kind": "good first issue",
+          "createdAt": "2026-12-24T18:06:49Z",
+          "comments": 0
         },
         {
-          "number": 69,
-          "title": "Run simple commands at once, with no model call",
-          "url": "https://github.com/ThinkFlowLab/openSkydive/issues/69",
-          "kind": "help wanted",
-          "createdAt": "2026-12-17T09:06:26Z",
-          "comments": 1
+          "number": 85,
+          "title": "Map OpenAI tool_choice to Gemini toolConfig.functionCallingConfig",
+          "url": "https://github.com/AryanPatelx/free-model-aggregator/issues/85",
+          "kind": "good first issue",
+          "createdAt": "2026-12-24T17:00:04Z",
+          "comments": 0
         }
       ]
     },
@@ -335,9 +267,9 @@
     {
       "repo": "anubhab7105/Assembly",
       "slug": "anubhab7105--assembly",
-      "lastCommitAt": "2026-12-24T17:54:21Z",
+      "lastCommitAt": "2026-12-25T07:05:31Z",
       "signals": {
-        "outsidePRsMerged": 19,
+        "outsidePRsMerged": 20,
         "outsidePRsCapped": false
       },
       "goodFirstIssueCount": 1,
@@ -389,53 +321,74 @@
       ]
     },
     {
-      "repo": "felipesauer/monitor-sefaz",
-      "slug": "felipesauer--monitor-sefaz",
-      "lastCommitAt": "2026-12-25T03:53:10Z",
+      "repo": "canonical/myna",
+      "slug": "canonical--myna",
+      "lastCommitAt": "2026-12-25T10:25:10Z",
       "signals": {
-        "outsidePRsMerged": 14,
+        "outsidePRsMerged": 18,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 9,
+      "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 570,
-          "title": "Na impressão, as barras de Disponibilidade e as bolinhas da página do estado somem",
-          "url": "https://github.com/felipesauer/monitor-sefaz/issues/570",
+          "number": 17,
+          "title": "Post-processing pipeline",
+          "url": "https://github.com/canonical/myna/issues/17",
+          "kind": "help wanted",
+          "createdAt": "2026-09-07T06:50:54Z",
+          "comments": 4
+        }
+      ]
+    },
+    {
+      "repo": "kanishkksinghh/AgentGuard-",
+      "slug": "kanishkksinghh--agentguard-",
+      "lastCommitAt": "2026-12-25T10:53:51Z",
+      "signals": {
+        "outsidePRsMerged": 16,
+        "outsidePRsCapped": false,
+        "approxKloc": 5
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 2,
+          "title": "AG-09: Add a runnable offline SDK notebook walkthrough",
+          "url": "https://github.com/kanishkksinghh/AgentGuard-/issues/2",
           "kind": "good first issue",
-          "createdAt": "2026-12-25T03:57:42Z",
-          "comments": 0
-        },
-        {
-          "number": 489,
-          "title": "CLI: aceitar mais de um documento e mais de uma UF no mesmo comando",
-          "url": "https://github.com/felipesauer/monitor-sefaz/issues/489",
-          "kind": "good first issue",
-          "createdAt": "2026-12-24T04:23:45Z",
+          "createdAt": "2026-12-24T11:43:24Z",
           "comments": 1
         },
         {
-          "number": 303,
-          "title": "docs: guia de deploy em painel Docker (EasyPanel, Coolify)",
-          "url": "https://github.com/felipesauer/monitor-sefaz/issues/303",
+          "number": 6,
+          "title": "AG-13: Markdown report exporter",
+          "url": "https://github.com/kanishkksinghh/AgentGuard-/issues/6",
           "kind": "help wanted",
-          "createdAt": "2026-12-21T21:35:07Z",
+          "createdAt": "2026-12-24T11:51:09Z",
+          "comments": 3
+        },
+        {
+          "number": 4,
+          "title": "AG-11: Suite JSON Schema export",
+          "url": "https://github.com/kanishkksinghh/AgentGuard-/issues/4",
+          "kind": "help wanted",
+          "createdAt": "2026-12-24T11:51:08Z",
+          "comments": 2
+        },
+        {
+          "number": 22,
+          "title": "AG-33: Controlled provider adapter",
+          "url": "https://github.com/kanishkksinghh/AgentGuard-/issues/22",
+          "kind": "help wanted",
+          "createdAt": "2026-12-24T11:51:57Z",
           "comments": 1
         },
         {
-          "number": 290,
-          "title": "Pesquisa: fonte pública de status para a NF3e de MT",
-          "url": "https://github.com/felipesauer/monitor-sefaz/issues/290",
+          "number": 23,
+          "title": "AG-34: Multi-report comparison dashboard",
+          "url": "https://github.com/kanishkksinghh/AgentGuard-/issues/23",
           "kind": "help wanted",
-          "createdAt": "2026-12-21T17:51:38Z",
-          "comments": 1
-        },
-        {
-          "number": 288,
-          "title": "Notícias: hosts federais dão timeout no runner do GitHub (medir e propor)",
-          "url": "https://github.com/felipesauer/monitor-sefaz/issues/288",
-          "kind": "help wanted",
-          "createdAt": "2026-12-21T17:51:35Z",
+          "createdAt": "2026-12-24T11:51:58Z",
           "comments": 1
         }
       ]
@@ -465,59 +418,6 @@
           "kind": "help wanted",
           "createdAt": "2026-06-30T21:16:53Z",
           "comments": 1
-        }
-      ]
-    },
-    {
-      "repo": "betterlib/typescript-bridge",
-      "slug": "betterlib--typescript-bridge",
-      "lastCommitAt": "2026-12-25T03:51:33Z",
-      "signals": {
-        "outsidePRsMerged": 10,
-        "outsidePRsCapped": false,
-        "approxKloc": 18
-      },
-      "goodFirstIssueCount": 6,
-      "issues": [
-        {
-          "number": 118,
-          "title": "classic: a CommonJS JavaScript file has no module symbol and its type is any",
-          "url": "https://github.com/betterlib/typescript-bridge/issues/118",
-          "kind": "good first issue",
-          "createdAt": "2026-12-22T11:37:38Z",
-          "comments": 0
-        },
-        {
-          "number": 100,
-          "title": "Add a security policy",
-          "url": "https://github.com/betterlib/typescript-bridge/issues/100",
-          "kind": "good first issue",
-          "createdAt": "2026-12-22T08:37:03Z",
-          "comments": 0
-        },
-        {
-          "number": 99,
-          "title": "State what is out of scope and how the package differs from similar ones",
-          "url": "https://github.com/betterlib/typescript-bridge/issues/99",
-          "kind": "good first issue",
-          "createdAt": "2026-12-22T08:36:59Z",
-          "comments": 0
-        },
-        {
-          "number": 72,
-          "title": "Export the type guard functions of TypeScript 7.1",
-          "url": "https://github.com/betterlib/typescript-bridge/issues/72",
-          "kind": "good first issue",
-          "createdAt": "2026-12-22T08:35:41Z",
-          "comments": 0
-        },
-        {
-          "number": 45,
-          "title": "classic: signatureToString omits `new` for construct signatures",
-          "url": "https://github.com/betterlib/typescript-bridge/issues/45",
-          "kind": "good first issue",
-          "createdAt": "2026-12-22T08:34:19Z",
-          "comments": 0
         }
       ]
     },
@@ -647,7 +547,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-25T03:50:00Z",
+      "lastCommitAt": "2026-12-25T10:59:07Z",
       "signals": {
         "outsidePRsMerged": 7,
         "outsidePRsCapped": false
@@ -667,7 +567,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-25T03:50:00Z",
+      "lastCommitAt": "2026-12-25T11:00:12Z",
       "signals": {
         "outsidePRsMerged": 7,
         "outsidePRsCapped": false
@@ -723,7 +623,7 @@
     {
       "repo": "farena-ai/noetrel",
       "slug": "farena-ai--noetrel",
-      "lastCommitAt": "2026-12-25T03:56:39Z",
+      "lastCommitAt": "2026-12-25T09:54:55Z",
       "signals": {
         "outsidePRsMerged": 5,
         "outsidePRsCapped": false
@@ -760,26 +660,6 @@
           "url": "https://github.com/farena-ai/noetrel/issues/6",
           "kind": "good first issue",
           "createdAt": "2026-10-28T03:19:42Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "Albeoris/Memoria.FF8",
-      "slug": "albeoris--memoria-ff8",
-      "lastCommitAt": "2026-12-25T03:47:14Z",
-      "signals": {
-        "outsidePRsMerged": 3,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 49,
-          "title": "Offer the original Remastered party-menu layout in the Custom theme",
-          "url": "https://github.com/Albeoris/Memoria.FF8/issues/49",
-          "kind": "good first issue",
-          "createdAt": "2026-12-04T13:35:10Z",
           "comments": 0
         }
       ]
@@ -834,162 +714,54 @@
       ]
     },
     {
-      "repo": "JSONbored/metagraphed",
-      "slug": "jsonbored--metagraphed",
-      "lastCommitAt": "2026-12-24T23:46:51Z",
+      "repo": "pasekahq/paseka",
+      "slug": "pasekahq--paseka",
+      "lastCommitAt": "2026-12-25T10:31:52Z",
       "signals": {
         "outsidePRsMerged": 1,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 7,
+      "goodFirstIssueCount": 1,
       "issues": [
         {
-          "number": 14533,
-          "title": "Enrich SN137 Prexon AI — add OpenAPI/Swagger spec",
-          "url": "https://github.com/JSONbored/metagraphed/issues/14533",
+          "number": 882,
+          "title": "Remove functions only tests call",
+          "url": "https://github.com/pasekahq/paseka/issues/882",
           "kind": "good first issue",
-          "createdAt": "2026-12-23T15:49:43Z",
-          "comments": 0
+          "createdAt": "2026-12-16T23:22:24Z",
+          "comments": 1
         },
         {
-          "number": 14532,
-          "title": "Enrich SN133 signet — add OpenAPI/Swagger spec",
-          "url": "https://github.com/JSONbored/metagraphed/issues/14532",
-          "kind": "good first issue",
-          "createdAt": "2026-12-23T15:49:42Z",
-          "comments": 0
-        },
-        {
-          "number": 14531,
-          "title": "Enrich SN76 Ormas — add OpenAPI/Swagger spec",
-          "url": "https://github.com/JSONbored/metagraphed/issues/14531",
-          "kind": "good first issue",
-          "createdAt": "2026-12-23T15:49:41Z",
-          "comments": 0
-        },
-        {
-          "number": 14530,
-          "title": "Enrich SN58 Attune — add OpenAPI/Swagger spec",
-          "url": "https://github.com/JSONbored/metagraphed/issues/14530",
-          "kind": "good first issue",
-          "createdAt": "2026-12-23T15:49:39Z",
-          "comments": 0
-        },
-        {
-          "number": 14529,
-          "title": "Enrich SN142 RADiant — add public API endpoint + OpenAPI/Swagger spec",
-          "url": "https://github.com/JSONbored/metagraphed/issues/14529",
-          "kind": "good first issue",
-          "createdAt": "2026-12-23T15:49:38Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "wimo-dev/turno",
-      "slug": "wimo-dev--turno",
-      "lastCommitAt": "2026-12-25T03:55:56Z",
-      "signals": {
-        "outsidePRsMerged": 1,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 3,
-      "issues": [
-        {
-          "number": 3,
-          "title": "Benchmark results from your machine",
-          "url": "https://github.com/wimo-dev/turno/issues/3",
-          "kind": "good first issue",
-          "createdAt": "2026-11-16T15:12:05Z",
-          "comments": 0
-        },
-        {
-          "number": 4,
-          "title": "Spanish translation of docs/agents.md",
-          "url": "https://github.com/wimo-dev/turno/issues/4",
-          "kind": "good first issue",
-          "createdAt": "2026-11-16T15:12:07Z",
-          "comments": 0
-        },
-        {
-          "number": 2,
-          "title": "Keep comments when turno rewrites accounts.toml",
-          "url": "https://github.com/wimo-dev/turno/issues/2",
-          "kind": "good first issue",
-          "createdAt": "2026-11-16T15:12:03Z",
-          "comments": 0
-        },
-        {
-          "number": 8,
-          "title": "Verify resuming a Codex session from another profile",
-          "url": "https://github.com/wimo-dev/turno/issues/8",
+          "number": 367,
+          "title": "STT vocabulary that grows with the user's consent: ask about a misheard word, then add it to the recognizer hints",
+          "url": "https://github.com/pasekahq/paseka/issues/367",
           "kind": "help wanted",
-          "createdAt": "2026-11-16T15:12:14Z",
-          "comments": 0
+          "createdAt": "2026-11-29T06:12:17Z",
+          "comments": 1
         },
         {
-          "number": 7,
-          "title": "Verify Copilot CLI profiles against the real CLI",
-          "url": "https://github.com/wimo-dev/turno/issues/7",
+          "number": 365,
+          "title": "Garden night 4.2x slower per batch on a crowded entity",
+          "url": "https://github.com/pasekahq/paseka/issues/365",
           "kind": "help wanted",
-          "createdAt": "2026-11-16T15:12:12Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "HuggingMath/theorem-os-harness",
-      "slug": "huggingmath--theorem-os-harness",
-      "lastCommitAt": "2026-12-24T18:56:46Z",
-      "signals": {
-        "outsidePRsMerged": 1,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 2,
-      "issues": [
-        {
-          "number": 108,
-          "title": "examples: add a minimal M3 search-scheduling policy walkthrough & ablation template",
-          "url": "https://github.com/HuggingMath/theorem-os-harness/issues/108",
-          "kind": "good first issue",
-          "createdAt": "2026-12-05T08:57:41Z",
-          "comments": 0
+          "createdAt": "2026-11-29T06:12:12Z",
+          "comments": 2
         },
         {
-          "number": 107,
-          "title": "docs: add macOS & Windows Quick Start notes (Docker / Linux VM / preflight checks)",
-          "url": "https://github.com/HuggingMath/theorem-os-harness/issues/107",
-          "kind": "good first issue",
-          "createdAt": "2026-12-05T08:57:40Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "HuggingMath/theorem-os-harness",
-      "slug": "huggingmath--theorem-os-harness",
-      "lastCommitAt": "2026-12-24T18:56:46Z",
-      "signals": {
-        "outsidePRsMerged": 1,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 2,
-      "issues": [
-        {
-          "number": 108,
-          "title": "examples: add a minimal M3 search-scheduling policy walkthrough & ablation template",
-          "url": "https://github.com/HuggingMath/theorem-os-harness/issues/108",
-          "kind": "good first issue",
-          "createdAt": "2026-12-05T08:57:41Z",
-          "comments": 0
+          "number": 349,
+          "title": "Move the duplicated UDS HTTP/1.1 server framing and base64 into paseka-contracts wire helpers",
+          "url": "https://github.com/pasekahq/paseka/issues/349",
+          "kind": "help wanted",
+          "createdAt": "2026-11-29T06:11:36Z",
+          "comments": 2
         },
         {
-          "number": 107,
-          "title": "docs: add macOS & Windows Quick Start notes (Docker / Linux VM / preflight checks)",
-          "url": "https://github.com/HuggingMath/theorem-os-harness/issues/107",
-          "kind": "good first issue",
-          "createdAt": "2026-12-05T08:57:40Z",
-          "comments": 0
+          "number": 343,
+          "title": "CI budgets: re-measure a noisy budget once inside ci/budgets.sh instead of re-running the whole job",
+          "url": "https://github.com/pasekahq/paseka/issues/343",
+          "kind": "help wanted",
+          "createdAt": "2026-11-29T06:11:23Z",
+          "comments": 2
         }
       ]
     },
@@ -1052,54 +824,127 @@
       ]
     },
     {
-      "repo": "Unknown-333/Lightpath",
-      "slug": "unknown-333--lightpath",
-      "lastCommitAt": "2026-12-25T03:16:10Z",
+      "repo": "emmeoerre/ave_dominaplus",
+      "slug": "emmeoerre--ave-dominaplus",
+      "lastCommitAt": "2026-12-25T10:57:33Z",
+      "signals": {
+        "outsidePRsMerged": 1,
+        "outsidePRsCapped": false,
+        "approxKloc": 13
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 15,
+          "title": "Duplicate entities when devices removed with official configurator",
+          "url": "https://github.com/emmeoerre/ave_dominaplus/issues/15",
+          "kind": "help wanted",
+          "createdAt": "2026-04-13T09:05:41Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "JSONbored/metagraphed",
+      "slug": "jsonbored--metagraphed",
+      "lastCommitAt": "2026-12-25T08:47:56Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 9,
+      "goodFirstIssueCount": 7,
       "issues": [
         {
-          "number": 55,
-          "title": "Label 'I tried Lightpath on my app' reports automatically",
-          "url": "https://github.com/Unknown-333/Lightpath/issues/55",
+          "number": 14533,
+          "title": "Enrich SN137 Prexon AI — add OpenAPI/Swagger spec",
+          "url": "https://github.com/JSONbored/metagraphed/issues/14533",
           "kind": "good first issue",
-          "createdAt": "2026-11-04T04:11:17Z",
+          "createdAt": "2026-12-23T15:49:43Z",
           "comments": 0
         },
         {
-          "number": 54,
-          "title": "Docs: set up Lightpath by hand in another MCP client",
-          "url": "https://github.com/Unknown-333/Lightpath/issues/54",
+          "number": 14532,
+          "title": "Enrich SN133 signet — add OpenAPI/Swagger spec",
+          "url": "https://github.com/JSONbored/metagraphed/issues/14532",
           "kind": "good first issue",
-          "createdAt": "2026-11-04T04:11:14Z",
+          "createdAt": "2026-12-23T15:49:42Z",
           "comments": 0
         },
         {
-          "number": 53,
-          "title": "Try Lightpath on an open-source Angular app with a Node API and report it",
-          "url": "https://github.com/Unknown-333/Lightpath/issues/53",
+          "number": 14531,
+          "title": "Enrich SN76 Ormas — add OpenAPI/Swagger spec",
+          "url": "https://github.com/JSONbored/metagraphed/issues/14531",
           "kind": "good first issue",
-          "createdAt": "2026-11-04T04:11:12Z",
+          "createdAt": "2026-12-23T15:49:41Z",
           "comments": 0
         },
         {
-          "number": 52,
-          "title": "Try Lightpath on an open-source Svelte + Vite app and report it",
-          "url": "https://github.com/Unknown-333/Lightpath/issues/52",
+          "number": 14530,
+          "title": "Enrich SN58 Attune — add OpenAPI/Swagger spec",
+          "url": "https://github.com/JSONbored/metagraphed/issues/14530",
           "kind": "good first issue",
-          "createdAt": "2026-11-04T04:11:10Z",
+          "createdAt": "2026-12-23T15:49:39Z",
           "comments": 0
         },
         {
-          "number": 51,
-          "title": "Add a Hono (Node server) backend to pnpm e2e:api",
-          "url": "https://github.com/Unknown-333/Lightpath/issues/51",
+          "number": 14529,
+          "title": "Enrich SN142 RADiant — add public API endpoint + OpenAPI/Swagger spec",
+          "url": "https://github.com/JSONbored/metagraphed/issues/14529",
           "kind": "good first issue",
-          "createdAt": "2026-11-04T04:11:08Z",
+          "createdAt": "2026-12-23T15:49:38Z",
           "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "SalamLang/Salam",
+      "slug": "salamlang--salam",
+      "lastCommitAt": "2026-12-25T10:57:33Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 5,
+      "issues": [
+        {
+          "number": 1190,
+          "title": "Refactor GitHub labeler \"labels\" to match new system design",
+          "url": "https://github.com/SalamLang/Salam/issues/1190",
+          "kind": "good first issue",
+          "createdAt": "2026-06-26T12:31:01Z",
+          "comments": 2
+        },
+        {
+          "number": 10,
+          "title": "What are the best websites where you can learn written Persian ?",
+          "url": "https://github.com/SalamLang/Salam/issues/10",
+          "kind": "good first issue",
+          "createdAt": "2024-03-01T21:26:44Z",
+          "comments": 5
+        },
+        {
+          "number": 2792,
+          "title": "🚀 Special Opportunity for Programming, AI, and Technology Instructors! (Community Reward)",
+          "url": "https://github.com/SalamLang/Salam/issues/2792",
+          "kind": "good first issue",
+          "createdAt": "2026-11-07T07:46:36Z",
+          "comments": 4
+        },
+        {
+          "number": 1251,
+          "title": "High-impact enhancements focused on advanced developer tooling, community interaction, and deeper analytics for the Salam Playground",
+          "url": "https://github.com/SalamLang/Salam/issues/1251",
+          "kind": "help wanted",
+          "createdAt": "2026-06-28T18:54:50Z",
+          "comments": 2
+        },
+        {
+          "number": 1400,
+          "title": "MyST Executable Markdown Files. Define Jupyter metadata to make Markdown files executable",
+          "url": "https://github.com/SalamLang/Salam/issues/1400",
+          "kind": "help wanted",
+          "createdAt": "2026-07-05T18:23:48Z",
+          "comments": 8
         }
       ]
     },
@@ -1133,45 +978,9 @@
       ]
     },
     {
-      "repo": "elsa-workflows/elsa-foundation",
-      "slug": "elsa-workflows--elsa-foundation",
-      "lastCommitAt": "2026-12-25T03:39:19Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 3,
-      "issues": [
-        {
-          "number": 1918,
-          "title": "Share tooling exit diagnostics across migration tests",
-          "url": "https://github.com/elsa-workflows/elsa-foundation/issues/1918",
-          "kind": "good first issue",
-          "createdAt": "2026-09-21T12:32:34Z",
-          "comments": 5
-        },
-        {
-          "number": 1231,
-          "title": "U1: make SideEffectProfile discoverable to activity authors",
-          "url": "https://github.com/elsa-workflows/elsa-foundation/issues/1231",
-          "kind": "good first issue",
-          "createdAt": "2026-08-09T23:40:01Z",
-          "comments": 4
-        },
-        {
-          "number": 2445,
-          "title": "Task: Repair JavaScript rendering catalog navigation",
-          "url": "https://github.com/elsa-workflows/elsa-foundation/issues/2445",
-          "kind": "good first issue",
-          "createdAt": "2026-10-06T03:58:23Z",
-          "comments": 2
-        }
-      ]
-    },
-    {
-      "repo": "ClickHouse/loom",
-      "slug": "clickhouse--loom",
-      "lastCommitAt": "2026-12-25T03:52:17Z",
+      "repo": "HuggingMath/theorem-os-harness",
+      "slug": "huggingmath--theorem-os-harness",
+      "lastCommitAt": "2026-12-25T08:22:11Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
@@ -1179,51 +988,55 @@
       "goodFirstIssueCount": 2,
       "issues": [
         {
-          "number": 6366,
-          "title": "Add strict abstention option to omit below_threshold hits from memory.search and context.pack",
-          "url": "https://github.com/ClickHouse/loom/issues/6366",
-          "kind": "help wanted",
-          "createdAt": "2026-12-23T15:04:58Z",
-          "comments": 2
-        },
-        {
-          "number": 6429,
-          "title": "Expose opt-in source-span verification in context.pack and tighten source_message_indices grounding in memory.set_from_messages",
-          "url": "https://github.com/ClickHouse/loom/issues/6429",
-          "kind": "help wanted",
-          "createdAt": "2026-12-23T18:12:37Z",
+          "number": 108,
+          "title": "examples: add a minimal M3 search-scheduling policy walkthrough & ablation template",
+          "url": "https://github.com/HuggingMath/theorem-os-harness/issues/108",
+          "kind": "good first issue",
+          "createdAt": "2026-12-05T08:57:41Z",
           "comments": 0
         },
         {
-          "number": 6430,
-          "title": "Add write-time extraction density profiles (balanced, quality, compact) to memory.set_from_messages",
-          "url": "https://github.com/ClickHouse/loom/issues/6430",
-          "kind": "help wanted",
-          "createdAt": "2026-12-23T18:12:37Z",
-          "comments": 0
-        },
-        {
-          "number": 6365,
-          "title": "Allow withholding changed and unresolved code-linked memories from recall and context.pack",
-          "url": "https://github.com/ClickHouse/loom/issues/6365",
-          "kind": "help wanted",
-          "createdAt": "2026-12-23T15:04:56Z",
-          "comments": 1
-        },
-        {
-          "number": 6380,
-          "title": "Add query-focused compact snippet mode to memory.search and context.pack for tight token budgets",
-          "url": "https://github.com/ClickHouse/loom/issues/6380",
-          "kind": "help wanted",
-          "createdAt": "2026-12-23T15:39:59Z",
+          "number": 107,
+          "title": "docs: add macOS & Windows Quick Start notes (Docker / Linux VM / preflight checks)",
+          "url": "https://github.com/HuggingMath/theorem-os-harness/issues/107",
+          "kind": "good first issue",
+          "createdAt": "2026-12-05T08:57:40Z",
           "comments": 0
         }
       ]
     },
     {
-      "repo": "jenssenc/Zelo",
-      "slug": "jenssenc--zelo",
-      "lastCommitAt": "2026-12-25T03:48:45Z",
+      "repo": "HuggingMath/theorem-os-harness",
+      "slug": "huggingmath--theorem-os-harness",
+      "lastCommitAt": "2026-12-25T08:22:11Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 2,
+      "issues": [
+        {
+          "number": 108,
+          "title": "examples: add a minimal M3 search-scheduling policy walkthrough & ablation template",
+          "url": "https://github.com/HuggingMath/theorem-os-harness/issues/108",
+          "kind": "good first issue",
+          "createdAt": "2026-12-05T08:57:41Z",
+          "comments": 0
+        },
+        {
+          "number": 107,
+          "title": "docs: add macOS & Windows Quick Start notes (Docker / Linux VM / preflight checks)",
+          "url": "https://github.com/HuggingMath/theorem-os-harness/issues/107",
+          "kind": "good first issue",
+          "createdAt": "2026-12-05T08:57:40Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "jenssenc/skylark-saas",
+      "slug": "jenssenc--skylark-saas",
+      "lastCommitAt": "2026-12-25T04:24:04Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
@@ -1233,7 +1046,7 @@
         {
           "number": 6,
           "title": "[good first issue] Add an English guide for the Tickets admin example / 补充工单后台英文说明",
-          "url": "https://github.com/jenssenc/Zelo/issues/6",
+          "url": "https://github.com/jenssenc/skylark-saas/issues/6",
           "kind": "good first issue",
           "createdAt": "2026-11-26T05:50:16Z",
           "comments": 1
@@ -1241,7 +1054,7 @@
         {
           "number": 5,
           "title": "[good first issue] Clarify zero-Core MySQL setup / 补齐零 Core MySQL 配置说明",
-          "url": "https://github.com/jenssenc/Zelo/issues/5",
+          "url": "https://github.com/jenssenc/skylark-saas/issues/5",
           "kind": "good first issue",
           "createdAt": "2026-11-26T05:49:29Z",
           "comments": 0
@@ -1249,9 +1062,9 @@
       ]
     },
     {
-      "repo": "jenssenc/Zelo",
-      "slug": "jenssenc--zelo",
-      "lastCommitAt": "2026-12-25T03:48:45Z",
+      "repo": "jenssenc/skylark-saas",
+      "slug": "jenssenc--skylark-saas",
+      "lastCommitAt": "2026-12-25T04:24:04Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
@@ -1261,7 +1074,7 @@
         {
           "number": 6,
           "title": "[good first issue] Add an English guide for the Tickets admin example / 补充工单后台英文说明",
-          "url": "https://github.com/jenssenc/Zelo/issues/6",
+          "url": "https://github.com/jenssenc/skylark-saas/issues/6",
           "kind": "good first issue",
           "createdAt": "2026-11-26T05:50:16Z",
           "comments": 1
@@ -1269,10 +1082,54 @@
         {
           "number": 5,
           "title": "[good first issue] Clarify zero-Core MySQL setup / 补齐零 Core MySQL 配置说明",
-          "url": "https://github.com/jenssenc/Zelo/issues/5",
+          "url": "https://github.com/jenssenc/skylark-saas/issues/5",
           "kind": "good first issue",
           "createdAt": "2026-11-26T05:49:29Z",
           "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "p3n1cillin/project-tiger-source",
+      "slug": "p3n1cillin--project-tiger-source",
+      "lastCommitAt": "2026-12-25T10:53:18Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 684,
+          "title": "F10 panel: graphics settings and the render-size change do not persist after a restart",
+          "url": "https://github.com/p3n1cillin/project-tiger-source/issues/684",
+          "kind": "good first issue",
+          "createdAt": "2026-12-10T07:32:04Z",
+          "comments": 2
+        },
+        {
+          "number": 683,
+          "title": "expansions: The Dark Below and House of Wolves show as DLC-required",
+          "url": "https://github.com/p3n1cillin/project-tiger-source/issues/683",
+          "kind": "help wanted",
+          "createdAt": "2026-12-10T07:32:03Z",
+          "comments": 1
+        },
+        {
+          "number": 685,
+          "title": "Activity Rewards: the mouse cursor freezes while the inventory is open",
+          "url": "https://github.com/p3n1cillin/project-tiger-source/issues/685",
+          "kind": "help wanted",
+          "createdAt": "2026-12-10T07:32:05Z",
+          "comments": 1
+        },
+        {
+          "number": 686,
+          "title": "F10 field of view also widens cutscenes",
+          "url": "https://github.com/p3n1cillin/project-tiger-source/issues/686",
+          "kind": "help wanted",
+          "createdAt": "2026-12-10T07:32:06Z",
+          "comments": 1
         }
       ]
     },
@@ -1329,7 +1186,7 @@
     {
       "repo": "nattokin/go-backlog",
       "slug": "nattokin--go-backlog",
-      "lastCommitAt": "2026-12-24T16:50:50Z",
+      "lastCommitAt": "2026-12-25T10:58:45Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
@@ -1337,19 +1194,43 @@
       "goodFirstIssueCount": 0,
       "issues": [
         {
+          "number": 1154,
+          "title": "Check the remaining endpoints with restricted users",
+          "url": "https://github.com/nattokin/go-backlog/issues/1154",
+          "kind": "help wanted",
+          "createdAt": "2026-12-25T10:40:15Z",
+          "comments": 0
+        },
+        {
+          "number": 1120,
+          "title": "Check whether the prices in Get Licence can have decimals",
+          "url": "https://github.com/nattokin/go-backlog/issues/1120",
+          "kind": "help wanted",
+          "createdAt": "2026-12-25T04:46:38Z",
+          "comments": 0
+        },
+        {
+          "number": 1143,
+          "title": "Check the chart and subtask settings of Add Project",
+          "url": "https://github.com/nattokin/go-backlog/issues/1143",
+          "kind": "help wanted",
+          "createdAt": "2026-12-25T09:44:43Z",
+          "comments": 0
+        },
+        {
+          "number": 1129,
+          "title": "Check the remaining behavior of documents",
+          "url": "https://github.com/nattokin/go-backlog/issues/1129",
+          "kind": "help wanted",
+          "createdAt": "2026-12-25T04:47:54Z",
+          "comments": 1
+        },
+        {
           "number": 1101,
           "title": "Add an option for useResolvedForChart of projects",
           "url": "https://github.com/nattokin/go-backlog/issues/1101",
           "kind": "help wanted",
           "createdAt": "2026-12-24T16:39:36Z",
-          "comments": 0
-        },
-        {
-          "number": 1064,
-          "title": "Check the content of the pull request deleted activity",
-          "url": "https://github.com/nattokin/go-backlog/issues/1064",
-          "kind": "help wanted",
-          "createdAt": "2026-12-22T09:49:22Z",
           "comments": 0
         }
       ]

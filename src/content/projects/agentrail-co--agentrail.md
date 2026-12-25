@@ -9,11 +9,11 @@ language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [99]
 topics: ["a2a", "agent-analytics", "agent-evals", "agent-readiness", "ai-agents", "cli", "developer-tools", "docker-compose", "github-action", "llms-txt"]
-stars: 356
-forks: 39
+stars: 368
+forks: 40
 openIssues: 7
 closedIssues: 1
-watchers: 15
+watchers: 16
 contributors: 3
 recentReleases: 2
 createdAt: "2026-12-13T20:41:24Z"

@@ -1,8 +1,8 @@
 ---
 repo: "NikiTea/vpn-builder"
 name: "vpn-builder"
-description: "Desktop wizard for Cloudflare Pages + BPB Worker Panel and Gcore CDN. Multiple profiles, subscription QR codes and a system proxy for Windows, macOS and Linux."
-originalDescription: "Desktop wizard for Cloudflare Pages + BPB Worker Panel and Gcore CDN. Multiple profiles, subscription QR codes and a system proxy for Windows, macOS and Linux."
+description: "Create your own VPN for free in 4 simple steps. No coding, no server rental, no paid VPN subscription. Free open-source app for Windows, macOS and Linux, with phone QR codes. Cloudflare & Gcore accounts required; provider terms and limits apply."
+originalDescription: "Create your own VPN for free in 4 simple steps. No coding, no server rental, no paid VPN subscription. Free open-source app for Windows, macOS and Linux, with phone QR codes. Cloudflare & Gcore accounts required; provider terms and limits apply."
 descriptionLang: "ru"
 readmeQualityOk: true
 url: "https://github.com/NikiTea/vpn-builder"
@@ -19,14 +19,14 @@ watchers: 0
 contributors: 1
 recentReleases: 9
 createdAt: "2026-12-14T21:11:52Z"
-lastCommitAt: "2026-12-24T06:29:53Z"
+lastCommitAt: "2026-12-25T10:53:55Z"
 lastReleaseAt: "2026-12-23T21:40:58Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 69
-undervaluedScore: 59
+undervaluedScore: 60
 maintainers: ["NikiTea"]
-openGraphImageUrl: "https://opengraph.githubassets.com/6ce11bc529f00c9b503a2dfc27712792a6cca2fa322bda90aaca228c40a1567b/NikiTea/vpn-builder"
+openGraphImageUrl: "https://opengraph.githubassets.com/c1aea16103eddee564657c2072def24563eaa8153cdea69bd35d4972f9a80eac/NikiTea/vpn-builder"
 discussionCount: 1
 promoted: true
 postedAt: "2026-12-22T12:58:32.676Z"
@@ -36,6 +36,8 @@ postedAt: "2026-12-22T12:58:32.676Z"
 
 **[Choose a build and verify SHA-256](https://nikitea.github.io/vpn-builder/)** · [Latest release](https://github.com/NikiTea/vpn-builder/releases/latest) · [Manual setup](https://github.com/NikiTea/cloudflare-vpn) · [English](https://github.com/NikiTea/vpn-builder/blob/HEAD/README.en.md)
 
-A wizard for Windows, macOS and Linux that helps you deploy BPB Worker Panel to your Cloudflare Pages account, configure Gcore CDN, and get a QR code for your phone. No VPS rental is needed. You will need Cloudflare and Gcore accounts. Availability and plan limits depend on the providers.
+**Create your own VPN for free in 4 simple steps.** No programming, no server rental, and no paid VPN subscription. Just download the app and follow the instructions.
 
-**New in [1.3.2](https://github.com/NikiTea/vpn-builder/releases/tag/v1.3.2)** — one-click app update (with SHA-256 verification), **BPB Worker** update with backup and rollback, **elevated TUN helper** on Windows (no loss of profiles for regular users), **per-app Split Tunneling**, automatic selection of Gcore IP and a backup profile on failure, system **Kill Switch** (`netsh`/`pfctl`/`nft`), OS notifications, a hotkey (`Ctrl+Shift+V`), **RU/EN interface**, a reworked **light theme**, a diagnostic `.zip` bundle, and quick node switching (`urltest: 1m`).
+VPN Builder is a free open-source app (MIT) for Windows, macOS, and Linux. For phones, subscription import via QR code is available in a compatible client.
+
+Setup requires Cloudflare and Gcore accounts. The wizard helps you deploy BPB Worker Panel to your Cloudflare Pages account and set up Gcore CDN. Free use depends on the terms and limits of both providers' plans; indefinite free use is not guaranteed.

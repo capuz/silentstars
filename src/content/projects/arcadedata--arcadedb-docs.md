@@ -18,7 +18,7 @@ createdAt: "2021-07-06T16:18:56Z"
 lastCommitAt: "2026-12-24T13:08:12Z"
 status: "thriving"
 tags: ["hidden_gem", "legacy_hero", "fork_magnet"]
-healthScore: 97
+healthScore: 96
 undervaluedScore: 82
 maintainers: ["lvca", "robfrank", "github-actions[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/0bd57e3249a1a14274e32854029a8859f16810fd6cc5fa64117dd5d82a24d6da/ArcadeData/arcadedb-docs"
