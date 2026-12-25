@@ -3970,5 +3970,16 @@
       }
     },
     "communityPick": true
+  },
+  {
+    "repo": "uncoverthestack/databricks-bundle-inspector",
+    "slug": "uncoverthestack--databricks-bundle-inspector",
+    "postedAt": "2026-12-25T11:09:37.963Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5ihi2zu5n2a",
+        "postedAt": "2026-12-25T11:09:37.963Z"
+      }
+    }
   }
 ]
