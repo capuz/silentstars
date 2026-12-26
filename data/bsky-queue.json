@@ -1,19 +1,5 @@
 [
   {
-    "repo": "1atex/svoi",
-    "issue": 219,
-    "submitter": "1atex",
-    "since": "2026-12-26",
-    "ackCommentId": 8092475096
-  },
-  {
-    "repo": "mokksy/mokksy",
-    "issue": 220,
-    "submitter": "kpavlov",
-    "since": "2026-12-26",
-    "ackCommentId": 8102773697
-  },
-  {
     "repo": "tachyonmcp/tachyon",
     "issue": 221,
     "submitter": "kpavlov",

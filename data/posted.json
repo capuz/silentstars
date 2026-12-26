@@ -3992,5 +3992,29 @@
         "postedAt": "2026-12-26T10:41:35.383Z"
       }
     }
+  },
+  {
+    "repo": "1atex/svoi",
+    "slug": "1atex--svoi",
+    "postedAt": "2026-12-26T20:48:43.251Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5lyciab6i2i",
+        "postedAt": "2026-12-26T20:48:43.251Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "mokksy/mokksy",
+    "slug": "mokksy--mokksy",
+    "postedAt": "2026-12-26T20:48:48.429Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5lycn4iad2v",
+        "postedAt": "2026-12-26T20:48:48.429Z"
+      }
+    },
+    "communityPick": true
   }
 ]
