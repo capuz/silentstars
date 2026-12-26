@@ -17,11 +17,11 @@ watchers: 0
 contributors: 3
 recentReleases: 10
 createdAt: "2026-11-19T00:22:09Z"
-lastCommitAt: "2026-12-24T00:06:44Z"
+lastCommitAt: "2026-12-26T12:01:22Z"
 lastReleaseAt: "2026-12-01T01:22:09Z"
 status: "newborn"
 tags: ["needs_contributors", "hidden_gem", "funded", "release_machine"]
-healthScore: 78
+healthScore: 79
 undervaluedScore: 57
 maintainers: ["DamienDrash", "dependabot[bot]", "Daytonrad"]
 openGraphImageUrl: "https://opengraph.githubassets.com/4905084738a778928233c6904c740dc31913d9df9a40a09f78e414a7968fba8f/DamienDrash/iphone-mcp"

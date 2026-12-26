@@ -11,20 +11,20 @@ languagePcts: [38]
 topics: ["food", "food-additives", "good-first-issue", "halal", "ingredients", "javascript", "muslim", "open-food-facts", "python", "sdg-12"]
 stars: 5
 forks: 44
-openIssues: 30
-closedIssues: 69
+openIssues: 29
+closedIssues: 70
 watchers: 0
 contributors: 41
 recentReleases: 6
 createdAt: "2026-12-11T12:40:43Z"
-lastCommitAt: "2026-12-26T06:00:48Z"
+lastCommitAt: "2026-12-26T11:43:12Z"
 lastReleaseAt: "2026-12-19T21:40:25Z"
 status: "newborn"
 tags: ["needs_contributors", "hidden_gem", "release_machine", "fork_magnet"]
 healthScore: 93
 undervaluedScore: 80
 maintainers: ["sTUNTOW", "Nandaninaulaa", "Anushri488"]
-openGraphImageUrl: "https://opengraph.githubassets.com/c50b404e9b95ad14fee04462fb093e9cb25bdf8d46fddc08636646895580b6f7/sTUNTOW/openhalal"
+openGraphImageUrl: "https://opengraph.githubassets.com/36c8e6027f9de18a6828936178857eeba6e5c4bc0279605067d4ed1443c1dab2/sTUNTOW/openhalal"
 discussionCount: 0
 promoted: true
 postedAt: "2026-12-12T19:07:19.383Z"

@@ -13,16 +13,16 @@ stars: 17
 forks: 1
 openIssues: 0
 closedIssues: 9
-watchers: 1
+watchers: 0
 contributors: 3
 recentReleases: 10
 createdAt: "2026-11-17T06:46:04Z"
-lastCommitAt: "2026-12-24T12:30:11Z"
+lastCommitAt: "2026-12-26T11:42:15Z"
 lastReleaseAt: "2026-12-03T15:28:59Z"
 status: "newborn"
 tags: ["hidden_gem", "funded", "release_machine"]
-healthScore: 98
-undervaluedScore: 56
+healthScore: 99
+undervaluedScore: 57
 maintainers: ["ankit-kumar-khandelwal", "dependabot[bot]", "vishalnawal"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1461023285/e868f12a-9875-47d0-bda1-2a69315260b3"
 fundingLinks: ["GITHUB:https://github.com/ankit-kumar-khandelwal", "PATREON:https://patreon.com/AnkitKhandelwal"]

@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-19T12:34:50Z"
 lastReleaseAt: "2026-07-05T19:15:26Z"
 status: "thriving"
 tags: ["funded"]
-healthScore: 94
+healthScore: 93
 undervaluedScore: 41
 maintainers: ["lissy93", "dependabot[bot]", "NotAFlightRisk"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/739454344/acef10a2-609b-4193-8d63-2c0357280428"

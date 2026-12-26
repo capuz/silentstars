@@ -9,7 +9,7 @@ languages: ["Shell"]
 languagePcts: [78]
 stars: 11
 forks: 10
-openIssues: 30
+openIssues: 31
 closedIssues: 73
 watchers: 0
 contributors: 16

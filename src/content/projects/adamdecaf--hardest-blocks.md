@@ -17,13 +17,14 @@ watchers: 1
 contributors: 1
 recentReleases: 0
 createdAt: "2025-03-24T22:00:26Z"
-lastCommitAt: "2026-12-26T10:31:01Z"
+lastCommitAt: "2026-12-26T12:02:43Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 80
 undervaluedScore: 75
 maintainers: []
 openGraphImageUrl: "https://opengraph.githubassets.com/71983bfe65277c71a10527e87d62afda9760b143e781ffdc9ac35729d49cd331/adamdecaf/hardest-blocks"
+postedAt: "2026-12-26T10:41:35.383Z"
 ---
 
 # hardest-blocks

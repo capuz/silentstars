@@ -19,12 +19,12 @@ watchers: 0
 contributors: 1
 recentReleases: 10
 createdAt: "2026-12-14T21:11:52Z"
-lastCommitAt: "2026-12-26T07:59:26Z"
+lastCommitAt: "2026-12-26T11:06:07Z"
 lastReleaseAt: "2026-12-25T11:13:00Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 69
-undervaluedScore: 60
+undervaluedScore: 61
 maintainers: ["NikiTea"]
 openGraphImageUrl: "https://opengraph.githubassets.com/c643ad3248cded1e41328aff3c2bb8b976417a9bf3775c7a2b18a27bc8512dfe/NikiTea/vpn-builder"
 discussionCount: 1

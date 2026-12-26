@@ -17,14 +17,14 @@ watchers: 0
 contributors: 34
 recentReleases: 4
 createdAt: "2026-11-14T08:21:55Z"
-lastCommitAt: "2026-12-26T06:47:43Z"
+lastCommitAt: "2026-12-26T11:56:06Z"
 lastReleaseAt: "2026-12-24T18:41:11Z"
 status: "newborn"
 tags: ["needs_contributors", "hidden_gem", "fork_magnet"]
 healthScore: 98
 undervaluedScore: 91
-maintainers: ["AryanPatelx", "AKSHAYKUMAR1505", "k9ddo"]
-openGraphImageUrl: "https://opengraph.githubassets.com/42ae24604b58bed7e55b04c37fa5d67b3269b14b84ab2682d976461820991998/AryanPatelx/free-model-aggregator"
+maintainers: ["AryanPatelx", "AKSHAYKUMAR1505", "jinshanshan1237"]
+openGraphImageUrl: "https://repository-images.githubusercontent.com/1457540595/ce98d31f-c11e-4c4a-bc98-9b5884bbbfdc"
 discussionCount: 1
 promoted: true
 postedAt: "2026-12-24T12:45:15.280Z"
