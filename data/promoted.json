@@ -206,5 +206,9 @@
   {
     "repo": "hlangdev/hv-lang",
     "until": "2027-01-24"
+  },
+  {
+    "repo": "1atex/svoi",
+    "until": "2027-01-25"
   }
 ]
