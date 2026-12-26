@@ -7,22 +7,22 @@ url: "https://github.com/AryanPatelx/free-model-aggregator"
 homepage: "https://aryanpatelx.github.io/free-model-aggregator/"
 language: "JavaScript"
 languages: ["JavaScript", "TypeScript"]
-languagePcts: [73, 27]
+languagePcts: [75, 25]
 topics: ["nodejs", "ollama", "openrouter", "ai-tools", "anthropic-proxy", "claude-code", "cline", "cursor", "failover", "free-llm"]
 stars: 2
 forks: 36
-openIssues: 4
-closedIssues: 55
+openIssues: 3
+closedIssues: 56
 watchers: 0
 contributors: 34
 recentReleases: 4
 createdAt: "2026-11-14T08:21:55Z"
-lastCommitAt: "2026-12-26T11:56:06Z"
+lastCommitAt: "2026-12-26T13:58:16Z"
 lastReleaseAt: "2026-12-24T18:41:11Z"
 status: "newborn"
 tags: ["needs_contributors", "hidden_gem", "fork_magnet"]
 healthScore: 98
-undervaluedScore: 91
+undervaluedScore: 92
 maintainers: ["AryanPatelx", "AKSHAYKUMAR1505", "jinshanshan1237"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1457540595/ce98d31f-c11e-4c4a-bc98-9b5884bbbfdc"
 discussionCount: 1
@@ -37,5 +37,5 @@ Browse free-tier models live, generate a zero-secret <code>fma.json</code>, and 
 ## Why Use This?
 
 - **One local endpoint** (`127.0.0.1:4141`) speaking **both OpenAI and Anthropic wires** — streaming SSE, tool calling, vision, and offline `POST /v1/messages/count_tokens` for Claude Code.
-- **Automatic cooldown & failover** — when Provider 1 returns `429`/`5xx`/timeout or breaks mid-stream, `fma serve` cools it down and retries on Provider 2. `--strategy fastest` routes using EWMA latency saved locally in `state.json`.
-- **Zero dependencies, zero telemetry, zero secret leaks** — pure Node.js 24 ESM, `fma.json` rejects raw secrets (`keyEnv` only), and the [browser workbench](https://aryanpatelx.github.io/free-model-aggregator/) runs strictly offline (`connect-src 'none'`).
+- **Automatic cooldown & failover** — when Provider 1 returns `429`/`5xx`, times out, or fails before the first committed SSE event, `fma serve` cools it down and retries on Provider 2. `--strategy fastest` routes using EWMA latency saved locally in `state.json`.
+- **Zero dependencies, zero telemetry, zero secret leaks** — pure Node.js 24 ESM, `fma.json` rejects raw secrets (`keyEnv` only), and the [browser workbench](https://freemodelsapi.pages.dev/) runs strictly offline (`connect-src 'none'`).

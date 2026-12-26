@@ -20,7 +20,7 @@ lastCommitAt: "2026-12-25T04:24:04Z"
 lastReleaseAt: "2026-11-27T16:22:22Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine"]
-healthScore: 76
+healthScore: 75
 undervaluedScore: 37
 maintainers: ["jenssenc"]
 openGraphImageUrl: "https://opengraph.githubassets.com/aa63ea80657efd7e70eca6affe3a00ebbd1f49c4c04fc8702d19423a1eef5e66/jenssenc/skylark-saas"

@@ -20,7 +20,7 @@ createdAt: "2013-02-03T22:10:38Z"
 lastCommitAt: "2026-12-26T09:01:11Z"
 status: "thriving"
 tags: ["solo_builder", "legacy_hero"]
-healthScore: 80
+healthScore: 79
 undervaluedScore: 81
 maintainers: ["peikk0"]
 openGraphImageUrl: "https://opengraph.githubassets.com/a8127194ce625846fa874f4e626a83ee646d51b6b6f66b33891acb403fe451e0/peikk0/dotfiles"

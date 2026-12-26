@@ -10,7 +10,7 @@ languages: ["Java"]
 languagePcts: [99]
 topics: ["deidentification", "fhir", "transfer"]
 stars: 15
-forks: 2
+forks: 3
 openIssues: 26
 closedIssues: 438
 watchers: 3
@@ -22,7 +22,7 @@ lastReleaseAt: "2025-10-07T11:42:54Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 97
-undervaluedScore: 70
+undervaluedScore: 71
 maintainers: ["renovate[bot]", "trobanga", "knoppiks"]
 openGraphImageUrl: "https://opengraph.githubassets.com/6e53e3f3ffa4f2b9b513b9622c77fbd77b5ad8649e3afe9734415fbee3057691/medizininformatik-initiative/fts-next"
 discussionCount: 18

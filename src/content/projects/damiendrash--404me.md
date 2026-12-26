@@ -6,24 +6,24 @@ readmeQualityOk: true
 url: "https://github.com/DamienDrash/404me"
 language: "Rust"
 languages: ["Rust"]
-languagePcts: [57]
+languagePcts: [58]
 topics: ["data-brokers", "dsgvo", "gdpr", "privacy", "rust", "tauri", "data-removal", "data-subject-request", "desktop-app", "local-first"]
-stars: 6
+stars: 7
 forks: 0
 openIssues: 4
 closedIssues: 9
 watchers: 0
 contributors: 2
-recentReleases: 3
+recentReleases: 4
 createdAt: "2026-11-30T11:17:07Z"
-lastCommitAt: "2026-12-23T15:21:12Z"
-lastReleaseAt: "2026-12-03T14:48:56Z"
+lastCommitAt: "2026-12-26T14:57:25Z"
+lastReleaseAt: "2026-12-26T15:57:48Z"
 status: "thriving"
 tags: ["needs_contributors", "funded"]
-healthScore: 89
-undervaluedScore: 57
+healthScore: 90
+undervaluedScore: 56
 maintainers: ["DamienDrash", "dependabot[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/93e5ee47775813dd84a33766ea84c8a26a0dcc07a9c66b08c72721af68922cf1/DamienDrash/404me"
+openGraphImageUrl: "https://opengraph.githubassets.com/8cd562861bd5b5c71e233cbf0f5a1c498925602554daa3409cd718894388644a/DamienDrash/404me"
 fundingLinks: ["GITHUB:https://github.com/DamienDrash"]
 promoted: true
 postedAt: "2026-12-24T01:29:02.091Z"

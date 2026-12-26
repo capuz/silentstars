@@ -18,7 +18,7 @@ recentReleases: 0
 createdAt: "2025-09-21T12:19:40Z"
 lastCommitAt: "2026-10-27T15:46:18Z"
 lastReleaseAt: "2026-07-29T06:27:41Z"
-status: "quiet"
+status: "at_risk"
 tags: ["solo_builder", "hidden_gem", "fork_magnet"]
 healthScore: 71
 undervaluedScore: 50

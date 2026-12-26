@@ -9,11 +9,11 @@ language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [99]
 topics: ["a2a", "agent-analytics", "agent-evals", "agent-readiness", "ai-agents", "cli", "developer-tools", "docker-compose", "github-action", "llms-txt"]
-stars: 401
-forks: 43
-openIssues: 7
+stars: 421
+forks: 45
+openIssues: 8
 closedIssues: 1
-watchers: 17
+watchers: 18
 contributors: 3
 recentReleases: 2
 createdAt: "2026-12-13T20:41:24Z"
@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-19T11:44:02Z"
 lastReleaseAt: "2026-12-16T22:48:06Z"
 status: "newborn"
 tags: ["solo_builder", "needs_contributors"]
-healthScore: 67
+healthScore: 66
 undervaluedScore: 23
 maintainers: ["rajharsh81070", "GoyalSidhant"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1495477223/8cfd25e0-9622-4e06-894c-6095b6201ffd"

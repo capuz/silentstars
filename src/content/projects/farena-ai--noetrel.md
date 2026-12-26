@@ -17,7 +17,7 @@ watchers: 1
 contributors: 5
 recentReleases: 10
 createdAt: "2026-10-28T03:17:03Z"
-lastCommitAt: "2026-12-25T13:55:17Z"
+lastCommitAt: "2026-12-26T17:52:13Z"
 lastReleaseAt: "2026-10-29T02:48:43Z"
 status: "newborn"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine"]
@@ -36,8 +36,6 @@ Run local models (Ollama, vLLM, llama.cpp), cloud APIs, or the Claude, ChatGPT, 
 git clone https://github.com/farena-ai/noetrel && cd noetrel && sudo docker compose up -d
 ```
 
-> **Status:** 9.0.0 — **The Living Personal AI OS** · Unites an Always-On Subconscious loop and Live Glass Brain neural/GPU map, Genesis self-forging sandboxed personal micro-apps with live mutation, a pop-out Desk Presence Window, an interactive Spatial Memory Palace with 1-click Counterfactual Time Machine forking, and Zero-Trust Ed25519 Federated Houses in Living Community → Living OS. [See what changed](#whats-new)
+> **Status:** 9.0.1 — **The Living Personal AI OS + Shared Discord Multi-Speaker Grounding** · Eliminates owner-vs-member mix-ups in shared Discord rooms with distinct mirrored-owner speaker labeling, cross-speaker assistant addressee tags, named partner Speaker Grounding and exact speaker names in room summaries — building on Noetrel 9.0's Live Glass Brain, Genesis Sandboxed Apps, Desk Presence Window, Spatial Memory Palace and Ed25519 Federated Houses. [See what changed](#whats-new)
 >
-> See the [latest release](https://github.com/farena-ai/noetrel/releases/latest) for available installers and signing details. [Android](https://play.google.com/store/apps/details?id=com.backstagecoding.sara) · [iPhone](https://github.com/farena-ai/noetrel/blob/HEAD/docs/PHONE.md).
-
----
+> See the [latest release](https://github.com/farena-ai/noetrel/releases/latest) for available installers and signing details.

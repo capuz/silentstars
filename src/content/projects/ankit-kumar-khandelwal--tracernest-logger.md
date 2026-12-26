@@ -7,7 +7,7 @@ url: "https://github.com/ankit-kumar-khandelwal/tracernest-logger"
 homepage: "https://tracernest.info"
 language: "TypeScript"
 languages: ["TypeScript", "HTML"]
-languagePcts: [50, 35]
+languagePcts: [49, 36]
 topics: ["backend", "dashboard", "debugging", "developer-tools", "express", "logging", "monitoring", "nodejs", "observability", "open-source"]
 stars: 17
 forks: 1

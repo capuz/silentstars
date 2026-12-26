@@ -12,15 +12,15 @@ forks: 0
 openIssues: 1
 closedIssues: 9
 watchers: 1
-contributors: 5
-recentReleases: 2
+contributors: 6
+recentReleases: 4
 createdAt: "2024-08-31T20:29:49Z"
-lastCommitAt: "2026-12-26T07:46:35Z"
-lastReleaseAt: "2026-12-21T09:13:29Z"
+lastCommitAt: "2026-12-26T16:02:48Z"
+lastReleaseAt: "2026-12-26T16:07:34Z"
 status: "thriving"
 tags: []
-healthScore: 97
-undervaluedScore: 83
+healthScore: 98
+undervaluedScore: 86
 maintainers: ["aussedatlo-bot", "aussedatlo", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/5c56795096c3d2c7b57c16f0c391a56ec8a54b9004d0992d96bf6dabca395b30/aussedatlo/banalize"
 postedAt: "2026-09-13T08:33:41.998Z"

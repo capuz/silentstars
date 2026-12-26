@@ -22,7 +22,7 @@ lastReleaseAt: "2026-04-08T20:44:43Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 100
-undervaluedScore: 52
+undervaluedScore: 53
 maintainers: ["Hugo0"]
 openGraphImageUrl: "https://opengraph.githubassets.com/bb625dc691b8afd0d035c7a8813f00e80994db4007f284418de18aa47d14c015/Hugo0/voiceio"
 discussionCount: 1

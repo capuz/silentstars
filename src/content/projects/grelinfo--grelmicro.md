@@ -14,13 +14,13 @@ forks: 3
 openIssues: 65
 closedIssues: 436
 watchers: 1
-contributors: 2
+contributors: 3
 recentReleases: 0
 createdAt: "2024-10-21T04:31:31Z"
-lastCommitAt: "2026-12-26T09:17:02Z"
+lastCommitAt: "2026-12-26T20:01:17Z"
 lastReleaseAt: "2026-03-17T16:38:57Z"
 status: "thriving"
-tags: ["solo_builder", "needs_contributors", "hidden_gem", "under_pressure"]
+tags: ["solo_builder", "needs_contributors", "hidden_gem"]
 healthScore: 96
 undervaluedScore: 91
 maintainers: ["grelinfo", "dependabot[bot]", "pre-commit-ci[bot]"]

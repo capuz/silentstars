@@ -10,17 +10,17 @@ languagePcts: [73, 23]
 topics: ["compiler", "simulation", "simulator", "systemverilog", "verilog", "eda", "hdl", "llvm", "verification"]
 stars: 8
 forks: 1
-openIssues: 553
-closedIssues: 430
+openIssues: 552
+closedIssues: 437
 watchers: 1
 contributors: 4
 recentReleases: 0
 createdAt: "2025-04-22T05:42:03Z"
-lastCommitAt: "2026-12-26T10:50:27Z"
+lastCommitAt: "2026-12-26T19:43:54Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 89
-undervaluedScore: 67
+undervaluedScore: 68
 maintainers: ["hankhsu1996"]
 openGraphImageUrl: "https://opengraph.githubassets.com/bd4be5908c77615d7ee36b1adcff652db2a0727754ecbe437cd3ccdac29ed291/hankhsu1996/lyra"
 discussionCount: 0

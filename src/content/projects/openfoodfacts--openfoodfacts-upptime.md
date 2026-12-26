@@ -12,17 +12,17 @@ topics: ["status-page", "upptime", "uptime-monitor", "openfoodfacts"]
 stars: 13
 forks: 4
 openIssues: 3
-closedIssues: 15058
+closedIssues: 15069
 watchers: 1
 contributors: 13
 recentReleases: 0
 createdAt: "2023-01-20T07:38:09Z"
-lastCommitAt: "2026-12-26T10:32:25Z"
+lastCommitAt: "2026-12-26T19:32:12Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "funded"]
-healthScore: 98
+healthScore: 100
 undervaluedScore: 77
-maintainers: ["upptime-bot"]
+maintainers: ["upptime-bot", "teolemon"]
 openGraphImageUrl: "https://opengraph.githubassets.com/204db8f528e4102b8eb18954ac32f265b2f3048f88c84a1814dc35b3c585b076/openfoodfacts/openfoodfacts-upptime"
 fundingLinks: ["GITHUB:https://github.com/openfoodfacts", "OPEN_COLLECTIVE:https://opencollective.com/openfoodfacts-server", "CUSTOM:https://donate.openfoodfacts.org"]
 postedAt: "2026-07-03T12:38:00.517Z"

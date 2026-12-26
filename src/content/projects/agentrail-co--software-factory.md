@@ -9,9 +9,9 @@ language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [97]
 topics: ["ai-agents", "claude-code", "codex", "coding-agent", "developer-tools", "devsecops", "local-first", "mcp", "multi-agent", "self-hosted"]
-stars: 142
+stars: 144
 forks: 50
-openIssues: 41
+openIssues: 43
 closedIssues: 86
 watchers: 0
 contributors: 33

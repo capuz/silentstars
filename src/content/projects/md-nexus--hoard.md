@@ -20,7 +20,7 @@ lastCommitAt: "2026-12-24T02:33:20Z"
 lastReleaseAt: "2026-12-24T02:34:51Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 66
+healthScore: 65
 undervaluedScore: 20
 maintainers: ["Md-nexus"]
 openGraphImageUrl: "https://opengraph.githubassets.com/61f690b0f5f3a331b7a0af67d3d009661a816168d0e3fb989a21787659eff1ea/Md-nexus/Hoard"

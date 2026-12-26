@@ -7,7 +7,7 @@ url: "https://github.com/Shik3i/KoalaSync"
 homepage: "https://sync.koalastuff.net"
 language: "JavaScript"
 languages: ["JavaScript", "HTML"]
-languagePcts: [67, 21]
+languagePcts: [69, 23]
 topics: ["chrome-extension", "video-sync", "privacy-first", "socket-io", "video-synchronization", "watch-party", "websocket", "emby", "firefox-addon", "jellyfin"]
 stars: 107
 forks: 9
@@ -17,7 +17,7 @@ watchers: 1
 contributors: 5
 recentReleases: 0
 createdAt: "2026-04-21T04:12:57Z"
-lastCommitAt: "2026-12-24T11:00:32Z"
+lastCommitAt: "2026-12-26T16:52:13Z"
 lastReleaseAt: "2026-04-25T14:52:24Z"
 status: "thriving"
 tags: ["funded"]

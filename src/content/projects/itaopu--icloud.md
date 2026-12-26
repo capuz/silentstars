@@ -20,7 +20,7 @@ createdAt: "2024-03-29T03:05:27Z"
 lastCommitAt: "2026-12-26T06:19:01Z"
 status: "thriving"
 tags: []
-healthScore: 80
+healthScore: 79
 undervaluedScore: 70
 maintainers: ["github-actions[bot]", "iTaoPu"]
 openGraphImageUrl: "https://opengraph.githubassets.com/a5413a4ebe0ea5222a5417fe0e2c247f36f7636e15f59ec29d6bab87a065f5ac/iTaoPu/iCloud"

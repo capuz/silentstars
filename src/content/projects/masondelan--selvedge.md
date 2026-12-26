@@ -11,8 +11,8 @@ languagePcts: [99]
 topics: ["agent-memory", "agent-trace", "ai-agent-reasoning", "ai-agents", "ai-code-provenance", "ai-codebase-memory", "ai-coding", "codebase-change-tracking", "decision-memory", "developer-tools"]
 stars: 30
 forks: 3
-openIssues: 4
-closedIssues: 11
+openIssues: 3
+closedIssues: 12
 watchers: 0
 contributors: 4
 recentReleases: 0
@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-26T01:42:10Z"
 lastReleaseAt: "2026-06-17T03:54:28Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem"]
-healthScore: 90
+healthScore: 91
 undervaluedScore: 48
 maintainers: ["masondelan", "dependabot[bot]", "maintainer"]
 openGraphImageUrl: "https://opengraph.githubassets.com/15c2c17fa61b6273a5f8ef7516764ccb61fb0d15a6713f9307a825b084a2473c/masondelan/selvedge"

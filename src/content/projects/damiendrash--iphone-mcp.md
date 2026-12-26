@@ -11,20 +11,20 @@ languagePcts: [99]
 topics: ["ai-agents", "automation", "claude-code", "codex", "ios", "iphone", "mcp", "mcp-server", "model-context-protocol", "webdriveragent"]
 stars: 7
 forks: 2
-openIssues: 4
-closedIssues: 1
+openIssues: 2
+closedIssues: 3
 watchers: 0
-contributors: 3
+contributors: 4
 recentReleases: 10
 createdAt: "2026-11-19T00:22:09Z"
-lastCommitAt: "2026-12-26T12:01:22Z"
+lastCommitAt: "2026-12-26T14:26:07Z"
 lastReleaseAt: "2026-12-01T01:22:09Z"
 status: "newborn"
 tags: ["needs_contributors", "hidden_gem", "funded", "release_machine"]
-healthScore: 79
-undervaluedScore: 57
-maintainers: ["DamienDrash", "dependabot[bot]", "Daytonrad"]
-openGraphImageUrl: "https://opengraph.githubassets.com/4905084738a778928233c6904c740dc31913d9df9a40a09f78e414a7968fba8f/DamienDrash/iphone-mcp"
+healthScore: 90
+undervaluedScore: 63
+maintainers: ["DamienDrash", "dependabot[bot]", "UKIbash"]
+openGraphImageUrl: "https://opengraph.githubassets.com/5136ac2de7996760bbe3da2f68f10a0c8cb42fe7d9e38cd1fcbcc6bee976abe7/DamienDrash/iphone-mcp"
 fundingLinks: ["GITHUB:https://github.com/DamienDrash"]
 promoted: true
 postedAt: "2026-12-23T01:24:29.855Z"

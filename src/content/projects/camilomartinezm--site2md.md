@@ -12,18 +12,18 @@ stars: 6
 forks: 1
 openIssues: 0
 closedIssues: 61
-watchers: 0
+watchers: 1
 contributors: 2
 recentReleases: 7
 createdAt: "2025-12-11T00:46:52Z"
-lastCommitAt: "2026-11-11T14:58:54Z"
+lastCommitAt: "2026-12-26T19:45:47Z"
 lastReleaseAt: "2026-11-09T15:30:45Z"
-status: "quiet"
+status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 82
-undervaluedScore: 88
+healthScore: 96
+undervaluedScore: 86
 maintainers: ["CamiloMartinezM"]
-openGraphImageUrl: "https://opengraph.githubassets.com/e24725a2878c3625ebf086512b3f0a36e1b5d8e7f8ce89e0f03829a40c71d2a3/CamiloMartinezM/site2md"
+openGraphImageUrl: "https://opengraph.githubassets.com/c6375e202c945785dfd617614f1ac669e8ae856046564dadc3784fc1fc179550/CamiloMartinezM/site2md"
 postedAt: "2026-11-11T11:30:46.402Z"
 ---
 
@@ -33,12 +33,14 @@ postedAt: "2026-11-11T11:30:46.402Z"
 
 *Convert a local HTML tree or bounded remote web content into a Markdown document for LLM ingestion, offline reading, or archiving.*
 
-*Install size and time to extract the 250 countries from a local copy of [Scrape This Site's countries page](https://www.scrapethissite.com/pages/simple/) as JSON, for each tool as its project ships it, without a browser. [Details](https://github.com/CamiloMartinezM/site2md/blob/HEAD/BENCHMARKS.md).*
+*Install size and time to extract the 250 countries from a local copy of [Scrape This Site's countries page](https://www.scrapethissite.com/pages/simple/) as JSON, for each tool as its project ships it, without a browser. [Details](https://github.com/CamiloMartinezM/site2md/blob/HEAD/BENCHMARKS.md#results "Windows 11 benchmark with the site2md v0.6.0 executable").*
 
 [Installation](#-installation) • [Features](#-features) • [Usage](#-usage) • [Remote modes](#choose-a-remote-mode) • [Examples](#-examples) • [Benchmarks](#-benchmarks)
 
+See how the GitHub repo [movie2subs](https://github.com/CamiloMartinezM/movie2subs) uses site2md to [read movie listings](#how-the-github-repo-movie2subs-uses-site2md).
+
 ## 📦 Installation
 
-### Standalone Executable (Windows/Linux) 🚀
+### Python package
 
-The executable starts faster than a Python environment and needs neither Python nor pip. It is a second download next to the package, which stays the default install. Download the archive for your system from the [latest release](https://github.com/CamiloMartinezM/site2md/releases/latest). `<version>` below is the release's version, such as `0.7.0`.
+Activate a **Python 3.10+** virtual environment and install the [v0.8.0 release](https://github.com/CamiloMartinezM/site2md/releases/tag/v0.8.0) from GitHub.
