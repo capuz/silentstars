@@ -210,5 +210,9 @@
   {
     "repo": "1atex/svoi",
     "until": "2027-01-25"
+  },
+  {
+    "repo": "mokksy/mokksy",
+    "until": "2027-01-25"
   }
 ]
