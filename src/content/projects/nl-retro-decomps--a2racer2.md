@@ -1,0 +1,46 @@
+---
+repo: "NL-Retro-Decomps/a2racer2"
+name: "a2racer2"
+description: "Matching decompilation of A2 Racer II (Davilex, 1998, Windows), with a port to Linux and the browser. Needs your own copy of the game."
+readmeQualityOk: true
+url: "https://github.com/NL-Retro-Decomps/a2racer2"
+homepage: "https://nl-retro-decomps.github.io/a2racer2/"
+language: "C++"
+languages: ["C++", "C"]
+languagePcts: [53, 36]
+topics: ["c", "emscripten", "game-port", "opengl", "racing-game", "retro-gaming", "reverse-engineering", "sdl2", "webassembly", "davilex"]
+stars: 12
+forks: 2
+openIssues: 0
+closedIssues: 1
+watchers: 0
+contributors: 2
+recentReleases: 0
+createdAt: "2026-10-22T19:14:36Z"
+lastCommitAt: "2026-12-26T20:46:57Z"
+status: "thriving"
+tags: ["solo_builder", "hidden_gem"]
+healthScore: 100
+undervaluedScore: 55
+maintainers: ["berobloom"]
+openGraphImageUrl: "https://opengraph.githubassets.com/3a72b265fbe169a8db0240db78f9843ba130860d85156d1288f637665d479aa6/NL-Retro-Decomps/a2racer2"
+---
+
+# A2 Racer II
+
+| Matching | Port | Progress |
+|---|---|---|
+| 1613 of 1662 functions (97.1%) of the race program | [Play in the browser](https://a2racer2.beroports.nl/) | [All functions](https://nl-retro-decomps.github.io/a2racer2/progress/SPELPROGRESS.HTML) |
+
+**The game is not included.** You need your own copy of A2 Racer II. Nothing here changes or redistributes the original files.
+
+A study of the 1998 Windows racing game **A2 Racer II** (Davilex; the Dutch release, v1.01): its race program in C++, rebuilt to the same
+bytes, and a port in C that plays the whole game on Linux and in the browser.
+
+The matching half rebuilds the C++ of `spel.dat`, the renamed race program, function by function. The research notes say how the original
+works, from its binaries and from running it under Wine.
+
+The port is a new engine in C (SDL2, OpenGL) that reads the original game data unchanged. It has the intro video, the menu, the races, the
+results and the ending. The same sources build for the web with Emscripten.
+
+All of these are the port, on the first stage, Amsterdam - Den Haag.

@@ -10,7 +10,7 @@ languages: ["Rust"]
 languagePcts: [83]
 stars: 5
 forks: 1
-openIssues: 1489
+openIssues: 1493
 closedIssues: 3899
 watchers: 0
 contributors: 3

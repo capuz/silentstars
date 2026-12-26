@@ -1,0 +1,38 @@
+---
+repo: "flopsy2iqq/ac-dlssg"
+name: "ac-dlssg"
+description: "NVIDIA DLSS Frame Generation 2X/3X/4X for Assetto Corsa + CSP. RTX 20/30/40/50."
+readmeQualityOk: true
+url: "https://github.com/flopsy2iqq/ac-dlssg"
+language: "C++"
+languages: ["C++", "PowerShell"]
+languagePcts: [70, 26]
+stars: 25
+forks: 3
+openIssues: 3
+closedIssues: 9
+watchers: 1
+contributors: 2
+recentReleases: 5
+createdAt: "2026-09-28T03:31:11Z"
+lastCommitAt: "2026-12-26T20:46:14Z"
+lastReleaseAt: "2026-11-26T00:50:40Z"
+status: "thriving"
+tags: ["solo_builder", "hidden_gem", "funded", "release_machine"]
+healthScore: 82
+undervaluedScore: 47
+maintainers: ["flopsy2iqq"]
+openGraphImageUrl: "https://repository-images.githubusercontent.com/1391711152/fd73ff95-e0f8-4cdc-9c39-bdef441ac3a9"
+fundingLinks: ["KO_FI:https://ko-fi.com/flopsy2iq", "PATREON:https://patreon.com/flopsy2iq"]
+---
+
+NVIDIA DLSS Frame Generation (DLSS-G 2X, 3X and 4X) for **Assetto Corsa** with **Custom Shaders Patch**.
+
+**Version 1.3.1. Frame generation works in game.** On the test PC the frame rate doubles with no ghosting and no blur. The pictures are in [Screenshots](#screenshots).
+
+Assetto Corsa renders with DirectX 11. DLSS Frame Generation runs only on DirectX 12 and Vulkan, through NVIDIA Streamline. ac-dlssg connects the two:
+
+- The game keeps rendering in DirectX 11.
+- Each finished frame is presented through a DirectX 12 swap chain created with Streamline, and DLSS-G inserts a generated frame between every two real ones.
+- Depth and motion vectors come from the DLSS upscaling pass that CSP already runs.
+- The camera comes from a small CSP Lua app that the installer adds.

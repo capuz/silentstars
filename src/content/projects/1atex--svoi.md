@@ -28,6 +28,7 @@ undervaluedScore: 63
 maintainers: ["noon05", "1atex"]
 openGraphImageUrl: "https://opengraph.githubassets.com/b051dc6df0478fb25baf519abd1c3acf00059fede8b28dadca44d596edf1afe0/1atex/svoi"
 promoted: true
+postedAt: "2026-12-26T20:48:43.251Z"
 ---
 
 Windows, Android, Linux, macOS and iOS. A subscription of your own is required to connect.

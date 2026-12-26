@@ -7,7 +7,7 @@ url: "https://github.com/DamienDrash/ferris-idea"
 homepage: "https://damiendrash.github.io/ferris-idea/"
 language: "Rust"
 languages: ["Rust"]
-languagePcts: [97]
+languagePcts: [96]
 topics: ["ai-agents", "code-editor", "database-tools", "developer-tools", "ide", "mcp", "rust", "sql", "llm", "stable"]
 stars: 95
 forks: 8

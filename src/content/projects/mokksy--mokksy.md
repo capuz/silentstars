@@ -28,6 +28,7 @@ openGraphImageUrl: "https://repository-images.githubusercontent.com/924583734/c3
 fundingLinks: ["GITHUB:https://github.com/kpavlov", "BUY_ME_A_COFFEE:https://buymeacoffee.com/mailsk"]
 discussionCount: 37
 promoted: true
+postedAt: "2026-12-26T20:48:48.429Z"
 ---
 
 # Mokksy: mock server for LLM, agent and HTTP API tests
