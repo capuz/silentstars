@@ -4016,5 +4016,17 @@
       }
     },
     "communityPick": true
+  },
+  {
+    "repo": "tachyonmcp/tachyon",
+    "slug": "tachyonmcp--tachyon",
+    "postedAt": "2026-12-26T20:57:35.778Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5lyse3klu2m",
+        "postedAt": "2026-12-26T20:57:35.778Z"
+      }
+    },
+    "communityPick": true
   }
 ]
