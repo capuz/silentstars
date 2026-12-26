@@ -214,5 +214,9 @@
   {
     "repo": "mokksy/mokksy",
     "until": "2027-01-25"
+  },
+  {
+    "repo": "tachyonmcp/tachyon",
+    "until": "2027-01-25"
   }
 ]
