@@ -218,5 +218,9 @@
   {
     "repo": "tachyonmcp/tachyon",
     "until": "2027-01-25"
+  },
+  {
+    "repo": "kpavlov/spec17",
+    "until": "2027-01-25"
   }
 ]
