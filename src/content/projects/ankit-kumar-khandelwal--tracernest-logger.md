@@ -9,7 +9,7 @@ language: "TypeScript"
 languages: ["TypeScript", "HTML"]
 languagePcts: [49, 36]
 topics: ["backend", "dashboard", "debugging", "developer-tools", "express", "logging", "monitoring", "nodejs", "observability", "open-source"]
-stars: 17
+stars: 16
 forks: 1
 openIssues: 0
 closedIssues: 9

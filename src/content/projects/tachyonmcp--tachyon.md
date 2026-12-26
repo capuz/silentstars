@@ -27,6 +27,7 @@ maintainers: ["renovate[bot]", "kpavlov", "seregamorph"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1270386613/08d29278-7e81-4a1e-9362-17197246830f"
 discussionCount: 6
 promoted: true
+postedAt: "2026-12-26T20:57:35.778Z"
 ---
 
 <img

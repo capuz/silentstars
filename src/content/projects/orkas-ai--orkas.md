@@ -17,13 +17,13 @@ watchers: 98
 contributors: 21
 recentReleases: 0
 createdAt: "2026-04-29T12:19:08Z"
-lastCommitAt: "2026-12-26T07:08:07Z"
+lastCommitAt: "2026-12-26T22:35:53Z"
 lastReleaseAt: "2026-07-09T13:38:36Z"
 status: "thriving"
 tags: []
-healthScore: 86
+healthScore: 87
 undervaluedScore: 18
-maintainers: ["vaintwyt", "VarIntCheck", "BlueSkyID666"]
+maintainers: ["vaintwyt", "CloudTianTian", "IgnoreMeBut"]
 openGraphImageUrl: "https://opengraph.githubassets.com/9a336f1b7146637a802dc2d4de8d76bca958e97674b72a5dff1a4c7a1b814075/Orkas-AI/Orkas"
 postedAt: "2026-10-21T21:20:39.948Z"
 ---

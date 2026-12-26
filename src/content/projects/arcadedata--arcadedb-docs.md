@@ -15,9 +15,9 @@ watchers: 4
 contributors: 33
 recentReleases: 0
 createdAt: "2021-07-06T16:18:56Z"
-lastCommitAt: "2026-12-26T18:13:34Z"
+lastCommitAt: "2026-12-26T22:13:21Z"
 status: "thriving"
-tags: ["solo_builder", "hidden_gem", "legacy_hero", "fork_magnet"]
+tags: ["hidden_gem", "legacy_hero", "fork_magnet"]
 healthScore: 97
 undervaluedScore: 82
 maintainers: ["lvca", "github-actions[bot]", "robfrank"]

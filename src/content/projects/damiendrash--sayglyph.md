@@ -4,7 +4,7 @@ name: "sayglyph"
 description: "Free, local dictation for macOS, Windows and Linux: hold a key, speak, release – clean text in any app. Whisper and a local LLM on your device. No cloud, no account, no telemetry."
 readmeQualityOk: true
 url: "https://github.com/DamienDrash/sayglyph"
-homepage: "https://github.com/DamienDrash/sayglyph#readme"
+homepage: "https://damiendrash.github.io/sayglyph/"
 language: "Rust"
 languages: ["Rust"]
 languagePcts: [64]
@@ -17,14 +17,14 @@ watchers: 0
 contributors: 2
 recentReleases: 4
 createdAt: "2026-12-02T14:06:16Z"
-lastCommitAt: "2026-12-26T16:14:25Z"
+lastCommitAt: "2026-12-26T23:17:58Z"
 lastReleaseAt: "2026-12-07T03:37:36Z"
 status: "thriving"
 tags: ["solo_builder"]
-healthScore: 83
+healthScore: 84
 undervaluedScore: 53
 maintainers: ["DamienDrash"]
-openGraphImageUrl: "https://opengraph.githubassets.com/b441431e0206900c9117ecb2946a3881d86b31e5616e628c7c4cc5a0a7344cae/DamienDrash/sayglyph"
+openGraphImageUrl: "https://opengraph.githubassets.com/39fc6be74fb95919245f50b1d43d98ce0dad5a34fcaf19fa11a7717199f9915c/DamienDrash/sayglyph"
 discussionCount: 0
 promoted: true
 postedAt: "2026-12-23T01:24:24.016Z"

@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-26T13:12:57Z"
 lastReleaseAt: "2026-07-06T22:37:18Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "fork_magnet"]
-healthScore: 62
+healthScore: 61
 undervaluedScore: 51
 maintainers: ["physicalaff", "Slayerp1", "codex"]
 openGraphImageUrl: "https://opengraph.githubassets.com/69da7d47a14bd7be881840a4b1600f58a598e773d396b2f2483f1285d1d2da1e/physicalaff/Knight-Chess-Helper"

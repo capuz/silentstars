@@ -7,7 +7,7 @@ url: "https://github.com/hlangdev/hv-lang"
 homepage: "https://h-lang.dev/hv/"
 language: "C"
 languages: ["C", "Shell"]
-languagePcts: [57, 40]
+languagePcts: [55, 39]
 topics: ["capsicum", "landlock", "programming-language", "sandbox", "seccomp", "security", "h-lang", "ai", "freebsd", "linux"]
 stars: 1
 forks: 0
@@ -15,14 +15,14 @@ openIssues: 0
 closedIssues: 0
 watchers: 0
 contributors: 1
-recentReleases: 5
+recentReleases: 6
 createdAt: "2026-12-22T00:02:37Z"
-lastCommitAt: "2026-12-26T04:42:51Z"
-lastReleaseAt: "2026-12-25T20:51:31Z"
+lastCommitAt: "2026-12-26T22:50:31Z"
+lastReleaseAt: "2026-12-26T23:24:52Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 80
-undervaluedScore: 54
+undervaluedScore: 55
 maintainers: ["buntatoes"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1506350615/124324cc-265d-4bce-99d9-0b101d7caf0a"
 discussionCount: 1

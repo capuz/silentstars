@@ -17,15 +17,15 @@ watchers: 24
 contributors: 25
 recentReleases: 0
 createdAt: "2026-05-02T06:07:29Z"
-lastCommitAt: "2026-12-24T19:58:25Z"
+lastCommitAt: "2026-12-26T23:16:37Z"
 lastReleaseAt: "2026-06-24T19:23:03Z"
 status: "thriving"
 tags: ["needs_contributors"]
-healthScore: 97
+healthScore: 98
 undervaluedScore: 34
 maintainers: ["rajudandigam", "github-actions[bot]", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/923fbbb6fe64297b4f34510062dcbcd3d29cabf06bcfff8daaa219f5c75b90fe/rajudandigam/agent-inspect"
-discussionCount: 5
+discussionCount: 6
 promoted: true
 postedAt: "2026-12-16T02:22:02.125Z"
 ---

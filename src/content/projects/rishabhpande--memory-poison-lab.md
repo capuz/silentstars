@@ -9,7 +9,7 @@ language: "Python"
 languages: ["Python"]
 languagePcts: [100]
 topics: ["agent-memory", "ai-agents", "llm-security", "red-teaming"]
-stars: 1
+stars: 2
 forks: 1
 openIssues: 3
 closedIssues: 0
@@ -20,10 +20,10 @@ createdAt: "2026-10-31T13:21:57Z"
 lastCommitAt: "2026-11-14T15:17:29Z"
 status: "quiet"
 tags: ["solo_builder", "needs_contributors", "hidden_gem"]
-healthScore: 60
-undervaluedScore: 50
+healthScore: 59
+undervaluedScore: 39
 maintainers: ["RishabhPande"]
-openGraphImageUrl: "https://opengraph.githubassets.com/c6a376c85cbfbef02c7b21af275c7414d9121babeb4173f40464bf97a907d126/RishabhPande/memory-poison-lab"
+openGraphImageUrl: "https://opengraph.githubassets.com/15fa003cf35df08e4c61a561e1caca5f27dede5c962921bcecce3c1e3f8a02d4/RishabhPande/memory-poison-lab"
 postedAt: "2026-11-07T22:58:48.052Z"
 ---
 

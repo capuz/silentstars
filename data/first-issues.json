@@ -1,6 +1,58 @@
 {
-  "collectedAt": "2026-12-26T20:51:48.678Z",
+  "collectedAt": "2026-12-26T23:49:36.919Z",
   "projects": [
+    {
+      "repo": "Posnic/POS",
+      "slug": "posnic--pos",
+      "lastCommitAt": "2026-12-26T23:36:48Z",
+      "signals": {
+        "outsidePRsMerged": 30,
+        "outsidePRsCapped": true
+      },
+      "goodFirstIssueCount": 176,
+      "issues": [
+        {
+          "number": 433,
+          "title": "Delhivery connector: research shipment tracking boundary",
+          "url": "https://github.com/Posnic/POS/issues/433",
+          "kind": "good first issue",
+          "createdAt": "2026-09-02T03:02:08Z",
+          "comments": 2
+        },
+        {
+          "number": 434,
+          "title": "SMS connector: document provider abstraction boundary",
+          "url": "https://github.com/Posnic/POS/issues/434",
+          "kind": "good first issue",
+          "createdAt": "2026-09-02T03:02:09Z",
+          "comments": 2
+        },
+        {
+          "number": 446,
+          "title": "One translation key labels both a Customer heading and an Add button",
+          "url": "https://github.com/Posnic/POS/issues/446",
+          "kind": "good first issue",
+          "createdAt": "2026-09-02T05:34:22Z",
+          "comments": 6
+        },
+        {
+          "number": 405,
+          "title": "Marketplace: add publisher contact verification fixture",
+          "url": "https://github.com/Posnic/POS/issues/405",
+          "kind": "good first issue",
+          "createdAt": "2026-09-02T03:00:41Z",
+          "comments": 2
+        },
+        {
+          "number": 314,
+          "title": "osCommerce connector: add manual CSV order handoff smoke test",
+          "url": "https://github.com/Posnic/POS/issues/314",
+          "kind": "good first issue",
+          "createdAt": "2026-09-02T00:30:43Z",
+          "comments": 2
+        }
+      ]
+    },
     {
       "repo": "sTUNTOW/openhalal",
       "slug": "stuntow--openhalal",
@@ -55,6 +107,58 @@
       ]
     },
     {
+      "repo": "apache/hudi-rs",
+      "slug": "apache--hudi-rs",
+      "lastCommitAt": "2026-12-26T23:42:14Z",
+      "signals": {
+        "outsidePRsMerged": 30,
+        "outsidePRsCapped": true
+      },
+      "goodFirstIssueCount": 15,
+      "issues": [
+        {
+          "number": 1631,
+          "title": "Test the production batch compaction of the merge map directly",
+          "url": "https://github.com/apache/hudi-rs/issues/1631",
+          "kind": "good first issue",
+          "createdAt": "2026-12-26T07:37:58Z",
+          "comments": 3
+        },
+        {
+          "number": 270,
+          "title": "Improve integration test CI time",
+          "url": "https://github.com/apache/hudi-rs/issues/270",
+          "kind": "good first issue",
+          "createdAt": "2025-01-28T05:08:08Z",
+          "comments": 4
+        },
+        {
+          "number": 1464,
+          "title": "Honor ordering fields on tables without meta fields",
+          "url": "https://github.com/apache/hudi-rs/issues/1464",
+          "kind": "help wanted",
+          "createdAt": "2026-12-25T01:30:20Z",
+          "comments": 2
+        },
+        {
+          "number": 1470,
+          "title": "Timestamp key generator with no output timezone prunes partitions that hold matching rows",
+          "url": "https://github.com/apache/hudi-rs/issues/1470",
+          "kind": "help wanted",
+          "createdAt": "2026-12-25T05:37:41Z",
+          "comments": 1
+        },
+        {
+          "number": 1474,
+          "title": "Eager FileGroupReader read with an end bound drops rows that the stream read keeps",
+          "url": "https://github.com/apache/hudi-rs/issues/1474",
+          "kind": "help wanted",
+          "createdAt": "2026-12-25T05:37:48Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
       "repo": "Code-Society-Lab/matrixpy",
       "slug": "code-society-lab--matrixpy",
       "lastCommitAt": "2026-12-24T19:10:59Z",
@@ -103,6 +207,50 @@
           "url": "https://github.com/Code-Society-Lab/matrixpy/issues/96",
           "kind": "good first issue",
           "createdAt": "2026-07-04T07:51:29Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "skudra-go/ant",
+      "slug": "skudra-go--ant",
+      "lastCommitAt": "2026-12-26T23:45:40Z",
+      "signals": {
+        "outsidePRsMerged": 30,
+        "outsidePRsCapped": true
+      },
+      "goodFirstIssueCount": 7,
+      "issues": [
+        {
+          "number": 794,
+          "title": "migrate reset wipes the database before it reads the migrations, so a bad file leaves it empty",
+          "url": "https://github.com/skudra-go/ant/issues/794",
+          "kind": "good first issue",
+          "createdAt": "2026-12-26T23:19:07Z",
+          "comments": 0
+        },
+        {
+          "number": 679,
+          "title": "test: TestBulkConvention fails when two databases run in one process",
+          "url": "https://github.com/skudra-go/ant/issues/679",
+          "kind": "good first issue",
+          "createdAt": "2026-12-23T23:27:18Z",
+          "comments": 1
+        },
+        {
+          "number": 406,
+          "title": "A many-to-many configured on one side fails on the other side's slice, and the error suggests only HasMany",
+          "url": "https://github.com/skudra-go/ant/issues/406",
+          "kind": "good first issue",
+          "createdAt": "2026-12-07T07:09:34Z",
+          "comments": 0
+        },
+        {
+          "number": 381,
+          "title": "Docs: InsertMany's count on MySQL and MariaDB, and DeleteByID running no hooks",
+          "url": "https://github.com/skudra-go/ant/issues/381",
+          "kind": "good first issue",
+          "createdAt": "2026-12-07T00:06:02Z",
           "comments": 0
         }
       ]
@@ -192,9 +340,9 @@
       ]
     },
     {
-      "repo": "starroyhq/agentkib",
-      "slug": "starroyhq--agentkib",
-      "lastCommitAt": "2026-12-26T20:01:49Z",
+      "repo": "ordewell/ordewell",
+      "slug": "ordewell--ordewell",
+      "lastCommitAt": "2026-12-26T23:08:58Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true
@@ -202,32 +350,28 @@
       "goodFirstIssueCount": 1,
       "issues": [
         {
-          "number": 1022,
-          "title": "feat(session-ui): message-level render error boundary with plaintext fallback (phase 1)",
-          "url": "https://github.com/starroyhq/agentkib/issues/1022",
-          "kind": "good first issue",
-          "createdAt": "2026-12-12T18:02:59Z",
+          "number": 149,
+          "title": "Record whether Cursor reports usage over ACP, and the first CLI version with agent acp",
+          "url": "https://github.com/ordewell/ordewell/issues/149",
+          "kind": "help wanted",
+          "createdAt": "2026-11-05T15:29:42Z",
+          "comments": 2
+        },
+        {
+          "number": 148,
+          "title": "Record Qwen Code resuming a session, and replay it in its tests",
+          "url": "https://github.com/ordewell/ordewell/issues/148",
+          "kind": "help wanted",
+          "createdAt": "2026-11-05T15:29:40Z",
+          "comments": 2
+        },
+        {
+          "number": 126,
+          "title": "Support Meta Muse Code as a runner and harness planner",
+          "url": "https://github.com/ordewell/ordewell/issues/126",
+          "kind": "help wanted",
+          "createdAt": "2026-10-28T14:53:06Z",
           "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "velt-lang/velt",
-      "slug": "velt-lang--velt",
-      "lastCommitAt": "2026-12-26T20:18:18Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 52,
-          "title": "Test infra cleanups: fmt gate for goldens, Cranelift release in goldens, flaky timing test, difftest generator",
-          "url": "https://github.com/velt-lang/velt/issues/52",
-          "kind": "good first issue",
-          "createdAt": "2026-10-01T08:54:18Z",
-          "comments": 1
         }
       ]
     },
@@ -249,6 +393,58 @@
           "kind": "help wanted",
           "createdAt": "2026-12-25T16:28:16Z",
           "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "chaoss/CollectOSS",
+      "slug": "chaoss--collectoss",
+      "lastCommitAt": "2026-12-26T22:49:40Z",
+      "signals": {
+        "outsidePRsMerged": 28,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 13,
+      "issues": [
+        {
+          "number": 674,
+          "title": "only run the smoke test CI jobs if something relevant changed",
+          "url": "https://github.com/chaoss/CollectOSS/issues/674",
+          "kind": "good first issue",
+          "createdAt": "2026-12-26T22:35:49Z",
+          "comments": 0
+        },
+        {
+          "number": 593,
+          "title": "add codecov badge to README",
+          "url": "https://github.com/chaoss/CollectOSS/issues/593",
+          "kind": "good first issue",
+          "createdAt": "2026-11-27T23:28:38Z",
+          "comments": 4
+        },
+        {
+          "number": 670,
+          "title": "Separate CLI help docs from function docstrings",
+          "url": "https://github.com/chaoss/CollectOSS/issues/670",
+          "kind": "help wanted",
+          "createdAt": "2026-12-26T17:33:27Z",
+          "comments": 2
+        },
+        {
+          "number": 355,
+          "title": "New data collection: Governance information OWNERS/CODEOWNERS parsing",
+          "url": "https://github.com/chaoss/CollectOSS/issues/355",
+          "kind": "help wanted",
+          "createdAt": "2026-05-29T18:54:30Z",
+          "comments": 7
+        },
+        {
+          "number": 74,
+          "title": "Document unsupported status of CollectOSS on nonstandard Docker (or non-docker) Windows installs (such as docker in WSL)",
+          "url": "https://github.com/chaoss/CollectOSS/issues/74",
+          "kind": "help wanted",
+          "createdAt": "2026-04-30T02:50:52Z",
+          "comments": 3
         }
       ]
     },
@@ -289,6 +485,160 @@
       ]
     },
     {
+      "repo": "SouthHorizons76/EFTForge",
+      "slug": "southhorizons76--eftforge",
+      "lastCommitAt": "2026-12-26T23:41:42Z",
+      "signals": {
+        "outsidePRsMerged": 27,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 60,
+          "title": "TED floor / Prevent overswing: tangent cut removes valid builds, worse build returned as \"optimal\"",
+          "url": "https://github.com/SouthHorizons76/EFTForge/issues/60",
+          "kind": "help wanted",
+          "createdAt": "2026-10-06T04:26:03Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
+      "repo": "drkrillo/good-first-issues",
+      "slug": "drkrillo--good-first-issues",
+      "lastCommitAt": "2026-12-26T23:41:31Z",
+      "signals": {
+        "outsidePRsMerged": 26,
+        "outsidePRsCapped": false,
+        "approxKloc": 2
+      },
+      "goodFirstIssueCount": 4,
+      "issues": [
+        {
+          "number": 230,
+          "title": "[ENHANCEMENT]: Keep filters and sorting in the URL",
+          "url": "https://github.com/drkrillo/good-first-issues/issues/230",
+          "kind": "good first issue",
+          "createdAt": "2026-12-24T13:54:32Z",
+          "comments": 0
+        },
+        {
+          "number": 229,
+          "title": "[ENHANCEMENT]: Show how many issues match and a way to clear the filters",
+          "url": "https://github.com/drkrillo/good-first-issues/issues/229",
+          "kind": "good first issue",
+          "createdAt": "2026-12-24T13:53:43Z",
+          "comments": 0
+        },
+        {
+          "number": 228,
+          "title": "[ENHANCEMENT]: Filter by recent activity",
+          "url": "https://github.com/drkrillo/good-first-issues/issues/228",
+          "kind": "good first issue",
+          "createdAt": "2026-12-24T13:52:30Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "erkamyaman/blood-native",
+      "slug": "erkamyaman--blood-native",
+      "lastCommitAt": "2026-12-26T23:42:43Z",
+      "signals": {
+        "outsidePRsMerged": 24,
+        "outsidePRsCapped": false,
+        "approxKloc": 10
+      },
+      "goodFirstIssueCount": 3,
+      "issues": [
+        {
+          "number": 62,
+          "title": "A checkbox can't say that it is checked",
+          "url": "https://github.com/erkamyaman/blood-native/issues/62",
+          "kind": "good first issue",
+          "createdAt": "2026-12-24T09:42:11Z",
+          "comments": 0
+        },
+        {
+          "number": 58,
+          "title": "Read a saved text without writing JSON, and remove it",
+          "url": "https://github.com/erkamyaman/blood-native/issues/58",
+          "kind": "good first issue",
+          "createdAt": "2026-12-24T09:41:59Z",
+          "comments": 0
+        },
+        {
+          "number": 156,
+          "title": "Keep my place in a list when I save a file",
+          "url": "https://github.com/erkamyaman/blood-native/issues/156",
+          "kind": "help wanted",
+          "createdAt": "2026-12-26T11:43:25Z",
+          "comments": 2
+        },
+        {
+          "number": 48,
+          "title": "Make it work on Windows",
+          "url": "https://github.com/erkamyaman/blood-native/issues/48",
+          "kind": "help wanted",
+          "createdAt": "2026-12-24T09:41:28Z",
+          "comments": 1
+        },
+        {
+          "number": 163,
+          "title": "Let doctor explain why a native package is missing",
+          "url": "https://github.com/erkamyaman/blood-native/issues/163",
+          "kind": "help wanted",
+          "createdAt": "2026-12-26T11:43:51Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
+      "repo": "rattle-foundation/rattle",
+      "slug": "rattle-foundation--rattle",
+      "lastCommitAt": "2026-12-26T23:29:51Z",
+      "signals": {
+        "outsidePRsMerged": 24,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 3,
+      "issues": [
+        {
+          "number": 460,
+          "title": "What 1.0 promises to keep: programs, proofs, contracts and packages",
+          "url": "https://github.com/rattle-foundation/rattle/issues/460",
+          "kind": "help wanted",
+          "createdAt": "2026-12-24T13:29:00Z",
+          "comments": 2
+        },
+        {
+          "number": 141,
+          "title": "The same source gives the same compiler on any machine",
+          "url": "https://github.com/rattle-foundation/rattle/issues/141",
+          "kind": "help wanted",
+          "createdAt": "2026-12-22T19:07:52Z",
+          "comments": 3
+        },
+        {
+          "number": 451,
+          "title": "compiler: a large `include_bytes!` static takes half a second and 160 MB per megabyte",
+          "url": "https://github.com/rattle-foundation/rattle/issues/451",
+          "kind": "help wanted",
+          "createdAt": "2026-12-24T12:05:36Z",
+          "comments": 2
+        },
+        {
+          "number": 215,
+          "title": "rattle lint: the warnings that rustc gives and we don't",
+          "url": "https://github.com/rattle-foundation/rattle/issues/215",
+          "kind": "help wanted",
+          "createdAt": "2026-12-23T01:25:17Z",
+          "comments": 5
+        }
+      ]
+    },
+    {
       "repo": "anubhab7105/Assembly",
       "slug": "anubhab7105--assembly",
       "lastCommitAt": "2026-12-26T14:45:22Z",
@@ -321,71 +671,6 @@
           "kind": "help wanted",
           "createdAt": "2026-12-26T06:06:39Z",
           "comments": 1
-        }
-      ]
-    },
-    {
-      "repo": "mhnuk2007/finsim",
-      "slug": "mhnuk2007--finsim",
-      "lastCommitAt": "2026-12-26T20:44:43Z",
-      "signals": {
-        "outsidePRsMerged": 21,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 372,
-          "title": "fix(web): Honor reduced motion on unresolved payment graphs and traces",
-          "url": "https://github.com/mhnuk2007/finsim/issues/372",
-          "kind": "help wanted",
-          "createdAt": "2026-12-24T10:58:48Z",
-          "comments": 0
-        },
-        {
-          "number": 74,
-          "title": "feat(brand): Design official logo and visual identity for FinSim",
-          "url": "https://github.com/mhnuk2007/finsim/issues/74",
-          "kind": "help wanted",
-          "createdAt": "2026-11-19T10:30:40Z",
-          "comments": 7
-        },
-        {
-          "number": 179,
-          "title": "feat(web): Interactive ATM Partial-Dispense & Cassette Simulation in the Cockpit",
-          "url": "https://github.com/mhnuk2007/finsim/issues/179",
-          "kind": "help wanted",
-          "createdAt": "2026-11-27T18:14:48Z",
-          "comments": 0
-        },
-        {
-          "number": 201,
-          "title": "feat(web): add interactive Scenario Runner (finsim/scenario/v1) and Replay Diff inspector to the Cockpit",
-          "url": "https://github.com/mhnuk2007/finsim/issues/201",
-          "kind": "help wanted",
-          "createdAt": "2026-11-28T12:22:18Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "VirInvictus/opends",
-      "slug": "virinvictus--opends",
-      "lastCommitAt": "2026-12-26T20:46:39Z",
-      "signals": {
-        "outsidePRsMerged": 20,
-        "outsidePRsCapped": false,
-        "approxKloc": 46
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 18,
-          "title": "runtime QA: the beta script fixes + the shipped darkfix rows (gates 0.2.0 final)",
-          "url": "https://github.com/VirInvictus/opends/issues/18",
-          "kind": "help wanted",
-          "createdAt": "2026-11-13T21:28:02Z",
-          "comments": 2
         }
       ]
     },
@@ -446,90 +731,29 @@
       ]
     },
     {
-      "repo": "SenseiIssei/Caruspex",
-      "slug": "senseiissei--caruspex",
-      "lastCommitAt": "2026-12-26T20:44:18Z",
-      "signals": {
-        "outsidePRsMerged": 16,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 331,
-          "title": "Where is the OBD socket in your car?",
-          "url": "https://github.com/SenseiIssei/Caruspex/issues/331",
-          "kind": "good first issue",
-          "createdAt": "2026-12-24T06:25:12Z",
-          "comments": 0
-        },
-        {
-          "number": 332,
-          "title": "Values that only a real car can settle",
-          "url": "https://github.com/SenseiIssei/Caruspex/issues/332",
-          "kind": "help wanted",
-          "createdAt": "2026-12-24T06:25:15Z",
-          "comments": 0
-        },
-        {
-          "number": 330,
-          "title": "Native speakers wanted: read the texts in your language",
-          "url": "https://github.com/SenseiIssei/Caruspex/issues/330",
-          "kind": "help wanted",
-          "createdAt": "2026-12-24T06:25:07Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "muhammademanaftab/pulse",
-      "slug": "muhammademanaftab--pulse",
-      "lastCommitAt": "2026-12-26T20:49:25Z",
+      "repo": "MiohalationM/zteplus",
+      "slug": "miohalationm--zteplus",
+      "lastCommitAt": "2026-12-26T23:44:51Z",
       "signals": {
         "outsidePRsMerged": 15,
-        "outsidePRsCapped": false,
-        "approxKloc": 8
+        "outsidePRsCapped": false
       },
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 56,
-          "title": "Capture sessions from Cursor",
-          "url": "https://github.com/muhammademanaftab/pulse/issues/56",
+          "number": 7,
+          "title": "[适配] 巡天 AX5400 Pro（V1.0.0.10B5.0000）",
+          "url": "https://github.com/MiohalationM/zteplus/issues/7",
           "kind": "help wanted",
-          "createdAt": "2026-11-17T13:38:59Z",
-          "comments": 0
-        },
-        {
-          "number": 55,
-          "title": "Capture sessions from Codex CLI",
-          "url": "https://github.com/muhammademanaftab/pulse/issues/55",
-          "kind": "help wanted",
-          "createdAt": "2026-11-17T13:38:57Z",
-          "comments": 0
-        },
-        {
-          "number": 52,
-          "title": "Session briefing: give Claude a project's open items, decisions and rules when a session starts",
-          "url": "https://github.com/muhammademanaftab/pulse/issues/52",
-          "kind": "help wanted",
-          "createdAt": "2026-11-17T13:38:53Z",
-          "comments": 0
-        },
-        {
-          "number": 45,
-          "title": "Import past Claude Code history into Pulse",
-          "url": "https://github.com/muhammademanaftab/pulse/issues/45",
-          "kind": "help wanted",
-          "createdAt": "2026-11-17T13:10:04Z",
-          "comments": 0
+          "createdAt": "2026-12-24T15:10:57Z",
+          "comments": 3
         }
       ]
     },
     {
       "repo": "rajudandigam/agent-inspect",
       "slug": "rajudandigam--agent-inspect",
-      "lastCommitAt": "2026-12-24T19:58:25Z",
+      "lastCommitAt": "2026-12-26T23:16:37Z",
       "signals": {
         "outsidePRsMerged": 13,
         "outsidePRsCapped": false
@@ -555,55 +779,54 @@
       ]
     },
     {
-      "repo": "vietIT2002/enterprise-admin-ui",
-      "slug": "vietit2002--enterprise-admin-ui",
-      "lastCommitAt": "2026-12-26T20:45:04Z",
+      "repo": "hivecommons/hive",
+      "slug": "hivecommons--hive",
+      "lastCommitAt": "2026-12-26T23:42:01Z",
       "signals": {
         "outsidePRsMerged": 12,
-        "outsidePRsCapped": false,
-        "approxKloc": 24
+        "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 23,
+      "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 173,
-          "title": "Add page numbers to the printed document example",
-          "url": "https://github.com/vietIT2002/enterprise-admin-ui/issues/173",
-          "kind": "good first issue",
-          "createdAt": "2026-12-26T20:16:21Z",
-          "comments": 0
-        },
-        {
-          "number": 166,
-          "title": "Teach --checks and --states the words of the shipped locales",
-          "url": "https://github.com/vietIT2002/enterprise-admin-ui/issues/166",
-          "kind": "good first issue",
-          "createdAt": "2026-12-26T20:14:54Z",
-          "comments": 0
-        },
-        {
-          "number": 163,
-          "title": "Publish a filled-in example DESIGN.md",
-          "url": "https://github.com/vietIT2002/enterprise-admin-ui/issues/163",
-          "kind": "good first issue",
-          "createdAt": "2026-12-26T20:14:38Z",
-          "comments": 0
-        },
-        {
-          "number": 172,
-          "title": "Repeat the blind benchmark with a model from another vendor",
-          "url": "https://github.com/vietIT2002/enterprise-admin-ui/issues/172",
+          "number": 27273,
+          "title": "🐛 A pull request is held as filed for help because of the claim the hive keeps for that same pull request",
+          "url": "https://github.com/hivecommons/hive/issues/27273",
           "kind": "help wanted",
-          "createdAt": "2026-12-26T20:15:27Z",
+          "createdAt": "2026-12-26T23:29:47Z",
+          "comments": 1
+        },
+        {
+          "number": 27274,
+          "title": "🐛 The Activity Monitor asks for a decision while the adjudicator still has the pull request",
+          "url": "https://github.com/hivecommons/hive/issues/27274",
+          "kind": "help wanted",
+          "createdAt": "2026-12-26T23:29:51Z",
           "comments": 0
         },
         {
-          "number": 171,
-          "title": "Add a multi-step form template",
-          "url": "https://github.com/vietIT2002/enterprise-admin-ui/issues/171",
+          "number": 27251,
+          "title": "📝 RFC: Run Quorum in its own pod on Kubernetes spokes that run agents as Jobs",
+          "url": "https://github.com/hivecommons/hive/issues/27251",
           "kind": "help wanted",
-          "createdAt": "2026-12-26T20:15:21Z",
-          "comments": 0
+          "createdAt": "2026-12-26T19:40:31Z",
+          "comments": 2
+        },
+        {
+          "number": 27248,
+          "title": "✨ feat: ship an admission policy that limits what sandbox Jobs the hive service account can create",
+          "url": "https://github.com/hivecommons/hive/issues/27248",
+          "kind": "help wanted",
+          "createdAt": "2026-12-26T19:26:03Z",
+          "comments": 2
+        },
+        {
+          "number": 27113,
+          "title": "✨ feat: add meetings.transcribe_model and meetings.tts_model and pass them to Quorum",
+          "url": "https://github.com/hivecommons/hive/issues/27113",
+          "kind": "help wanted",
+          "createdAt": "2026-12-26T08:17:09Z",
+          "comments": 5
         }
       ]
     },
@@ -660,7 +883,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-26T20:49:11Z",
+      "lastCommitAt": "2026-12-26T23:44:44Z",
       "signals": {
         "outsidePRsMerged": 8,
         "outsidePRsCapped": false
@@ -680,7 +903,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-26T20:49:11Z",
+      "lastCommitAt": "2026-12-26T23:44:44Z",
       "signals": {
         "outsidePRsMerged": 8,
         "outsidePRsCapped": false
@@ -843,107 +1066,6 @@
       ]
     },
     {
-      "repo": "Comunidade-Cafe-Bugado/eventos",
-      "slug": "comunidade-cafe-bugado--eventos",
-      "lastCommitAt": "2026-12-26T20:42:22Z",
-      "signals": {
-        "outsidePRsMerged": 4,
-        "outsidePRsCapped": false,
-        "approxKloc": 11
-      },
-      "goodFirstIssueCount": 4,
-      "issues": [
-        {
-          "number": 458,
-          "title": "test(eventService): remover import inexistente de filterTagsMapByEvents (CodeQL #29)",
-          "url": "https://github.com/Comunidade-Cafe-Bugado/eventos/issues/458",
-          "kind": "good first issue",
-          "createdAt": "2026-12-16T01:19:38Z",
-          "comments": 1
-        },
-        {
-          "number": 441,
-          "title": "logo.png tem 937 KB e é exibido em 104×52",
-          "url": "https://github.com/Comunidade-Cafe-Bugado/eventos/issues/441",
-          "kind": "good first issue",
-          "createdAt": "2026-12-08T00:07:45Z",
-          "comments": 0
-        },
-        {
-          "number": 431,
-          "title": "Adicionar link do Instagram e logo da comunidade onde estão faltando",
-          "url": "https://github.com/Comunidade-Cafe-Bugado/eventos/issues/431",
-          "kind": "good first issue",
-          "createdAt": "2026-12-01T23:41:07Z",
-          "comments": 0
-        },
-        {
-          "number": 394,
-          "title": "Ajustes menores: acessibilidade, cache do service worker e comentários desatualizados",
-          "url": "https://github.com/Comunidade-Cafe-Bugado/eventos/issues/394",
-          "kind": "good first issue",
-          "createdAt": "2026-10-01T13:46:03Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "CryptoHives/Foundation",
-      "slug": "cryptohives--foundation",
-      "lastCommitAt": "2026-12-26T20:47:37Z",
-      "signals": {
-        "outsidePRsMerged": 4,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 280,
-          "title": "[Feature]: Add written-region access to `ArrayPoolBufferWriter<T>`",
-          "url": "https://github.com/CryptoHives/Foundation/issues/280",
-          "kind": "good first issue",
-          "createdAt": "2026-09-01T21:06:24Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "LucasDuys/athren-recall",
-      "slug": "lucasduys--athren-recall",
-      "lastCommitAt": "2026-12-26T20:45:53Z",
-      "signals": {
-        "outsidePRsMerged": 3,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 3,
-      "issues": [
-        {
-          "number": 3,
-          "title": "\"That clip I saw yesterday\" does not find a post on X",
-          "url": "https://github.com/LucasDuys/athren-recall/issues/3",
-          "kind": "good first issue",
-          "createdAt": "2026-12-25T22:13:36Z",
-          "comments": 0
-        },
-        {
-          "number": 2,
-          "title": "Add an agent site or Mac app that is missing",
-          "url": "https://github.com/LucasDuys/athren-recall/issues/2",
-          "kind": "good first issue",
-          "createdAt": "2026-12-25T22:13:35Z",
-          "comments": 0
-        },
-        {
-          "number": 1,
-          "title": "References in Gemini CLI, OpenCode and Aider",
-          "url": "https://github.com/LucasDuys/athren-recall/issues/1",
-          "kind": "good first issue",
-          "createdAt": "2026-12-25T22:13:33Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "grelinfo/grelmicro",
       "slug": "grelinfo--grelmicro",
       "lastCommitAt": "2026-12-26T20:01:17Z",
@@ -967,6 +1089,48 @@
           "url": "https://github.com/grelinfo/grelmicro/issues/756",
           "kind": "help wanted",
           "createdAt": "2026-08-16T14:22:14Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "flxnsee/islet",
+      "slug": "flxnsee--islet",
+      "lastCommitAt": "2026-12-26T23:44:32Z",
+      "signals": {
+        "outsidePRsMerged": 2,
+        "outsidePRsCapped": false,
+        "approxKloc": 43
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 91,
+          "title": "Try Islet on a setup we cannot test",
+          "url": "https://github.com/flxnsee/islet/issues/91",
+          "kind": "help wanted",
+          "createdAt": "2026-12-13T18:32:47Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "GeiserX/CashPilot-android",
+      "slug": "geiserx--cashpilot-android",
+      "lastCommitAt": "2026-12-26T23:44:50Z",
+      "signals": {
+        "outsidePRsMerged": 2,
+        "outsidePRsCapped": false,
+        "approxKloc": 20
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 202,
+          "title": "Android testers wanted: help us get CashPilotClub on Google Play",
+          "url": "https://github.com/GeiserX/CashPilot-android/issues/202",
+          "kind": "help wanted",
+          "createdAt": "2026-12-25T16:11:24Z",
           "comments": 0
         }
       ]
@@ -1022,79 +1186,6 @@
       ]
     },
     {
-      "repo": "fa0311/better-tokuly",
-      "slug": "fa0311--better-tokuly",
-      "lastCommitAt": "2026-12-26T20:34:07Z",
-      "signals": {
-        "outsidePRsMerged": 1,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 120,
-          "title": "migration: Bump, whooからのデータ移行",
-          "url": "https://github.com/fa0311/better-tokuly/issues/120",
-          "kind": "help wanted",
-          "createdAt": "2026-11-25T17:32:58Z",
-          "comments": 6
-        }
-      ]
-    },
-    {
-      "repo": "arhen/pi-blood",
-      "slug": "arhen--pi-blood",
-      "lastCommitAt": "2026-12-26T20:30:04Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false,
-        "approxKloc": 6
-      },
-      "goodFirstIssueCount": 4,
-      "issues": [
-        {
-          "number": 7,
-          "title": "Docs: cross-platform porting guide for new collaborators",
-          "url": "https://github.com/arhen/pi-blood/issues/7",
-          "kind": "good first issue",
-          "createdAt": "2026-12-26T13:36:47Z",
-          "comments": 0
-        },
-        {
-          "number": 5,
-          "title": "Replace POSIX-only FFI symbols with platform abstractions",
-          "url": "https://github.com/arhen/pi-blood/issues/5",
-          "kind": "good first issue",
-          "createdAt": "2026-12-26T13:36:43Z",
-          "comments": 0
-        },
-        {
-          "number": 3,
-          "title": "native/modifiers.c: detect held Shift without CoreGraphics",
-          "url": "https://github.com/arhen/pi-blood/issues/3",
-          "kind": "good first issue",
-          "createdAt": "2026-12-26T13:36:39Z",
-          "comments": 0
-        },
-        {
-          "number": 2,
-          "title": "native/words.c: implement word boundaries on Linux/Windows (ICU)",
-          "url": "https://github.com/arhen/pi-blood/issues/2",
-          "kind": "good first issue",
-          "createdAt": "2026-12-26T13:36:36Z",
-          "comments": 0
-        },
-        {
-          "number": 9,
-          "title": "Branding: finalize the project name and logo",
-          "url": "https://github.com/arhen/pi-blood/issues/9",
-          "kind": "help wanted",
-          "createdAt": "2026-12-26T13:43:26Z",
-          "comments": 1
-        }
-      ]
-    },
-    {
       "repo": "SankarGaneshb/rover-slim",
       "slug": "sankarganeshb--rover-slim",
       "lastCommitAt": "2026-12-07T18:06:39Z",
@@ -1119,58 +1210,6 @@
           "url": "https://github.com/SankarGaneshb/rover-slim/issues/8",
           "kind": "good first issue",
           "createdAt": "2026-11-08T09:56:41Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "fjjjuv/juv",
-      "slug": "fjjjuv--juv",
-      "lastCommitAt": "2026-12-26T20:47:15Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 2,
-      "issues": [
-        {
-          "number": 10,
-          "title": "Polished IDE extension — README, marketplace metadata, icon",
-          "url": "https://github.com/fjjjuv/juv/issues/10",
-          "kind": "good first issue",
-          "createdAt": "2026-12-23T19:30:20Z",
-          "comments": 0
-        },
-        {
-          "number": 8,
-          "title": "Operator protocols — user classes work with +, len(), for, print",
-          "url": "https://github.com/fjjjuv/juv/issues/8",
-          "kind": "good first issue",
-          "createdAt": "2026-12-23T19:30:18Z",
-          "comments": 0
-        },
-        {
-          "number": 9,
-          "title": "Crystal v2 — guarded monomorphic specialization + speculative inlining",
-          "url": "https://github.com/fjjjuv/juv/issues/9",
-          "kind": "help wanted",
-          "createdAt": "2026-12-23T19:30:19Z",
-          "comments": 0
-        },
-        {
-          "number": 7,
-          "title": "enum types + compile-time match exhaustiveness",
-          "url": "https://github.com/fjjjuv/juv/issues/7",
-          "kind": "help wanted",
-          "createdAt": "2026-12-23T19:30:17Z",
-          "comments": 0
-        },
-        {
-          "number": 6,
-          "title": "async/await/gather — generalize concurrency to every function",
-          "url": "https://github.com/fjjjuv/juv/issues/6",
-          "kind": "help wanted",
-          "createdAt": "2026-12-23T19:30:16Z",
           "comments": 0
         }
       ]
@@ -1338,6 +1377,79 @@
       ]
     },
     {
+      "repo": "HopLittleBunny/write-like-me",
+      "slug": "hoplittlebunny--write-like-me",
+      "lastCommitAt": "2026-12-26T23:46:20Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false,
+        "approxKloc": 10
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 8,
+          "title": "Add synthetic non-US English language-variety evaluation cases",
+          "url": "https://github.com/HopLittleBunny/write-like-me/issues/8",
+          "kind": "good first issue",
+          "createdAt": "2026-08-31T09:12:37Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "ambicuity/New-Grad-Jobs",
+      "slug": "ambicuity--new-grad-jobs",
+      "lastCommitAt": "2026-12-26T23:44:15Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 476,
+          "title": "[Feature]: Complete the guides library — non-tech roles and thin sections",
+          "url": "https://github.com/ambicuity/New-Grad-Jobs/issues/476",
+          "kind": "help wanted",
+          "createdAt": "2026-11-24T18:24:33Z",
+          "comments": 1
+        },
+        {
+          "number": 113,
+          "title": "[Beginner]: feat(frontend): replace <select> dropdowns with chip buttons for Country/State filters to match Category/Tier UX",
+          "url": "https://github.com/ambicuity/New-Grad-Jobs/issues/113",
+          "kind": "help wanted",
+          "createdAt": "2026-03-06T17:00:46Z",
+          "comments": 1
+        },
+        {
+          "number": 246,
+          "title": "[Feature]: add backend/frontend location taxonomy contract checks to prevent filter drift",
+          "url": "https://github.com/ambicuity/New-Grad-Jobs/issues/246",
+          "kind": "help wanted",
+          "createdAt": "2026-04-08T15:03:55Z",
+          "comments": 1
+        },
+        {
+          "number": 188,
+          "title": "[Advanced]: make fetch orchestration adapt to live source health instead of static worker counts",
+          "url": "https://github.com/ambicuity/New-Grad-Jobs/issues/188",
+          "kind": "help wanted",
+          "createdAt": "2026-03-14T15:36:33Z",
+          "comments": 2
+        },
+        {
+          "number": 185,
+          "title": "[Intermediate]: summarize HTTP failure classes by source in generated health output",
+          "url": "https://github.com/ambicuity/New-Grad-Jobs/issues/185",
+          "kind": "help wanted",
+          "createdAt": "2026-03-14T15:36:30Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
       "repo": "nattokin/go-backlog",
       "slug": "nattokin--go-backlog",
       "lastCommitAt": "2026-12-26T18:25:58Z",
@@ -1390,90 +1502,9 @@
       ]
     },
     {
-      "repo": "Compasless/arati_ws",
-      "slug": "compasless--arati-ws",
-      "lastCommitAt": "2026-12-26T20:43:43Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 51,
-          "title": "Proposal: physically based training-time augmentation (copy-paste onto empty venue frames, depth-dependent attenuation/blur, caustic overlays), which is distinct from the rejected runtime preprocessing; decide on held-out-session recall",
-          "url": "https://github.com/Compasless/arati_ws/issues/51",
-          "kind": "help wanted",
-          "createdAt": "2026-09-24T06:51:08Z",
-          "comments": 1
-        },
-        {
-          "number": 40,
-          "title": "Proposal: resolve symmetric targets (bins, torpedo board) by template-rotation match counting before PnP, using the existing XFeat anchor rung",
-          "url": "https://github.com/Compasless/arati_ws/issues/40",
-          "kind": "help wanted",
-          "createdAt": "2026-09-24T06:37:40Z",
-          "comments": 1
-        },
-        {
-          "number": 39,
-          "title": "Proposal: props as EKF landmarks, and any posed prop as a heading reference (re-anchor yaw globally)",
-          "url": "https://github.com/Compasless/arati_ws/issues/39",
-          "kind": "help wanted",
-          "createdAt": "2026-09-24T06:37:21Z",
-          "comments": 2
-        },
-        {
-          "number": 34,
-          "title": "V4L2 buffer timestamp source (SOE vs EOF) is never checked, but flow subtracts half the exposure assuming end-of-exposure; uvcvideo stamps start-of-exposure, so the error is up to a full exposure (~15.7 ms)",
-          "url": "https://github.com/Compasless/arati_ws/issues/34",
-          "kind": "help wanted",
-          "createdAt": "2026-09-24T06:34:48Z",
-          "comments": 5
-        }
-      ]
-    },
-    {
-      "repo": "kn0sti/agora-mesh",
-      "slug": "kn0sti--agora-mesh",
-      "lastCommitAt": "2026-12-26T19:41:28Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false,
-        "approxKloc": 16
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 34,
-          "title": "Run a work phase with Hermes Agent as a peer",
-          "url": "https://github.com/kn0sti/agora-mesh/issues/34",
-          "kind": "help wanted",
-          "createdAt": "2026-11-21T17:14:04Z",
-          "comments": 0
-        },
-        {
-          "number": 31,
-          "title": "Test report wanted: Windows beyond the demo",
-          "url": "https://github.com/kn0sti/agora-mesh/issues/31",
-          "kind": "help wanted",
-          "createdAt": "2026-11-21T17:13:59Z",
-          "comments": 0
-        },
-        {
-          "number": 30,
-          "title": "Test report wanted: two machines on different networks",
-          "url": "https://github.com/kn0sti/agora-mesh/issues/30",
-          "kind": "help wanted",
-          "createdAt": "2026-11-21T17:13:57Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "DamienDrash/404me",
       "slug": "damiendrash--404me",
-      "lastCommitAt": "2026-12-26T14:57:25Z",
+      "lastCommitAt": "2026-12-26T22:48:15Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false,
@@ -1500,9 +1531,9 @@
       ]
     },
     {
-      "repo": "bardesss/haelan",
-      "slug": "bardesss--haelan",
-      "lastCommitAt": "2026-12-26T20:42:06Z",
+      "repo": "eonterm/eon",
+      "slug": "eonterm--eon",
+      "lastCommitAt": "2026-12-26T23:42:38Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
@@ -1510,31 +1541,11 @@
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 129,
-          "title": "Verify household member onboarding end to end with a second real Google account",
-          "url": "https://github.com/bardesss/haelan/issues/129",
+          "number": 16,
+          "title": "macOS beta: 3 hands-on checks on a Retina MacBook",
+          "url": "https://github.com/eonterm/eon/issues/16",
           "kind": "help wanted",
-          "createdAt": "2026-09-11T12:58:47Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "dogukanerguner/vithree",
-      "slug": "dogukanerguner--vithree",
-      "lastCommitAt": "2026-12-26T20:45:05Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 5,
-          "title": "Report: does rendering work on Windows?",
-          "url": "https://github.com/dogukanerguner/vithree/issues/5",
-          "kind": "help wanted",
-          "createdAt": "2026-12-23T14:48:31Z",
+          "createdAt": "2026-12-13T18:43:01Z",
           "comments": 0
         }
       ]

@@ -17,11 +17,11 @@ watchers: 0
 contributors: 2
 recentReleases: 0
 createdAt: "2025-01-30T09:34:08Z"
-lastCommitAt: "2026-12-25T22:46:59Z"
+lastCommitAt: "2026-12-26T23:47:34Z"
 lastReleaseAt: "2025-03-12T00:46:28Z"
 status: "thriving"
 tags: ["hidden_gem", "funded", "community_hub"]
-healthScore: 89
+healthScore: 90
 undervaluedScore: 50
 maintainers: ["kpavlov", "renovate[bot]", "github-actions[bot]"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/924583734/c313a8a3-f972-4f12-885d-b974189e3b7d"

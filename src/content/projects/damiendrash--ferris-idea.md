@@ -1,28 +1,28 @@
 ---
 repo: "DamienDrash/ferris-idea"
 name: "ferris-idea"
-description: "Ferris IDEA: an open-source, Rust-native IDE for code and databases whose operations are MCP tools for AI agents. Stable."
+description: "Open-source IDE written in Rust with a built-in SQL client and an MCP server for AI coding agents. Code, debugger, Git, PostgreSQL, MySQL and SQLite in one window. macOS, Linux, Windows preview."
 readmeQualityOk: true
 url: "https://github.com/DamienDrash/ferris-idea"
 homepage: "https://damiendrash.github.io/ferris-idea/"
 language: "Rust"
 languages: ["Rust"]
 languagePcts: [96]
-topics: ["ai-agents", "code-editor", "database-tools", "developer-tools", "ide", "mcp", "rust", "sql", "llm", "stable"]
-stars: 95
+topics: ["ai-agents", "code-editor", "developer-tools", "ide", "mcp", "rust", "sql", "llm", "open-source", "ai-coding"]
+stars: 96
 forks: 8
-openIssues: 1
-closedIssues: 1
+openIssues: 0
+closedIssues: 2
 watchers: 0
 contributors: 2
 recentReleases: 10
 createdAt: "2026-11-16T18:18:26Z"
-lastCommitAt: "2026-12-26T19:41:52Z"
+lastCommitAt: "2026-12-26T22:51:19Z"
 lastReleaseAt: "2026-12-22T09:08:43Z"
 status: "thriving"
 tags: ["solo_builder", "funded", "release_machine"]
-healthScore: 86
-undervaluedScore: 29
+healthScore: 96
+undervaluedScore: 34
 maintainers: ["DamienDrash"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1460394874/e23282c7-6403-44f6-9571-d425a85245ed"
 fundingLinks: ["GITHUB:https://github.com/DamienDrash"]
