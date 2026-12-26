@@ -21,7 +21,7 @@ createdAt: "2026-12-14T12:50:08Z"
 lastCommitAt: "2026-12-17T14:11:10Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 77
+healthScore: 76
 undervaluedScore: 16
 maintainers: ["ZEVIN17"]
 openGraphImageUrl: "https://opengraph.githubassets.com/fcc8010a469ae33d936d5977071b1688c921dafde3ef694e8a7760a9c628f1f2/ZEVIN17/Insight-skill"

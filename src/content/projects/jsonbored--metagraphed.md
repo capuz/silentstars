@@ -11,20 +11,20 @@ languagePcts: [96]
 topics: ["bittensor", "bittensor-subnets", "endpoint-monitoring", "metagraph", "openapi", "public-infrastructure", "registry", "schema-registry", "status-page", "subtensor"]
 stars: 11
 forks: 91
-openIssues: 12
-closedIssues: 5121
+openIssues: 1
+closedIssues: 5139
 watchers: 0
 contributors: 84
 recentReleases: 0
 createdAt: "2026-06-06T00:29:04Z"
-lastCommitAt: "2026-12-25T08:47:56Z"
+lastCommitAt: "2026-12-26T09:08:32Z"
 lastReleaseAt: "2026-06-16T01:40:07Z"
 status: "thriving"
-tags: ["solo_builder", "needs_contributors", "hidden_gem", "funded", "fork_magnet"]
+tags: ["solo_builder", "hidden_gem", "funded", "fork_magnet"]
 healthScore: 100
-undervaluedScore: 70
+undervaluedScore: 71
 maintainers: ["JSONbored", "github-actions[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/d41d2477c724a367890070eb8a47f67d8034d0c8006f0b309bd880ec688a83bc/JSONbored/metagraphed"
+openGraphImageUrl: "https://opengraph.githubassets.com/0e0c046c0cde213ff08a04fb8b1af06711b28ea435b3304aaed82ba7ff101207/JSONbored/metagraphed"
 fundingLinks: ["GITHUB:https://github.com/JSONbored", "KO_FI:https://ko-fi.com/jsonbored", "BUY_ME_A_COFFEE:https://buymeacoffee.com/jsonbored"]
 postedAt: "2026-06-30T06:57:31.003Z"
 ---

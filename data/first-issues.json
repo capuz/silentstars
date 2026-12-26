@@ -1,16 +1,16 @@
 {
-  "collectedAt": "2026-12-25T11:03:08.142Z",
+  "collectedAt": "2026-12-26T10:35:16.964Z",
   "projects": [
     {
       "repo": "sTUNTOW/openhalal",
       "slug": "stuntow--openhalal",
-      "lastCommitAt": "2026-12-24T06:09:14Z",
+      "lastCommitAt": "2026-12-26T06:00:48Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true,
-        "approxKloc": 6
+        "approxKloc": 7
       },
-      "goodFirstIssueCount": 21,
+      "goodFirstIssueCount": 20,
       "issues": [
         {
           "number": 2,
@@ -34,6 +34,22 @@
           "url": "https://github.com/sTUNTOW/openhalal/issues/3",
           "kind": "good first issue",
           "createdAt": "2026-12-11T12:51:14Z",
+          "comments": 1
+        },
+        {
+          "number": 32,
+          "title": "Go port",
+          "url": "https://github.com/sTUNTOW/openhalal/issues/32",
+          "kind": "help wanted",
+          "createdAt": "2026-12-11T20:48:57Z",
+          "comments": 1
+        },
+        {
+          "number": 33,
+          "title": "PHP package and WooCommerce plugin",
+          "url": "https://github.com/sTUNTOW/openhalal/issues/33",
+          "kind": "help wanted",
+          "createdAt": "2026-12-11T20:49:04Z",
           "comments": 1
         }
       ]
@@ -92,54 +108,30 @@
       ]
     },
     {
-      "repo": "AryanPatelx/free-model-aggregator",
-      "slug": "aryanpatelx--free-model-aggregator",
-      "lastCommitAt": "2026-12-25T10:58:50Z",
+      "repo": "EschatiaLabs/Deixis",
+      "slug": "eschatialabs--deixis",
+      "lastCommitAt": "2026-12-26T10:27:28Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true,
-        "approxKloc": 8
+        "approxKloc": 37
       },
-      "goodFirstIssueCount": 8,
+      "goodFirstIssueCount": 5,
       "issues": [
         {
-          "number": 100,
-          "title": "Follow Gemini nextPageToken pagination in adapters.mjs discoverModels()",
-          "url": "https://github.com/AryanPatelx/free-model-aggregator/issues/100",
+          "number": 91,
+          "title": "Add setup commands for every CPU test lane to CONTRIBUTING.md",
+          "url": "https://github.com/EschatiaLabs/Deixis/issues/91",
           "kind": "good first issue",
-          "createdAt": "2026-12-25T04:06:10Z",
-          "comments": 0
+          "createdAt": "2026-12-25T03:20:32Z",
+          "comments": 4
         },
         {
-          "number": 90,
-          "title": "Reject empty content arrays on anthropic-to-openai in convertRequest",
-          "url": "https://github.com/AryanPatelx/free-model-aggregator/issues/90",
-          "kind": "good first issue",
-          "createdAt": "2026-12-24T18:06:51Z",
-          "comments": 0
-        },
-        {
-          "number": 89,
-          "title": "Use \"toolu_unknown\" fallback when tool_calls[].id is empty or whitespace in openAIToAnthropic",
-          "url": "https://github.com/AryanPatelx/free-model-aggregator/issues/89",
-          "kind": "good first issue",
-          "createdAt": "2026-12-24T18:06:50Z",
-          "comments": 0
-        },
-        {
-          "number": 88,
-          "title": "Reject bare \":free\" OpenRouter model IDs in router catalog() and createRouter()",
-          "url": "https://github.com/AryanPatelx/free-model-aggregator/issues/88",
-          "kind": "good first issue",
-          "createdAt": "2026-12-24T18:06:49Z",
-          "comments": 0
-        },
-        {
-          "number": 85,
-          "title": "Map OpenAI tool_choice to Gemini toolConfig.functionCallingConfig",
-          "url": "https://github.com/AryanPatelx/free-model-aggregator/issues/85",
-          "kind": "good first issue",
-          "createdAt": "2026-12-24T17:00:04Z",
+          "number": 15,
+          "title": "Offer Japanese, Korean and Chinese in the demo interface",
+          "url": "https://github.com/EschatiaLabs/Deixis/issues/15",
+          "kind": "help wanted",
+          "createdAt": "2026-12-08T22:23:45Z",
           "comments": 0
         }
       ]
@@ -183,7 +175,7 @@
     {
       "repo": "agentrail-co/software-factory",
       "slug": "agentrail-co--software-factory",
-      "lastCommitAt": "2026-12-25T00:52:36Z",
+      "lastCommitAt": "2026-12-26T08:54:13Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true
@@ -229,6 +221,63 @@
       ]
     },
     {
+      "repo": "AryanPatelx/free-model-aggregator",
+      "slug": "aryanpatelx--free-model-aggregator",
+      "lastCommitAt": "2026-12-26T06:47:43Z",
+      "signals": {
+        "outsidePRsMerged": 30,
+        "outsidePRsCapped": true,
+        "approxKloc": 9
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 114,
+          "title": "feat(proxy): add half-open circuit breaker with per-provider probe recovery",
+          "url": "https://github.com/AryanPatelx/free-model-aggregator/issues/114",
+          "kind": "help wanted",
+          "createdAt": "2026-12-25T16:28:15Z",
+          "comments": 2
+        },
+        {
+          "number": 115,
+          "title": "feat(catalog): add pluggable multi-provider free catalog scrapers (Groq, NVIDIA NIM, Cloudflare, GitHub Models)",
+          "url": "https://github.com/AryanPatelx/free-model-aggregator/issues/115",
+          "kind": "help wanted",
+          "createdAt": "2026-12-25T16:28:16Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "hebbianai/dure",
+      "slug": "hebbianai--dure",
+      "lastCommitAt": "2026-12-26T10:30:30Z",
+      "signals": {
+        "outsidePRsMerged": 30,
+        "outsidePRsCapped": true
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 2252,
+          "title": "Windows: desktop notifications for team chat and agent alerts",
+          "url": "https://github.com/hebbianai/dure/issues/2252",
+          "kind": "help wanted",
+          "createdAt": "2026-12-15T16:12:07Z",
+          "comments": 1
+        },
+        {
+          "number": 2062,
+          "title": "Conversation resume follow-ups: Chat mode, one registration owner for the app and CLI, subfolder conversations",
+          "url": "https://github.com/hebbianai/dure/issues/2062",
+          "kind": "help wanted",
+          "createdAt": "2026-12-14T17:51:30Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
       "repo": "eclipse-score/lifecycle",
       "slug": "eclipse-score--lifecycle",
       "lastCommitAt": "2026-12-23T11:01:42Z",
@@ -265,11 +314,64 @@
       ]
     },
     {
+      "repo": "jmrashed/video-teleprompter",
+      "slug": "jmrashed--video-teleprompter",
+      "lastCommitAt": "2026-12-26T10:28:04Z",
+      "signals": {
+        "outsidePRsMerged": 24,
+        "outsidePRsCapped": false,
+        "approxKloc": 2
+      },
+      "goodFirstIssueCount": 3,
+      "issues": [
+        {
+          "number": 3,
+          "title": "Add a Bangla sample script and a readable Bangla font",
+          "url": "https://github.com/jmrashed/video-teleprompter/issues/3",
+          "kind": "good first issue",
+          "createdAt": "2026-12-24T04:18:04Z",
+          "comments": 0
+        },
+        {
+          "number": 2,
+          "title": "Test Firefox and Android Chrome and report the result",
+          "url": "https://github.com/jmrashed/video-teleprompter/issues/2",
+          "kind": "good first issue",
+          "createdAt": "2026-12-24T04:18:03Z",
+          "comments": 0
+        },
+        {
+          "number": 1,
+          "title": "Test recording on iPhone Safari and report the result",
+          "url": "https://github.com/jmrashed/video-teleprompter/issues/1",
+          "kind": "good first issue",
+          "createdAt": "2026-12-24T04:18:01Z",
+          "comments": 0
+        },
+        {
+          "number": 37,
+          "title": "Choose which camera and microphone to use",
+          "url": "https://github.com/jmrashed/video-teleprompter/issues/37",
+          "kind": "help wanted",
+          "createdAt": "2026-12-25T10:23:01Z",
+          "comments": 0
+        },
+        {
+          "number": 7,
+          "title": "Host the font inside the project",
+          "url": "https://github.com/jmrashed/video-teleprompter/issues/7",
+          "kind": "help wanted",
+          "createdAt": "2026-12-24T04:18:12Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
       "repo": "anubhab7105/Assembly",
       "slug": "anubhab7105--assembly",
-      "lastCommitAt": "2026-12-25T07:05:31Z",
+      "lastCommitAt": "2026-12-25T17:16:15Z",
       "signals": {
-        "outsidePRsMerged": 20,
+        "outsidePRsMerged": 22,
         "outsidePRsCapped": false
       },
       "goodFirstIssueCount": 1,
@@ -281,6 +383,83 @@
           "kind": "good first issue",
           "createdAt": "2026-12-13T08:41:25Z",
           "comments": 3
+        },
+        {
+          "number": 234,
+          "title": "[SEO] Improve homepage search metadata and social discoverability",
+          "url": "https://github.com/anubhab7105/Assembly/issues/234",
+          "kind": "help wanted",
+          "createdAt": "2026-12-26T06:18:20Z",
+          "comments": 1
+        },
+        {
+          "number": 232,
+          "title": "[Performance] Optimize mobile rendering and decorative animations",
+          "url": "https://github.com/anubhab7105/Assembly/issues/232",
+          "kind": "help wanted",
+          "createdAt": "2026-12-26T06:06:37Z",
+          "comments": 1
+        },
+        {
+          "number": 233,
+          "title": "[UI] Fix remaining mobile and tablet responsiveness",
+          "url": "https://github.com/anubhab7105/Assembly/issues/233",
+          "kind": "help wanted",
+          "createdAt": "2026-12-26T06:06:39Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
+      "repo": "openfoodfacts/openfoodfacts-explorer",
+      "slug": "openfoodfacts--openfoodfacts-explorer",
+      "lastCommitAt": "2026-12-26T10:29:32Z",
+      "signals": {
+        "outsidePRsMerged": 18,
+        "outsidePRsCapped": false,
+        "approxKloc": 33
+      },
+      "goodFirstIssueCount": 12,
+      "issues": [
+        {
+          "number": 1951,
+          "title": "Make the country list, the currency list and the Language lists filterable in Settings",
+          "url": "https://github.com/openfoodfacts/openfoodfacts-explorer/issues/1951",
+          "kind": "good first issue",
+          "createdAt": "2026-09-25T10:33:39Z",
+          "comments": 1
+        },
+        {
+          "number": 1556,
+          "title": "Settings (papercuts)",
+          "url": "https://github.com/openfoodfacts/openfoodfacts-explorer/issues/1556",
+          "kind": "good first issue",
+          "createdAt": "2026-06-23T12:17:09Z",
+          "comments": 7
+        },
+        {
+          "number": 1557,
+          "title": "Papercuts for Compare mode",
+          "url": "https://github.com/openfoodfacts/openfoodfacts-explorer/issues/1557",
+          "kind": "good first issue",
+          "createdAt": "2026-06-23T12:17:44Z",
+          "comments": 3
+        },
+        {
+          "number": 1558,
+          "title": "Papercuts for the Product page",
+          "url": "https://github.com/openfoodfacts/openfoodfacts-explorer/issues/1558",
+          "kind": "good first issue",
+          "createdAt": "2026-06-23T12:18:26Z",
+          "comments": 5
+        },
+        {
+          "number": 2,
+          "title": "🎯 What can I work on ?",
+          "url": "https://github.com/openfoodfacts/openfoodfacts-explorer/issues/2",
+          "kind": "help wanted",
+          "createdAt": "2023-09-05T13:24:35Z",
+          "comments": 6
         }
       ]
     },
@@ -317,79 +496,6 @@
           "kind": "good first issue",
           "createdAt": "2026-12-15T05:07:16Z",
           "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "canonical/myna",
-      "slug": "canonical--myna",
-      "lastCommitAt": "2026-12-25T10:25:10Z",
-      "signals": {
-        "outsidePRsMerged": 18,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 17,
-          "title": "Post-processing pipeline",
-          "url": "https://github.com/canonical/myna/issues/17",
-          "kind": "help wanted",
-          "createdAt": "2026-09-07T06:50:54Z",
-          "comments": 4
-        }
-      ]
-    },
-    {
-      "repo": "kanishkksinghh/AgentGuard-",
-      "slug": "kanishkksinghh--agentguard-",
-      "lastCommitAt": "2026-12-25T10:53:51Z",
-      "signals": {
-        "outsidePRsMerged": 16,
-        "outsidePRsCapped": false,
-        "approxKloc": 5
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 2,
-          "title": "AG-09: Add a runnable offline SDK notebook walkthrough",
-          "url": "https://github.com/kanishkksinghh/AgentGuard-/issues/2",
-          "kind": "good first issue",
-          "createdAt": "2026-12-24T11:43:24Z",
-          "comments": 1
-        },
-        {
-          "number": 6,
-          "title": "AG-13: Markdown report exporter",
-          "url": "https://github.com/kanishkksinghh/AgentGuard-/issues/6",
-          "kind": "help wanted",
-          "createdAt": "2026-12-24T11:51:09Z",
-          "comments": 3
-        },
-        {
-          "number": 4,
-          "title": "AG-11: Suite JSON Schema export",
-          "url": "https://github.com/kanishkksinghh/AgentGuard-/issues/4",
-          "kind": "help wanted",
-          "createdAt": "2026-12-24T11:51:08Z",
-          "comments": 2
-        },
-        {
-          "number": 22,
-          "title": "AG-33: Controlled provider adapter",
-          "url": "https://github.com/kanishkksinghh/AgentGuard-/issues/22",
-          "kind": "help wanted",
-          "createdAt": "2026-12-24T11:51:57Z",
-          "comments": 1
-        },
-        {
-          "number": 23,
-          "title": "AG-34: Multi-report comparison dashboard",
-          "url": "https://github.com/kanishkksinghh/AgentGuard-/issues/23",
-          "kind": "help wanted",
-          "createdAt": "2026-12-24T11:51:58Z",
-          "comments": 1
         }
       ]
     },
@@ -480,6 +586,75 @@
       ]
     },
     {
+      "repo": "Aquaticats/Monochromatic",
+      "slug": "aquaticats--monochromatic",
+      "lastCommitAt": "2026-12-26T10:31:49Z",
+      "signals": {
+        "outsidePRsMerged": 8,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 250,
+          "title": "Decide: how to eliminate per-package mise task `extends` boilerplate (4 prototypes built, vote needed)",
+          "url": "https://github.com/Aquaticats/Monochromatic/issues/250",
+          "kind": "help wanted",
+          "createdAt": "2026-06-11T04:05:41Z",
+          "comments": 3
+        }
+      ]
+    },
+    {
+      "repo": "Aquaticats/Monochromatic",
+      "slug": "aquaticats--monochromatic",
+      "lastCommitAt": "2026-12-26T10:31:49Z",
+      "signals": {
+        "outsidePRsMerged": 8,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 250,
+          "title": "Decide: how to eliminate per-package mise task `extends` boilerplate (4 prototypes built, vote needed)",
+          "url": "https://github.com/Aquaticats/Monochromatic/issues/250",
+          "kind": "help wanted",
+          "createdAt": "2026-06-11T04:05:41Z",
+          "comments": 3
+        }
+      ]
+    },
+    {
+      "repo": "tungbq/devops-project",
+      "slug": "tungbq--devops-project",
+      "lastCommitAt": "2026-12-26T10:28:33Z",
+      "signals": {
+        "outsidePRsMerged": 7,
+        "outsidePRsCapped": false,
+        "approxKloc": 2
+      },
+      "goodFirstIssueCount": 5,
+      "issues": [
+        {
+          "number": 62,
+          "title": "improvement: Add pull request template for this repository",
+          "url": "https://github.com/tungbq/devops-project/issues/62",
+          "kind": "good first issue",
+          "createdAt": "2024-01-30T13:34:24Z",
+          "comments": 1
+        },
+        {
+          "number": 15,
+          "title": "ci: add stale issue workflow",
+          "url": "https://github.com/tungbq/devops-project/issues/15",
+          "kind": "good first issue",
+          "createdAt": "2023-12-27T13:42:01Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
       "repo": "baipix/baipix",
       "slug": "baipix--baipix",
       "lastCommitAt": "2026-12-23T10:59:24Z",
@@ -490,19 +665,19 @@
       "goodFirstIssueCount": 2,
       "issues": [
         {
-          "number": 88,
-          "title": "Export several sizes at once",
-          "url": "https://github.com/baipix/baipix/issues/88",
-          "kind": "good first issue",
-          "createdAt": "2026-09-27T19:14:59Z",
-          "comments": 0
-        },
-        {
           "number": 592,
           "title": "Polish translation",
           "url": "https://github.com/baipix/baipix/issues/592",
           "kind": "good first issue",
           "createdAt": "2026-10-27T23:14:04Z",
+          "comments": 1
+        },
+        {
+          "number": 88,
+          "title": "Export several sizes at once",
+          "url": "https://github.com/baipix/baipix/issues/88",
+          "kind": "good first issue",
+          "createdAt": "2026-09-27T19:14:59Z",
           "comments": 0
         },
         {
@@ -520,67 +695,6 @@
           "kind": "help wanted",
           "createdAt": "2026-09-27T19:15:03Z",
           "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "masondelan/selvedge",
-      "slug": "masondelan--selvedge",
-      "lastCommitAt": "2026-12-24T17:59:42Z",
-      "signals": {
-        "outsidePRsMerged": 7,
-        "outsidePRsCapped": false,
-        "approxKloc": 46
-      },
-      "goodFirstIssueCount": 2,
-      "issues": [
-        {
-          "number": 110,
-          "title": "Validate the Decision Lab plain baseline in native Windows PowerShell",
-          "url": "https://github.com/masondelan/selvedge/issues/110",
-          "kind": "good first issue",
-          "createdAt": "2026-12-24T04:01:59Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "Aquaticats/Monochromatic",
-      "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-25T10:59:07Z",
-      "signals": {
-        "outsidePRsMerged": 7,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 250,
-          "title": "Decide: how to eliminate per-package mise task `extends` boilerplate (4 prototypes built, vote needed)",
-          "url": "https://github.com/Aquaticats/Monochromatic/issues/250",
-          "kind": "help wanted",
-          "createdAt": "2026-06-11T04:05:41Z",
-          "comments": 3
-        }
-      ]
-    },
-    {
-      "repo": "Aquaticats/Monochromatic",
-      "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-25T11:00:12Z",
-      "signals": {
-        "outsidePRsMerged": 7,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 250,
-          "title": "Decide: how to eliminate per-package mise task `extends` boilerplate (4 prototypes built, vote needed)",
-          "url": "https://github.com/Aquaticats/Monochromatic/issues/250",
-          "kind": "help wanted",
-          "createdAt": "2026-06-11T04:05:41Z",
-          "comments": 3
         }
       ]
     },
@@ -623,7 +737,7 @@
     {
       "repo": "farena-ai/noetrel",
       "slug": "farena-ai--noetrel",
-      "lastCommitAt": "2026-12-25T09:54:55Z",
+      "lastCommitAt": "2026-12-25T13:55:17Z",
       "signals": {
         "outsidePRsMerged": 5,
         "outsidePRsCapped": false
@@ -665,9 +779,66 @@
       ]
     },
     {
+      "repo": "masondelan/selvedge",
+      "slug": "masondelan--selvedge",
+      "lastCommitAt": "2026-12-26T01:42:10Z",
+      "signals": {
+        "outsidePRsMerged": 5,
+        "outsidePRsCapped": false,
+        "approxKloc": 46
+      },
+      "goodFirstIssueCount": 2,
+      "issues": [
+        {
+          "number": 110,
+          "title": "Validate the Decision Lab plain baseline in native Windows PowerShell",
+          "url": "https://github.com/masondelan/selvedge/issues/110",
+          "kind": "good first issue",
+          "createdAt": "2026-12-24T04:01:59Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "antiv/mate",
+      "slug": "antiv--mate",
+      "lastCommitAt": "2026-12-26T10:27:48Z",
+      "signals": {
+        "outsidePRsMerged": 2,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 644,
+          "title": "Widget: complete the translations",
+          "url": "https://github.com/antiv/mate/issues/644",
+          "kind": "good first issue",
+          "createdAt": "2026-12-23T15:25:44Z",
+          "comments": 0
+        },
+        {
+          "number": 648,
+          "title": "Notion as a knowledge source",
+          "url": "https://github.com/antiv/mate/issues/648",
+          "kind": "help wanted",
+          "createdAt": "2026-12-23T15:25:47Z",
+          "comments": 0
+        },
+        {
+          "number": 647,
+          "title": "Discord as a channel to talk to an agent",
+          "url": "https://github.com/antiv/mate/issues/647",
+          "kind": "help wanted",
+          "createdAt": "2026-12-23T15:25:46Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
       "repo": "grelinfo/grelmicro",
       "slug": "grelinfo--grelmicro",
-      "lastCommitAt": "2026-12-24T23:48:42Z",
+      "lastCommitAt": "2026-12-26T09:17:02Z",
       "signals": {
         "outsidePRsMerged": 2,
         "outsidePRsCapped": false
@@ -710,58 +881,6 @@
           "kind": "help wanted",
           "createdAt": "2026-08-31T11:44:50Z",
           "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "pasekahq/paseka",
-      "slug": "pasekahq--paseka",
-      "lastCommitAt": "2026-12-25T10:31:52Z",
-      "signals": {
-        "outsidePRsMerged": 1,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 882,
-          "title": "Remove functions only tests call",
-          "url": "https://github.com/pasekahq/paseka/issues/882",
-          "kind": "good first issue",
-          "createdAt": "2026-12-16T23:22:24Z",
-          "comments": 1
-        },
-        {
-          "number": 367,
-          "title": "STT vocabulary that grows with the user's consent: ask about a misheard word, then add it to the recognizer hints",
-          "url": "https://github.com/pasekahq/paseka/issues/367",
-          "kind": "help wanted",
-          "createdAt": "2026-11-29T06:12:17Z",
-          "comments": 1
-        },
-        {
-          "number": 365,
-          "title": "Garden night 4.2x slower per batch on a crowded entity",
-          "url": "https://github.com/pasekahq/paseka/issues/365",
-          "kind": "help wanted",
-          "createdAt": "2026-11-29T06:12:12Z",
-          "comments": 2
-        },
-        {
-          "number": 349,
-          "title": "Move the duplicated UDS HTTP/1.1 server framing and base64 into paseka-contracts wire helpers",
-          "url": "https://github.com/pasekahq/paseka/issues/349",
-          "kind": "help wanted",
-          "createdAt": "2026-11-29T06:11:36Z",
-          "comments": 2
-        },
-        {
-          "number": 343,
-          "title": "CI budgets: re-measure a noisy budget once inside ci/budgets.sh instead of re-running the whole job",
-          "url": "https://github.com/pasekahq/paseka/issues/343",
-          "kind": "help wanted",
-          "createdAt": "2026-11-29T06:11:23Z",
-          "comments": 2
         }
       ]
     },
@@ -824,131 +943,6 @@
       ]
     },
     {
-      "repo": "emmeoerre/ave_dominaplus",
-      "slug": "emmeoerre--ave-dominaplus",
-      "lastCommitAt": "2026-12-25T10:57:33Z",
-      "signals": {
-        "outsidePRsMerged": 1,
-        "outsidePRsCapped": false,
-        "approxKloc": 13
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 15,
-          "title": "Duplicate entities when devices removed with official configurator",
-          "url": "https://github.com/emmeoerre/ave_dominaplus/issues/15",
-          "kind": "help wanted",
-          "createdAt": "2026-04-13T09:05:41Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "JSONbored/metagraphed",
-      "slug": "jsonbored--metagraphed",
-      "lastCommitAt": "2026-12-25T08:47:56Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 7,
-      "issues": [
-        {
-          "number": 14533,
-          "title": "Enrich SN137 Prexon AI — add OpenAPI/Swagger spec",
-          "url": "https://github.com/JSONbored/metagraphed/issues/14533",
-          "kind": "good first issue",
-          "createdAt": "2026-12-23T15:49:43Z",
-          "comments": 0
-        },
-        {
-          "number": 14532,
-          "title": "Enrich SN133 signet — add OpenAPI/Swagger spec",
-          "url": "https://github.com/JSONbored/metagraphed/issues/14532",
-          "kind": "good first issue",
-          "createdAt": "2026-12-23T15:49:42Z",
-          "comments": 0
-        },
-        {
-          "number": 14531,
-          "title": "Enrich SN76 Ormas — add OpenAPI/Swagger spec",
-          "url": "https://github.com/JSONbored/metagraphed/issues/14531",
-          "kind": "good first issue",
-          "createdAt": "2026-12-23T15:49:41Z",
-          "comments": 0
-        },
-        {
-          "number": 14530,
-          "title": "Enrich SN58 Attune — add OpenAPI/Swagger spec",
-          "url": "https://github.com/JSONbored/metagraphed/issues/14530",
-          "kind": "good first issue",
-          "createdAt": "2026-12-23T15:49:39Z",
-          "comments": 0
-        },
-        {
-          "number": 14529,
-          "title": "Enrich SN142 RADiant — add public API endpoint + OpenAPI/Swagger spec",
-          "url": "https://github.com/JSONbored/metagraphed/issues/14529",
-          "kind": "good first issue",
-          "createdAt": "2026-12-23T15:49:38Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "SalamLang/Salam",
-      "slug": "salamlang--salam",
-      "lastCommitAt": "2026-12-25T10:57:33Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 5,
-      "issues": [
-        {
-          "number": 1190,
-          "title": "Refactor GitHub labeler \"labels\" to match new system design",
-          "url": "https://github.com/SalamLang/Salam/issues/1190",
-          "kind": "good first issue",
-          "createdAt": "2026-06-26T12:31:01Z",
-          "comments": 2
-        },
-        {
-          "number": 10,
-          "title": "What are the best websites where you can learn written Persian ?",
-          "url": "https://github.com/SalamLang/Salam/issues/10",
-          "kind": "good first issue",
-          "createdAt": "2024-03-01T21:26:44Z",
-          "comments": 5
-        },
-        {
-          "number": 2792,
-          "title": "🚀 Special Opportunity for Programming, AI, and Technology Instructors! (Community Reward)",
-          "url": "https://github.com/SalamLang/Salam/issues/2792",
-          "kind": "good first issue",
-          "createdAt": "2026-11-07T07:46:36Z",
-          "comments": 4
-        },
-        {
-          "number": 1251,
-          "title": "High-impact enhancements focused on advanced developer tooling, community interaction, and deeper analytics for the Salam Playground",
-          "url": "https://github.com/SalamLang/Salam/issues/1251",
-          "kind": "help wanted",
-          "createdAt": "2026-06-28T18:54:50Z",
-          "comments": 2
-        },
-        {
-          "number": 1400,
-          "title": "MyST Executable Markdown Files. Define Jupyter metadata to make Markdown files executable",
-          "url": "https://github.com/SalamLang/Salam/issues/1400",
-          "kind": "help wanted",
-          "createdAt": "2026-07-05T18:23:48Z",
-          "comments": 8
-        }
-      ]
-    },
-    {
       "repo": "SankarGaneshb/rover-slim",
       "slug": "sankarganeshb--rover-slim",
       "lastCommitAt": "2026-12-07T18:06:39Z",
@@ -980,7 +974,7 @@
     {
       "repo": "HuggingMath/theorem-os-harness",
       "slug": "huggingmath--theorem-os-harness",
-      "lastCommitAt": "2026-12-25T08:22:11Z",
+      "lastCommitAt": "2026-12-25T17:28:29Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
@@ -1008,7 +1002,7 @@
     {
       "repo": "HuggingMath/theorem-os-harness",
       "slug": "huggingmath--theorem-os-harness",
-      "lastCommitAt": "2026-12-25T08:22:11Z",
+      "lastCommitAt": "2026-12-25T17:28:29Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
@@ -1086,50 +1080,6 @@
           "kind": "good first issue",
           "createdAt": "2026-11-26T05:49:29Z",
           "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "p3n1cillin/project-tiger-source",
-      "slug": "p3n1cillin--project-tiger-source",
-      "lastCommitAt": "2026-12-25T10:53:18Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 684,
-          "title": "F10 panel: graphics settings and the render-size change do not persist after a restart",
-          "url": "https://github.com/p3n1cillin/project-tiger-source/issues/684",
-          "kind": "good first issue",
-          "createdAt": "2026-12-10T07:32:04Z",
-          "comments": 2
-        },
-        {
-          "number": 683,
-          "title": "expansions: The Dark Below and House of Wolves show as DLC-required",
-          "url": "https://github.com/p3n1cillin/project-tiger-source/issues/683",
-          "kind": "help wanted",
-          "createdAt": "2026-12-10T07:32:03Z",
-          "comments": 1
-        },
-        {
-          "number": 685,
-          "title": "Activity Rewards: the mouse cursor freezes while the inventory is open",
-          "url": "https://github.com/p3n1cillin/project-tiger-source/issues/685",
-          "kind": "help wanted",
-          "createdAt": "2026-12-10T07:32:05Z",
-          "comments": 1
-        },
-        {
-          "number": 686,
-          "title": "F10 field of view also widens cutscenes",
-          "url": "https://github.com/p3n1cillin/project-tiger-source/issues/686",
-          "kind": "help wanted",
-          "createdAt": "2026-12-10T07:32:06Z",
-          "comments": 1
         }
       ]
     },
@@ -1186,7 +1136,7 @@
     {
       "repo": "nattokin/go-backlog",
       "slug": "nattokin--go-backlog",
-      "lastCommitAt": "2026-12-25T10:58:45Z",
+      "lastCommitAt": "2026-12-26T09:54:02Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
@@ -1194,11 +1144,35 @@
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 1154,
-          "title": "Check the remaining endpoints with restricted users",
-          "url": "https://github.com/nattokin/go-backlog/issues/1154",
+          "number": 1194,
+          "title": "Add the notification reasons 5, 9 and 18 when they are found to be used",
+          "url": "https://github.com/nattokin/go-backlog/issues/1194",
           "kind": "help wanted",
-          "createdAt": "2026-12-25T10:40:15Z",
+          "createdAt": "2026-12-26T02:53:30Z",
+          "comments": 0
+        },
+        {
+          "number": 1208,
+          "title": "Check the other status of documents and the updated user of teams",
+          "url": "https://github.com/nattokin/go-backlog/issues/1208",
+          "kind": "help wanted",
+          "createdAt": "2026-12-26T05:09:55Z",
+          "comments": 0
+        },
+        {
+          "number": 1207,
+          "title": "Check the values in the content of member and Subversion activities that could not be produced",
+          "url": "https://github.com/nattokin/go-backlog/issues/1207",
+          "kind": "help wanted",
+          "createdAt": "2026-12-26T05:09:54Z",
+          "comments": 0
+        },
+        {
+          "number": 1195,
+          "title": "Check whether the download of a wiki attachment is redirected",
+          "url": "https://github.com/nattokin/go-backlog/issues/1195",
+          "kind": "help wanted",
+          "createdAt": "2026-12-26T02:53:31Z",
           "comments": 0
         },
         {
@@ -1208,29 +1182,25 @@
           "kind": "help wanted",
           "createdAt": "2026-12-25T04:46:38Z",
           "comments": 0
-        },
+        }
+      ]
+    },
+    {
+      "repo": "bardesss/haelan",
+      "slug": "bardesss--haelan",
+      "lastCommitAt": "2026-12-26T10:30:38Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
         {
-          "number": 1143,
-          "title": "Check the chart and subtask settings of Add Project",
-          "url": "https://github.com/nattokin/go-backlog/issues/1143",
+          "number": 129,
+          "title": "Verify household member onboarding end to end with a second real Google account",
+          "url": "https://github.com/bardesss/haelan/issues/129",
           "kind": "help wanted",
-          "createdAt": "2026-12-25T09:44:43Z",
-          "comments": 0
-        },
-        {
-          "number": 1129,
-          "title": "Check the remaining behavior of documents",
-          "url": "https://github.com/nattokin/go-backlog/issues/1129",
-          "kind": "help wanted",
-          "createdAt": "2026-12-25T04:47:54Z",
-          "comments": 1
-        },
-        {
-          "number": 1101,
-          "title": "Add an option for useResolvedForChart of projects",
-          "url": "https://github.com/nattokin/go-backlog/issues/1101",
-          "kind": "help wanted",
-          "createdAt": "2026-12-24T16:39:36Z",
+          "createdAt": "2026-09-11T12:58:47Z",
           "comments": 0
         }
       ]

@@ -8,7 +8,7 @@ homepage: "https://git.gtahub.st/github/cixxwastaken--larp-rtx"
 language: "HLSL"
 languages: ["HLSL", "Rust"]
 languagePcts: [73, 25]
-stars: 9
+stars: 10
 forks: 0
 openIssues: 0
 closedIssues: 0
@@ -21,9 +21,9 @@ lastReleaseAt: "2026-12-21T20:47:43Z"
 status: "newborn"
 tags: ["hidden_gem", "release_machine"]
 healthScore: 78
-undervaluedScore: 55
+undervaluedScore: 54
 maintainers: ["cixxwastaken", "vanya890", "Yahiake"]
-openGraphImageUrl: "https://opengraph.githubassets.com/3ff0bf7cdb7d2301c89d08ed885dfef815aea32bfeb42ed8def2ef0d15abfc19/cixxwastaken/larp-rtx"
+openGraphImageUrl: "https://opengraph.githubassets.com/d4848e48de3b26a9acf2e2695d929ea954eb4de9c708a773a491c745c8b60d35/cixxwastaken/larp-rtx"
 discussionCount: 5
 promoted: true
 postedAt: "2026-12-16T01:15:25.487Z"

@@ -1,30 +1,31 @@
 ---
 repo: "AryanPatelx/free-model-aggregator"
 name: "free-model-aggregator"
-description: "Translate chat requests offline, compare model capabilities and route text prompts through Ollama or OpenRouter with explicit fallback."
+description: "Zero-dependency Node.js 24 loopback proxy that translates OpenAI/Anthropic/Gemini wires and auto-fails over across free LLM tiers (OpenRouter :free, Groq, Cerebras, Gemini, Ollama) - plus a daily free models & credits directory."
 readmeQualityOk: true
 url: "https://github.com/AryanPatelx/free-model-aggregator"
 homepage: "https://aryanpatelx.github.io/free-model-aggregator/"
 language: "JavaScript"
 languages: ["JavaScript", "TypeScript"]
-languagePcts: [72, 28]
-topics: ["ai-agents", "makefun", "anthropic", "cli", "gemini", "good-first-issue", "llm", "nodejs", "openai", "typescript"]
+languagePcts: [73, 27]
+topics: ["nodejs", "ollama", "openrouter", "ai-tools", "anthropic-proxy", "claude-code", "cline", "cursor", "failover", "free-llm"]
 stars: 2
-forks: 29
-openIssues: 9
-closedIssues: 47
+forks: 36
+openIssues: 4
+closedIssues: 55
 watchers: 0
-contributors: 26
+contributors: 34
 recentReleases: 4
 createdAt: "2026-11-14T08:21:55Z"
-lastCommitAt: "2026-12-25T10:58:50Z"
+lastCommitAt: "2026-12-26T06:47:43Z"
 lastReleaseAt: "2026-12-24T18:41:11Z"
 status: "newborn"
 tags: ["needs_contributors", "hidden_gem", "fork_magnet"]
-healthScore: 96
-undervaluedScore: 90
-maintainers: ["AryanPatelx", "AKSHAYKUMAR1505", "EwertonLealBR"]
-openGraphImageUrl: "https://opengraph.githubassets.com/1302fb23c5d61225e8b150597da55d3c04a725ec7a99c490168b54361c829434/AryanPatelx/free-model-aggregator"
+healthScore: 98
+undervaluedScore: 91
+maintainers: ["AryanPatelx", "AKSHAYKUMAR1505", "k9ddo"]
+openGraphImageUrl: "https://opengraph.githubassets.com/42ae24604b58bed7e55b04c37fa5d67b3269b14b84ab2682d976461820991998/AryanPatelx/free-model-aggregator"
+discussionCount: 1
 promoted: true
 postedAt: "2026-12-24T12:45:15.280Z"
 ---

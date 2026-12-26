@@ -9,22 +9,22 @@ language: "Python"
 languages: ["Python"]
 languagePcts: [72]
 topics: ["ai-agent", "fingerprint-browser", "anti-detect-browser", "browser-automation", "claude-code", "mcp", "multi-profile", "mcp-server"]
-stars: 365
-forks: 95
-openIssues: 17
-closedIssues: 87
+stars: 634
+forks: 147
+openIssues: 6
+closedIssues: 104
 watchers: 4
-contributors: 6
+contributors: 7
 recentReleases: 10
 createdAt: "2026-10-25T15:39:06Z"
-lastCommitAt: "2026-12-25T10:37:07Z"
+lastCommitAt: "2026-12-26T10:27:34Z"
 lastReleaseAt: "2026-12-01T12:48:27Z"
 status: "thriving"
 tags: ["solo_builder", "release_machine"]
-healthScore: 97
-undervaluedScore: 32
-maintainers: ["yushui2022", "Yeadon8888", "xwhder"]
-openGraphImageUrl: "https://opengraph.githubassets.com/3d4f6b2f54f3e316baa2277ba2ee451f1c562aac5ca38fbe5ad99a7eaef9434c/yushui2022/Moltskin-Browser"
+healthScore: 99
+undervaluedScore: 30
+maintainers: ["yushui2022", "Yeadon8888", "ferqis"]
+openGraphImageUrl: "https://opengraph.githubassets.com/1631a2d99b4e0abead2bc962e300a6857d91095787442f789be35dc7532de956/yushui2022/Moltskin-Browser"
 discussionCount: 2
 promoted: true
 postedAt: "2026-12-16T01:15:19.618Z"
@@ -34,4 +34,6 @@ postedAt: "2026-12-16T01:15:19.618Z"
 
 ---
 
-**Moltskin** is an open-source **anti-detect fingerprint browser** built on 10 orthogonal C++ patches for Chromium `159`. Every profile runs in a physically isolated environment with its own hardware/Canvas/WebGL/WebRTC fingerprint, dedicated cookies, and per-profile proxy — usable both as a **visual desktop multi-account browser** and as a **profile-isolated stealth Chromium for Antigravity, Claude Code, Codex, Cursor, Playwright, and `browser-use` over MCP & CDP**.
+**Moltskin** is a local-first, MIT open-source **anti-detect fingerprint browser** built on patched Chromium `159`. Each window runs in an isolated profile directory with its own coherent hardware/OS fingerprint, cookies, and proxy — designed both for **visual multi-account operations** and as a **profile-isolated browser for Antigravity, Claude Code, Codex, Cursor, and Playwright**.
+
+> **🤖 Using with Antigravity (`agy`), Claude Code, or Codex (Zero-GUI)?** Paste this prompt to your AI agent: *"Clone `https://github.com/yushui2022/Moltskin-Browser`, read [`docs/AI_QUICKSTART.md`](https://github.com/yushui2022/Moltskin-Browser/blob/HEAD/docs/AI_QUICKSTART.md) to install the prebuilt kernel & background daemon, and set up isolated browser profiles for my tasks."* — **AI Jump Links**: [AI Zero-GUI Quickstart & Posting Playbook](https://github.com/yushui2022/Moltskin-Browser/blob/HEAD/docs/AI_QUICKSTART.md) · [`SKILL.md`](https://github.com/yushui2022/Moltskin-Browser/blob/HEAD/skills/moltskin-browser/SKILL.md) · [`llms.txt`](https://github.com/yushui2022/Moltskin-Browser/blob/HEAD/llms.txt)

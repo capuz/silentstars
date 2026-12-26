@@ -21,8 +21,8 @@ lastCommitAt: "2026-12-22T12:09:01Z"
 lastReleaseAt: "2026-12-07T13:34:38Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 89
-undervaluedScore: 68
+healthScore: 88
+undervaluedScore: 69
 maintainers: ["jeet-012"]
 openGraphImageUrl: "https://opengraph.githubassets.com/3d15750fc454bd1149891fe53b5e5c2116f5ff083503b1b59b1dc6828a941540/jeetarc/SimpleDownloader"
 discussionCount: 10

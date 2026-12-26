@@ -8,7 +8,7 @@ language: "Rust"
 languages: ["Rust"]
 languagePcts: [57]
 topics: ["data-brokers", "dsgvo", "gdpr", "privacy", "rust", "tauri", "data-removal", "data-subject-request", "desktop-app", "local-first"]
-stars: 5
+stars: 6
 forks: 0
 openIssues: 4
 closedIssues: 9
@@ -20,10 +20,10 @@ lastCommitAt: "2026-12-23T15:21:12Z"
 lastReleaseAt: "2026-12-03T14:48:56Z"
 status: "thriving"
 tags: ["needs_contributors", "funded"]
-healthScore: 90
-undervaluedScore: 59
+healthScore: 89
+undervaluedScore: 57
 maintainers: ["DamienDrash", "dependabot[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/67d4b164b74d76470455166ab33d8c29e1cc7cc877f2c309cbb2cadcefcd7036/DamienDrash/404me"
+openGraphImageUrl: "https://opengraph.githubassets.com/93e5ee47775813dd84a33766ea84c8a26a0dcc07a9c66b08c72721af68922cf1/DamienDrash/404me"
 fundingLinks: ["GITHUB:https://github.com/DamienDrash"]
 promoted: true
 postedAt: "2026-12-24T01:29:02.091Z"

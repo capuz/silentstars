@@ -7,7 +7,7 @@ url: "https://github.com/PhanHoangQuocTu/precisekit"
 homepage: "https://phanhoangquoctu.github.io/precisekit/"
 language: "TypeScript"
 languages: ["TypeScript", "JavaScript"]
-languagePcts: [78, 22]
+languagePcts: [76, 24]
 topics: ["bigint", "bun", "timezone", "tree-shakeable", "typescript", "zero-dependency", "business-days", "circuit-breaker", "cloudflare-workers", "csv-injection"]
 stars: 15
 forks: 1

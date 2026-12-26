@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-18T18:03:35Z"
 lastReleaseAt: "2026-11-15T13:26:06Z"
 status: "thriving"
 tags: ["solo_builder"]
-healthScore: 97
+healthScore: 96
 undervaluedScore: 68
 maintainers: ["ComicalSoftwares", "Samiyyan", "ianilychh-b"]
 openGraphImageUrl: "https://opengraph.githubassets.com/29d4c8e9523fe31c7489052465a677abe7d51b9d0506c2c74f9785dcfe41be2e/ComicalSoftwares/Antimatter"

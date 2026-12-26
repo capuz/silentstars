@@ -15,10 +15,10 @@ watchers: 2
 contributors: 6
 recentReleases: 0
 createdAt: "2024-11-10T17:05:23Z"
-lastCommitAt: "2026-12-25T10:24:52Z"
+lastCommitAt: "2026-12-26T00:56:25Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 93
+healthScore: 92
 undervaluedScore: 81
 maintainers: ["skyl"]
 openGraphImageUrl: "https://opengraph.githubassets.com/112b876cf4a5d027ee9d37d73ddb32694f3555303c6db2ee5a30c66a6b5a8601/corpora-inc/encorpora"

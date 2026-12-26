@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-25T07:31:17Z"
 lastReleaseAt: "2026-12-25T07:31:21Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 74
+healthScore: 73
 undervaluedScore: 52
 maintainers: ["sjwright"]
 openGraphImageUrl: "https://opengraph.githubassets.com/fe76a3fede37c2f177120f814935f2f215323f25dd2209a7265e4034a90c0eb5/sjwright/zencontrol-python"

@@ -11,7 +11,7 @@ languagePcts: [45, 34]
 topics: ["awesome-list", "iium", "awesome", "education", "malaysia", "resources", "university"]
 stars: 8
 forks: 0
-openIssues: 0
+openIssues: 1
 closedIssues: 4
 watchers: 0
 contributors: 3
@@ -20,8 +20,8 @@ createdAt: "2022-12-18T09:37:43Z"
 lastCommitAt: "2026-12-21T03:12:19Z"
 status: "thriving"
 tags: []
-healthScore: 95
-undervaluedScore: 80
+healthScore: 90
+undervaluedScore: 76
 maintainers: ["github-actions[bot]", "claude", "2217441"]
 openGraphImageUrl: "https://opengraph.githubassets.com/66d35c47f6c338545ba4d59c9a597004bcd23198650d508dfedc006e0bf11792/IIUMstudent/Awesome-IIUM"
 discussionCount: 2

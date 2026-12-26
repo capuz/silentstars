@@ -9,7 +9,7 @@ language: "Rust"
 languages: ["Rust"]
 languagePcts: [96]
 topics: ["ai-agent", "personal-computing", "plan9", "rust", "terminal", "unix"]
-stars: 14
+stars: 15
 forks: 0
 openIssues: 0
 closedIssues: 130
@@ -17,14 +17,14 @@ watchers: 0
 contributors: 3
 recentReleases: 10
 createdAt: "2025-10-23T11:28:28Z"
-lastCommitAt: "2026-12-25T08:48:25Z"
+lastCommitAt: "2026-12-26T09:08:44Z"
 lastReleaseAt: "2026-11-24T07:06:46Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 100
-undervaluedScore: 80
+undervaluedScore: 79
 maintainers: ["realmorrisliu"]
-openGraphImageUrl: "https://opengraph.githubassets.com/cc7aa13eddb4ac1e5423920f26589310845c0ed1b5463011567676202901992c/thinksmart-systems/alan"
+openGraphImageUrl: "https://opengraph.githubassets.com/7500afd571d1cde4f2b241f2591cbf9fb325acc2d7891a9224ad9529f60d14f1/thinksmart-systems/alan"
 postedAt: "2026-12-23T10:57:23.847Z"
 ---
 

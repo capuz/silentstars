@@ -11,18 +11,18 @@ languagePcts: [91]
 topics: ["async-iterators", "javascript", "observables", "reactive-programming", "streamix", "typescript", "rxjs-alternative"]
 stars: 4
 forks: 0
-openIssues: 38
-closedIssues: 222
+openIssues: 0
+closedIssues: 32
 watchers: 0
-contributors: 2
+contributors: 1
 recentReleases: 1
 createdAt: "2026-06-02T16:48:08Z"
 lastCommitAt: "2026-12-10T05:20:16Z"
 lastReleaseAt: "2026-11-08T08:59:09Z"
 status: "quiet"
-tags: ["solo_builder", "hidden_gem", "funded", "under_pressure", "community_hub"]
-healthScore: 90
-undervaluedScore: 65
+tags: ["solo_builder", "hidden_gem", "funded", "community_hub"]
+healthScore: 92
+undervaluedScore: 67
 maintainers: ["oleksii-shepel", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/f1900e0022bcdef8004d5a21855c80121469873e7f422f70fcfa6c626a9a8902/epikodelabs/streamix"
 fundingLinks: ["OPEN_COLLECTIVE:https://opencollective.com/streamix"]

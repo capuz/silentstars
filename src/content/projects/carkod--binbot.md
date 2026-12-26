@@ -6,21 +6,21 @@ readmeQualityOk: true
 url: "https://github.com/carkod/binbot"
 language: "Python"
 languages: ["Python", "TypeScript"]
-languagePcts: [71, 26]
+languagePcts: [70, 27]
 stars: 5
 forks: 8
-openIssues: 24
-closedIssues: 299
+openIssues: 20
+closedIssues: 303
 watchers: 3
 contributors: 2
 recentReleases: 0
 createdAt: "2019-10-31T18:44:44Z"
-lastCommitAt: "2026-12-25T01:51:48Z"
+lastCommitAt: "2026-12-26T01:07:57Z"
 lastReleaseAt: "2025-02-07T00:01:32Z"
 status: "thriving"
 tags: ["solo_builder", "legacy_hero", "under_pressure", "fork_magnet"]
-healthScore: 97
-undervaluedScore: 90
+healthScore: 98
+undervaluedScore: 91
 maintainers: ["carkod", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/1f72e874113a658664252432122f8d4250c9e206a199430c593e773b70837c3e/carkod/binbot"
 discussionCount: 1

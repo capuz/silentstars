@@ -17,11 +17,11 @@ watchers: 1
 contributors: 2
 recentReleases: 0
 createdAt: "2025-11-27T11:24:06Z"
-lastCommitAt: "2026-12-25T10:57:01Z"
+lastCommitAt: "2026-12-26T10:30:38Z"
 status: "thriving"
 tags: ["solo_builder"]
 healthScore: 90
-undervaluedScore: 68
+undervaluedScore: 69
 maintainers: ["chaichuk"]
 openGraphImageUrl: "https://opengraph.githubassets.com/6f3629c392aae26a8967e48aec0c5bf7990f184d9bc05baa42f981d0deffc165/chaichuk/UA-power-outages-monitor"
 postedAt: "2026-12-17T10:34:12.082Z"

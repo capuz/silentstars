@@ -17,15 +17,15 @@ watchers: 0
 contributors: 1
 recentReleases: 10
 createdAt: "2026-12-01T02:56:35Z"
-lastCommitAt: "2026-12-25T06:39:58Z"
+lastCommitAt: "2026-12-25T22:06:03Z"
 lastReleaseAt: "2026-12-20T21:18:07Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 90
 undervaluedScore: 43
 maintainers: ["buntatoes"]
-openGraphImageUrl: "https://opengraph.githubassets.com/5a680b0d438e3da1f8258410be14271030cc63ba2556dcb53409dd7e9bebaa4b/hlangdev/h-lang"
-discussionCount: 0
+openGraphImageUrl: "https://repository-images.githubusercontent.com/1478724004/e1ca54fb-f7f8-4316-be5b-a36ce8daf8bd"
+discussionCount: 1
 postedAt: "2026-12-11T02:38:24.581Z"
 ---
 

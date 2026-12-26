@@ -22,7 +22,7 @@ createdAt: "2026-12-14T13:44:05Z"
 lastCommitAt: "2026-12-16T07:18:39Z"
 status: "newborn"
 tags: ["hidden_gem"]
-healthScore: 76
+healthScore: 75
 undervaluedScore: 17
 maintainers: ["jordanxjason08-ironman"]
 openGraphImageUrl: "https://opengraph.githubassets.com/e147c248e379f3251bf6d586591903dedd8bc5ac71782ccf622c0e234fed2b8b/jordanxjason08-ironman/Grok-University-CN"

@@ -11,12 +11,12 @@ topics: ["azure-databricks", "databricks", "databricks-asset-bundles", "declarat
 stars: 9
 forks: 3
 openIssues: 5
-closedIssues: 558
+closedIssues: 565
 watchers: 0
 contributors: 2
-recentReleases: 6
+recentReleases: 5
 createdAt: "2026-03-09T22:47:19Z"
-lastCommitAt: "2026-12-25T10:47:00Z"
+lastCommitAt: "2026-12-25T21:42:00Z"
 lastReleaseAt: "2026-10-13T21:54:30Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
@@ -24,6 +24,7 @@ healthScore: 100
 undervaluedScore: 76
 maintainers: ["cornzyblack"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1177307436/19cf67a5-b69a-4f4d-b206-449d738e7426"
+postedAt: "2026-12-25T11:09:37.963Z"
 ---
 
 # Databricks Bundle Inspector

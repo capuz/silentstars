@@ -7,23 +7,23 @@ url: "https://github.com/anubhab7105/Assembly"
 homepage: "https://getassembly.vercel.app"
 language: "Python"
 languages: ["Python", "TypeScript"]
-languagePcts: [51, 34]
+languagePcts: [53, 33]
 topics: ["multi-agent-ai", "open-source", "python", "ai-agents", "fastapi", "llm-orchestration", "nextjs", "typescript"]
-stars: 13
-forks: 26
-openIssues: 24
-closedIssues: 74
+stars: 19
+forks: 28
+openIssues: 26
+closedIssues: 75
 watchers: 0
-contributors: 23
+contributors: 24
 recentReleases: 0
 createdAt: "2026-08-15T21:36:42Z"
-lastCommitAt: "2026-12-25T07:05:31Z"
+lastCommitAt: "2026-12-25T17:16:15Z"
 status: "thriving"
 tags: ["needs_contributors", "hidden_gem", "fork_magnet"]
 healthScore: 94
-undervaluedScore: 62
-maintainers: ["Aryan5x", "anubhab7105", "dushyantzz"]
-openGraphImageUrl: "https://opengraph.githubassets.com/6773e61554997a73010a2637fe933c95b089caf38bd64cd705c5363ffc785b59/anubhab7105/Assembly"
+undervaluedScore: 58
+maintainers: ["anubhab7105", "Aryan5x", "DevSrivastava14"]
+openGraphImageUrl: "https://opengraph.githubassets.com/7912162534e21540f69e0a3ffc2220a639771cb271c3e89591fef5fb35b28125/anubhab7105/Assembly"
 discussionCount: 1
 postedAt: "2026-11-27T13:08:11.077Z"
 ---

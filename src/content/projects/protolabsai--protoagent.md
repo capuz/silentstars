@@ -11,8 +11,8 @@ languagePcts: [68, 28]
 topics: ["a2a", "agent-framework", "agent2agent", "ai-agent", "ai-agents", "autonomous-agents", "langgraph", "llm-agent", "mcp", "multi-agent-systems"]
 stars: 20
 forks: 13
-openIssues: 9
-closedIssues: 1421
+openIssues: 8
+closedIssues: 1422
 watchers: 0
 contributors: 5
 recentReleases: 0
@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-25T02:56:33Z"
 lastReleaseAt: "2026-05-27T09:09:20Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "fork_magnet"]
-healthScore: 100
+healthScore: 99
 undervaluedScore: 63
 maintainers: ["mabry1985"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1213686959/26f00f2d-a32d-4e23-94a1-c235b8b2ac37"

@@ -11,7 +11,7 @@ languagePcts: [61, 28]
 topics: ["ai", "ai-assistant", "electron", "game-development", "game-engine", "gamedev", "jrpg", "level-editor", "phaser", "pixel-art"]
 stars: 12
 forks: 3
-openIssues: 48
+openIssues: 49
 closedIssues: 9
 watchers: 0
 contributors: 7

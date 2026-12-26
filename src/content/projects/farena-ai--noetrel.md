@@ -17,7 +17,7 @@ watchers: 1
 contributors: 5
 recentReleases: 10
 createdAt: "2026-10-28T03:17:03Z"
-lastCommitAt: "2026-12-25T09:54:55Z"
+lastCommitAt: "2026-12-25T13:55:17Z"
 lastReleaseAt: "2026-10-29T02:48:43Z"
 status: "newborn"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine"]
@@ -36,7 +36,7 @@ Run local models (Ollama, vLLM, llama.cpp), cloud APIs, or the Claude, ChatGPT, 
 git clone https://github.com/farena-ai/noetrel && cd noetrel && sudo docker compose up -d
 ```
 
-> **Status:** 8.4.0 — **Multi-Node Compute Mesh, Two-Tier Factory & Overnight Realism Coach** · Adds live GPU node telemetry (5090, GB10, Ollama, Mac) with warm VRAM residency and local USD savings ledger, a Two-Tier Frontier-Architect → Local-Swarm execution factory, and an offline Overnight Realism Coach (0–100 score + 1-click fixes) with an autobiographical Life Timeline in Living Community → Mesh & Coach. [See what changed](#whats-new)
+> **Status:** 9.0.0 — **The Living Personal AI OS** · Unites an Always-On Subconscious loop and Live Glass Brain neural/GPU map, Genesis self-forging sandboxed personal micro-apps with live mutation, a pop-out Desk Presence Window, an interactive Spatial Memory Palace with 1-click Counterfactual Time Machine forking, and Zero-Trust Ed25519 Federated Houses in Living Community → Living OS. [See what changed](#whats-new)
 >
 > See the [latest release](https://github.com/farena-ai/noetrel/releases/latest) for available installers and signing details. [Android](https://play.google.com/store/apps/details?id=com.backstagecoding.sara) · [iPhone](https://github.com/farena-ai/noetrel/blob/HEAD/docs/PHONE.md).
 

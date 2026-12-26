@@ -9,7 +9,7 @@ language: "Python"
 languages: ["Python", "TypeScript"]
 languagePcts: [71, 27]
 topics: ["agent", "agent-skills", "agentic-ai", "helm", "helm-charts", "kubernetes", "python", "cli", "cli-tool"]
-stars: 121
+stars: 122
 forks: 9
 openIssues: 16
 closedIssues: 6

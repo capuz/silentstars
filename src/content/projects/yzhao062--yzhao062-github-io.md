@@ -6,8 +6,8 @@ readmeQualityOk: true
 url: "https://github.com/yzhao062/yzhao062.github.io"
 homepage: "https://yzhao062.github.io/"
 language: "HTML"
-languages: ["HTML"]
-languagePcts: [65]
+languages: ["HTML", "Python"]
+languagePcts: [64, 20]
 stars: 10
 forks: 28
 openIssues: 0
@@ -16,7 +16,7 @@ watchers: 1
 contributors: 22
 recentReleases: 0
 createdAt: "2023-05-18T02:24:55Z"
-lastCommitAt: "2026-12-25T08:49:43Z"
+lastCommitAt: "2026-12-26T07:30:33Z"
 status: "thriving"
 tags: ["funded", "fork_magnet"]
 healthScore: 90

@@ -11,19 +11,19 @@ languagePcts: [77]
 topics: ["home-automation", "iot", "iot-device", "iot-platform", "managed", "management", "management-system", "self-hosted", "self-service", "shelly"]
 stars: 8
 forks: 2
-openIssues: 8
-closedIssues: 343
+openIssues: 3
+closedIssues: 359
 watchers: 0
 contributors: 3
-recentReleases: 3
+recentReleases: 4
 createdAt: "2025-08-07T16:38:11Z"
-lastCommitAt: "2026-12-25T10:54:28Z"
-lastReleaseAt: "2026-12-24T21:13:32Z"
+lastCommitAt: "2026-12-26T09:45:21Z"
+lastReleaseAt: "2026-12-26T10:03:44Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 100
 undervaluedScore: 91
-maintainers: ["srgvg", "dependabot[bot]", "Vuap12"]
+maintainers: ["srgvg", "Vuap12"]
 openGraphImageUrl: "https://opengraph.githubassets.com/ddd8ac59cc9aed74ec2bcaa73debc4f9200fc4f8501a1f6fc6c8815fe5d3df91/ginsys/shelly-manager"
 discussionCount: 0
 postedAt: "2026-11-20T12:12:55.935Z"

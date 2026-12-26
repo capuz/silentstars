@@ -15,11 +15,11 @@ watchers: 1
 contributors: 2
 recentReleases: 0
 createdAt: "2021-09-03T18:45:03Z"
-lastCommitAt: "2026-12-24T20:01:40Z"
+lastCommitAt: "2026-12-26T03:30:34Z"
 lastReleaseAt: "2026-05-04T16:57:41Z"
 status: "thriving"
 tags: ["solo_builder", "legacy_hero"]
-healthScore: 78
+healthScore: 80
 undervaluedScore: 81
 maintainers: ["davidgrier", "github-actions[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/e8e4d92d269f93825d662f34a40386e6de55bd616e046a95fdc45c0662d639de/davidgrier/QVideo"
@@ -35,3 +35,8 @@ frame rates and bit depths, and draws the results of an analysis over them.  A
 program that is written for one camera runs with any other.  QVideo also works
 in a Jupyter notebook, and can show the video and the controls in a web
 browser.
+
+QVideo serves two kinds of work: building vision applications for research and
+engineering, and teaching and learning machine vision by trying out ideas with
+a few lines of Python.  Both use the same cameras and filters, so an idea that
+works can grow into an application.

@@ -6,22 +6,22 @@ readmeQualityOk: true
 url: "https://github.com/aussedatlo/banalize"
 language: "Rust"
 languages: ["Rust", "TypeScript"]
-languagePcts: [49, 47]
+languagePcts: [47, 45]
 stars: 5
 forks: 0
-openIssues: 0
+openIssues: 1
 closedIssues: 9
 watchers: 1
 contributors: 5
 recentReleases: 2
 createdAt: "2024-08-31T20:29:49Z"
-lastCommitAt: "2026-12-25T08:45:59Z"
+lastCommitAt: "2026-12-26T07:46:35Z"
 lastReleaseAt: "2026-12-21T09:13:29Z"
 status: "thriving"
 tags: []
-healthScore: 100
-undervaluedScore: 84
-maintainers: ["aussedatlo-bot", "dependabot[bot]", "aussedatlo"]
+healthScore: 97
+undervaluedScore: 83
+maintainers: ["aussedatlo-bot", "aussedatlo", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/5c56795096c3d2c7b57c16f0c391a56ec8a54b9004d0992d96bf6dabca395b30/aussedatlo/banalize"
 postedAt: "2026-09-13T08:33:41.998Z"
 ---
