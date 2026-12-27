@@ -41,3 +41,10 @@ test('rewriteRelativeLinks still sends relative markdown links to the repo on Gi
   assert.equal(rewriteRelativeLinks('[docs](./docs/x.md)', REPO), `[docs](${REPO}/blob/HEAD/docs/x.md)`);
   assert.equal(rewriteRelativeLinks('[site](https://x.io)', REPO), '[site](https://x.io)');
 });
+
+test('rewriteRelativeLinks handles brackets inside the link text', () => {
+  assert.equal(
+    rewriteRelativeLinks('[see [docs] here](docs/x.md)', REPO),
+    `[see [docs] here](${REPO}/blob/HEAD/docs/x.md)`,
+  );
+});

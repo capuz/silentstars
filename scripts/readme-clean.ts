@@ -4,6 +4,10 @@ const HTML_TAG_LINE = /^\s*<\/?[a-zA-Z][\w-]*[\s>/]/;
 const FENCE = /^\s*(```|~~~)/;
 // GitHub alert marker ("> [!NOTE]"); our markdown renders it literally, so it becomes a bold
 // label on its own quote paragraph.
+// Markdown [text] allowing one level of nested brackets: an alt text like
+// "prints the key as [REDACTED]" must not end the match early, or a relative
+// image survives and Astro fails the build looking for it (94soon/agent-guard).
+export const BRACKETED = String.raw`\[(?:[^\[\]]|\[[^\]]*\])*\]`;
 const GH_ALERT = /^(\s*>\s*)\[!(note|tip|important|warning|caution)\]\s*$/i;
 
 export function stripReadmeNoise(rawReadmeText: string): string {
@@ -19,8 +23,8 @@ export function stripReadmeNoise(rawReadmeText: string): string {
     .map(l => l.replace(GH_ALERT, (_m, q: string, kind: string) =>
       `${q}**${kind[0]!.toUpperCase()}${kind.slice(1).toLowerCase()}**\n${q.trimEnd()}`))
     .join('\n')
-    .replace(/!\[[^\]]*\]\([^)]*\)/g, '')                 // strip inline markdown images (malformed URIs break Vite/rehype)
-    .replace(/!\[[^\]]*\]\[[^\]]*\]/g, '')                // strip reference-style markdown images (same reason)
+    .replace(new RegExp(`!${BRACKETED}\\([^)]*\\)`, 'g'), '')   // strip inline markdown images (malformed URIs break Vite/rehype)
+    .replace(new RegExp(`!${BRACKETED}\\[[^\\]]*\\]`, 'g'), '') // strip reference-style markdown images (same reason)
     .replace(/<!--[\s\S]*?-->/g, '')                      // strip HTML comments
     .replace(/\n{3,}/g, '\n\n')                           // collapse blank lines
     .trim();
