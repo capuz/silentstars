@@ -238,5 +238,9 @@
   {
     "repo": "Berserk-hub150/CircuitCraft",
     "until": "2027-01-26"
+  },
+  {
+    "repo": "octer-ai/skydive_worker",
+    "until": "2027-01-26"
   }
 ]
