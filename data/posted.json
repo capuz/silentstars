@@ -4052,5 +4052,17 @@
       }
     },
     "communityPick": true
+  },
+  {
+    "repo": "zerobuck3d/benchup",
+    "slug": "zerobuck3d--benchup",
+    "postedAt": "2026-12-27T12:56:36.080Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5nof6t34j2a",
+        "postedAt": "2026-12-27T12:56:36.080Z"
+      }
+    },
+    "communityPick": true
   }
 ]
