@@ -11,8 +11,8 @@ import type { PostedEntry } from './post-shared.ts';
 
 const NOW = new Date('2026-11-12T15:00:00Z');
 
-const entry = (repo: string, issue: number, since = '2026-11-12'): QueueEntry =>
-  ({ repo, issue, submitter: 'fan', since });
+const entry = (repo: string, issue: number, since = '2026-11-12', submitter = repo.split('/')[0]): QueueEntry =>
+  ({ repo, issue, submitter, since });
 
 function posted(repo: string, at: string, communityPick?: true): PostedEntry {
   return {
@@ -55,8 +55,8 @@ test('communityPostsToday counts only community picks posted on the current UTC 
 
 test('takeDue returns the oldest entries that fit under the daily cap', () => {
   assert.equal(DAILY_COMMUNITY_CAP, 3);
-  const q = [entry('a/1', 1), entry('a/2', 2), entry('a/3', 3), entry('a/4', 4), entry('a/5', 5)];
-  assert.deepEqual(takeDue(q, [], NOW).map(e => e.repo), ['a/1', 'a/2', 'a/3']);
+  const q = [entry('a/1', 1), entry('b/2', 2), entry('c/3', 3), entry('d/4', 4), entry('e/5', 5)];
+  assert.deepEqual(takeDue(q, [], NOW).map(e => e.repo), ['a/1', 'b/2', 'c/3']);
   const twoToday = [posted('x/1', '2026-11-12T01:00:00Z', true), posted('x/2', '2026-11-12T02:00:00Z', true)];
   assert.deepEqual(takeDue(q, twoToday, NOW).map(e => e.repo), ['a/1']);
   const full = [...twoToday, posted('x/3', '2026-11-12T03:00:00Z', true)];
@@ -119,4 +119,23 @@ test('recordPost marks community picks so the daily cap can count them', async (
   const out = recordPost('a/one', 'bsky', 'https://b/1', [], { communityPick: true });
   assert.equal(out[0].communityPick, true);
   assert.equal(recordPost('a/two', 'bsky', 'https://b/2', [])[0].communityPick, undefined);
+});
+
+test('takeDue: one post per owner a day, the rest keep their place for later days', () => {
+  const q = [entry('a/1', 1), entry('A/2', 2), entry('a/3', 3), entry('b/4', 4)];
+  assert.deepEqual(takeDue(q, [], NOW).map(e => e.repo), ['a/1', 'b/4']);
+  const aPostedToday = [posted('a/1', '2026-11-12T01:00:00Z', true)];
+  assert.deepEqual(takeDue(q.slice(1), aPostedToday, NOW).map(e => e.repo), ['b/4']);
+  const aPostedYesterday = [posted('a/1', '2026-11-11T23:00:00Z', true)];
+  assert.deepEqual(takeDue(q.slice(1), aPostedYesterday, NOW).map(e => e.repo), ['A/2', 'b/4']);
+});
+
+test('takeDue: one post per submitter a day, even across different owners', () => {
+  const q = [entry('a/1', 1, '2026-11-12', 'fan'), entry('b/2', 2, '2026-11-12', 'FAN'), entry('c/3', 3)];
+  assert.deepEqual(takeDue(q, [], NOW).map(e => e.repo), ['a/1', 'c/3']);
+});
+
+test("takeDue: an owner whose project got today's daily pick waits until tomorrow", () => {
+  const q = [entry('a/9', 1), entry('b/2', 2)];
+  assert.deepEqual(takeDue(q, [posted('a/1', '2026-11-12T10:00:00Z')], NOW).map(e => e.repo), ['b/2']);
 });

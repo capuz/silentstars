@@ -66,13 +66,34 @@ export function communityPostsToday(posted: PostedEntry[], now: Date): number {
   return posted.filter(p => p.communityPick && p.platforms.bsky?.postedAt.slice(0, 10) === today).length;
 }
 
-/** Oldest entries that still fit under today's cap, skipping repos already posted. */
+const owner = (repo: string) => repo.split('/')[0]!.toLowerCase();
+
+/**
+ * Oldest entries that still fit under today's cap, skipping repos already posted
+ * and taking at most one per author a day: an owner or submitter who already got
+ * a Bluesky post today (community or daily pick) waits until tomorrow, keeping
+ * their place in line. Seven issues from one person in a day once took five of
+ * six community slots across two days, three of them in the same minute.
+ */
 export function takeDue(
   entries: QueueEntry[], posted: PostedEntry[], now: Date, cap = DAILY_COMMUNITY_CAP,
 ): QueueEntry[] {
   const room = Math.max(cap - communityPostsToday(posted, now), 0);
   const alreadyPosted = (repo: string) => posted.some(p => same(p.repo, repo) && p.platforms.bsky);
-  return entries.filter(e => !alreadyPosted(e.repo)).slice(0, room);
+  const today = day(now);
+  // PostedEntry has no submitter, so today's earlier posts block by repo owner only.
+  const owners = new Set(posted.filter(p => p.platforms.bsky?.postedAt.slice(0, 10) === today).map(p => owner(p.repo)));
+  const submitters = new Set<string>();
+  const due: QueueEntry[] = [];
+  for (const e of entries) {
+    if (due.length >= room) break;
+    const o = owner(e.repo), s = e.submitter.toLowerCase();
+    if (alreadyPosted(e.repo) || owners.has(o) || submitters.has(s)) continue;
+    due.push(e);
+    owners.add(o);
+    submitters.add(s);
+  }
+  return due;
 }
 
 interface CommentParts { author: string; name: string; cardUrl: string }
