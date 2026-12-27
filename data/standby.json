@@ -154,5 +154,11 @@
     "issue": 218,
     "since": "2026-12-25",
     "until": "2027-03-25"
+  },
+  {
+    "repo": "Michalogene/transferrin",
+    "issue": 225,
+    "since": "2026-12-27",
+    "until": "2027-03-27"
   }
 ]
