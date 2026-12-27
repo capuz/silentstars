@@ -222,5 +222,9 @@
   {
     "repo": "tavlei/tavlei-fx",
     "until": "2027-01-26"
+  },
+  {
+    "repo": "zerobuck3d/benchup",
+    "until": "2027-01-26"
   }
 ]
