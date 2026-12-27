@@ -4,7 +4,7 @@ name: "hidden-s3"
 description: "Encrypted self-hosted S3-compatible object storage."
 readmeQualityOk: true
 url: "https://github.com/artabramov/hidden-s3"
-homepage: "https://artabramov.github.io/hidden-s3/"
+homepage: "https://hidden-s3.com"
 language: "Python"
 languages: ["Python"]
 languagePcts: [89]
@@ -24,7 +24,7 @@ tags: ["solo_builder", "hidden_gem"]
 healthScore: 88
 undervaluedScore: 40
 maintainers: ["artabramov", "notdepot"]
-openGraphImageUrl: "https://opengraph.githubassets.com/92d262574969212ba6966b9af55af99e309632c575da842c7287ab5869253c58/artabramov/hidden-s3"
+openGraphImageUrl: "https://opengraph.githubassets.com/687d6bb21d7b0d327bfb14efcb8eb8d6eaa1186bb8976c573b71f869e171954b/artabramov/hidden-s3"
 postedAt: "2026-10-29T05:58:03.283Z"
 ---
 

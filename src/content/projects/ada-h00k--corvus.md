@@ -6,7 +6,7 @@ readmeQualityOk: true
 url: "https://github.com/ada-h00k/Corvus"
 language: "C++"
 languages: ["C++"]
-languagePcts: [78]
+languagePcts: [77]
 stars: 7
 forks: 3
 openIssues: 0

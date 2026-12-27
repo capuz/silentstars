@@ -19,7 +19,7 @@ watchers: 0
 contributors: 1
 recentReleases: 10
 createdAt: "2026-12-14T21:11:52Z"
-lastCommitAt: "2026-12-27T12:45:36Z"
+lastCommitAt: "2026-12-27T16:48:18Z"
 lastReleaseAt: "2026-12-25T11:13:00Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
@@ -34,11 +34,8 @@ postedAt: "2026-12-22T12:58:32.676Z"
 
 # VPN Builder
 
-**Your personal VPN in 4 clicks — no server rental, console or paid subscriptions.**
+**Create your own VPN in 4 simple steps with a free, open-source app.** No programming, no VPS rental, and no paid subscription to a commercial VPN. Follow the instructions on Windows, macOS, or Linux, then connect a compatible client on your phone by QR code.
 
-A desktop open-source application (MIT) for Windows, macOS and Linux, based on the **sing-box** core. It automatically deploys the **Cloudflare Pages (BPB) + Gcore CDN** bundle in your free accounts, works as a full system-wide VPN (TUN) on PCs, and generates a QR code with an auto-updating subscription for smartphones.
+**Before setup:** you need your own Cloudflare and Gcore accounts. [Cloudflare Self-Serve Agreement, section 2.2.1(j)](https://www.cloudflare.com/terms/) prohibits providing VPN and similar proxy services without explicit written permission. Deploy this project only where such use is permitted. Whether usage is free depends on the plans, quotas, and terms of both providers; costs are possible. [Gcore pricing](https://gcore.com/pricing/edge-network).
 
-[Download release 1.4.3](https://github.com/NikiTea/vpn-builder/releases/tag/v1.4.3) · [Verify SHA-256](https://nikitea.github.io/vpn-builder/verify/) · [English](https://github.com/NikiTea/vpn-builder/blob/HEAD/README.en.md)
-
----
-
+[Download release 1.4.3](https://github.com/NikiTea/vpn-builder/releases/tag/v1.4.3) · [Official site](https://nikitea.github.io/vpn-builder/) · [Verify SHA-256](https://nikitea.github.io/vpn-builder/verify/) · [English](https://github.com/NikiTea/vpn-builder/blob/HEAD/README.en.md)

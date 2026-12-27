@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-27T14:59:09Z"
 lastReleaseAt: "2026-11-30T19:43:52Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors"]
-healthScore: 100
+healthScore: 99
 undervaluedScore: 81
 maintainers: ["natechadwick-intsof"]
 openGraphImageUrl: "https://opengraph.githubassets.com/5523a17836139095d812d13b54ea5f05c1f923a35e36c47d8fa53b2d37cb4eab/intersoftdatalabs-in/percussioncms"

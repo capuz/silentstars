@@ -9,7 +9,7 @@ language: "Go"
 languages: ["Go"]
 languagePcts: [85]
 topics: ["api", "go", "public-api", "rdap", "whois", "self-hosted"]
-stars: 338
+stars: 339
 forks: 68
 openIssues: 0
 closedIssues: 8
