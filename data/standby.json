@@ -166,5 +166,11 @@
     "issue": 226,
     "since": "2026-12-27",
     "until": "2027-03-27"
+  },
+  {
+    "repo": "TitanniOpen/PenguinOps",
+    "issue": 233,
+    "since": "2026-12-27",
+    "until": "2027-03-27"
   }
 ]
