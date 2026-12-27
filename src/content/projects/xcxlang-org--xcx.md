@@ -1,7 +1,7 @@
 ---
 repo: "xcxlang-org/xcx"
 name: "xcx"
-description: "XCX is a statically typed backend programming language with a Cranelift-based method JIT, bytecode VM, coroutines, built-in HTTP, SQLite, and JSON, compiled and runtime written in Rust."
+description: "XCX is a statically typed, multi-paradigm backend language with zero-import built-ins, a bytecode VM, and a Cranelift-based JIT."
 readmeQualityOk: true
 url: "https://github.com/xcxlang-org/xcx"
 homepage: "https://xcxlang.com"

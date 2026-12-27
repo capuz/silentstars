@@ -7,7 +7,7 @@ url: "https://github.com/sTUNTOW/openhalal"
 homepage: "https://stuntow.github.io/openhalal/"
 language: "Python"
 languages: ["Python"]
-languagePcts: [40]
+languagePcts: [41]
 topics: ["food", "food-additives", "good-first-issue", "halal", "ingredients", "javascript", "muslim", "open-food-facts", "python", "sdg-12"]
 stars: 5
 forks: 44

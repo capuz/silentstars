@@ -4,27 +4,27 @@ name: "Moltskin-Browser"
 description: "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP)."
 readmeQualityOk: true
 url: "https://github.com/yushui2022/Moltskin-Browser"
-homepage: "https://github.com/yushui2022/Moltskin-Browser/releases"
+homepage: "https://moltskin.org/zh/"
 language: "Python"
 languages: ["Python"]
 languagePcts: [72]
 topics: ["ai-agent", "fingerprint-browser", "anti-detect-browser", "browser-automation", "claude-code", "mcp", "multi-profile", "mcp-server"]
-stars: 959
-forks: 208
+stars: 977
+forks: 211
 openIssues: 1
 closedIssues: 144
 watchers: 5
 contributors: 10
 recentReleases: 10
 createdAt: "2026-10-25T15:39:06Z"
-lastCommitAt: "2026-12-27T10:38:42Z"
+lastCommitAt: "2026-12-27T12:20:51Z"
 lastReleaseAt: "2026-12-01T12:48:27Z"
 status: "thriving"
 tags: ["release_machine"]
 healthScore: 98
 undervaluedScore: 28
 maintainers: ["yushui2022", "Yeadon8888", "ferqis"]
-openGraphImageUrl: "https://opengraph.githubassets.com/8c21283bc438674f272fcb55d2c5fc2a4588b4c929cc58149f6128ab2db92a15/yushui2022/Moltskin-Browser"
+openGraphImageUrl: "https://opengraph.githubassets.com/f24221ea8e5972a887111656b88b6c2b3c538bcb34013974246d7641a8ca51b1/yushui2022/Moltskin-Browser"
 discussionCount: 2
 promoted: true
 postedAt: "2026-12-16T01:15:19.618Z"

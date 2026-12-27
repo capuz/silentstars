@@ -10,13 +10,13 @@ languagePcts: [92]
 topics: ["azure-databricks", "databricks", "databricks-asset-bundles", "declarative-automation-bundles"]
 stars: 9
 forks: 3
-openIssues: 4
-closedIssues: 582
+openIssues: 3
+closedIssues: 584
 watchers: 0
 contributors: 2
 recentReleases: 4
 createdAt: "2026-03-09T22:47:19Z"
-lastCommitAt: "2026-12-27T09:36:38Z"
+lastCommitAt: "2026-12-27T11:48:10Z"
 lastReleaseAt: "2026-10-13T21:54:30Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]

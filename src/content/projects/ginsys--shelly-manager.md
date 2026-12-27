@@ -7,21 +7,21 @@ url: "https://github.com/ginsys/shelly-manager"
 homepage: "https://ginsys.github.io/shelly-manager/"
 language: "Go"
 languages: ["Go"]
-languagePcts: [75]
+languagePcts: [74]
 topics: ["home-automation", "iot", "iot-device", "iot-platform", "managed", "management", "management-system", "self-hosted", "self-service", "shelly"]
 stars: 8
 forks: 3
-openIssues: 9
-closedIssues: 369
+openIssues: 8
+closedIssues: 370
 watchers: 0
 contributors: 3
 recentReleases: 4
 createdAt: "2025-08-07T16:38:11Z"
-lastCommitAt: "2026-12-27T09:36:48Z"
+lastCommitAt: "2026-12-27T11:41:58Z"
 lastReleaseAt: "2026-12-26T10:03:44Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 99
+healthScore: 100
 undervaluedScore: 93
 maintainers: ["srgvg"]
 openGraphImageUrl: "https://opengraph.githubassets.com/ddd8ac59cc9aed74ec2bcaa73debc4f9200fc4f8501a1f6fc6c8815fe5d3df91/ginsys/shelly-manager"

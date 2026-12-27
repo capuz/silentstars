@@ -6,8 +6,8 @@ readmeQualityOk: true
 url: "https://github.com/BigTiger12688/BatteryHub"
 homepage: "https://bigtiger12688.github.io/BatteryHub/"
 language: "Rust"
-languages: ["Rust", "TypeScript"]
-languagePcts: [67, 20]
+languages: ["Rust"]
+languagePcts: [68]
 topics: ["airpods", "battery-history", "battery-level", "battery-monitor", "bluetooth", "bluetooth-battery", "bluetooth-le", "gamepad", "keychron", "low-battery-alert"]
 stars: 78
 forks: 2
@@ -17,7 +17,7 @@ watchers: 0
 contributors: 3
 recentReleases: 10
 createdAt: "2026-12-20T14:59:26Z"
-lastCommitAt: "2026-12-27T10:28:36Z"
+lastCommitAt: "2026-12-27T12:43:42Z"
 lastReleaseAt: "2026-12-24T10:56:57Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "funded", "release_machine"]

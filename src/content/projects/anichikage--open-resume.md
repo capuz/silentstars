@@ -11,18 +11,18 @@ languagePcts: [93]
 topics: ["cv", "docker", "react", "resume-builder", "resume-template", "self-hosted", "typescript"]
 stars: 25
 forks: 2
-openIssues: 1
-closedIssues: 1
+openIssues: 0
+closedIssues: 2
 watchers: 0
 contributors: 2
 recentReleases: 1
 createdAt: "2026-10-19T13:50:59Z"
-lastCommitAt: "2026-11-11T10:07:30Z"
+lastCommitAt: "2026-12-27T12:10:40Z"
 lastReleaseAt: "2026-10-27T03:10:16Z"
-status: "quiet"
+status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 49
-undervaluedScore: 22
+healthScore: 70
+undervaluedScore: 29
 maintainers: ["AniChikage"]
 openGraphImageUrl: "https://opengraph.githubassets.com/c46e5a537c758772b14598d78ed4d182a598047a177759fe83f1562c990ef27c/AniChikage/open-resume"
 postedAt: "2026-10-25T02:53:35.126Z"
