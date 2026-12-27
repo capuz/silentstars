@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-27T15:32:53.287Z",
+  "collectedAt": "2026-12-27T15:46:08.340Z",
   "projects": [
     {
       "repo": "sTUNTOW/openhalal",
@@ -192,6 +192,94 @@
       ]
     },
     {
+      "repo": "UOR-Foundation/prismpm",
+      "slug": "uor-foundation--prismpm",
+      "lastCommitAt": "2026-12-27T15:43:35Z",
+      "signals": {
+        "outsidePRsMerged": 30,
+        "outsidePRsCapped": true
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 346,
+          "title": "Agree one set of words for each audience, Docker's for developers",
+          "url": "https://github.com/UOR-Foundation/prismpm/issues/346",
+          "kind": "help wanted",
+          "createdAt": "2026-10-24T13:50:25Z",
+          "comments": 3
+        },
+        {
+          "number": 1044,
+          "title": "The skill leaves a fresh agent guessing in five places",
+          "url": "https://github.com/UOR-Foundation/prismpm/issues/1044",
+          "kind": "help wanted",
+          "createdAt": "2026-12-27T14:59:02Z",
+          "comments": 0
+        },
+        {
+          "number": 347,
+          "title": "Use Docker's words across the command line, SDK and docs",
+          "url": "https://github.com/UOR-Foundation/prismpm/issues/347",
+          "kind": "help wanted",
+          "createdAt": "2026-10-24T13:50:46Z",
+          "comments": 0
+        },
+        {
+          "number": 314,
+          "title": "Run a Prism app with Docker: prism export --oci",
+          "url": "https://github.com/UOR-Foundation/prismpm/issues/314",
+          "kind": "help wanted",
+          "createdAt": "2026-10-23T12:41:20Z",
+          "comments": 0
+        },
+        {
+          "number": 313,
+          "title": "Put an app online in one command: prism deploy",
+          "url": "https://github.com/UOR-Foundation/prismpm/issues/313",
+          "kind": "help wanted",
+          "createdAt": "2026-10-23T12:41:15Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "hebbianai/dure",
+      "slug": "hebbianai--dure",
+      "lastCommitAt": "2026-12-27T15:31:37Z",
+      "signals": {
+        "outsidePRsMerged": 30,
+        "outsidePRsCapped": true
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 3031,
+          "title": "Paste a file into a Terminal pane, and into the message boxes on Windows and Linux",
+          "url": "https://github.com/hebbianai/dure/issues/3031",
+          "kind": "help wanted",
+          "createdAt": "2026-12-20T22:03:22Z",
+          "comments": 3
+        },
+        {
+          "number": 2062,
+          "title": "Conversation resume follow-ups: Chat mode, one registration owner for the app and CLI, subfolder conversations",
+          "url": "https://github.com/hebbianai/dure/issues/2062",
+          "kind": "help wanted",
+          "createdAt": "2026-12-14T17:51:30Z",
+          "comments": 3
+        },
+        {
+          "number": 2252,
+          "title": "Windows: desktop notifications for team chat and agent alerts",
+          "url": "https://github.com/hebbianai/dure/issues/2252",
+          "kind": "help wanted",
+          "createdAt": "2026-12-15T16:12:07Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
       "repo": "AryanPatelx/free-model-aggregator",
       "slug": "aryanpatelx--free-model-aggregator",
       "lastCommitAt": "2026-12-27T12:53:18Z",
@@ -209,58 +297,6 @@
           "kind": "help wanted",
           "createdAt": "2026-12-25T16:28:16Z",
           "comments": 1
-        }
-      ]
-    },
-    {
-      "repo": "SingularityX-Evolution/hybridbox",
-      "slug": "singularityx-evolution--hybridbox",
-      "lastCommitAt": "2026-12-27T15:28:46Z",
-      "signals": {
-        "outsidePRsMerged": 28,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 6,
-      "issues": [
-        {
-          "number": 17,
-          "title": "Add self-hosted Quickstart troubleshooting guide and dev-toolchain templates (Python, Rust, Node)",
-          "url": "https://github.com/SingularityX-Evolution/hybridbox/issues/17",
-          "kind": "good first issue",
-          "createdAt": "2026-12-23T03:36:44Z",
-          "comments": 0
-        },
-        {
-          "number": 15,
-          "title": "Add shell completions (bash, zsh, fish, PowerShell) for the unified hbx CLI",
-          "url": "https://github.com/SingularityX-Evolution/hybridbox/issues/15",
-          "kind": "good first issue",
-          "createdAt": "2026-12-23T03:36:38Z",
-          "comments": 0
-        },
-        {
-          "number": 14,
-          "title": "Support flexible //go:build directive parsing in scripts/acceptance/m2_cross_platform_snapshot.py",
-          "url": "https://github.com/SingularityX-Evolution/hybridbox/issues/14",
-          "kind": "good first issue",
-          "createdAt": "2026-12-23T03:36:36Z",
-          "comments": 0
-        },
-        {
-          "number": 11,
-          "title": "[M4] Homogenous Firecracker Memory Snapshots (Type B) & Windows Compute Host PoC",
-          "url": "https://github.com/SingularityX-Evolution/hybridbox/issues/11",
-          "kind": "help wanted",
-          "createdAt": "2026-12-23T03:36:28Z",
-          "comments": 0
-        },
-        {
-          "number": 10,
-          "title": "[M4] Native Linux GPU Passthrough Runtime (VFIO / CDI) & gpu_hours Metering",
-          "url": "https://github.com/SingularityX-Evolution/hybridbox/issues/10",
-          "kind": "help wanted",
-          "createdAt": "2026-12-23T03:36:26Z",
-          "comments": 0
         }
       ]
     },
@@ -393,54 +429,55 @@
       ]
     },
     {
-      "repo": "gbulleryahen-hash/copo",
-      "slug": "gbulleryahen-hash--copo",
-      "lastCommitAt": "2026-12-27T15:28:54Z",
+      "repo": "Constantine3/rjaq",
+      "slug": "constantine3--rjaq",
+      "lastCommitAt": "2026-12-27T15:41:06Z",
       "signals": {
         "outsidePRsMerged": 18,
-        "outsidePRsCapped": false
+        "outsidePRsCapped": false,
+        "approxKloc": 33
       },
       "goodFirstIssueCount": 1,
       "issues": [
         {
-          "number": 114,
-          "title": "Catalogue de machines : ajouter les CNC de loisir (Genmitsu, Lunyee, FoxAlien…)",
-          "url": "https://github.com/gbulleryahen-hash/copo/issues/114",
-          "kind": "good first issue",
-          "createdAt": "2026-12-21T10:13:42Z",
-          "comments": 1
+          "number": 478,
+          "title": "Fold selected JSON array lengths into a total without retaining each payload",
+          "url": "https://github.com/Constantine3/rjaq/issues/478",
+          "kind": "help wanted",
+          "createdAt": "2026-12-27T12:51:39Z",
+          "comments": 0
         },
         {
-          "number": 74,
-          "title": "[Aide bienvenue / Help wanted] STL tranché en épaisseurs de brut en gardant la forme 3D — Slice an STL into stock-thick 3D slices",
-          "url": "https://github.com/gbulleryahen-hash/copo/issues/74",
+          "number": 275,
+          "title": "Read an opt-in stream of YAML documents without waiting for the entire file",
+          "url": "https://github.com/Constantine3/rjaq/issues/275",
           "kind": "help wanted",
-          "createdAt": "2026-12-09T21:22:09Z",
-          "comments": 1
+          "createdAt": "2026-12-26T08:05:19Z",
+          "comments": 0
         },
         {
-          "number": 73,
-          "title": "[Aide bienvenue / Help wanted] STL découpé en couches à profil droit à empiler, avec tourillons — STL sliced into stacked straight-profile layers, with dowels",
-          "url": "https://github.com/gbulleryahen-hash/copo/issues/73",
+          "number": 306,
+          "title": "Find bounded JSONL work units without changing JSON input semantics",
+          "url": "https://github.com/Constantine3/rjaq/issues/306",
           "kind": "help wanted",
-          "createdAt": "2026-12-09T21:22:08Z",
-          "comments": 1
+          "createdAt": "2026-12-26T09:34:07Z",
+          "comments": 0
         },
         {
-          "number": 68,
-          "title": "[Aide bienvenue / Help wanted] Gravure et découpe laser",
-          "url": "https://github.com/gbulleryahen-hash/copo/issues/68",
+          "number": 305,
+          "title": "Reduce per-record overhead for a single fixed object path while validating skipped JSON",
+          "url": "https://github.com/Constantine3/rjaq/issues/305",
           "kind": "help wanted",
-          "createdAt": "2026-12-09T15:37:56Z",
-          "comments": 1
+          "createdAt": "2026-12-26T09:33:28Z",
+          "comments": 0
         },
         {
-          "number": 67,
-          "title": "[Aide bienvenue / Help wanted] Programmes à installer : .exe (Windows), .dmg (macOS), Flatpak (Linux)",
-          "url": "https://github.com/gbulleryahen-hash/copo/issues/67",
+          "number": 304,
+          "title": "Classify record-local JSON projections conservatively before dispatching workers",
+          "url": "https://github.com/Constantine3/rjaq/issues/304",
           "kind": "help wanted",
-          "createdAt": "2026-12-09T15:37:55Z",
-          "comments": 1
+          "createdAt": "2026-12-26T09:33:19Z",
+          "comments": 0
         }
       ]
     },
@@ -498,6 +535,58 @@
       ]
     },
     {
+      "repo": "Kentrow/tapyr",
+      "slug": "kentrow--tapyr",
+      "lastCommitAt": "2026-12-27T15:42:22Z",
+      "signals": {
+        "outsidePRsMerged": 15,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 174,
+          "title": "Provider package: UniFi Network (local API)",
+          "url": "https://github.com/Kentrow/tapyr/issues/174",
+          "kind": "help wanted",
+          "createdAt": "2026-12-03T16:51:58Z",
+          "comments": 0
+        },
+        {
+          "number": 173,
+          "title": "Provider package: OPNsense (REST API)",
+          "url": "https://github.com/Kentrow/tapyr/issues/173",
+          "kind": "help wanted",
+          "createdAt": "2026-12-03T16:51:53Z",
+          "comments": 0
+        },
+        {
+          "number": 172,
+          "title": "Provider package: MikroTik RouterOS (REST API)",
+          "url": "https://github.com/Kentrow/tapyr/issues/172",
+          "kind": "help wanted",
+          "createdAt": "2026-12-03T16:51:51Z",
+          "comments": 0
+        },
+        {
+          "number": 171,
+          "title": "UI: migrate the Graph page to `@xyflow/react` 13",
+          "url": "https://github.com/Kentrow/tapyr/issues/171",
+          "kind": "help wanted",
+          "createdAt": "2026-12-03T16:51:48Z",
+          "comments": 0
+        },
+        {
+          "number": 25,
+          "title": "`teltonika-rms`: collect the mobile fields of the second modem",
+          "url": "https://github.com/Kentrow/tapyr/issues/25",
+          "kind": "help wanted",
+          "createdAt": "2026-11-06T12:12:52Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
       "repo": "rajudandigam/agent-inspect",
       "slug": "rajudandigam--agent-inspect",
       "lastCommitAt": "2026-12-27T07:36:52Z",
@@ -526,6 +615,26 @@
       ]
     },
     {
+      "repo": "Siddhant-K-code/agent-trace",
+      "slug": "siddhant-k-code--agent-trace",
+      "lastCommitAt": "2026-12-27T15:40:12Z",
+      "signals": {
+        "outsidePRsMerged": 10,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 4,
+      "issues": [
+        {
+          "number": 971,
+          "title": "[Bug]: `cognitive-debt` and `export --format ocsf` split recorded patches at form feeds and U+2028",
+          "url": "https://github.com/Siddhant-K-code/agent-trace/issues/971",
+          "kind": "good first issue",
+          "createdAt": "2026-12-27T08:44:55Z",
+          "comments": 3
+        }
+      ]
+    },
+    {
       "repo": "GRTLCollaboration/GRTeclyn",
       "slug": "grtlcollaboration--grteclyn",
       "lastCommitAt": "2026-12-03T13:54:38Z",
@@ -543,6 +652,58 @@
           "kind": "help wanted",
           "createdAt": "2026-08-11T11:30:43Z",
           "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "Quasynvo/Quasnooze",
+      "slug": "quasynvo--quasnooze",
+      "lastCommitAt": "2026-12-27T15:43:12Z",
+      "signals": {
+        "outsidePRsMerged": 9,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 4,
+      "issues": [
+        {
+          "number": 305,
+          "title": "test(voice): cover the assessAudioLevels() classification boundaries with synthetic samples",
+          "url": "https://github.com/Quasynvo/Quasnooze/issues/305",
+          "kind": "good first issue",
+          "createdAt": "2026-12-27T08:40:05Z",
+          "comments": 0
+        },
+        {
+          "number": 303,
+          "title": "test(skills): cover duplicate trigger normalisation and exact LIMITS boundaries",
+          "url": "https://github.com/Quasynvo/Quasnooze/issues/303",
+          "kind": "good first issue",
+          "createdAt": "2026-12-27T08:39:56Z",
+          "comments": 0
+        },
+        {
+          "number": 302,
+          "title": "test(beta metrics): prove the 200-sample retention cap survives a store reload",
+          "url": "https://github.com/Quasynvo/Quasnooze/issues/302",
+          "kind": "good first issue",
+          "createdAt": "2026-12-27T08:39:55Z",
+          "comments": 0
+        },
+        {
+          "number": 201,
+          "title": "feat(agent): shape tool-call arguments at sampling time, not after",
+          "url": "https://github.com/Quasynvo/Quasnooze/issues/201",
+          "kind": "help wanted",
+          "createdAt": "2026-11-22T09:16:51Z",
+          "comments": 1
+        },
+        {
+          "number": 185,
+          "title": "feat(voice): local denoise and gain control before recognition",
+          "url": "https://github.com/Quasynvo/Quasnooze/issues/185",
+          "kind": "help wanted",
+          "createdAt": "2026-11-06T20:45:06Z",
+          "comments": 1
         }
       ]
     },
@@ -622,7 +783,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-27T15:27:20Z",
+      "lastCommitAt": "2026-12-27T15:43:12Z",
       "signals": {
         "outsidePRsMerged": 8,
         "outsidePRsCapped": false
@@ -642,7 +803,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-27T15:27:20Z",
+      "lastCommitAt": "2026-12-27T15:43:12Z",
       "signals": {
         "outsidePRsMerged": 8,
         "outsidePRsCapped": false
@@ -761,26 +922,6 @@
       ]
     },
     {
-      "repo": "NoaCG/NoaCG-Studio",
-      "slug": "noacg--noacg-studio",
-      "lastCommitAt": "2026-12-27T15:15:45Z",
-      "signals": {
-        "outsidePRsMerged": 2,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 4220,
-          "title": "Testers wanted: does NoaCG work with your mixer through Companion?",
-          "url": "https://github.com/NoaCG/NoaCG-Studio/issues/4220",
-          "kind": "help wanted",
-          "createdAt": "2026-12-24T11:34:53Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "oneydef/EarA-linux",
       "slug": "oneydef--eara-linux",
       "lastCommitAt": "2026-11-25T08:12:24Z",
@@ -802,90 +943,30 @@
       ]
     },
     {
-      "repo": "doveide/dove",
-      "slug": "doveide--dove",
-      "lastCommitAt": "2026-12-27T15:24:31Z",
+      "repo": "vouch-protocol/vouch",
+      "slug": "vouch-protocol--vouch",
+      "lastCommitAt": "2026-12-27T15:21:41Z",
       "signals": {
         "outsidePRsMerged": 1,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 8,
+      "goodFirstIssueCount": 3,
       "issues": [
         {
-          "number": 100,
-          "title": "CI: cargo-deny for advisories, licences and duplicate dependencies",
-          "url": "https://github.com/doveide/dove/issues/100",
+          "number": 600,
+          "title": "Add a Go example: hand a smaller permission to a second agent",
+          "url": "https://github.com/vouch-protocol/vouch/issues/600",
           "kind": "good first issue",
-          "createdAt": "2026-12-05T21:24:18Z",
+          "createdAt": "2026-12-27T13:13:44Z",
+          "comments": 0
+        },
+        {
+          "number": 122,
+          "title": "Add a TypeScript example: a web route that checks a Vouch Protocol credential",
+          "url": "https://github.com/vouch-protocol/vouch/issues/122",
+          "kind": "good first issue",
+          "createdAt": "2026-06-18T05:37:07Z",
           "comments": 2
-        },
-        {
-          "number": 108,
-          "title": "Fuzz targets: text formats (flows, ssh_config, test reports, ANSI)",
-          "url": "https://github.com/doveide/dove/issues/108",
-          "kind": "good first issue",
-          "createdAt": "2026-12-05T21:24:29Z",
-          "comments": 1
-        },
-        {
-          "number": 524,
-          "title": "First run: Step 2 still offers 'Skip: use Dove without AI for now' when a provider is already connected",
-          "url": "https://github.com/doveide/dove/issues/524",
-          "kind": "good first issue",
-          "createdAt": "2026-12-11T07:01:32Z",
-          "comments": 0
-        },
-        {
-          "number": 523,
-          "title": "First run: Step 3 (Who does what) picks venice/venice-uncensored for Reviewer and small jobs when Venice is connected",
-          "url": "https://github.com/doveide/dove/issues/523",
-          "kind": "good first issue",
-          "createdAt": "2026-12-11T07:01:30Z",
-          "comments": 0
-        },
-        {
-          "number": 110,
-          "title": "`crates/dove` is bin-only: give it a lib target",
-          "url": "https://github.com/doveide/dove/issues/110",
-          "kind": "good first issue",
-          "createdAt": "2026-12-05T21:24:33Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "fuseraft/fuseraft-cli",
-      "slug": "fuseraft--fuseraft-cli",
-      "lastCommitAt": "2026-12-27T15:26:10Z",
-      "signals": {
-        "outsidePRsMerged": 1,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 4,
-      "issues": [
-        {
-          "number": 116,
-          "title": "Add unit tests for SessionContextPlugin",
-          "url": "https://github.com/fuseraft/fuseraft-cli/issues/116",
-          "kind": "good first issue",
-          "createdAt": "2026-09-15T02:55:16Z",
-          "comments": 0
-        },
-        {
-          "number": 115,
-          "title": "Add unit tests for ObjectivePlugin",
-          "url": "https://github.com/fuseraft/fuseraft-cli/issues/115",
-          "kind": "good first issue",
-          "createdAt": "2026-09-15T02:55:11Z",
-          "comments": 0
-        },
-        {
-          "number": 114,
-          "title": "Add unit tests for ScratchpadPlugin",
-          "url": "https://github.com/fuseraft/fuseraft-cli/issues/114",
-          "kind": "good first issue",
-          "createdAt": "2026-09-15T02:55:07Z",
-          "comments": 0
         }
       ]
     },
@@ -947,155 +1028,54 @@
       ]
     },
     {
-      "repo": "Skull-boy/scyvera",
-      "slug": "skull-boy--scyvera",
-      "lastCommitAt": "2026-12-27T15:26:08Z",
-      "signals": {
-        "outsidePRsMerged": 1,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 36,
-          "title": "[Observability] Emit structured logs from the LangGraph implementation that match its contract's observability_hooks",
-          "url": "https://github.com/Skull-boy/scyvera/issues/36",
-          "kind": "help wanted",
-          "createdAt": "2026-09-05T06:18:29Z",
-          "comments": 0
-        },
-        {
-          "number": 33,
-          "title": "[Agent] Contract Validator GitHub Action — first live governed agent on this repo",
-          "url": "https://github.com/Skull-boy/scyvera/issues/33",
-          "kind": "help wanted",
-          "createdAt": "2026-09-03T01:52:05Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "SSS-Sunshine/QwenDive",
-      "slug": "sss-sunshine--qwendive",
-      "lastCommitAt": "2026-12-27T15:29:03Z",
-      "signals": {
-        "outsidePRsMerged": 1,
-        "outsidePRsCapped": false,
-        "approxKloc": 7
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 1,
-          "title": "希望开发mac版本",
-          "url": "https://github.com/SSS-Sunshine/QwenDive/issues/1",
-          "kind": "help wanted",
-          "createdAt": "2026-12-27T03:10:08Z",
-          "comments": 1
-        }
-      ]
-    },
-    {
-      "repo": "autonomics-labs/arm-planning-is-not-magic",
-      "slug": "autonomics-labs--arm-planning-is-not-magic",
-      "lastCommitAt": "2026-12-27T15:25:25Z",
+      "repo": "nowheremanx/lopda",
+      "slug": "nowheremanx--lopda",
+      "lastCommitAt": "2026-12-27T15:42:51Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 8,
+      "goodFirstIssueCount": 10,
       "issues": [
         {
-          "number": 77,
-          "title": "Docs: add \"Further reading\" (the original papers) to chapters 05, 08 and 09",
-          "url": "https://github.com/autonomics-labs/arm-planning-is-not-magic/issues/77",
+          "number": 200,
+          "title": "feature: add Fortune Sticks (摇签筒)",
+          "url": "https://github.com/nowheremanx/lopda/issues/200",
           "kind": "good first issue",
-          "createdAt": "2026-12-07T06:42:20Z",
-          "comments": 2
-        },
-        {
-          "number": 76,
-          "title": "Tests: cover compute_derivatives and the plot helpers in visualization/trajectory_plots.py",
-          "url": "https://github.com/autonomics-labs/arm-planning-is-not-magic/issues/76",
-          "kind": "good first issue",
-          "createdAt": "2026-12-07T06:42:18Z",
+          "createdAt": "2026-11-21T13:53:56Z",
           "comments": 1
         },
         {
-          "number": 73,
-          "title": "Appendix A2: add a figure of a 2-D LP and Seidel's incremental step",
-          "url": "https://github.com/autonomics-labs/arm-planning-is-not-magic/issues/73",
+          "number": 199,
+          "title": "feature: add Study Hall (自习室)",
+          "url": "https://github.com/nowheremanx/lopda/issues/199",
           "kind": "good first issue",
-          "createdAt": "2026-12-07T06:42:14Z",
+          "createdAt": "2026-11-21T13:53:56Z",
           "comments": 1
         },
         {
-          "number": 72,
-          "title": "Notebook 05: colour-blind-safe plot colours for start, goal and obstacles",
-          "url": "https://github.com/autonomics-labs/arm-planning-is-not-magic/issues/72",
+          "number": 198,
+          "title": "feature: add Suitcase (行李箱)",
+          "url": "https://github.com/nowheremanx/lopda/issues/198",
           "kind": "good first issue",
-          "createdAt": "2026-12-07T06:42:12Z",
+          "createdAt": "2026-11-21T13:53:55Z",
           "comments": 1
         },
         {
-          "number": 71,
-          "title": "Demo 00: add --seed and --planner flags",
-          "url": "https://github.com/autonomics-labs/arm-planning-is-not-magic/issues/71",
+          "number": 197,
+          "title": "feature: add Morse Drill (电码练习)",
+          "url": "https://github.com/nowheremanx/lopda/issues/197",
           "kind": "good first issue",
-          "createdAt": "2026-12-07T06:42:11Z",
+          "createdAt": "2026-11-21T13:53:55Z",
           "comments": 1
-        }
-      ]
-    },
-    {
-      "repo": "ambujone/frugl",
-      "slug": "ambujone--frugl",
-      "lastCommitAt": "2026-12-27T15:26:18Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 5,
-      "issues": [
-        {
-          "number": 60,
-          "title": "Make the MPS tests follow `FRUGL_REQUIRE_TOOLS=1`",
-          "url": "https://github.com/ambujone/frugl/issues/60",
-          "kind": "good first issue",
-          "createdAt": "2026-12-07T14:27:52Z",
-          "comments": 0
         },
         {
-          "number": 59,
-          "title": "Build each CUDA training step once per test",
-          "url": "https://github.com/ambujone/frugl/issues/59",
+          "number": 196,
+          "title": "feature: add Password Dice (密码骰子)",
+          "url": "https://github.com/nowheremanx/lopda/issues/196",
           "kind": "good first issue",
-          "createdAt": "2026-12-07T14:27:49Z",
-          "comments": 0
-        },
-        {
-          "number": 58,
-          "title": "Build each Metal training step once per test",
-          "url": "https://github.com/ambujone/frugl/issues/58",
-          "kind": "good first issue",
-          "createdAt": "2026-12-07T14:27:47Z",
-          "comments": 0
-        },
-        {
-          "number": 57,
-          "title": "Reject tensors whose size overflows",
-          "url": "https://github.com/ambujone/frugl/issues/57",
-          "kind": "good first issue",
-          "createdAt": "2026-12-07T14:27:44Z",
-          "comments": 0
-        },
-        {
-          "number": 56,
-          "title": "Let `frugl plan` plan for Metal and CUDA",
-          "url": "https://github.com/ambujone/frugl/issues/56",
-          "kind": "good first issue",
-          "createdAt": "2026-12-07T14:27:42Z",
-          "comments": 0
+          "createdAt": "2026-11-21T13:53:55Z",
+          "comments": 1
         }
       ]
     },
@@ -1129,6 +1109,42 @@
       ]
     },
     {
+      "repo": "yj-yu/koreaworld-rpg",
+      "slug": "yj-yu--koreaworld-rpg",
+      "lastCommitAt": "2026-12-27T14:41:35Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 3,
+      "issues": [
+        {
+          "number": 65,
+          "title": "Add your neighborhood spot as one JSON file",
+          "url": "https://github.com/yj-yu/koreaworld-rpg/issues/65",
+          "kind": "good first issue",
+          "createdAt": "2026-12-11T03:57:35Z",
+          "comments": 1
+        },
+        {
+          "number": 63,
+          "title": "Asset wishlist: props, landmarks and textures open for contribution",
+          "url": "https://github.com/yj-yu/koreaworld-rpg/issues/63",
+          "kind": "good first issue",
+          "createdAt": "2026-12-11T03:47:53Z",
+          "comments": 1
+        },
+        {
+          "number": 66,
+          "title": "Improve English UI translations",
+          "url": "https://github.com/yj-yu/koreaworld-rpg/issues/66",
+          "kind": "good first issue",
+          "createdAt": "2026-12-11T03:57:36Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
       "repo": "HuggingMath/theorem-os-harness",
       "slug": "huggingmath--theorem-os-harness",
       "lastCommitAt": "2026-12-26T18:19:14Z",
@@ -1236,55 +1252,6 @@
           "url": "https://github.com/jenssenc/skylark-saas/issues/5",
           "kind": "good first issue",
           "createdAt": "2026-11-26T05:49:29Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "Gear-I/Corrobora",
-      "slug": "gear-i--corrobora",
-      "lastCommitAt": "2026-12-27T15:25:34Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false,
-        "approxKloc": 30
-      },
-      "goodFirstIssueCount": 2,
-      "issues": [
-        {
-          "number": 67,
-          "title": "Mention Security log clearing (Event ID 1102) in the Prefetch-vs-EVTX coverage finding",
-          "url": "https://github.com/Gear-I/Corrobora/issues/67",
-          "kind": "good first issue",
-          "createdAt": "2026-12-01T23:56:25Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "digitaldemocracy2030/idobata",
-      "slug": "digitaldemocracy2030--idobata",
-      "lastCommitAt": "2026-12-27T15:26:09Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 311,
-          "title": "[いどばた政策立案] PRの一覧を見た有権者が不審に思わないように、提案者の名前の記法に一貫性を持たせる",
-          "url": "https://github.com/digitaldemocracy2030/idobata/issues/311",
-          "kind": "good first issue",
-          "createdAt": "2025-05-16T10:11:26Z",
-          "comments": 2
-        },
-        {
-          "number": 629,
-          "title": "Using Idobata in languages other than Japanese / 日本語以外の言語で使うときのノウハウを集める",
-          "url": "https://github.com/digitaldemocracy2030/idobata/issues/629",
-          "kind": "help wanted",
-          "createdAt": "2026-12-27T15:30:27Z",
           "comments": 0
         }
       ]
@@ -1336,6 +1303,58 @@
           "kind": "good first issue",
           "createdAt": "2026-11-05T17:49:22Z",
           "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "Lauel09/EdenOS",
+      "slug": "lauel09--edenos",
+      "lastCommitAt": "2026-12-27T15:39:43Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 52,
+          "title": "[Apps] VSCodium does not launch",
+          "url": "https://github.com/Lauel09/EdenOS/issues/52",
+          "kind": "help wanted",
+          "createdAt": "2026-12-26T09:01:04Z",
+          "comments": 4
+        },
+        {
+          "number": 56,
+          "title": "[Apps] CotEditor does not launch",
+          "url": "https://github.com/Lauel09/EdenOS/issues/56",
+          "kind": "help wanted",
+          "createdAt": "2026-12-26T09:01:10Z",
+          "comments": 3
+        },
+        {
+          "number": 55,
+          "title": "[Apps] iTerm2 does not launch",
+          "url": "https://github.com/Lauel09/EdenOS/issues/55",
+          "kind": "help wanted",
+          "createdAt": "2026-12-26T09:01:09Z",
+          "comments": 3
+        },
+        {
+          "number": 50,
+          "title": "[Apps] Firefox does not show its window",
+          "url": "https://github.com/Lauel09/EdenOS/issues/50",
+          "kind": "help wanted",
+          "createdAt": "2026-12-26T09:01:00Z",
+          "comments": 3
+        },
+        {
+          "number": 51,
+          "title": "[Apps] VLC fails to load its interface",
+          "url": "https://github.com/Lauel09/EdenOS/issues/51",
+          "kind": "help wanted",
+          "createdAt": "2026-12-26T09:01:02Z",
+          "comments": 3
         }
       ]
     },
@@ -1392,6 +1411,51 @@
       ]
     },
     {
+      "repo": "slubambo/SpringBoot-Microservices-StarterKit",
+      "slug": "slubambo--springboot-microservices-starterkit",
+      "lastCommitAt": "2026-12-27T15:39:22Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false,
+        "approxKloc": 2
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 34,
+          "title": "Move service calls from OpenFeign to Spring HTTP service clients",
+          "url": "https://github.com/slubambo/SpringBoot-Microservices-StarterKit/issues/34",
+          "kind": "help wanted",
+          "createdAt": "2026-12-27T14:24:39Z",
+          "comments": 0
+        },
+        {
+          "number": 33,
+          "title": "Add a config server option",
+          "url": "https://github.com/slubambo/SpringBoot-Microservices-StarterKit/issues/33",
+          "kind": "help wanted",
+          "createdAt": "2026-12-27T14:24:36Z",
+          "comments": 0
+        },
+        {
+          "number": 32,
+          "title": "Add Kubernetes manifests",
+          "url": "https://github.com/slubambo/SpringBoot-Microservices-StarterKit/issues/32",
+          "kind": "help wanted",
+          "createdAt": "2026-12-27T14:24:33Z",
+          "comments": 0
+        },
+        {
+          "number": 31,
+          "title": "Add an event-driven example with Kafka",
+          "url": "https://github.com/slubambo/SpringBoot-Microservices-StarterKit/issues/31",
+          "kind": "help wanted",
+          "createdAt": "2026-12-27T14:24:30Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
       "repo": "DamienDrash/404me",
       "slug": "damiendrash--404me",
       "lastCommitAt": "2026-12-27T10:29:00Z",
@@ -1421,9 +1485,9 @@
       ]
     },
     {
-      "repo": "IHUI-INF-AI/IHUI-AI",
-      "slug": "ihui-inf-ai--ihui-ai",
-      "lastCommitAt": "2026-12-27T15:29:56Z",
+      "repo": "gethardcount/hardcount",
+      "slug": "gethardcount--hardcount",
+      "lastCommitAt": "2026-12-27T15:32:25Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
@@ -1431,39 +1495,32 @@
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 22,
-          "title": "🌟 Welcome new contributors! 5 good-first-issues ready",
-          "url": "https://github.com/IHUI-INF-AI/IHUI-AI/issues/22",
+          "number": 136,
+          "title": "Self-host: embed the dashboard build in the server binary",
+          "url": "https://github.com/gethardcount/hardcount/issues/136",
           "kind": "help wanted",
-          "createdAt": "2026-07-27T11:34:04Z",
-          "comments": 2
-        },
-        {
-          "number": 31,
-          "title": "help wanted: 寻求 v2.0 AI 操作系统愿景的社区反馈",
-          "url": "https://github.com/IHUI-INF-AI/IHUI-AI/issues/31",
-          "kind": "help wanted",
-          "createdAt": "2026-08-01T05:44:49Z",
-          "comments": 0
+          "createdAt": "2026-06-02T06:35:11Z",
+          "comments": 6
         }
       ]
     },
     {
-      "repo": "bardesss/haelan",
-      "slug": "bardesss--haelan",
-      "lastCommitAt": "2026-12-27T15:29:19Z",
+      "repo": "LitoMore/simple-icons-cdn",
+      "slug": "litomore--simple-icons-cdn",
+      "lastCommitAt": "2026-12-27T15:40:46Z",
       "signals": {
         "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
+        "outsidePRsCapped": false,
+        "approxKloc": 2
       },
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 129,
-          "title": "Verify household member onboarding end to end with a second real Google account",
-          "url": "https://github.com/bardesss/haelan/issues/129",
+          "number": 25,
+          "title": "icons.ly domain renewal and sponsorship notice",
+          "url": "https://github.com/LitoMore/simple-icons-cdn/issues/25",
           "kind": "help wanted",
-          "createdAt": "2026-09-11T12:58:47Z",
+          "createdAt": "2026-10-22T13:47:10Z",
           "comments": 0
         }
       ]
