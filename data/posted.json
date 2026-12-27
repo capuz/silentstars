@@ -4040,5 +4040,17 @@
       }
     },
     "communityPick": true
+  },
+  {
+    "repo": "tavlei/tavlei-fx",
+    "slug": "tavlei--tavlei-fx",
+    "postedAt": "2026-12-27T07:58:15.883Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5n5ppmiww2f",
+        "postedAt": "2026-12-27T07:58:15.883Z"
+      }
+    },
+    "communityPick": true
   }
 ]
