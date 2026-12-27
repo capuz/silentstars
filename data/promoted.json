@@ -222,5 +222,9 @@
   {
     "repo": "kpavlov/spec17",
     "until": "2027-01-25"
+  },
+  {
+    "repo": "tavlei/tavlei-fx",
+    "until": "2027-01-26"
   }
 ]
