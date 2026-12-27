@@ -11,7 +11,7 @@ languagePcts: [31, 24]
 topics: ["kotlin", "ktor", "ktor-server", "langchain4j", "llm", "mock", "mock-server", "openai-api", "a2a-protocol", "agent-to-agent"]
 stars: 56
 forks: 4
-openIssues: 5
+openIssues: 9
 closedIssues: 5
 watchers: 0
 contributors: 2
@@ -21,8 +21,8 @@ lastCommitAt: "2026-12-26T23:47:34Z"
 lastReleaseAt: "2025-03-12T00:46:28Z"
 status: "thriving"
 tags: ["hidden_gem", "funded", "community_hub"]
-healthScore: 90
-undervaluedScore: 50
+healthScore: 87
+undervaluedScore: 49
 maintainers: ["kpavlov", "renovate[bot]", "github-actions[bot]"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/924583734/c313a8a3-f972-4f12-885d-b974189e3b7d"
 fundingLinks: ["GITHUB:https://github.com/kpavlov", "BUY_ME_A_COFFEE:https://buymeacoffee.com/mailsk"]

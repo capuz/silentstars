@@ -4,9 +4,10 @@ name: "404me"
 description: "404ME – Person not found. Free, local-first app to have your personal data deleted by data brokers under the GDPR. No subscription, no server, no tracking."
 readmeQualityOk: true
 url: "https://github.com/DamienDrash/404me"
+homepage: "https://damiendrash.github.io/404me/"
 language: "Rust"
 languages: ["Rust"]
-languagePcts: [58]
+languagePcts: [55]
 topics: ["data-brokers", "dsgvo", "gdpr", "privacy", "rust", "tauri", "data-removal", "data-subject-request", "desktop-app", "local-first"]
 stars: 7
 forks: 0
@@ -14,16 +15,16 @@ openIssues: 4
 closedIssues: 9
 watchers: 0
 contributors: 2
-recentReleases: 4
+recentReleases: 5
 createdAt: "2026-11-30T11:17:07Z"
-lastCommitAt: "2026-12-26T22:48:15Z"
-lastReleaseAt: "2026-12-26T15:57:48Z"
+lastCommitAt: "2026-12-27T10:29:00Z"
+lastReleaseAt: "2026-12-27T09:52:35Z"
 status: "thriving"
-tags: ["needs_contributors", "funded"]
-healthScore: 90
-undervaluedScore: 56
+tags: ["needs_contributors", "funded", "release_machine"]
+healthScore: 91
+undervaluedScore: 60
 maintainers: ["DamienDrash", "dependabot[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/8cd562861bd5b5c71e233cbf0f5a1c498925602554daa3409cd718894388644a/DamienDrash/404me"
+openGraphImageUrl: "https://opengraph.githubassets.com/f0c0fe137ef3665b2f2c0f69339a7958ef1e887a3a0497049b457030115dd2d6/DamienDrash/404me"
 fundingLinks: ["GITHUB:https://github.com/DamienDrash"]
 promoted: true
 postedAt: "2026-12-24T01:29:02.091Z"

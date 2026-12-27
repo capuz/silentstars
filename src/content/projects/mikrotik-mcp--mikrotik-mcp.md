@@ -10,20 +10,20 @@ languages: ["TypeScript"]
 languagePcts: [68]
 topics: ["ai", "mcp", "mikrotik", "mikrotik-mcp", "claude", "mikrotik-router", "mikrotik-routeros", "openai", "claude-code", "codex"]
 stars: 52
-forks: 11
-openIssues: 0
+forks: 12
+openIssues: 7
 closedIssues: 39
 watchers: 1
-contributors: 5
+contributors: 7
 recentReleases: 0
 createdAt: "2026-06-19T12:54:59Z"
-lastCommitAt: "2026-12-26T21:09:40Z"
+lastCommitAt: "2026-12-27T09:58:05Z"
 lastReleaseAt: "2026-06-24T19:30:53Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 97
-undervaluedScore: 42
-maintainers: ["ali-master"]
+undervaluedScore: 41
+maintainers: ["ali-master", "AboalfazlForooghi2004"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1274373874/5f3496db-5a56-426b-9ab7-b4242ccf9bdf"
 discussionCount: 0
 promoted: true

@@ -17,11 +17,11 @@ watchers: 1
 contributors: 3
 recentReleases: 10
 createdAt: "2026-09-09T08:37:54Z"
-lastCommitAt: "2026-12-26T16:24:15Z"
+lastCommitAt: "2026-12-27T08:01:41Z"
 lastReleaseAt: "2026-11-12T00:00:15Z"
 status: "thriving"
 tags: ["release_machine"]
-healthScore: 94
+healthScore: 95
 undervaluedScore: 32
 maintainers: ["madebyzan", "dependabot[bot]", "ahmedrowaihi"]
 openGraphImageUrl: "https://opengraph.githubassets.com/1dd914eb5ccad4b1348c4c3c358a46856ab8059e43a694a0066dbcd852bb8b3b/madebyzan/knovum"

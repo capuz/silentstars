@@ -10,13 +10,13 @@ languagePcts: [92]
 topics: ["azure-databricks", "databricks", "databricks-asset-bundles", "declarative-automation-bundles"]
 stars: 9
 forks: 3
-openIssues: 6
-closedIssues: 572
+openIssues: 4
+closedIssues: 582
 watchers: 0
 contributors: 2
 recentReleases: 4
 createdAt: "2026-03-09T22:47:19Z"
-lastCommitAt: "2026-12-27T07:36:03Z"
+lastCommitAt: "2026-12-27T09:36:38Z"
 lastReleaseAt: "2026-10-13T21:54:30Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
@@ -29,12 +29,14 @@ postedAt: "2026-12-25T11:09:37.963Z"
 
 # Databricks Bundle Inspector
 
-Find Databricks bundle problems before you deploy, including ones `databricks bundle validate` misses. See them in your code, at the exact line, and explore how your jobs and tasks connect.
+Find Databricks bundle problems before you deploy, including ones `databricks bundle validate` misses.
 
-Databricks Bundle Inspector is an independent open source project, not made by Databricks.
+*`validate` passes this file. The deploy then fails.*
 
-It checks your Declarative Automation Bundle (formerly Databricks Asset Bundle) for missing files, broken task dependencies, notebook parameters a task doesn't pass, and more. Findings go to the Problems panel. The graph shows each job's tasks and how they depend on each other. Select a pipeline on the bundle overview to see what runs it and its sources; one with SQL sources also has a data flow of its tables.
+A free extension for VS Code, Cursor and Windsurf, and a [command for CI](#in-a-terminal-or-ci). It checks your Declarative Automation Bundle (formerly Databricks Asset Bundle) when you open it, and again each time you save. These checks need no login.
 
-Available on the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=UncoverTheStack.databricks-bundle-inspector) and on [Open VSX](https://open-vsx.org/extension/UncoverTheStack/databricks-bundle-inspector) for Cursor and Windsurf.
+**Install:** [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=UncoverTheStack.databricks-bundle-inspector) · [Open VSX](https://open-vsx.org/extension/UncoverTheStack/databricks-bundle-inspector) for Cursor and Windsurf
 
-[Watch the 1-minute video](https://github.com/user-attachments/assets/1b79c3ab-05d5-419d-b700-f2c7c73320ae): problems that pass `validate`, how to fix them, and what your branch changes.
+An independent open source project, not made by Databricks.
+
+**See it first:** [1-minute video](https://github.com/user-attachments/assets/1b79c3ab-05d5-419d-b700-f2c7c73320ae) · [example bundles to try it on](https://github.com/uncoverthestack/bundle-inspector-playground), also in your browser

@@ -16,7 +16,7 @@ watchers: 0
 contributors: 15
 recentReleases: 0
 createdAt: "2025-12-06T03:59:42Z"
-lastCommitAt: "2026-12-27T06:50:17Z"
+lastCommitAt: "2026-12-27T09:33:25Z"
 lastReleaseAt: "2026-02-07T19:16:08Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
@@ -48,7 +48,7 @@ Add the library and Serde derives to your game:
 
 ```toml
 [dependencies]
-fortress-rollback = "0.16"
+fortress-rollback = "0.17"
 serde = { version = "1", features = ["derive"] }
 ```
 

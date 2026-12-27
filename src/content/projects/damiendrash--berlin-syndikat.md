@@ -7,7 +7,7 @@ url: "https://github.com/DamienDrash/berlin-syndikat"
 homepage: "https://damiendrash.github.io/berlin-syndikat/"
 language: "JavaScript"
 languages: ["JavaScript"]
-languagePcts: [95]
+languagePcts: [94]
 topics: ["berlin", "browser-game", "community", "crime", "game", "html5-game", "javascript", "open-source-game", "openstreetmap", "pixel-art"]
 stars: 1
 forks: 0
@@ -17,12 +17,12 @@ watchers: 0
 contributors: 2
 recentReleases: 2
 createdAt: "2026-12-10T23:00:52Z"
-lastCommitAt: "2026-12-24T23:29:48Z"
+lastCommitAt: "2026-12-27T09:38:06Z"
 lastReleaseAt: "2026-12-24T23:31:46Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 88
-undervaluedScore: 63
+healthScore: 89
+undervaluedScore: 64
 maintainers: ["DamienDrash"]
 openGraphImageUrl: "https://opengraph.githubassets.com/c7c3e4954d9c643e841c29b6743c51538dae0f2d104cd311875bb7e78d0e4b78/DamienDrash/berlin-syndikat"
 discussionCount: 0

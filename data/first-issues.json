@@ -1,10 +1,10 @@
 {
-  "collectedAt": "2026-12-27T07:52:44.596Z",
+  "collectedAt": "2026-12-27T10:43:39.844Z",
   "projects": [
     {
       "repo": "sTUNTOW/openhalal",
       "slug": "stuntow--openhalal",
-      "lastCommitAt": "2026-12-26T11:43:12Z",
+      "lastCommitAt": "2026-12-27T10:24:40Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true,
@@ -12,14 +12,6 @@
       },
       "goodFirstIssueCount": 21,
       "issues": [
-        {
-          "number": 175,
-          "title": "Add Punjabi (Gurmukhi): pork, lard, gelatin, alcohol",
-          "url": "https://github.com/sTUNTOW/openhalal/issues/175",
-          "kind": "good first issue",
-          "createdAt": "2026-12-26T17:20:44Z",
-          "comments": 0
-        },
         {
           "number": 2,
           "title": "Add Urdu and Persian",
@@ -51,6 +43,67 @@
           "kind": "help wanted",
           "createdAt": "2026-12-11T20:48:57Z",
           "comments": 1
+        },
+        {
+          "number": 33,
+          "title": "PHP package and WooCommerce plugin",
+          "url": "https://github.com/sTUNTOW/openhalal/issues/33",
+          "kind": "help wanted",
+          "createdAt": "2026-12-11T20:49:04Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
+      "repo": "dotflow-io/dotflow",
+      "slug": "dotflow-io--dotflow",
+      "lastCommitAt": "2026-12-27T10:37:17Z",
+      "signals": {
+        "outsidePRsMerged": 30,
+        "outsidePRsCapped": true,
+        "approxKloc": 14
+      },
+      "goodFirstIssueCount": 10,
+      "issues": [
+        {
+          "number": 294,
+          "title": "Emit deprecation warning for `Task.error` only once per process",
+          "url": "https://github.com/dotflow-io/dotflow/issues/294",
+          "kind": "good first issue",
+          "createdAt": "2026-05-02T20:49:10Z",
+          "comments": 0
+        },
+        {
+          "number": 284,
+          "title": "Add `DotflowError` exception hierarchy for typed error handling",
+          "url": "https://github.com/dotflow-io/dotflow/issues/284",
+          "kind": "good first issue",
+          "createdAt": "2026-05-02T20:48:52Z",
+          "comments": 0
+        },
+        {
+          "number": 198,
+          "title": "Add missing return type annotations to DotFlow and TaskBuilder methods",
+          "url": "https://github.com/dotflow-io/dotflow/issues/198",
+          "kind": "good first issue",
+          "createdAt": "2026-04-08T19:20:48Z",
+          "comments": 1
+        },
+        {
+          "number": 194,
+          "title": "Add comment explaining lazy-load pattern in providers/__init__.py",
+          "url": "https://github.com/dotflow-io/dotflow/issues/194",
+          "kind": "good first issue",
+          "createdAt": "2026-04-08T19:20:47Z",
+          "comments": 0
+        },
+        {
+          "number": 197,
+          "title": "Improve docstrings on Module class, workflow strategies, and grouper function",
+          "url": "https://github.com/dotflow-io/dotflow/issues/197",
+          "kind": "good first issue",
+          "createdAt": "2026-04-08T19:20:48Z",
+          "comments": 0
         }
       ]
     },
@@ -194,7 +247,7 @@
     {
       "repo": "AryanPatelx/free-model-aggregator",
       "slug": "aryanpatelx--free-model-aggregator",
-      "lastCommitAt": "2026-12-27T07:39:25Z",
+      "lastCommitAt": "2026-12-27T09:07:25Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true,
@@ -213,73 +266,98 @@
       ]
     },
     {
-      "repo": "banodoco/astrid-dev",
-      "slug": "banodoco--astrid-dev",
-      "lastCommitAt": "2026-12-27T07:27:24Z",
+      "repo": "NAMAN-VERMA-02/wirecheck",
+      "slug": "naman-verma-02--wirecheck",
+      "lastCommitAt": "2026-12-27T10:38:38Z",
       "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true
+        "outsidePRsMerged": 29,
+        "outsidePRsCapped": false,
+        "approxKloc": 28
       },
-      "goodFirstIssueCount": 0,
+      "goodFirstIssueCount": 15,
       "issues": [
         {
-          "number": 4680,
-          "title": "usertest: testers needed on Windows and Mac for workflow set-up apply (beta, Plan 90)",
-          "url": "https://github.com/banodoco/astrid-dev/issues/4680",
+          "number": 299,
+          "title": "WC104: `get_config` in a Jupyter config file",
+          "url": "https://github.com/NAMAN-VERMA-02/wirecheck/issues/299",
+          "kind": "good first issue",
+          "createdAt": "2026-12-25T20:01:35Z",
+          "comments": 2
+        },
+        {
+          "number": 237,
+          "title": "WC203: a deleted class attribute, field or enum member",
+          "url": "https://github.com/NAMAN-VERMA-02/wirecheck/issues/237",
           "kind": "help wanted",
-          "createdAt": "2026-12-13T19:39:41Z",
+          "createdAt": "2026-12-25T15:25:09Z",
+          "comments": 1
+        },
+        {
+          "number": 333,
+          "title": "WC402: `breakpoint()` and `pdb.set_trace()` left in the code",
+          "url": "https://github.com/NAMAN-VERMA-02/wirecheck/issues/333",
+          "kind": "help wanted",
+          "createdAt": "2026-12-25T20:03:25Z",
+          "comments": 0
+        },
+        {
+          "number": 277,
+          "title": "Claims: \"Added a `--verbose` flag\"",
+          "url": "https://github.com/NAMAN-VERMA-02/wirecheck/issues/277",
+          "kind": "help wanted",
+          "createdAt": "2026-12-25T15:28:04Z",
+          "comments": 0
+        },
+        {
+          "number": 273,
+          "title": "Claims: \"Bumped the version to 1.2.0\"",
+          "url": "https://github.com/NAMAN-VERMA-02/wirecheck/issues/273",
+          "kind": "help wanted",
+          "createdAt": "2026-12-25T15:27:41Z",
           "comments": 0
         }
       ]
     },
     {
-      "repo": "sahil0x01/prefill",
-      "slug": "sahil0x01--prefill",
-      "lastCommitAt": "2026-12-27T07:45:32Z",
+      "repo": "traceopt-ai/traceml",
+      "slug": "traceopt-ai--traceml",
+      "lastCommitAt": "2026-12-27T10:34:26Z",
       "signals": {
-        "outsidePRsMerged": 28,
+        "outsidePRsMerged": 29,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 33,
+      "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 141,
-          "title": "Books: Filter the notebook to marks that need review",
-          "url": "https://github.com/sahil0x01/prefill/issues/141",
-          "kind": "good first issue",
-          "createdAt": "2026-12-24T11:21:46Z",
+          "number": 777,
+          "title": "[Bug]:  wrap_dataloader_fetch accumulates timing events during inference outside traced training steps",
+          "url": "https://github.com/traceopt-ai/traceml/issues/777",
+          "kind": "help wanted",
+          "createdAt": "2026-12-27T09:53:48Z",
           "comments": 0
         },
         {
-          "number": 136,
-          "title": "Books: Show which books are downloaded on this device",
-          "url": "https://github.com/sahil0x01/prefill/issues/136",
-          "kind": "good first issue",
-          "createdAt": "2026-12-24T11:21:41Z",
+          "number": 774,
+          "title": "[Bug]: [Automatic DataLoader timing accumulates events during inference in PyTorch and Accelerate training workflows",
+          "url": "https://github.com/traceopt-ai/traceml/issues/774",
+          "kind": "help wanted",
+          "createdAt": "2026-12-27T08:55:28Z",
           "comments": 0
         },
         {
-          "number": 23,
-          "title": "Docs: Count the words in selected text",
-          "url": "https://github.com/sahil0x01/prefill/issues/23",
-          "kind": "good first issue",
-          "createdAt": "2026-12-18T20:53:38Z",
+          "number": 241,
+          "title": "[RFC] Container strategy: from one demo image to a complete Docker story",
+          "url": "https://github.com/traceopt-ai/traceml/issues/241",
+          "kind": "help wanted",
+          "createdAt": "2026-07-22T17:56:30Z",
           "comments": 0
         },
         {
-          "number": 31,
-          "title": "Journal: Find entries by mood",
-          "url": "https://github.com/sahil0x01/prefill/issues/31",
-          "kind": "good first issue",
-          "createdAt": "2026-12-18T20:56:42Z",
-          "comments": 0
-        },
-        {
-          "number": 32,
-          "title": "Drive: Download selected files as one ZIP",
-          "url": "https://github.com/sahil0x01/prefill/issues/32",
-          "kind": "good first issue",
-          "createdAt": "2026-12-18T20:56:43Z",
+          "number": 191,
+          "title": "[Feature]: Add Kubernetes and Kubeflow examples for TraceML distributed training",
+          "url": "https://github.com/traceopt-ai/traceml/issues/191",
+          "kind": "help wanted",
+          "createdAt": "2026-07-10T11:28:49Z",
           "comments": 0
         }
       ]
@@ -321,29 +399,53 @@
       ]
     },
     {
-      "repo": "d-kavinraja/openbridge",
-      "slug": "d-kavinraja--openbridge",
-      "lastCommitAt": "2026-12-27T07:45:09Z",
+      "repo": "Generous-Corp/pulp",
+      "slug": "generous-corp--pulp",
+      "lastCommitAt": "2026-12-27T09:44:19Z",
       "signals": {
-        "outsidePRsMerged": 26,
+        "outsidePRsMerged": 25,
         "outsidePRsCapped": false
       },
       "goodFirstIssueCount": 1,
       "issues": [
         {
-          "number": 31,
-          "title": "CI/test hygiene: complete syntax check, pin actions, split tests, add coverage",
-          "url": "https://github.com/d-kavinraja/openbridge/issues/31",
+          "number": 3040,
+          "title": "Help wanted: run PulpHostBench in your DAW to graduate quirks Speculative → Validated",
+          "url": "https://github.com/Generous-Corp/pulp/issues/3040",
           "kind": "good first issue",
-          "createdAt": "2026-12-17T08:41:11Z",
-          "comments": 6
+          "createdAt": "2026-05-27T03:26:26Z",
+          "comments": 0
         },
         {
-          "number": 228,
-          "title": "[feat] Redesign and upgrade the GitHub Pages website",
-          "url": "https://github.com/d-kavinraja/openbridge/issues/228",
+          "number": 12414,
+          "title": "test: playback seek production test races its own producer thread",
+          "url": "https://github.com/Generous-Corp/pulp/issues/12414",
           "kind": "help wanted",
-          "createdAt": "2026-12-27T07:27:40Z",
+          "createdAt": "2026-11-16T07:26:20Z",
+          "comments": 3
+        },
+        {
+          "number": 12404,
+          "title": "test: control host preflight reports started after a throwing startup callback",
+          "url": "https://github.com/Generous-Corp/pulp/issues/12404",
+          "kind": "help wanted",
+          "createdAt": "2026-11-16T06:32:41Z",
+          "comments": 0
+        },
+        {
+          "number": 12405,
+          "title": "test: in-process AU scale probe reports the wrong input peak under UBSan",
+          "url": "https://github.com/Generous-Corp/pulp/issues/12405",
+          "kind": "help wanted",
+          "createdAt": "2026-11-16T06:32:43Z",
+          "comments": 0
+        },
+        {
+          "number": 12402,
+          "title": "ci: AddressSanitizer lane exhausts the hosted runner's disk during the SDK-consumer tests",
+          "url": "https://github.com/Generous-Corp/pulp/issues/12402",
+          "kind": "help wanted",
+          "createdAt": "2026-11-16T06:32:35Z",
           "comments": 0
         }
       ]
@@ -381,59 +483,6 @@
           "kind": "help wanted",
           "createdAt": "2026-12-26T06:06:39Z",
           "comments": 1
-        }
-      ]
-    },
-    {
-      "repo": "DresdenGman/EPSILON-trading-simulator",
-      "slug": "dresdengman--epsilon-trading-simulator",
-      "lastCommitAt": "2026-12-27T07:48:29Z",
-      "signals": {
-        "outsidePRsMerged": 21,
-        "outsidePRsCapped": false,
-        "approxKloc": 46
-      },
-      "goodFirstIssueCount": 7,
-      "issues": [
-        {
-          "number": 96,
-          "title": "Docs: describe the request limits in the lab code",
-          "url": "https://github.com/DresdenGman/EPSILON-trading-simulator/issues/96",
-          "kind": "good first issue",
-          "createdAt": "2026-12-27T06:00:57Z",
-          "comments": 0
-        },
-        {
-          "number": 104,
-          "title": "Design: point-in-time universe contract, with one small fixture",
-          "url": "https://github.com/DresdenGman/EPSILON-trading-simulator/issues/104",
-          "kind": "help wanted",
-          "createdAt": "2026-12-27T07:41:32Z",
-          "comments": 0
-        },
-        {
-          "number": 103,
-          "title": "Docs: define \"equivalent source data\" and the comparison outcomes for case 001",
-          "url": "https://github.com/DresdenGman/EPSILON-trading-simulator/issues/103",
-          "kind": "help wanted",
-          "createdAt": "2026-12-27T07:29:06Z",
-          "comments": 0
-        },
-        {
-          "number": 102,
-          "title": "Core: parse membership events and resolve point-in-time members as of a date",
-          "url": "https://github.com/DresdenGman/EPSILON-trading-simulator/issues/102",
-          "kind": "help wanted",
-          "createdAt": "2026-12-27T07:18:46Z",
-          "comments": 0
-        },
-        {
-          "number": 85,
-          "title": "Court: make the real-market exhibits of case 001 and D1 recomputable from a hashed open data pack",
-          "url": "https://github.com/DresdenGman/EPSILON-trading-simulator/issues/85",
-          "kind": "help wanted",
-          "createdAt": "2026-12-26T04:09:27Z",
-          "comments": 0
         }
       ]
     },
@@ -494,88 +543,67 @@
       ]
     },
     {
-      "repo": "ali0786mehdi/OpenFlow",
-      "slug": "ali0786mehdi--openflow",
-      "lastCommitAt": "2026-12-27T07:44:31Z",
+      "repo": "brunnojob/cifuse",
+      "slug": "brunnojob--cifuse",
+      "lastCommitAt": "2026-12-27T10:38:26Z",
       "signals": {
         "outsidePRsMerged": 18,
         "outsidePRsCapped": false,
-        "approxKloc": 14
+        "approxKloc": 5
       },
       "goodFirstIssueCount": 5,
       "issues": [
         {
-          "number": 51,
-          "title": "[Advanced] Enforce valid exercise IDs and answer types in persisted progress",
-          "url": "https://github.com/ali0786mehdi/OpenFlow/issues/51",
-          "kind": "help wanted",
-          "createdAt": "2026-12-10T17:33:00Z",
-          "comments": 7
+          "number": 50,
+          "title": "feat(parser): add pytest assertion and traceback grouping",
+          "url": "https://github.com/brunnojob/cifuse/issues/50",
+          "kind": "good first issue",
+          "createdAt": "2026-12-27T08:54:13Z",
+          "comments": 1
+        },
+        {
+          "number": 57,
+          "title": "feat(workbench): add one-click 'Load Sample Log' buttons (Node, Go, Python, Rust)",
+          "url": "https://github.com/brunnojob/cifuse/issues/57",
+          "kind": "good first issue",
+          "createdAt": "2026-12-27T08:54:31Z",
+          "comments": 0
+        },
+        {
+          "number": 52,
+          "title": "feat(parser): add Gradle / Kotlin compilation error grouping",
+          "url": "https://github.com/brunnojob/cifuse/issues/52",
+          "kind": "good first issue",
+          "createdAt": "2026-12-27T08:54:17Z",
+          "comments": 0
+        },
+        {
+          "number": 49,
+          "title": "feat(parser): add Go (go test / go build) failure grouping and panic extraction",
+          "url": "https://github.com/brunnojob/cifuse/issues/49",
+          "kind": "good first issue",
+          "createdAt": "2026-12-27T08:54:10Z",
+          "comments": 0
         }
       ]
     },
     {
-      "repo": "blowhorn-ai/blowhorn-site",
-      "slug": "blowhorn-ai--blowhorn-site",
-      "lastCommitAt": "2026-12-27T07:45:44Z",
+      "repo": "syswonder/robonix",
+      "slug": "syswonder--robonix",
+      "lastCommitAt": "2026-12-27T10:37:00Z",
       "signals": {
-        "outsidePRsMerged": 15,
-        "outsidePRsCapped": false,
-        "approxKloc": 45
+        "outsidePRsMerged": 17,
+        "outsidePRsCapped": false
       },
       "goodFirstIssueCount": 1,
       "issues": [
         {
-          "number": 1328,
-          "title": "Support case forwarding does not handle 429 / Retry-After and may delay real messages",
-          "url": "https://github.com/blowhorn-ai/blowhorn-site/issues/1328",
-          "kind": "help wanted",
-          "createdAt": "2026-12-24T17:50:54Z",
-          "comments": 3
-        }
-      ]
-    },
-    {
-      "repo": "gal-a/qikly",
-      "slug": "gal-a--qikly",
-      "lastCommitAt": "2026-12-27T07:47:57Z",
-      "signals": {
-        "outsidePRsMerged": 14,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 4,
-      "issues": [
-        {
-          "number": 96,
-          "title": "Run qikly on your own code and post what you saw.",
-          "url": "https://github.com/gal-a/qikly/issues/96",
+          "number": 104,
+          "title": "[FEATURE] Slash Command Interface for Liaison — Quick-Action Shortcuts",
+          "url": "https://github.com/syswonder/robonix/issues/104",
           "kind": "good first issue",
-          "createdAt": "2026-12-06T12:09:57Z",
+          "createdAt": "2026-06-25T15:21:25Z",
           "comments": 3
-        },
-        {
-          "number": 149,
-          "title": "Report a fault qikly planted that no test could catch",
-          "url": "https://github.com/gal-a/qikly/issues/149",
-          "kind": "good first issue",
-          "createdAt": "2026-12-14T15:42:36Z",
-          "comments": 0
-        },
-        {
-          "number": 171,
-          "title": "Say roughly what a paid command will cost before it makes its first call",
-          "url": "https://github.com/gal-a/qikly/issues/171",
-          "kind": "help wanted",
-          "createdAt": "2026-12-17T10:39:28Z",
-          "comments": 2
-        },
-        {
-          "number": 35,
-          "title": "Where do two parsers disagree? Propose a pair to compare with --bad-inputs",
-          "url": "https://github.com/gal-a/qikly/issues/35",
-          "kind": "help wanted",
-          "createdAt": "2026-11-29T10:25:00Z",
-          "comments": 7
         }
       ]
     },
@@ -608,75 +636,54 @@
       ]
     },
     {
-      "repo": "omshub/website",
-      "slug": "omshub--website",
-      "lastCommitAt": "2026-12-27T07:44:08Z",
-      "signals": {
-        "outsidePRsMerged": 14,
-        "outsidePRsCapped": false,
-        "approxKloc": 20
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 309,
-          "title": "[FEATURE] Single-Review View",
-          "url": "https://github.com/omshub/website/issues/309",
-          "kind": "good first issue",
-          "createdAt": "2023-01-21T21:54:12Z",
-          "comments": 4
-        }
-      ]
-    },
-    {
-      "repo": "ragleap/ragleap-core",
-      "slug": "ragleap--ragleap-core",
-      "lastCommitAt": "2026-12-27T07:45:47Z",
+      "repo": "memrohq/memro",
+      "slug": "memrohq--memro",
+      "lastCommitAt": "2026-12-27T10:30:18Z",
       "signals": {
         "outsidePRsMerged": 10,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 5,
+      "goodFirstIssueCount": 9,
       "issues": [
         {
-          "number": 782,
-          "title": "Test: each of the 28 file types",
-          "url": "https://github.com/ragleap/ragleap-core/issues/782",
-          "kind": "help wanted",
-          "createdAt": "2026-10-16T19:14:19Z",
-          "comments": 1
+          "number": 83,
+          "title": "Connector: Height",
+          "url": "https://github.com/memrohq/memro/issues/83",
+          "kind": "good first issue",
+          "createdAt": "2026-11-15T23:22:51Z",
+          "comments": 0
         },
         {
-          "number": 991,
-          "title": "voice: listening check - does the Parler description option change style, in Hindi and English?",
-          "url": "https://github.com/ragleap/ragleap-core/issues/991",
-          "kind": "help wanted",
-          "createdAt": "2026-10-26T05:57:08Z",
-          "comments": 2
+          "number": 82,
+          "title": "Connector: Productboard",
+          "url": "https://github.com/memrohq/memro/issues/82",
+          "kind": "good first issue",
+          "createdAt": "2026-11-15T23:22:49Z",
+          "comments": 0
         },
         {
-          "number": 755,
-          "title": "voice: CPU speed benchmarks (IndicConformer ONNX, Whisper int8, Kokoro)",
-          "url": "https://github.com/ragleap/ragleap-core/issues/755",
-          "kind": "help wanted",
-          "createdAt": "2026-10-15T18:54:29Z",
-          "comments": 1
+          "number": 81,
+          "title": "Connector: Bugsnag",
+          "url": "https://github.com/memrohq/memro/issues/81",
+          "kind": "good first issue",
+          "createdAt": "2026-11-15T23:22:47Z",
+          "comments": 0
         },
         {
-          "number": 396,
-          "title": "ragleap-rag: live-verify Voyage AI embeddings against a real first-party account",
-          "url": "https://github.com/ragleap/ragleap-core/issues/396",
-          "kind": "help wanted",
-          "createdAt": "2026-09-16T09:25:54Z",
-          "comments": 1
+          "number": 80,
+          "title": "Connector: Rollbar",
+          "url": "https://github.com/memrohq/memro/issues/80",
+          "kind": "good first issue",
+          "createdAt": "2026-11-15T23:22:45Z",
+          "comments": 0
         },
         {
-          "number": 397,
-          "title": "ragleap-rag: live-verify Mistral embeddings against a real first-party account",
-          "url": "https://github.com/ragleap/ragleap-core/issues/397",
-          "kind": "help wanted",
-          "createdAt": "2026-09-16T09:27:01Z",
-          "comments": 1
+          "number": 78,
+          "title": "Claude Code plugin: add tests for the SessionStart hook",
+          "url": "https://github.com/memrohq/memro/issues/78",
+          "kind": "good first issue",
+          "createdAt": "2026-11-15T23:22:41Z",
+          "comments": 0
         }
       ]
     },
@@ -733,7 +740,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-27T07:48:47Z",
+      "lastCommitAt": "2026-12-27T10:40:25Z",
       "signals": {
         "outsidePRsMerged": 8,
         "outsidePRsCapped": false
@@ -753,7 +760,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-27T07:48:47Z",
+      "lastCommitAt": "2026-12-27T10:40:25Z",
       "signals": {
         "outsidePRsMerged": 8,
         "outsidePRsCapped": false
@@ -767,6 +774,27 @@
           "kind": "help wanted",
           "createdAt": "2026-06-11T04:05:41Z",
           "comments": 3
+        }
+      ]
+    },
+    {
+      "repo": "SanTiwari07/NarraReel",
+      "slug": "santiwari07--narrareel",
+      "lastCommitAt": "2026-12-27T10:35:26Z",
+      "signals": {
+        "outsidePRsMerged": 8,
+        "outsidePRsCapped": false,
+        "approxKloc": 35
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 28,
+          "title": "Verify local Phonon narration on an Apple silicon Mac",
+          "url": "https://github.com/SanTiwari07/NarraReel/issues/28",
+          "kind": "help wanted",
+          "createdAt": "2026-12-20T14:09:23Z",
+          "comments": 0
         }
       ]
     },
@@ -895,31 +923,23 @@
       ]
     },
     {
-      "repo": "RohanExploit/VishwaGuru",
-      "slug": "rohanexploit--vishwaguru",
-      "lastCommitAt": "2026-12-27T07:47:41Z",
+      "repo": "waldyrious/rst-playground",
+      "slug": "waldyrious--rst-playground",
+      "lastCommitAt": "2026-12-27T10:38:34Z",
       "signals": {
         "outsidePRsMerged": 5,
         "outsidePRsCapped": false,
-        "approxKloc": 50
+        "approxKloc": 1
       },
-      "goodFirstIssueCount": 3,
+      "goodFirstIssueCount": 1,
       "issues": [
         {
-          "number": 281,
-          "title": "Notification System for Grievance Status Updates",
-          "url": "https://github.com/RohanExploit/VishwaGuru/issues/281",
-          "kind": "good first issue",
-          "createdAt": "2026-01-29T17:45:29Z",
-          "comments": 8
-        },
-        {
-          "number": 284,
-          "title": "Authority-Facing Resolution Portal With Proof-Based Closure",
-          "url": "https://github.com/RohanExploit/VishwaGuru/issues/284",
-          "kind": "good first issue",
-          "createdAt": "2026-01-29T17:49:33Z",
-          "comments": 5
+          "number": 24,
+          "title": "Add a test suite",
+          "url": "https://github.com/waldyrious/rst-playground/issues/24",
+          "kind": "help wanted",
+          "createdAt": "2023-01-12T00:27:53Z",
+          "comments": 3
         }
       ]
     },
@@ -940,34 +960,6 @@
           "url": "https://github.com/masondelan/selvedge/issues/110",
           "kind": "good first issue",
           "createdAt": "2026-12-24T04:01:59Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "grelinfo/grelmicro",
-      "slug": "grelinfo--grelmicro",
-      "lastCommitAt": "2026-12-26T20:01:17Z",
-      "signals": {
-        "outsidePRsMerged": 2,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 1238,
-          "title": "✨ An SQLite backend for the outbox",
-          "url": "https://github.com/grelinfo/grelmicro/issues/1238",
-          "kind": "help wanted",
-          "createdAt": "2026-11-02T07:19:17Z",
-          "comments": 0
-        },
-        {
-          "number": 756,
-          "title": "🤝 Looking for a co-maintainer, and for contributors",
-          "url": "https://github.com/grelinfo/grelmicro/issues/756",
-          "kind": "help wanted",
-          "createdAt": "2026-08-16T14:22:14Z",
           "comments": 0
         }
       ]
@@ -994,23 +986,75 @@
       ]
     },
     {
-      "repo": "Tracker-Dashboard/tracker-dashboard",
-      "slug": "tracker-dashboard--tracker-dashboard",
-      "lastCommitAt": "2026-12-27T07:46:33Z",
+      "repo": "natsu0529/agent-mcts",
+      "slug": "natsu0529--agent-mcts",
+      "lastCommitAt": "2026-12-27T10:35:33Z",
       "signals": {
-        "outsidePRsMerged": 2,
+        "outsidePRsMerged": 1,
         "outsidePRsCapped": false,
-        "approxKloc": 44
+        "approxKloc": 23
       },
-      "goodFirstIssueCount": 0,
+      "goodFirstIssueCount": 1,
       "issues": [
         {
-          "number": 150,
-          "title": "Freeleech tracking",
-          "url": "https://github.com/Tracker-Dashboard/tracker-dashboard/issues/150",
+          "number": 3,
+          "title": "Gemini CLI adapter",
+          "url": "https://github.com/natsu0529/agent-mcts/issues/3",
+          "kind": "good first issue",
+          "createdAt": "2026-08-02T10:52:49Z",
+          "comments": 0
+        },
+        {
+          "number": 38,
+          "title": "Search: stop after the first attempt when it already looks good (needs a task where the judge threshold matters)",
+          "url": "https://github.com/natsu0529/agent-mcts/issues/38",
           "kind": "help wanted",
-          "createdAt": "2026-07-23T08:17:46Z",
+          "createdAt": "2026-11-23T10:41:05Z",
           "comments": 2
+        },
+        {
+          "number": 43,
+          "title": "bench: harder tasks where a single attempt often fails",
+          "url": "https://github.com/natsu0529/agent-mcts/issues/43",
+          "kind": "help wanted",
+          "createdAt": "2026-11-26T11:10:59Z",
+          "comments": 0
+        },
+        {
+          "number": 2,
+          "title": "Kimi CLI adapter",
+          "url": "https://github.com/natsu0529/agent-mcts/issues/2",
+          "kind": "help wanted",
+          "createdAt": "2026-08-02T10:52:47Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "grelinfo/grelmicro",
+      "slug": "grelinfo--grelmicro",
+      "lastCommitAt": "2026-12-27T09:52:53Z",
+      "signals": {
+        "outsidePRsMerged": 1,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 1238,
+          "title": "✨ An SQLite backend for the outbox",
+          "url": "https://github.com/grelinfo/grelmicro/issues/1238",
+          "kind": "help wanted",
+          "createdAt": "2026-11-02T07:19:17Z",
+          "comments": 0
+        },
+        {
+          "number": 756,
+          "title": "🤝 Looking for a co-maintainer, and for contributors",
+          "url": "https://github.com/grelinfo/grelmicro/issues/756",
+          "kind": "help wanted",
+          "createdAt": "2026-08-16T14:22:14Z",
+          "comments": 0
         }
       ]
     },
@@ -1044,46 +1088,47 @@
       ]
     },
     {
-      "repo": "openvibely/openvibely",
-      "slug": "openvibely--openvibely",
-      "lastCommitAt": "2026-12-27T07:44:34Z",
+      "repo": "Poushali-02/seedreach",
+      "slug": "poushali-02--seedreach",
+      "lastCommitAt": "2026-12-27T10:38:42Z",
       "signals": {
         "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
+        "outsidePRsCapped": false,
+        "approxKloc": 15
       },
       "goodFirstIssueCount": 4,
       "issues": [
         {
-          "number": 886,
-          "title": "Show agent routing status and scope on Agents cards",
-          "url": "https://github.com/openvibely/openvibely/issues/886",
+          "number": 81,
+          "title": "Evals: save each company's answers in live runs",
+          "url": "https://github.com/Poushali-02/seedreach/issues/81",
           "kind": "good first issue",
-          "createdAt": "2026-08-28T13:07:40Z",
+          "createdAt": "2026-11-15T16:49:41Z",
           "comments": 1
         },
         {
-          "number": 621,
-          "title": "Add a read-only Chat action to list available project skills",
-          "url": "https://github.com/openvibely/openvibely/issues/621",
+          "number": 82,
+          "title": "Add an Internshala job-alert parser",
+          "url": "https://github.com/Poushali-02/seedreach/issues/82",
           "kind": "good first issue",
-          "createdAt": "2026-08-16T19:46:10Z",
-          "comments": 1
+          "createdAt": "2026-11-15T16:49:44Z",
+          "comments": 4
         },
         {
-          "number": 286,
-          "title": "Diff Viewer \"Cancel Review\" JS function is dead, unwired, and would use the wrong HTTP method",
-          "url": "https://github.com/openvibely/openvibely/issues/286",
+          "number": 80,
+          "title": "Don't permanently skip a company whose website was temporarily down",
+          "url": "https://github.com/Poushali-02/seedreach/issues/80",
           "kind": "good first issue",
-          "createdAt": "2026-08-07T02:01:03Z",
+          "createdAt": "2026-11-15T16:49:38Z",
           "comments": 0
         },
         {
-          "number": 218,
-          "title": "Share duplicated OAuth status classification in model cards",
-          "url": "https://github.com/openvibely/openvibely/issues/218",
+          "number": 15,
+          "title": "Use Product Hunt's official API instead of scraping",
+          "url": "https://github.com/Poushali-02/seedreach/issues/15",
           "kind": "good first issue",
-          "createdAt": "2026-08-04T06:00:29Z",
-          "comments": 0
+          "createdAt": "2026-10-31T10:09:51Z",
+          "comments": 2
         }
       ]
     },
@@ -1112,6 +1157,58 @@
           "url": "https://github.com/SankarGaneshb/rover-slim/issues/8",
           "kind": "good first issue",
           "createdAt": "2026-11-08T09:56:41Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "dyno-lang/dyno",
+      "slug": "dyno-lang--dyno",
+      "lastCommitAt": "2026-12-27T10:36:20Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 3,
+      "issues": [
+        {
+          "number": 4,
+          "title": "An example for a robot you have",
+          "url": "https://github.com/dyno-lang/dyno/issues/4",
+          "kind": "good first issue",
+          "createdAt": "2026-12-27T10:25:49Z",
+          "comments": 0
+        },
+        {
+          "number": 3,
+          "title": "Colours for Vim and Neovim",
+          "url": "https://github.com/dyno-lang/dyno/issues/3",
+          "kind": "good first issue",
+          "createdAt": "2026-12-27T10:25:47Z",
+          "comments": 0
+        },
+        {
+          "number": 2,
+          "title": "lsp: format a file the way dyno fmt does",
+          "url": "https://github.com/dyno-lang/dyno/issues/2",
+          "kind": "good first issue",
+          "createdAt": "2026-12-27T10:25:45Z",
+          "comments": 0
+        },
+        {
+          "number": 8,
+          "title": "Serial ports on Windows",
+          "url": "https://github.com/dyno-lang/dyno/issues/8",
+          "kind": "help wanted",
+          "createdAt": "2026-12-27T10:25:56Z",
+          "comments": 0
+        },
+        {
+          "number": 7,
+          "title": "A grammar for tree-sitter",
+          "url": "https://github.com/dyno-lang/dyno/issues/7",
+          "kind": "help wanted",
+          "createdAt": "2026-12-27T10:25:54Z",
           "comments": 0
         }
       ]
@@ -1279,27 +1376,6 @@
       ]
     },
     {
-      "repo": "nexonic-technologies/nexonic-iptv",
-      "slug": "nexonic-technologies--nexonic-iptv",
-      "lastCommitAt": "2026-12-27T07:46:19Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false,
-        "approxKloc": 25
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 49,
-          "title": "Contributors wanted: help expand Nexonic IPTV with more free live TV channels",
-          "url": "https://github.com/nexonic-technologies/nexonic-iptv/issues/49",
-          "kind": "good first issue",
-          "createdAt": "2026-12-13T13:37:18Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "nattokin/go-backlog",
       "slug": "nattokin--go-backlog",
       "lastCommitAt": "2026-12-27T04:12:56Z",
@@ -1354,11 +1430,11 @@
     {
       "repo": "DamienDrash/404me",
       "slug": "damiendrash--404me",
-      "lastCommitAt": "2026-12-26T22:48:15Z",
+      "lastCommitAt": "2026-12-27T10:29:00Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false,
-        "approxKloc": 39
+        "approxKloc": 41
       },
       "goodFirstIssueCount": 0,
       "issues": [
@@ -1381,23 +1457,22 @@
       ]
     },
     {
-      "repo": "yak-was-here/remote-jackbox-player",
-      "slug": "yak-was-here--remote-jackbox-player",
-      "lastCommitAt": "2026-12-27T07:43:26Z",
+      "repo": "gnacho/netgrip",
+      "slug": "gnacho--netgrip",
+      "lastCommitAt": "2026-12-27T10:37:02Z",
       "signals": {
         "outsidePRsMerged": 0,
-        "outsidePRsCapped": false,
-        "approxKloc": 4
+        "outsidePRsCapped": false
       },
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 22,
-          "title": "Language localization",
-          "url": "https://github.com/yak-was-here/remote-jackbox-player/issues/22",
+          "number": 1573,
+          "title": "The Headscale installer is only testable above the root check",
+          "url": "https://github.com/gnacho/netgrip/issues/1573",
           "kind": "help wanted",
-          "createdAt": "2026-12-07T19:26:13Z",
-          "comments": 0
+          "createdAt": "2026-12-26T21:36:21Z",
+          "comments": 1
         }
       ]
     }

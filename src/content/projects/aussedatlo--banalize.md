@@ -15,13 +15,13 @@ watchers: 1
 contributors: 6
 recentReleases: 4
 createdAt: "2024-08-31T20:29:49Z"
-lastCommitAt: "2026-12-26T16:02:48Z"
+lastCommitAt: "2026-12-27T08:52:47Z"
 lastReleaseAt: "2026-12-26T16:07:34Z"
 status: "thriving"
 tags: []
-healthScore: 97
+healthScore: 98
 undervaluedScore: 86
-maintainers: ["aussedatlo-bot", "aussedatlo", "dependabot[bot]"]
+maintainers: ["aussedatlo-bot", "aussedatlo", "renovate-bot"]
 openGraphImageUrl: "https://opengraph.githubassets.com/5c56795096c3d2c7b57c16f0c391a56ec8a54b9004d0992d96bf6dabca395b30/aussedatlo/banalize"
 postedAt: "2026-09-13T08:33:41.998Z"
 ---

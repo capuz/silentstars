@@ -7,11 +7,11 @@ url: "https://github.com/anubhab7105/Assembly"
 homepage: "https://getassembly.vercel.app"
 language: "Python"
 languages: ["Python", "TypeScript"]
-languagePcts: [53, 33]
+languagePcts: [54, 33]
 topics: ["multi-agent-ai", "open-source", "python", "ai-agents", "fastapi", "llm-orchestration", "nextjs", "typescript"]
 stars: 20
 forks: 28
-openIssues: 27
+openIssues: 29
 closedIssues: 78
 watchers: 0
 contributors: 24

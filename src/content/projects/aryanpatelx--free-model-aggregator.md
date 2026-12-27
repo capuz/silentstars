@@ -7,9 +7,9 @@ url: "https://github.com/AryanPatelx/free-model-aggregator"
 homepage: "https://aryanpatelx.github.io/free-model-aggregator/"
 language: "JavaScript"
 languages: ["JavaScript", "TypeScript"]
-languagePcts: [75, 25]
+languagePcts: [77, 23]
 topics: ["nodejs", "ollama", "openrouter", "ai-tools", "anthropic-proxy", "claude-code", "cline", "cursor", "failover", "free-llm"]
-stars: 2
+stars: 3
 forks: 36
 openIssues: 2
 closedIssues: 57
@@ -17,15 +17,15 @@ watchers: 0
 contributors: 34
 recentReleases: 4
 createdAt: "2026-11-14T08:21:55Z"
-lastCommitAt: "2026-12-27T07:39:25Z"
+lastCommitAt: "2026-12-27T09:07:25Z"
 lastReleaseAt: "2026-12-24T18:41:11Z"
 status: "newborn"
 tags: ["needs_contributors", "hidden_gem", "fork_magnet"]
 healthScore: 99
-undervaluedScore: 92
+undervaluedScore: 89
 maintainers: ["AryanPatelx", "AKSHAYKUMAR1505", "jinshanshan1237"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1457540595/ce98d31f-c11e-4c4a-bc98-9b5884bbbfdc"
-discussionCount: 1
+discussionCount: 2
 promoted: true
 postedAt: "2026-12-24T12:45:15.280Z"
 ---
