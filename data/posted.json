@@ -4028,5 +4028,17 @@
       }
     },
     "communityPick": true
+  },
+  {
+    "repo": "kpavlov/spec17",
+    "slug": "kpavlov--spec17",
+    "postedAt": "2026-12-27T00:48:52.501Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5mfpvyb5p2f",
+        "postedAt": "2026-12-27T00:48:52.501Z"
+      }
+    },
+    "communityPick": true
   }
 ]
