@@ -9,7 +9,7 @@ language: "Rust"
 languages: ["Rust"]
 languagePcts: [68]
 topics: ["airpods", "battery-history", "battery-level", "battery-monitor", "bluetooth", "bluetooth-battery", "bluetooth-le", "gamepad", "keychron", "low-battery-alert"]
-stars: 78
+stars: 79
 forks: 2
 openIssues: 6
 closedIssues: 4
@@ -17,7 +17,7 @@ watchers: 0
 contributors: 3
 recentReleases: 10
 createdAt: "2026-12-20T14:59:26Z"
-lastCommitAt: "2026-12-27T15:41:35Z"
+lastCommitAt: "2026-12-27T16:34:04Z"
 lastReleaseAt: "2026-12-24T10:56:57Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "funded", "release_machine"]

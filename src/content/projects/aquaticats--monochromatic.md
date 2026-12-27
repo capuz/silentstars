@@ -16,13 +16,13 @@ watchers: 1
 contributors: 5
 recentReleases: 0
 createdAt: "2023-10-26T09:53:10Z"
-lastCommitAt: "2026-12-27T15:43:12Z"
+lastCommitAt: "2026-12-27T16:40:23Z"
 lastReleaseAt: "2026-05-17T22:06:10Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "fork_magnet"]
 healthScore: 98
 undervaluedScore: 83
-maintainers: ["Aquaticat"]
+maintainers: ["Aquaticat", "github-actions[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/d3177089a21305806e50022ce4b6d101b7965af28c4323585b08b3eb72df8c58/Aquaticats/Monochromatic"
 discussionCount: 0
 postedAt: "2026-11-05T11:34:14.162Z"
@@ -39,7 +39,8 @@ and infrastructure automation.
 
 ## Highlights
 
-**Minimal MCP server**:
+### Minimal MCP server
+
 [`mcp-stdio`](https://github.com/Aquaticats/Monochromatic/blob/HEAD/package/mcp/stdio/) implements Model Context Protocol revision 2026-07-28 over stdio,
 with three runtime dependencies:
 one workspace module,

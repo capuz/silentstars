@@ -7,7 +7,7 @@ url: "https://github.com/OathWallet/oath-wallet"
 homepage: "https://oathwallet.org"
 language: "Swift"
 languages: ["Swift", "HTML"]
-languagePcts: [64, 27]
+languagePcts: [65, 26]
 topics: ["bitcoin", "crypto-wallet", "ios", "self-custody", "swift", "walletconnect"]
 stars: 2
 forks: 1

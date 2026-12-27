@@ -11,13 +11,13 @@ languagePcts: [74]
 topics: ["home-automation", "iot", "iot-device", "iot-platform", "managed", "management", "management-system", "self-hosted", "self-service", "shelly"]
 stars: 8
 forks: 3
-openIssues: 7
-closedIssues: 371
+openIssues: 6
+closedIssues: 372
 watchers: 0
 contributors: 3
 recentReleases: 4
 createdAt: "2025-08-07T16:38:11Z"
-lastCommitAt: "2026-12-27T14:06:52Z"
+lastCommitAt: "2026-12-27T16:41:25Z"
 lastReleaseAt: "2026-12-26T10:03:44Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
