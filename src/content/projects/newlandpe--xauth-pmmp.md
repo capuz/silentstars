@@ -17,12 +17,12 @@ watchers: 0
 contributors: 7
 recentReleases: 0
 createdAt: "2025-07-30T16:46:08Z"
-lastCommitAt: "2026-12-26T10:19:48Z"
+lastCommitAt: "2026-12-27T14:15:54Z"
 status: "thriving"
-tags: ["hidden_gem"]
-healthScore: 85
+tags: ["solo_builder", "hidden_gem"]
+healthScore: 89
 undervaluedScore: 80
-maintainers: ["ChernegaSergiy", "ChernegaVitaliy", "claude"]
+maintainers: ["ChernegaSergiy", "claude", "ChernegaVitaliy"]
 openGraphImageUrl: "https://opengraph.githubassets.com/8ad772c41132118f40fb14a2636b099ae3d3187dde8b7154f8ce3f37a076a61f/newlandpe/xauth-pmmp"
 postedAt: "2026-12-14T20:04:36.504Z"
 ---

@@ -16,7 +16,7 @@ watchers: 2
 contributors: 1
 recentReleases: 10
 createdAt: "2026-11-26T03:54:20Z"
-lastCommitAt: "2026-12-27T08:20:05Z"
+lastCommitAt: "2026-12-27T15:27:22Z"
 lastReleaseAt: "2026-11-29T16:04:17Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
@@ -39,4 +39,4 @@ A local-first AI coding workbench powered by <a href="https://github.com/earendi
 
 Same Pi<sup>n</sup> repo, same GPT-6 Luna model (`max`), same `Hi` in a fresh session. Context after the first reply: **1.17k tokens in Pi<sup>n</sup> Direct vs. 18k in Codex**.
 
-Independent benchmarks confirm both the **Harness Tax** and the strength of Pi's minimal scaffold:
+Two independent studies compared **upstream Pi**, not Pi<sup>n</sup>, with other harnesses:

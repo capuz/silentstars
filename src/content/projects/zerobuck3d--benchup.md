@@ -16,15 +16,16 @@ watchers: 1
 contributors: 16
 recentReleases: 6
 createdAt: "2026-11-21T13:18:58Z"
-lastCommitAt: "2026-12-27T03:36:01Z"
+lastCommitAt: "2026-12-27T14:23:51Z"
 lastReleaseAt: "2026-12-27T04:03:41Z"
 status: "newborn"
 tags: ["hidden_gem", "release_machine"]
-healthScore: 97
+healthScore: 96
 undervaluedScore: 42
 maintainers: ["thalin6502", "furilo", "jarnix"]
 openGraphImageUrl: "https://opengraph.githubassets.com/cd56b8aaff85c4726db875f7f7284e68d5c36df0d626c634e0d5455407381762/zerobuck3d/benchup"
 promoted: true
+postedAt: "2026-12-27T12:56:36.080Z"
 ---
 
 # BenchUp

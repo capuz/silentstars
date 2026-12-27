@@ -17,9 +17,9 @@ watchers: 0
 contributors: 2
 recentReleases: 0
 createdAt: "2025-06-09T15:23:13Z"
-lastCommitAt: "2026-12-27T12:31:24Z"
+lastCommitAt: "2026-12-27T14:56:57Z"
 status: "thriving"
-tags: ["hidden_gem"]
+tags: ["solo_builder", "hidden_gem"]
 healthScore: 95
 undervaluedScore: 75
 maintainers: ["bykaj", "bykaj-assistant[bot]"]

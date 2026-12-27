@@ -13,14 +13,14 @@ forks: 0
 openIssues: 0
 closedIssues: 0
 watchers: 0
-contributors: 269
+contributors: 268
 recentReleases: 10
 createdAt: "2026-12-11T10:00:50Z"
 lastCommitAt: "2026-12-21T20:30:30Z"
 lastReleaseAt: "2026-12-21T20:47:43Z"
 status: "newborn"
 tags: ["hidden_gem", "release_machine"]
-healthScore: 78
+healthScore: 77
 undervaluedScore: 51
 maintainers: ["cixxwastaken", "vanya890", "Yahiake"]
 openGraphImageUrl: "https://opengraph.githubassets.com/2d885feb05c8e0d89ac02d1f7c887969fdfbcf5d9919fa34875b22b5fc7dfb57/cixxwastaken/larp-rtx"

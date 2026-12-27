@@ -9,7 +9,7 @@ language: "Rust"
 languages: ["Rust"]
 languagePcts: [96]
 topics: ["ai-agents", "code-editor", "developer-tools", "ide", "mcp", "rust", "sql", "llm", "open-source", "ai-coding"]
-stars: 111
+stars: 117
 forks: 8
 openIssues: 0
 closedIssues: 2
@@ -17,7 +17,7 @@ watchers: 0
 contributors: 2
 recentReleases: 10
 createdAt: "2026-11-16T18:18:26Z"
-lastCommitAt: "2026-12-27T11:23:25Z"
+lastCommitAt: "2026-12-27T14:22:34Z"
 lastReleaseAt: "2026-12-22T09:08:43Z"
 status: "thriving"
 tags: ["solo_builder", "funded", "release_machine"]
@@ -31,30 +31,19 @@ promoted: true
 postedAt: "2026-12-23T01:24:16.424Z"
 ---
 
-A Rust-native IDE with a built-in SQL client, where you and the AI you choose build software together.
+An open-source IDE written in Rust, with a built-in SQL client.<br>
+  AI agents you connect use the same operations, under rights you grant.
 
-  and an IDE your AI agent can operate, under rights you grant.</b>
+> **Warning**
+>
+> **Stable for two workflows only:** a project in Python, JavaScript, TypeScript, Java or SQL, and SQL
+> on PostgreSQL or MySQL. The window is verified on macOS with Apple Silicon only. The code was written
+> almost entirely by AI agents, and no person has read all of it. There was no external security review.
+> [What works and what is missing](#status)
 
-Ferris IDEA is an open-source desktop IDE written in Rust: editor, code insight, refactoring,
-debugger, Git, database tools, HTTP client and terminal in one native window. Its target is the
-functional scope of IntelliJ IDEA Ultimate, database tools included, and it goes further where work
-has changed: it is also what we call an **IDE AI harness**. More than 500 of its operations are
-typed MCP tools, so the agent you bring can rename a symbol, stop at a breakpoint or run SQL
-through the IDE instead of through a shell. Every tool that changes something checks a right you
-grant.
+Ferris IDEA is a desktop IDE: editor, code insight, refactoring, debugger, Git, database tools, HTTP
+client and terminal in one native window. It has no price, no account and no license check.
 
-### Install in One Line
-
-macOS on Apple Silicon, signed and notarized:
-
-```sh
-brew install --cask damiendrash/tap/ferris-idea
-```
-
-Give your agent the IDE, here Claude Code; no window has to be open:
-
-```sh
-claude mcp add ferris-idea -- ferris-idea mcp /path/to/project
-```
-
-Linux packages, the container image and every other way: [Install](#install).
+The same operations are [MCP](https://modelcontextprotocol.io/) tools. An agent such as Claude Code can
+rename a symbol, stop at a breakpoint or run SQL through the IDE instead of through a shell. Every tool
+that changes something checks a right you grant.

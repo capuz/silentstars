@@ -9,17 +9,17 @@ languages: ["Go", "TypeScript"]
 languagePcts: [49, 43]
 stars: 4
 forks: 0
-openIssues: 2
-closedIssues: 139
+openIssues: 1
+closedIssues: 140
 watchers: 0
 contributors: 3
 recentReleases: 10
 createdAt: "2026-10-05T14:51:33Z"
-lastCommitAt: "2026-12-27T12:41:54Z"
+lastCommitAt: "2026-12-27T14:31:36Z"
 lastReleaseAt: "2026-12-22T07:26:36Z"
 status: "thriving"
 tags: ["hidden_gem", "release_machine"]
-healthScore: 99
+healthScore: 100
 undervaluedScore: 65
 maintainers: ["bigtcze", "renovate[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/da5d99c7739685e55e4b3d6b00f92ffa6fa437849d0f822e939a431c93983cbd/bigtcze/tendo"

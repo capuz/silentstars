@@ -9,7 +9,7 @@ language: "Rust"
 languages: ["Rust"]
 languagePcts: [64]
 topics: ["dictation", "linux", "llama-cpp", "local-first", "macos", "mcp", "mcp-server", "offline", "privacy", "rust"]
-stars: 12
+stars: 13
 forks: 1
 openIssues: 0
 closedIssues: 0
@@ -17,14 +17,14 @@ watchers: 0
 contributors: 2
 recentReleases: 5
 createdAt: "2026-12-02T14:06:16Z"
-lastCommitAt: "2026-12-27T11:31:48Z"
+lastCommitAt: "2026-12-27T12:48:30Z"
 lastReleaseAt: "2026-12-27T01:13:58Z"
 status: "thriving"
 tags: ["solo_builder", "release_machine"]
 healthScore: 85
 undervaluedScore: 53
 maintainers: ["DamienDrash"]
-openGraphImageUrl: "https://opengraph.githubassets.com/39fc6be74fb95919245f50b1d43d98ce0dad5a34fcaf19fa11a7717199f9915c/DamienDrash/sayglyph"
+openGraphImageUrl: "https://opengraph.githubassets.com/9fc430cacd1358ed5dbafc2d0f08f9f7e38eb09e0741c960314add88ede4980f/DamienDrash/sayglyph"
 discussionCount: 0
 promoted: true
 postedAt: "2026-12-23T01:24:24.016Z"
