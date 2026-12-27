@@ -11,13 +11,13 @@ languagePcts: [99]
 topics: ["agent-memory", "agent-trace", "ai-agent-reasoning", "ai-agents", "ai-code-provenance", "ai-codebase-memory", "ai-coding", "codebase-change-tracking", "decision-memory", "developer-tools"]
 stars: 30
 forks: 3
-openIssues: 3
+openIssues: 4
 closedIssues: 12
 watchers: 0
 contributors: 4
 recentReleases: 0
 createdAt: "2026-04-22T03:34:11Z"
-lastCommitAt: "2026-12-26T01:42:10Z"
+lastCommitAt: "2026-12-27T03:19:54Z"
 lastReleaseAt: "2026-06-17T03:54:28Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem"]

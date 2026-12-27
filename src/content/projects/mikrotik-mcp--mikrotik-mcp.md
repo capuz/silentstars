@@ -9,11 +9,11 @@ language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [68]
 topics: ["ai", "mcp", "mikrotik", "mikrotik-mcp", "claude", "mikrotik-router", "mikrotik-routeros", "openai", "claude-code", "codex"]
-stars: 51
+stars: 52
 forks: 11
 openIssues: 0
 closedIssues: 39
-watchers: 0
+watchers: 1
 contributors: 5
 recentReleases: 0
 createdAt: "2026-06-19T12:54:59Z"

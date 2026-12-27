@@ -11,13 +11,13 @@ languagePcts: [97]
 topics: ["ai-agents", "claude-code", "codex", "coding-agent", "developer-tools", "devsecops", "local-first", "mcp", "multi-agent", "self-hosted"]
 stars: 144
 forks: 51
-openIssues: 45
-closedIssues: 86
+openIssues: 44
+closedIssues: 87
 watchers: 0
-contributors: 33
+contributors: 34
 recentReleases: 2
 createdAt: "2026-11-22T09:57:29Z"
-lastCommitAt: "2026-12-26T08:54:13Z"
+lastCommitAt: "2026-12-27T02:02:23Z"
 lastReleaseAt: "2026-12-25T01:01:05Z"
 status: "newborn"
 tags: ["needs_contributors"]
@@ -36,4 +36,4 @@ postedAt: "2026-12-15T10:07:14.115Z"
 
 **Whether Claude Code, Codex, Copilot, Cursor, Gemini CLI, OpenCode, Pi, or an ACP agent wrote it, Software Factory re-checks every pull request in a fresh network-isolated (`--network=none`) container against the gate policy from the trusted base commit, so a change cannot weaken its own checks. Then grow into full agent orchestration and team governance: sandboxed agent runs, exact-commit human approvals, and shared policy.**
 
-Zero install: the button opens a live demo run in your browser. [Download for macOS](#desktop-macos--mobile-ios), [run the demo locally](#try-the-demo), or [install the CLI](#install).
+Zero install: the button opens a live demo run in your browser. [Quickstart in 3 steps](#quickstart-3-steps), [install the CLI](#install), or [download for macOS](#install).

@@ -20,7 +20,7 @@ lastCommitAt: "2026-12-19T16:49:25Z"
 status: "thriving"
 tags: ["solo_builder", "legacy_hero"]
 healthScore: 94
-undervaluedScore: 70
+undervaluedScore: 69
 maintainers: ["javierarce"]
 openGraphImageUrl: "https://opengraph.githubassets.com/7fb4beaaf20fde02341ae99ab44b054169aa04b2d0f758533c349765ffef3b6e/javierarce/javier.computer"
 postedAt: "2026-11-22T12:01:23.931Z"

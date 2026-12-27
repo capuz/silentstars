@@ -8,7 +8,7 @@ language: "Lua"
 languages: ["Lua"]
 languagePcts: [86]
 topics: ["2048", "2048-game", "2048game", "handheld", "handheld-gaming", "muos", "puzzle", "puzzle-game", "retro", "retrogaming"]
-stars: 10
+stars: 11
 forks: 1
 openIssues: 0
 closedIssues: 1
@@ -21,9 +21,9 @@ lastReleaseAt: "2026-06-13T13:59:41Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 89
-undervaluedScore: 55
+undervaluedScore: 54
 maintainers: ["saitamasahil"]
-openGraphImageUrl: "https://opengraph.githubassets.com/f8e297cbfa95c3187b171194ba832167506524932f3a4a1371a62aed9081c21f/saitamasahil/2048plus"
+openGraphImageUrl: "https://opengraph.githubassets.com/afabba36272ad1836f4bee8bfafd28bac2a883e59e1ff376fd0a164b94430cc5/saitamasahil/2048plus"
 postedAt: "2026-11-03T19:12:50.773Z"
 ---
 

@@ -27,6 +27,7 @@ maintainers: ["kpavlov", "renovate[bot]", "github-actions[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/82792024a4a7978894140a461cecdd8a7a7ee3e46b21f58d443c6e179185e24b/kpavlov/spec17"
 discussionCount: 0
 promoted: true
+postedAt: "2026-12-27T00:48:52.501Z"
 ---
 
 # spec17

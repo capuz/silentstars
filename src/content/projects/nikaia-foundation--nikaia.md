@@ -7,16 +7,16 @@ url: "https://github.com/Nikaia-Foundation/Nikaia"
 homepage: "https://nikaia-lang.org/"
 language: "Rust"
 languages: ["Rust"]
-languagePcts: [84]
+languagePcts: [85]
 stars: 5
 forks: 1
-openIssues: 1501
-closedIssues: 3934
+openIssues: 1532
+closedIssues: 4028
 watchers: 0
 contributors: 3
 recentReleases: 0
 createdAt: "2026-01-09T19:07:09Z"
-lastCommitAt: "2026-12-26T20:59:15Z"
+lastCommitAt: "2026-12-27T06:37:41Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 94

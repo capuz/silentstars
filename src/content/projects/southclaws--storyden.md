@@ -10,7 +10,7 @@ languages: ["Go", "TypeScript"]
 languagePcts: [50, 48]
 topics: ["discussion-board", "discussion-forum", "forum", "forum-software", "forums", "forum-application", "forum-site", "agentic-ai", "cms"]
 stars: 359
-forks: 44
+forks: 45
 openIssues: 83
 closedIssues: 207
 watchers: 9

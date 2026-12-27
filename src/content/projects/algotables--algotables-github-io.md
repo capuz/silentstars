@@ -17,7 +17,7 @@ watchers: 1
 contributors: 3
 recentReleases: 0
 createdAt: "2022-05-20T22:00:21Z"
-lastCommitAt: "2026-12-26T22:17:57Z"
+lastCommitAt: "2026-12-27T07:31:30Z"
 status: "thriving"
 tags: ["solo_builder"]
 healthScore: 90
@@ -29,9 +29,9 @@ postedAt: "2026-09-02T08:09:50.581Z"
 
 # ALGO Tables
 
-Independent, open tables built straight from the Algorand chain, live at https://algotables.github.io.
+Independent, open tables about Algorand, live at https://algotables.github.io.
 
-No accounts, no ads, no tracking beyond basic analytics. Every number is computed from chain data, and each page has a Method section saying exactly how.
+No accounts, no ads, no tracking beyond basic analytics. On-chain numbers are computed from chain data; prices and some figures (Haystack, Alpha Arcade, Lofty, Zillow) come from those services. The site's Method page says how each is made.
 
 ## What's on the site
 

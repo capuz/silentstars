@@ -11,17 +11,17 @@ languagePcts: [75, 25]
 topics: ["nodejs", "ollama", "openrouter", "ai-tools", "anthropic-proxy", "claude-code", "cline", "cursor", "failover", "free-llm"]
 stars: 2
 forks: 36
-openIssues: 3
-closedIssues: 56
+openIssues: 2
+closedIssues: 57
 watchers: 0
 contributors: 34
 recentReleases: 4
 createdAt: "2026-11-14T08:21:55Z"
-lastCommitAt: "2026-12-26T13:58:16Z"
+lastCommitAt: "2026-12-27T07:39:25Z"
 lastReleaseAt: "2026-12-24T18:41:11Z"
 status: "newborn"
 tags: ["needs_contributors", "hidden_gem", "fork_magnet"]
-healthScore: 98
+healthScore: 99
 undervaluedScore: 92
 maintainers: ["AryanPatelx", "AKSHAYKUMAR1505", "jinshanshan1237"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1457540595/ce98d31f-c11e-4c4a-bc98-9b5884bbbfdc"

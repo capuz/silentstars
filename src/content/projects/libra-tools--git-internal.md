@@ -20,7 +20,7 @@ lastCommitAt: "2026-10-27T15:46:18Z"
 lastReleaseAt: "2026-07-29T06:27:41Z"
 status: "at_risk"
 tags: ["solo_builder", "hidden_gem", "fork_magnet"]
-healthScore: 71
+healthScore: 70
 undervaluedScore: 50
 maintainers: ["genedna", "dependabot[bot]", "pollychen-lab"]
 openGraphImageUrl: "https://opengraph.githubassets.com/dd9fd89928385350c3bdf4b49d066eee8b0803c21c0be50f4bcb86842e36a6de/libra-tools/git-internal"

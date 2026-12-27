@@ -10,14 +10,14 @@ languages: ["TypeScript"]
 languagePcts: [86]
 topics: ["api", "blockchain", "cryptocurrency", "payments", "webhooks"]
 stars: 22
-forks: 27
+forks: 28
 openIssues: 1
 closedIssues: 95
 watchers: 0
 contributors: 22
 recentReleases: 0
 createdAt: "2025-11-26T13:29:53Z"
-lastCommitAt: "2026-12-26T19:56:43Z"
+lastCommitAt: "2026-12-27T01:30:07Z"
 lastReleaseAt: "2026-07-26T09:36:26Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "fork_magnet"]

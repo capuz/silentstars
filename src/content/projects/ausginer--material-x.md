@@ -19,7 +19,7 @@ createdAt: "2025-07-11T16:25:36Z"
 lastCommitAt: "2026-12-26T19:11:34Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 96
+healthScore: 95
 undervaluedScore: 77
 maintainers: ["Lodin"]
 openGraphImageUrl: "https://opengraph.githubassets.com/0075b71ff801b02b838ae049ce5932f025228209528dc4be27050891b39ae9e5/ausginer/material-x"

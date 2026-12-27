@@ -9,7 +9,7 @@ language: "JavaScript"
 languages: ["JavaScript"]
 languagePcts: [98]
 topics: ["agent-governance", "ai-agents", "cli", "developer-tools", "multi-agent", "nodejs", "validation", "workflow", "agent-handoffs", "coding-agents"]
-stars: 11
+stars: 12
 forks: 0
 openIssues: 21
 closedIssues: 18
@@ -24,7 +24,7 @@ tags: ["solo_builder", "needs_contributors", "hidden_gem", "funded", "release_ma
 healthScore: 86
 undervaluedScore: 52
 maintainers: ["suirindo", "claude"]
-openGraphImageUrl: "https://opengraph.githubassets.com/e711c574502648df749a5becd004ba12e654f6eca108d9bee6c944932dd1641d/suirindo/agent-role-contracts"
+openGraphImageUrl: "https://opengraph.githubassets.com/754045b7f86c1960b13bc80e7bfa2b94f59de79931c08f745faa059666959610/suirindo/agent-role-contracts"
 fundingLinks: ["GITHUB:https://github.com/netsujo-inc"]
 discussionCount: 1
 postedAt: "2026-10-31T07:53:30.293Z"

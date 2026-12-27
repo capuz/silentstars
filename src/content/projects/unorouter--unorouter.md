@@ -11,17 +11,17 @@ languagePcts: [99]
 topics: ["ai-marketplace", "nextjs", "react", "storefront", "tailwind", "unorouter", "ai-api", "character-ai", "llm-gateway", "llm-router"]
 stars: 29
 forks: 14
-openIssues: 2
-closedIssues: 0
+openIssues: 1
+closedIssues: 1
 watchers: 2
 contributors: 2
 recentReleases: 0
 createdAt: "2026-02-15T22:40:51Z"
-lastCommitAt: "2026-12-26T16:38:54Z"
+lastCommitAt: "2026-12-27T05:14:40Z"
 status: "thriving"
 tags: ["hidden_gem"]
-healthScore: 80
-undervaluedScore: 49
+healthScore: 90
+undervaluedScore: 55
 maintainers: ["0-don"]
 openGraphImageUrl: "https://opengraph.githubassets.com/f5ead8524d5588231081cf578c09f6c6669ac7e4cdb0bbb6f9add546efc7ea43/unorouter/unorouter"
 postedAt: "2026-11-13T18:45:06.666Z"

@@ -26,7 +26,6 @@ undervaluedScore: 46
 maintainers: ["0x5457", "dependabot[bot]"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1461063439/c3f0a714-4e4d-4fab-92f7-5e8370e93a4c"
 discussionCount: 0
-promoted: true
 postedAt: "2026-11-27T16:38:49.629Z"
 ---
 
