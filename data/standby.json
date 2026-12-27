@@ -160,5 +160,11 @@
     "issue": 225,
     "since": "2026-12-27",
     "until": "2027-03-27"
+  },
+  {
+    "repo": "itsjayeshk/ContestX",
+    "issue": 226,
+    "since": "2026-12-27",
+    "until": "2027-03-27"
   }
 ]
