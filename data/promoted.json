@@ -226,5 +226,9 @@
   {
     "repo": "zerobuck3d/benchup",
     "until": "2027-01-26"
+  },
+  {
+    "repo": "LarryHu0217/oss-triage",
+    "until": "2027-01-26"
   }
 ]
