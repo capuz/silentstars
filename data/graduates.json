@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-28T14:37:01.538Z",
+  "checkedAt": "2026-12-28T14:47:44.204Z",
   "stars": {
     "0sec-labs/0sec": 2058,
     "AgnesAI-Labs/agnes-harness": 5470,
-    "aliumutidiz/frame-rust": 2534,
+    "aliumutidiz/frame-rust": 2537,
     "autonomous-ai/autonomous-os": 687,
     "callstackincubator/simlock": 811,
     "ColinGPT9/clips-studio": 942,
@@ -22,7 +22,7 @@
     "misakano7545/workbuddy2api-panel": 2466,
     "OluOlus/ops-agent-controller": 586,
     "PersonalJarvis/PersonalJarvis": 518,
-    "poco-ai/Agentero": 3466,
+    "poco-ai/Agentero": 3467,
     "savannahfeder/agentbox": 502,
     "smartdoca/doca": 736,
     "TubeLabHQ/youtube-research-skills": 1857,

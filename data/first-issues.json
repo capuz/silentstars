@@ -1,48 +1,55 @@
 {
-  "collectedAt": "2026-12-28T14:35:44.912Z",
+  "collectedAt": "2026-12-28T14:46:27.590Z",
   "projects": [
     {
-      "repo": "imDarshanGK/AI-dev-assistant",
-      "slug": "imdarshangk--ai-dev-assistant",
-      "lastCommitAt": "2026-12-28T14:33:51Z",
+      "repo": "stella/stella",
+      "slug": "stella--stella",
+      "lastCommitAt": "2026-12-28T12:47:47Z",
       "signals": {
         "outsidePRsMerged": 30,
-        "outsidePRsCapped": true,
-        "approxKloc": 37
+        "outsidePRsCapped": true
       },
-      "goodFirstIssueCount": 143,
+      "goodFirstIssueCount": 28,
       "issues": [
         {
-          "number": 532,
-          "title": "Add accessibility audit and fixes for forms",
-          "url": "https://github.com/imDarshanGK/AI-dev-assistant/issues/532",
+          "number": 13210,
+          "title": "Show company status in plain words for more registers",
+          "url": "https://github.com/stella/stella/issues/13210",
           "kind": "good first issue",
-          "createdAt": "2026-05-30T09:27:16Z",
-          "comments": 8
+          "createdAt": "2026-12-28T08:06:34Z",
+          "comments": 0
         },
         {
-          "number": 1224,
-          "title": "Harden input validation in llm analysis service",
-          "url": "https://github.com/imDarshanGK/AI-dev-assistant/issues/1224",
-          "kind": "help wanted",
-          "createdAt": "2026-07-01T11:44:03Z",
-          "comments": 1
+          "number": 12844,
+          "title": "Keep the macOS disk image builder and its hashed requirements up to date",
+          "url": "https://github.com/stella/stella/issues/12844",
+          "kind": "good first issue",
+          "createdAt": "2026-12-26T13:58:54Z",
+          "comments": 0
         },
         {
-          "number": 1248,
-          "title": "Harden input validation in admin router",
-          "url": "https://github.com/imDarshanGK/AI-dev-assistant/issues/1248",
-          "kind": "help wanted",
-          "createdAt": "2026-07-01T11:44:52Z",
-          "comments": 2
+          "number": 10077,
+          "title": "feat: public registries: Sweden",
+          "url": "https://github.com/stella/stella/issues/10077",
+          "kind": "good first issue",
+          "createdAt": "2026-12-02T12:45:09Z",
+          "comments": 0
         },
         {
-          "number": 612,
-          "title": "Add alerting for slow AI provider responses",
-          "url": "https://github.com/imDarshanGK/AI-dev-assistant/issues/612",
-          "kind": "help wanted",
-          "createdAt": "2026-05-30T09:28:38Z",
-          "comments": 6
+          "number": 10076,
+          "title": "feat: public registries: Spain",
+          "url": "https://github.com/stella/stella/issues/10076",
+          "kind": "good first issue",
+          "createdAt": "2026-12-02T12:44:56Z",
+          "comments": 0
+        },
+        {
+          "number": 10075,
+          "title": "feat: public registries: Slovenia",
+          "url": "https://github.com/stella/stella/issues/10075",
+          "kind": "good first issue",
+          "createdAt": "2026-12-02T12:44:42Z",
+          "comments": 0
         }
       ]
     },
@@ -169,58 +176,6 @@
           "kind": "good first issue",
           "createdAt": "2026-12-15T05:07:21Z",
           "comments": 1
-        }
-      ]
-    },
-    {
-      "repo": "fyrr-ai/fyrr",
-      "slug": "fyrr-ai--fyrr",
-      "lastCommitAt": "2026-12-28T14:08:38Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true
-      },
-      "goodFirstIssueCount": 5,
-      "issues": [
-        {
-          "number": 2177,
-          "title": "docs: how to connect LM Studio",
-          "url": "https://github.com/fyrr-ai/fyrr/issues/2177",
-          "kind": "good first issue",
-          "createdAt": "2026-12-28T10:32:58Z",
-          "comments": 0
-        },
-        {
-          "number": 2176,
-          "title": "Confluence: link a hit in a comment to that comment",
-          "url": "https://github.com/fyrr-ai/fyrr/issues/2176",
-          "kind": "good first issue",
-          "createdAt": "2026-12-28T10:32:55Z",
-          "comments": 0
-        },
-        {
-          "number": 2175,
-          "title": "Trello: read the checklists of a card",
-          "url": "https://github.com/fyrr-ai/fyrr/issues/2175",
-          "kind": "good first issue",
-          "createdAt": "2026-12-28T10:32:52Z",
-          "comments": 0
-        },
-        {
-          "number": 2174,
-          "title": "Google Drive: read uploaded Markdown files",
-          "url": "https://github.com/fyrr-ai/fyrr/issues/2174",
-          "kind": "good first issue",
-          "createdAt": "2026-12-28T10:32:50Z",
-          "comments": 0
-        },
-        {
-          "number": 2173,
-          "title": "RSS: read the author of an item",
-          "url": "https://github.com/fyrr-ai/fyrr/issues/2173",
-          "kind": "good first issue",
-          "createdAt": "2026-12-28T10:32:47Z",
-          "comments": 0
         }
       ]
     },
@@ -366,6 +321,79 @@
       ]
     },
     {
+      "repo": "DhanushNehru/Ultimate-Tech-Jobs",
+      "slug": "dhanushnehru--ultimate-tech-jobs",
+      "lastCommitAt": "2026-12-28T14:41:31Z",
+      "signals": {
+        "outsidePRsMerged": 26,
+        "outsidePRsCapped": false,
+        "approxKloc": 1
+      },
+      "goodFirstIssueCount": 3,
+      "issues": [
+        {
+          "number": 66,
+          "title": "Add Open Graph and Twitter card tags with a preview image",
+          "url": "https://github.com/DhanushNehru/Ultimate-Tech-Jobs/issues/66",
+          "kind": "good first issue",
+          "createdAt": "2026-11-20T05:21:46Z",
+          "comments": 2
+        }
+      ]
+    },
+    {
+      "repo": "F3-Nation/f3-nation",
+      "slug": "f3-nation--f3-nation",
+      "lastCommitAt": "2026-12-28T14:31:33Z",
+      "signals": {
+        "outsidePRsMerged": 23,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 34,
+      "issues": [
+        {
+          "number": 2455,
+          "title": "Map's report-query-error comment contradicts itself about the logger",
+          "url": "https://github.com/F3-Nation/f3-nation/issues/2455",
+          "kind": "good first issue",
+          "createdAt": "2026-12-28T14:31:48Z",
+          "comments": 0
+        },
+        {
+          "number": 1531,
+          "title": "fix(repo): let pnpm lint:unused run without uv installed",
+          "url": "https://github.com/F3-Nation/f3-nation/issues/1531",
+          "kind": "good first issue",
+          "createdAt": "2026-11-07T12:29:57Z",
+          "comments": 1
+        },
+        {
+          "number": 86,
+          "title": "feat: prevent junk lat/long",
+          "url": "https://github.com/F3-Nation/f3-nation/issues/86",
+          "kind": "good first issue",
+          "createdAt": "2025-11-04T23:13:58Z",
+          "comments": 1
+        },
+        {
+          "number": 1969,
+          "title": "bug(slackbot): backblast custom fields of the same type share values and dropdown options",
+          "url": "https://github.com/F3-Nation/f3-nation/issues/1969",
+          "kind": "good first issue",
+          "createdAt": "2026-12-03T11:56:20Z",
+          "comments": 0
+        },
+        {
+          "number": 1763,
+          "title": "bug(slackbot): Calendar Home orders same-day events by creation, not start time",
+          "url": "https://github.com/F3-Nation/f3-nation/issues/1763",
+          "kind": "good first issue",
+          "createdAt": "2026-11-21T14:13:52Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
       "repo": "anubhab7105/Assembly",
       "slug": "anubhab7105--assembly",
       "lastCommitAt": "2026-12-28T11:36:29Z",
@@ -475,6 +503,139 @@
       ]
     },
     {
+      "repo": "Quasynvo/Quasnooze",
+      "slug": "quasynvo--quasnooze",
+      "lastCommitAt": "2026-12-28T14:39:03Z",
+      "signals": {
+        "outsidePRsMerged": 13,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 5,
+      "issues": [
+        {
+          "number": 353,
+          "title": "fix(setup): show the selected Ollama model’s download estimate or mark it unknown",
+          "url": "https://github.com/Quasynvo/Quasnooze/issues/353",
+          "kind": "good first issue",
+          "createdAt": "2026-12-28T13:28:13Z",
+          "comments": 0
+        },
+        {
+          "number": 355,
+          "title": "cli: add --help and -h to the synthetic speech evaluator",
+          "url": "https://github.com/Quasynvo/Quasnooze/issues/355",
+          "kind": "good first issue",
+          "createdAt": "2026-12-28T13:29:01Z",
+          "comments": 0
+        },
+        {
+          "number": 354,
+          "title": "cli: add --help and -h to the voice hardware report command",
+          "url": "https://github.com/Quasynvo/Quasnooze/issues/354",
+          "kind": "good first issue",
+          "createdAt": "2026-12-28T13:28:57Z",
+          "comments": 0
+        },
+        {
+          "number": 303,
+          "title": "test(skills): cover duplicate trigger normalisation and exact LIMITS boundaries",
+          "url": "https://github.com/Quasynvo/Quasnooze/issues/303",
+          "kind": "good first issue",
+          "createdAt": "2026-12-27T08:39:56Z",
+          "comments": 1
+        },
+        {
+          "number": 305,
+          "title": "test(voice): cover the assessAudioLevels() classification boundaries with synthetic samples",
+          "url": "https://github.com/Quasynvo/Quasnooze/issues/305",
+          "kind": "good first issue",
+          "createdAt": "2026-12-27T08:40:05Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
+      "repo": "btcpayserver/btcpayserver-translator",
+      "slug": "btcpayserver--btcpayserver-translator",
+      "lastCommitAt": "2026-12-28T14:38:57Z",
+      "signals": {
+        "outsidePRsMerged": 12,
+        "outsidePRsCapped": false,
+        "approxKloc": 5
+      },
+      "goodFirstIssueCount": 11,
+      "issues": [
+        {
+          "number": 67,
+          "title": "Add Turkish translation for BTCPay server",
+          "url": "https://github.com/btcpayserver/btcpayserver-translator/issues/67",
+          "kind": "good first issue",
+          "createdAt": "2026-05-09T06:35:43Z",
+          "comments": 2
+        },
+        {
+          "number": 65,
+          "title": "Add Russian translation for BTCPay Server",
+          "url": "https://github.com/btcpayserver/btcpayserver-translator/issues/65",
+          "kind": "good first issue",
+          "createdAt": "2026-05-09T06:33:17Z",
+          "comments": 6
+        },
+        {
+          "number": 66,
+          "title": "Add Thai translation for the BTCPay Server",
+          "url": "https://github.com/btcpayserver/btcpayserver-translator/issues/66",
+          "kind": "good first issue",
+          "createdAt": "2026-05-09T06:34:26Z",
+          "comments": 1
+        },
+        {
+          "number": 64,
+          "title": "Add Norwegian translation for BTCPay Server",
+          "url": "https://github.com/btcpayserver/btcpayserver-translator/issues/64",
+          "kind": "good first issue",
+          "createdAt": "2026-05-09T06:32:18Z",
+          "comments": 1
+        },
+        {
+          "number": 63,
+          "title": "Add Korean translation for BTCPay Server",
+          "url": "https://github.com/btcpayserver/btcpayserver-translator/issues/63",
+          "kind": "good first issue",
+          "createdAt": "2026-05-09T06:31:05Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
+      "repo": "Dangalcan/shoal",
+      "slug": "dangalcan--shoal",
+      "lastCommitAt": "2026-12-28T14:40:26Z",
+      "signals": {
+        "outsidePRsMerged": 11,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 201,
+          "title": "Try the experimental macOS build on a real Mac",
+          "url": "https://github.com/Dangalcan/shoal/issues/201",
+          "kind": "help wanted",
+          "createdAt": "2026-12-24T16:26:00Z",
+          "comments": 0
+        },
+        {
+          "number": 29,
+          "title": "Test kind and k3d cluster creation with Podman",
+          "url": "https://github.com/Dangalcan/shoal/issues/29",
+          "kind": "help wanted",
+          "createdAt": "2026-10-18T11:39:26Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
       "repo": "itsjayeshk/ContestX",
       "slug": "itsjayeshk--contestx",
       "lastCommitAt": "2026-12-28T08:45:58Z",
@@ -577,38 +738,53 @@
       ]
     },
     {
-      "repo": "shaise/FreeCAD_FastenersWB",
-      "slug": "shaise--freecad-fastenerswb",
-      "lastCommitAt": "2026-12-28T14:30:33Z",
+      "repo": "Gr33ndev/OpenAmpere",
+      "slug": "gr33ndev--openampere",
+      "lastCommitAt": "2026-12-28T14:39:13Z",
       "signals": {
         "outsidePRsMerged": 9,
-        "outsidePRsCapped": false,
-        "approxKloc": 16
+        "outsidePRsCapped": false
       },
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 512,
-          "title": "ASME B1.8 vs ASME B1.5",
-          "url": "https://github.com/shaise/FreeCAD_FastenersWB/issues/512",
+          "number": 781,
+          "title": "Netzbetreiber: westnetz",
+          "url": "https://github.com/Gr33ndev/OpenAmpere/issues/781",
           "kind": "help wanted",
-          "createdAt": "2026-11-12T01:12:16Z",
-          "comments": 0
-        },
-        {
-          "number": 523,
-          "title": "Feature Request: Furniture Bolts or Screws",
-          "url": "https://github.com/shaise/FreeCAD_FastenersWB/issues/523",
-          "kind": "help wanted",
-          "createdAt": "2026-12-03T12:27:40Z",
+          "createdAt": "2026-12-23T18:32:22Z",
           "comments": 3
         },
         {
-          "number": 486,
-          "title": "Request: Lock nuts with keyway",
-          "url": "https://github.com/shaise/FreeCAD_FastenersWB/issues/486",
+          "number": 739,
+          "title": "Historische Daten aus dem RCT-Portal-Export in OpenAmpere importieren",
+          "url": "https://github.com/Gr33ndev/OpenAmpere/issues/739",
           "kind": "help wanted",
-          "createdAt": "2026-05-08T11:07:08Z",
+          "createdAt": "2026-12-09T21:34:55Z",
+          "comments": 3
+        },
+        {
+          "number": 688,
+          "title": "Never work against the grid operator's control box (§ 14a EnWG): read the signal and hold back",
+          "url": "https://github.com/Gr33ndev/OpenAmpere/issues/688",
+          "kind": "help wanted",
+          "createdAt": "2026-12-04T22:33:55Z",
+          "comments": 0
+        },
+        {
+          "number": 727,
+          "title": "SAJ: hold the battery until the end of the charging window",
+          "url": "https://github.com/Gr33ndev/OpenAmpere/issues/727",
+          "kind": "help wanted",
+          "createdAt": "2026-12-07T12:52:11Z",
+          "comments": 0
+        },
+        {
+          "number": 745,
+          "title": "feat(wallbox): control the AC Smart as a load-management satellite (11052 with the 11050 timeout)",
+          "url": "https://github.com/Gr33ndev/OpenAmpere/issues/745",
+          "kind": "help wanted",
+          "createdAt": "2026-12-12T13:23:12Z",
           "comments": 0
         }
       ]
@@ -689,7 +865,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-28T14:24:21Z",
+      "lastCommitAt": "2026-12-28T14:38:42Z",
       "signals": {
         "outsidePRsMerged": 8,
         "outsidePRsCapped": false
@@ -709,7 +885,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-28T14:24:21Z",
+      "lastCommitAt": "2026-12-28T14:38:42Z",
       "signals": {
         "outsidePRsMerged": 8,
         "outsidePRsCapped": false
@@ -849,27 +1025,6 @@
       ]
     },
     {
-      "repo": "msbluesnow/Cyclauncher",
-      "slug": "msbluesnow--cyclauncher",
-      "lastCommitAt": "2026-12-28T14:31:04Z",
-      "signals": {
-        "outsidePRsMerged": 3,
-        "outsidePRsCapped": false,
-        "approxKloc": 47
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 4,
-          "title": "[Media]: Comprehensive video showcase of all latest launcher features (Long-term collaboration)",
-          "url": "https://github.com/msbluesnow/Cyclauncher/issues/4",
-          "kind": "help wanted",
-          "createdAt": "2026-09-07T15:14:15Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "nattokin/go-backlog",
       "slug": "nattokin--go-backlog",
       "lastCommitAt": "2026-12-28T08:24:55Z",
@@ -922,9 +1077,9 @@
       ]
     },
     {
-      "repo": "bnorthern42/GridLock",
-      "slug": "bnorthern42--gridlock",
-      "lastCommitAt": "2026-12-28T14:27:51Z",
+      "repo": "ldbumble/taskuary",
+      "slug": "ldbumble--taskuary",
+      "lastCommitAt": "2026-12-28T14:38:05Z",
       "signals": {
         "outsidePRsMerged": 3,
         "outsidePRsCapped": false
@@ -932,79 +1087,71 @@
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 6,
-          "title": "[TRACKING] MPI Implementation Compatibility & Integration Testing",
-          "url": "https://github.com/bnorthern42/GridLock/issues/6",
+          "number": 258,
+          "title": "Industry packs: write packs for more industries (legal, construction, accounting, ...)",
+          "url": "https://github.com/ldbumble/taskuary/issues/258",
           "kind": "help wanted",
-          "createdAt": "2026-06-25T02:16:38Z",
-          "comments": 1
+          "createdAt": "2026-10-16T15:57:49Z",
+          "comments": 5
         },
         {
-          "number": 42,
-          "title": "GPU Debugging and Accelerator Support",
-          "url": "https://github.com/bnorthern42/GridLock/issues/42",
+          "number": 267,
+          "title": "Help wanted: new connectors and larger features",
+          "url": "https://github.com/ldbumble/taskuary/issues/267",
           "kind": "help wanted",
-          "createdAt": "2026-12-07T07:13:46Z",
+          "createdAt": "2026-10-21T19:21:18Z",
           "comments": 0
         },
         {
-          "number": 32,
-          "title": "[TRACKING] Debugger Backend & MI Compatibility Testing",
-          "url": "https://github.com/bnorthern42/GridLock/issues/32",
+          "number": 171,
+          "title": "Zulip or Signal as a messaging connector",
+          "url": "https://github.com/ldbumble/taskuary/issues/171",
           "kind": "help wanted",
-          "createdAt": "2026-11-24T18:34:48Z",
-          "comments": 1
+          "createdAt": "2026-10-12T01:58:12Z",
+          "comments": 3
         }
       ]
     },
     {
-      "repo": "krapcys1-maker/adaptive-agent-memory-research",
-      "slug": "krapcys1-maker--adaptive-agent-memory-research",
-      "lastCommitAt": "2026-12-28T14:29:17Z",
+      "repo": "parsingk/Astera",
+      "slug": "parsingk--astera",
+      "lastCommitAt": "2026-12-16T11:05:47Z",
       "signals": {
         "outsidePRsMerged": 2,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 13,
+      "goodFirstIssueCount": 3,
       "issues": [
         {
-          "number": 436,
-          "title": "Does a complex memory engine beat simple search? Check our Hindsight re-test",
-          "url": "https://github.com/krapcys1-maker/adaptive-agent-memory-research/issues/436",
+          "number": 4,
+          "title": "Review the Japanese translation",
+          "url": "https://github.com/parsingk/Astera/issues/4",
           "kind": "good first issue",
-          "createdAt": "2026-12-16T08:48:30Z",
-          "comments": 5
+          "createdAt": "2026-09-30T13:13:25Z",
+          "comments": 3
         },
         {
-          "number": 163,
-          "title": "Record which games each study has used: four lists and one check (laptop, an afternoon)",
-          "url": "https://github.com/krapcys1-maker/adaptive-agent-memory-research/issues/163",
+          "number": 7,
+          "title": "Bring the Contributing section of the Korean, Japanese and Spanish READMEs up to date",
+          "url": "https://github.com/parsingk/Astera/issues/7",
           "kind": "good first issue",
-          "createdAt": "2026-11-14T18:13:38Z",
-          "comments": 5
-        },
-        {
-          "number": 541,
-          "title": "Two papers, the same agents without memory: 79.10 and 48.51. How do the setups differ? (two hours, in a browser)",
-          "url": "https://github.com/krapcys1-maker/adaptive-agent-memory-research/issues/541",
-          "kind": "good first issue",
-          "createdAt": "2026-12-24T09:58:45Z",
+          "createdAt": "2026-09-30T13:13:31Z",
           "comments": 0
         },
         {
-          "number": 540,
-          "title": "Does the agent leave a step out when the goal only hints at it? Count it in Llama and Luna (laptop, half a day)",
-          "url": "https://github.com/krapcys1-maker/adaptive-agent-memory-research/issues/540",
+          "number": 5,
+          "title": "Review the Spanish translation",
+          "url": "https://github.com/parsingk/Astera/issues/5",
           "kind": "good first issue",
-          "createdAt": "2026-12-24T09:58:41Z",
+          "createdAt": "2026-09-30T13:13:27Z",
           "comments": 0
         },
         {
-          "number": 113,
-          "title": "Read our front page as a newcomer: what is the first thing you did not understand? (15 minutes, in a browser)",
-          "url": "https://github.com/krapcys1-maker/adaptive-agent-memory-research/issues/113",
-          "kind": "good first issue",
-          "createdAt": "2026-11-13T05:19:16Z",
+          "number": 8,
+          "title": "Try the Linux AppImage or deb on a real desktop and report back",
+          "url": "https://github.com/parsingk/Astera/issues/8",
+          "kind": "help wanted",
+          "createdAt": "2026-09-30T13:13:33Z",
           "comments": 5
         }
       ]
@@ -1055,50 +1202,6 @@
           "url": "https://github.com/KaykCaputo/Whats3DS/issues/11",
           "kind": "help wanted",
           "createdAt": "2026-12-01T14:14:14Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "vevcom/omegaweb-next",
-      "slug": "vevcom--omegaweb-next",
-      "lastCommitAt": "2026-12-28T14:28:42Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 9,
-      "issues": [
-        {
-          "number": 830,
-          "title": "feat: Add a fitler on sivilstatus",
-          "url": "https://github.com/vevcom/omegaweb-next/issues/830",
-          "kind": "good first issue",
-          "createdAt": "2026-10-26T10:25:15Z",
-          "comments": 0
-        },
-        {
-          "number": 566,
-          "title": "Feat/ add sivilstatus to the user search",
-          "url": "https://github.com/vevcom/omegaweb-next/issues/566",
-          "kind": "good first issue",
-          "createdAt": "2026-09-28T09:16:47Z",
-          "comments": 0
-        },
-        {
-          "number": 535,
-          "title": "feat/birthdays",
-          "url": "https://github.com/vevcom/omegaweb-next/issues/535",
-          "kind": "good first issue",
-          "createdAt": "2026-05-23T12:46:27Z",
-          "comments": 1
-        },
-        {
-          "number": 438,
-          "title": "feat/Applications under committee page",
-          "url": "https://github.com/vevcom/omegaweb-next/issues/438",
-          "kind": "good first issue",
-          "createdAt": "2025-09-04T13:48:55Z",
           "comments": 0
         }
       ]
@@ -1157,6 +1260,111 @@
       ]
     },
     {
+      "repo": "CyberAli-eng/enterprise-rag-engine",
+      "slug": "cyberali-eng--enterprise-rag-engine",
+      "lastCommitAt": "2026-12-28T14:41:11Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false,
+        "approxKloc": 2
+      },
+      "goodFirstIssueCount": 5,
+      "issues": [
+        {
+          "number": 10,
+          "title": "Tell clients when to retry after a 429",
+          "url": "https://github.com/CyberAli-eng/enterprise-rag-engine/issues/10",
+          "kind": "good first issue",
+          "createdAt": "2026-12-28T14:37:03Z",
+          "comments": 1
+        },
+        {
+          "number": 14,
+          "title": "Support .html files",
+          "url": "https://github.com/CyberAli-eng/enterprise-rag-engine/issues/14",
+          "kind": "good first issue",
+          "createdAt": "2026-12-28T14:37:10Z",
+          "comments": 0
+        },
+        {
+          "number": 13,
+          "title": "Make the upload limits configurable",
+          "url": "https://github.com/CyberAli-eng/enterprise-rag-engine/issues/13",
+          "kind": "good first issue",
+          "createdAt": "2026-12-28T14:37:08Z",
+          "comments": 0
+        },
+        {
+          "number": 12,
+          "title": "Return a JSON error when /ingest cannot reach the vector store",
+          "url": "https://github.com/CyberAli-eng/enterprise-rag-engine/issues/12",
+          "kind": "good first issue",
+          "createdAt": "2026-12-28T14:37:07Z",
+          "comments": 0
+        },
+        {
+          "number": 11,
+          "title": "Pinecone index is created with the wrong dimension for some embedding models",
+          "url": "https://github.com/CyberAli-eng/enterprise-rag-engine/issues/11",
+          "kind": "good first issue",
+          "createdAt": "2026-12-28T14:37:05Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "SLMAgentsLab/SLMAgents",
+      "slug": "slmagentslab--slmagents",
+      "lastCommitAt": "2026-12-25T15:57:58Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 5,
+      "issues": [
+        {
+          "number": 21,
+          "title": "Add step-by-step setup recipes for connecting `./slm mcp-serve` to Claude Desktop & open-source MCP clients",
+          "url": "https://github.com/SLMAgentsLab/SLMAgents/issues/21",
+          "kind": "good first issue",
+          "createdAt": "2026-12-23T11:08:03Z",
+          "comments": 0
+        },
+        {
+          "number": 20,
+          "title": "[New Agent/Skill] Offline Log & Stack-Trace Root-Cause Analyzer (`slm_log_analyzer`)",
+          "url": "https://github.com/SLMAgentsLab/SLMAgents/issues/20",
+          "kind": "good first issue",
+          "createdAt": "2026-12-23T11:08:02Z",
+          "comments": 0
+        },
+        {
+          "number": 19,
+          "title": "Add Homebrew Formula / Tap recipe (`brew install slmagents`) for macOS & Linux",
+          "url": "https://github.com/SLMAgentsLab/SLMAgents/issues/19",
+          "kind": "good first issue",
+          "createdAt": "2026-12-23T11:08:01Z",
+          "comments": 0
+        },
+        {
+          "number": 18,
+          "title": "Add one-command `docker-compose.yml` for self-hosted pure-CPU Web Chat & OpenAI `/v1` API",
+          "url": "https://github.com/SLMAgentsLab/SLMAgents/issues/18",
+          "kind": "good first issue",
+          "createdAt": "2026-12-23T11:08:00Z",
+          "comments": 0
+        },
+        {
+          "number": 17,
+          "title": "[CPU Benchmark] Share `./slm doctor` & `./slm bench` results on AMD Ryzen, Intel, Apple Silicon & ARM64 CPUs",
+          "url": "https://github.com/SLMAgentsLab/SLMAgents/issues/17",
+          "kind": "good first issue",
+          "createdAt": "2026-12-23T11:08:00Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
       "repo": "SankarGaneshb/rover-slim",
       "slug": "sankarganeshb--rover-slim",
       "lastCommitAt": "2026-12-07T18:06:39Z",
@@ -1182,34 +1390,6 @@
           "kind": "good first issue",
           "createdAt": "2026-11-08T09:56:41Z",
           "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "OliverRomhagen/vrigstad-joyride",
-      "slug": "oliverromhagen--vrigstad-joyride",
-      "lastCommitAt": "2026-12-28T13:55:32Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 3,
-      "issues": [
-        {
-          "number": 68,
-          "title": "If the game script fails to load, the page shows an error instead of a dead Start button",
-          "url": "https://github.com/OliverRomhagen/vrigstad-joyride/issues/68",
-          "kind": "good first issue",
-          "createdAt": "2026-11-12T12:46:41Z",
-          "comments": 1
-        },
-        {
-          "number": 199,
-          "title": "People in Vrigstad have a range of skin tones",
-          "url": "https://github.com/OliverRomhagen/vrigstad-joyride/issues/199",
-          "kind": "good first issue",
-          "createdAt": "2026-11-17T14:45:04Z",
-          "comments": 1
         }
       ]
     },
@@ -1388,63 +1568,6 @@
       ]
     },
     {
-      "repo": "Magier/Ran",
-      "slug": "magier--ran",
-      "lastCommitAt": "2026-12-28T14:27:53Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 60,
-          "title": "Graph icons for Adversary, C2, Listener and Session are invisible in light mode",
-          "url": "https://github.com/Magier/Ran/issues/60",
-          "kind": "good first issue",
-          "createdAt": "2026-09-10T11:14:55Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "changchangwoo/TokenCats",
-      "slug": "changchangwoo--tokencats",
-      "lastCommitAt": "2026-12-28T14:30:18Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false,
-        "approxKloc": 33
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 3,
-          "title": "More agents: which one should be next?",
-          "url": "https://github.com/changchangwoo/TokenCats/issues/3",
-          "kind": "help wanted",
-          "createdAt": "2026-10-25T07:22:30Z",
-          "comments": 0
-        },
-        {
-          "number": 2,
-          "title": "New room themes: ideas and art welcome",
-          "url": "https://github.com/changchangwoo/TokenCats/issues/2",
-          "kind": "help wanted",
-          "createdAt": "2026-10-25T07:22:28Z",
-          "comments": 0
-        },
-        {
-          "number": 1,
-          "title": "New cats: ideas and art welcome",
-          "url": "https://github.com/changchangwoo/TokenCats/issues/1",
-          "kind": "help wanted",
-          "createdAt": "2026-10-25T07:22:26Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "DamienDrash/404me",
       "slug": "damiendrash--404me",
       "lastCommitAt": "2026-12-27T10:29:00Z",
@@ -1470,6 +1593,34 @@
           "kind": "help wanted",
           "createdAt": "2026-11-30T17:56:26Z",
           "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "guillain/DJ-MIDI-Studio",
+      "slug": "guillain--dj-midi-studio",
+      "lastCommitAt": "2026-12-28T14:03:52Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 12,
+          "title": "Add catalog profiles for new candidate controllers",
+          "url": "https://github.com/guillain/DJ-MIDI-Studio/issues/12",
+          "kind": "help wanted",
+          "createdAt": "2026-08-18T14:22:40Z",
+          "comments": 6
+        },
+        {
+          "number": 11,
+          "title": "Field-verify delivered FLX4, FLX10, REV1, Numark, and Hercules profiles",
+          "url": "https://github.com/guillain/DJ-MIDI-Studio/issues/11",
+          "kind": "help wanted",
+          "createdAt": "2026-08-18T14:22:38Z",
+          "comments": 6
         }
       ]
     }

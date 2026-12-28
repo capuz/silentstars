@@ -9,7 +9,7 @@ url: "https://github.com/ALTERLK/keelson"
 homepage: "https://alterlk.github.io/keelson/"
 language: "Python"
 languages: ["Python"]
-languagePcts: [80]
+languagePcts: [81]
 topics: ["agent-harness", "ai-agent", "benchmark", "llm", "mcp", "python", "tool-calling", "cli", "coding-agent", "deepseek"]
 stars: 2
 forks: 0
