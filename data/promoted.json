@@ -242,5 +242,9 @@
   {
     "repo": "octer-ai/skydive_worker",
     "until": "2027-01-26"
+  },
+  {
+    "repo": "S1e1K/colophon",
+    "until": "2027-01-27"
   }
 ]
