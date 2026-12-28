@@ -4064,5 +4064,41 @@
       }
     },
     "communityPick": true
+  },
+  {
+    "repo": "LarryHu0217/oss-triage",
+    "slug": "larryhu0217--oss-triage",
+    "postedAt": "2026-12-28T01:05:39.044Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5ox4tedmo2a",
+        "postedAt": "2026-12-28T01:05:39.044Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "ALTERLK/keelson",
+    "slug": "alterlk--keelson",
+    "postedAt": "2026-12-28T01:05:44.705Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5ox4ymso32f",
+        "postedAt": "2026-12-28T01:05:44.705Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "Berserk-hub150/CircuitCraft",
+    "slug": "berserk-hub150--circuitcraft",
+    "postedAt": "2026-12-28T01:05:50.144Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5ox55tkd32o",
+        "postedAt": "2026-12-28T01:05:50.144Z"
+      }
+    },
+    "communityPick": true
   }
 ]
