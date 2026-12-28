@@ -190,5 +190,11 @@
     "issue": 236,
     "since": "2026-12-28",
     "until": "2027-03-28"
+  },
+  {
+    "repo": "Daronely/jx-connect",
+    "issue": 238,
+    "since": "2026-12-28",
+    "until": "2027-03-28"
   }
 ]
