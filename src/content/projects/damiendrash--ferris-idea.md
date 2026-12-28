@@ -14,10 +14,10 @@ forks: 8
 openIssues: 2
 closedIssues: 2
 watchers: 1
-contributors: 2
+contributors: 4
 recentReleases: 10
 createdAt: "2026-11-16T18:18:26Z"
-lastCommitAt: "2026-12-27T19:19:22Z"
+lastCommitAt: "2026-12-28T14:20:17Z"
 lastReleaseAt: "2026-12-22T09:08:43Z"
 status: "thriving"
 tags: ["solo_builder", "funded", "release_machine"]

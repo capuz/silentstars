@@ -11,7 +11,7 @@ languagePcts: [64, 23]
 topics: ["cefr", "education", "language-learning", "open-source", "ukrainian", "ukrainian-state-standard-2024"]
 stars: 12
 forks: 5
-openIssues: 149
+openIssues: 155
 closedIssues: 4822
 watchers: 0
 contributors: 6

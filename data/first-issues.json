@@ -1,6 +1,51 @@
 {
-  "collectedAt": "2026-12-28T13:58:35.621Z",
+  "collectedAt": "2026-12-28T14:35:44.912Z",
   "projects": [
+    {
+      "repo": "imDarshanGK/AI-dev-assistant",
+      "slug": "imdarshangk--ai-dev-assistant",
+      "lastCommitAt": "2026-12-28T14:33:51Z",
+      "signals": {
+        "outsidePRsMerged": 30,
+        "outsidePRsCapped": true,
+        "approxKloc": 37
+      },
+      "goodFirstIssueCount": 143,
+      "issues": [
+        {
+          "number": 532,
+          "title": "Add accessibility audit and fixes for forms",
+          "url": "https://github.com/imDarshanGK/AI-dev-assistant/issues/532",
+          "kind": "good first issue",
+          "createdAt": "2026-05-30T09:27:16Z",
+          "comments": 8
+        },
+        {
+          "number": 1224,
+          "title": "Harden input validation in llm analysis service",
+          "url": "https://github.com/imDarshanGK/AI-dev-assistant/issues/1224",
+          "kind": "help wanted",
+          "createdAt": "2026-07-01T11:44:03Z",
+          "comments": 1
+        },
+        {
+          "number": 1248,
+          "title": "Harden input validation in admin router",
+          "url": "https://github.com/imDarshanGK/AI-dev-assistant/issues/1248",
+          "kind": "help wanted",
+          "createdAt": "2026-07-01T11:44:52Z",
+          "comments": 2
+        },
+        {
+          "number": 612,
+          "title": "Add alerting for slow AI provider responses",
+          "url": "https://github.com/imDarshanGK/AI-dev-assistant/issues/612",
+          "kind": "help wanted",
+          "createdAt": "2026-05-30T09:28:38Z",
+          "comments": 6
+        }
+      ]
+    },
     {
       "repo": "sTUNTOW/openhalal",
       "slug": "stuntow--openhalal",
@@ -124,6 +169,58 @@
           "kind": "good first issue",
           "createdAt": "2026-12-15T05:07:21Z",
           "comments": 1
+        }
+      ]
+    },
+    {
+      "repo": "fyrr-ai/fyrr",
+      "slug": "fyrr-ai--fyrr",
+      "lastCommitAt": "2026-12-28T14:08:38Z",
+      "signals": {
+        "outsidePRsMerged": 30,
+        "outsidePRsCapped": true
+      },
+      "goodFirstIssueCount": 5,
+      "issues": [
+        {
+          "number": 2177,
+          "title": "docs: how to connect LM Studio",
+          "url": "https://github.com/fyrr-ai/fyrr/issues/2177",
+          "kind": "good first issue",
+          "createdAt": "2026-12-28T10:32:58Z",
+          "comments": 0
+        },
+        {
+          "number": 2176,
+          "title": "Confluence: link a hit in a comment to that comment",
+          "url": "https://github.com/fyrr-ai/fyrr/issues/2176",
+          "kind": "good first issue",
+          "createdAt": "2026-12-28T10:32:55Z",
+          "comments": 0
+        },
+        {
+          "number": 2175,
+          "title": "Trello: read the checklists of a card",
+          "url": "https://github.com/fyrr-ai/fyrr/issues/2175",
+          "kind": "good first issue",
+          "createdAt": "2026-12-28T10:32:52Z",
+          "comments": 0
+        },
+        {
+          "number": 2174,
+          "title": "Google Drive: read uploaded Markdown files",
+          "url": "https://github.com/fyrr-ai/fyrr/issues/2174",
+          "kind": "good first issue",
+          "createdAt": "2026-12-28T10:32:50Z",
+          "comments": 0
+        },
+        {
+          "number": 2173,
+          "title": "RSS: read the author of an item",
+          "url": "https://github.com/fyrr-ai/fyrr/issues/2173",
+          "kind": "good first issue",
+          "createdAt": "2026-12-28T10:32:47Z",
+          "comments": 0
         }
       ]
     },
@@ -269,26 +366,6 @@
       ]
     },
     {
-      "repo": "NVIDIA/cudaq-pulse",
-      "slug": "nvidia--cudaq-pulse",
-      "lastCommitAt": "2026-12-28T13:56:27Z",
-      "signals": {
-        "outsidePRsMerged": 23,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 4,
-      "issues": [
-        {
-          "number": 784,
-          "title": "doctor prints the GPU install advice twice on a build without GPU support",
-          "url": "https://github.com/NVIDIA/cudaq-pulse/issues/784",
-          "kind": "good first issue",
-          "createdAt": "2026-12-08T17:54:24Z",
-          "comments": 7
-        }
-      ]
-    },
-    {
       "repo": "anubhab7105/Assembly",
       "slug": "anubhab7105--assembly",
       "lastCommitAt": "2026-12-28T11:36:29Z",
@@ -317,26 +394,6 @@
       ]
     },
     {
-      "repo": "william-wei-zhu/opencities",
-      "slug": "william-wei-zhu--opencities",
-      "lastCommitAt": "2026-12-28T13:56:37Z",
-      "signals": {
-        "outsidePRsMerged": 23,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 701,
-          "title": "Let new things on the street plug in, so pull requests stop conflicting",
-          "url": "https://github.com/william-wei-zhu/opencities/issues/701",
-          "kind": "help wanted",
-          "createdAt": "2026-12-27T23:23:44Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "tachyonmcp/tachyon",
       "slug": "tachyonmcp--tachyon",
       "lastCommitAt": "2026-12-21T15:59:05Z",
@@ -360,59 +417,6 @@
           "url": "https://github.com/tachyonmcp/tachyon/issues/450",
           "kind": "good first issue",
           "createdAt": "2026-10-07T13:59:43Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "Dilli-Raj-Timalsina/AdminX",
-      "slug": "dilli-raj-timalsina--adminx",
-      "lastCommitAt": "2026-12-28T13:53:27Z",
-      "signals": {
-        "outsidePRsMerged": 16,
-        "outsidePRsCapped": false,
-        "approxKloc": 35
-      },
-      "goodFirstIssueCount": 4,
-      "issues": [
-        {
-          "number": 135,
-          "title": "List pages scroll sideways on phones",
-          "url": "https://github.com/Dilli-Raj-Timalsina/AdminX/issues/135",
-          "kind": "good first issue",
-          "createdAt": "2026-12-26T18:02:03Z",
-          "comments": 1
-        },
-        {
-          "number": 145,
-          "title": "Test the Postgres and Express versions AdminX says it supports",
-          "url": "https://github.com/Dilli-Raj-Timalsina/AdminX/issues/145",
-          "kind": "good first issue",
-          "createdAt": "2026-12-26T18:02:26Z",
-          "comments": 0
-        },
-        {
-          "number": 133,
-          "title": "Ask before throwing away unsaved changes in the admin forms",
-          "url": "https://github.com/Dilli-Raj-Timalsina/AdminX/issues/133",
-          "kind": "good first issue",
-          "createdAt": "2026-12-26T18:01:59Z",
-          "comments": 0
-        },
-        {
-          "number": 132,
-          "title": "The Columns menu shows column names instead of labels, and forgets what you hid",
-          "url": "https://github.com/Dilli-Raj-Timalsina/AdminX/issues/132",
-          "kind": "good first issue",
-          "createdAt": "2026-12-26T18:01:57Z",
-          "comments": 0
-        },
-        {
-          "number": 142,
-          "title": "Dark mode for the admin panel",
-          "url": "https://github.com/Dilli-Raj-Timalsina/AdminX/issues/142",
-          "kind": "help wanted",
-          "createdAt": "2026-12-26T18:02:19Z",
           "comments": 0
         }
       ]
@@ -471,82 +475,54 @@
       ]
     },
     {
-      "repo": "blowhorn-ai/blowhorn-site",
-      "slug": "blowhorn-ai--blowhorn-site",
-      "lastCommitAt": "2026-12-28T13:44:31Z",
+      "repo": "itsjayeshk/ContestX",
+      "slug": "itsjayeshk--contestx",
+      "lastCommitAt": "2026-12-28T08:45:58Z",
       "signals": {
-        "outsidePRsMerged": 12,
+        "outsidePRsMerged": 10,
         "outsidePRsCapped": false,
-        "approxKloc": 47
+        "approxKloc": 12
       },
-      "goodFirstIssueCount": 0,
+      "goodFirstIssueCount": 6,
       "issues": [
         {
-          "number": 771,
-          "title": "[Desktop App] [Bug] Chrome extension fails to enter text into the X post editor with a not_editable error",
-          "url": "https://github.com/blowhorn-ai/blowhorn-site/issues/771",
+          "number": 3,
+          "title": "Link to the ContestX GitHub repository from the website footer",
+          "url": "https://github.com/itsjayeshk/ContestX/issues/3",
+          "kind": "good first issue",
+          "createdAt": "2026-12-26T20:01:43Z",
+          "comments": 1
+        },
+        {
+          "number": 30,
+          "title": "Web: copy a link to the current contest filters",
+          "url": "https://github.com/itsjayeshk/ContestX/issues/30",
+          "kind": "good first issue",
+          "createdAt": "2026-12-28T08:19:09Z",
+          "comments": 1
+        },
+        {
+          "number": 32,
+          "title": "Web: search scheduled reminders by contest or platform",
+          "url": "https://github.com/itsjayeshk/ContestX/issues/32",
+          "kind": "good first issue",
+          "createdAt": "2026-12-28T08:19:13Z",
+          "comments": 0
+        },
+        {
+          "number": 39,
+          "title": "Advanced UI/UX: compare contest times across multiple time zones",
+          "url": "https://github.com/itsjayeshk/ContestX/issues/39",
           "kind": "help wanted",
-          "createdAt": "2026-11-25T18:30:58Z",
-          "comments": 3
+          "createdAt": "2026-12-28T08:19:25Z",
+          "comments": 1
         },
         {
-          "number": 1328,
-          "title": "Support case forwarding does not handle 429 / Retry-After and may delay real messages",
-          "url": "https://github.com/blowhorn-ai/blowhorn-site/issues/1328",
+          "number": 37,
+          "title": "Advanced: send an opt-in weekly contest digest in the user’s timezone",
+          "url": "https://github.com/itsjayeshk/ContestX/issues/37",
           "kind": "help wanted",
-          "createdAt": "2026-12-24T17:50:54Z",
-          "comments": 3
-        }
-      ]
-    },
-    {
-      "repo": "sunsided/room",
-      "slug": "sunsided--room",
-      "lastCommitAt": "2026-12-28T13:54:16Z",
-      "signals": {
-        "outsidePRsMerged": 11,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 5,
-      "issues": [
-        {
-          "number": 135,
-          "title": "m_config: parse_int_parameter accepts upper-case 0X prefix unlike C ParseIntParameter",
-          "url": "https://github.com/sunsided/room/issues/135",
-          "kind": "good first issue",
-          "createdAt": "2026-05-21T21:40:57Z",
-          "comments": 0
-        },
-        {
-          "number": 130,
-          "title": "i_video: cmap_to_fb silently treats unsupported bpp as 32 instead of calling I_Error",
-          "url": "https://github.com/sunsided/room/issues/130",
-          "kind": "good first issue",
-          "createdAt": "2026-05-21T21:40:29Z",
-          "comments": 0
-        },
-        {
-          "number": 129,
-          "title": "p_floor: EV_DoFloor floor_raiseFloor24 contains dead assignment using offset_from",
-          "url": "https://github.com/sunsided/room/issues/129",
-          "kind": "good first issue",
-          "createdAt": "2026-05-21T21:40:24Z",
-          "comments": 0
-        },
-        {
-          "number": 120,
-          "title": "r_draw: R_DrawSpanLow does not mutate ds_x1/ds_x2 globals unlike C",
-          "url": "https://github.com/sunsided/room/issues/120",
-          "kind": "good first issue",
-          "createdAt": "2026-05-19T20:30:05Z",
-          "comments": 0
-        },
-        {
-          "number": 118,
-          "title": "r_segs: R_StoreWallRange leaves rw_scalestep stale for single-column segs",
-          "url": "https://github.com/sunsided/room/issues/118",
-          "kind": "good first issue",
-          "createdAt": "2026-05-19T18:20:19Z",
+          "createdAt": "2026-12-28T08:19:22Z",
           "comments": 0
         }
       ]
@@ -596,6 +572,43 @@
           "url": "https://github.com/GRTLCollaboration/GRTeclyn/issues/199",
           "kind": "help wanted",
           "createdAt": "2026-08-11T11:30:43Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "shaise/FreeCAD_FastenersWB",
+      "slug": "shaise--freecad-fastenerswb",
+      "lastCommitAt": "2026-12-28T14:30:33Z",
+      "signals": {
+        "outsidePRsMerged": 9,
+        "outsidePRsCapped": false,
+        "approxKloc": 16
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 512,
+          "title": "ASME B1.8 vs ASME B1.5",
+          "url": "https://github.com/shaise/FreeCAD_FastenersWB/issues/512",
+          "kind": "help wanted",
+          "createdAt": "2026-11-12T01:12:16Z",
+          "comments": 0
+        },
+        {
+          "number": 523,
+          "title": "Feature Request: Furniture Bolts or Screws",
+          "url": "https://github.com/shaise/FreeCAD_FastenersWB/issues/523",
+          "kind": "help wanted",
+          "createdAt": "2026-12-03T12:27:40Z",
+          "comments": 3
+        },
+        {
+          "number": 486,
+          "title": "Request: Lock nuts with keyway",
+          "url": "https://github.com/shaise/FreeCAD_FastenersWB/issues/486",
+          "kind": "help wanted",
+          "createdAt": "2026-05-08T11:07:08Z",
           "comments": 0
         }
       ]
@@ -676,7 +689,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-28T13:17:32Z",
+      "lastCommitAt": "2026-12-28T14:24:21Z",
       "signals": {
         "outsidePRsMerged": 8,
         "outsidePRsCapped": false
@@ -696,7 +709,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-28T13:17:32Z",
+      "lastCommitAt": "2026-12-28T14:24:21Z",
       "signals": {
         "outsidePRsMerged": 8,
         "outsidePRsCapped": false
@@ -710,6 +723,27 @@
           "kind": "help wanted",
           "createdAt": "2026-06-11T04:05:41Z",
           "comments": 3
+        }
+      ]
+    },
+    {
+      "repo": "octer-ai/skydive_worker",
+      "slug": "octer-ai--skydive-worker",
+      "lastCommitAt": "2026-12-28T14:26:33Z",
+      "signals": {
+        "outsidePRsMerged": 7,
+        "outsidePRsCapped": false,
+        "approxKloc": 9
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 9,
+          "title": "Explain what happens to a monthly reminder on the 31st in February",
+          "url": "https://github.com/octer-ai/skydive_worker/issues/9",
+          "kind": "good first issue",
+          "createdAt": "2026-12-24T18:05:44Z",
+          "comments": 0
         }
       ]
     },
@@ -745,27 +779,6 @@
           "url": "https://github.com/MeshLive/meshlive-android/issues/3",
           "kind": "help wanted",
           "createdAt": "2026-10-11T13:40:21Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "octer-ai/skydive_worker",
-      "slug": "octer-ai--skydive-worker",
-      "lastCommitAt": "2026-12-28T10:32:24Z",
-      "signals": {
-        "outsidePRsMerged": 6,
-        "outsidePRsCapped": false,
-        "approxKloc": 9
-      },
-      "goodFirstIssueCount": 2,
-      "issues": [
-        {
-          "number": 9,
-          "title": "Explain what happens to a monthly reminder on the 31st in February",
-          "url": "https://github.com/octer-ai/skydive_worker/issues/9",
-          "kind": "good first issue",
-          "createdAt": "2026-12-24T18:05:44Z",
           "comments": 0
         }
       ]
@@ -836,6 +849,27 @@
       ]
     },
     {
+      "repo": "msbluesnow/Cyclauncher",
+      "slug": "msbluesnow--cyclauncher",
+      "lastCommitAt": "2026-12-28T14:31:04Z",
+      "signals": {
+        "outsidePRsMerged": 3,
+        "outsidePRsCapped": false,
+        "approxKloc": 47
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 4,
+          "title": "[Media]: Comprehensive video showcase of all latest launcher features (Long-term collaboration)",
+          "url": "https://github.com/msbluesnow/Cyclauncher/issues/4",
+          "kind": "help wanted",
+          "createdAt": "2026-09-07T15:14:15Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
       "repo": "nattokin/go-backlog",
       "slug": "nattokin--go-backlog",
       "lastCommitAt": "2026-12-28T08:24:55Z",
@@ -888,9 +922,9 @@
       ]
     },
     {
-      "repo": "shayann07/liquidglass",
-      "slug": "shayann07--liquidglass",
-      "lastCommitAt": "2026-12-28T13:53:10Z",
+      "repo": "bnorthern42/GridLock",
+      "slug": "bnorthern42--gridlock",
+      "lastCommitAt": "2026-12-28T14:27:51Z",
       "signals": {
         "outsidePRsMerged": 3,
         "outsidePRsCapped": false
@@ -898,44 +932,80 @@
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 65,
-          "title": "Run the Android sample on more devices (Samsung, low-end, Android 13 to 16)",
-          "url": "https://github.com/shayann07/liquidglass/issues/65",
+          "number": 6,
+          "title": "[TRACKING] MPI Implementation Compatibility & Integration Testing",
+          "url": "https://github.com/bnorthern42/GridLock/issues/6",
           "kind": "help wanted",
-          "createdAt": "2026-10-19T21:52:26Z",
-          "comments": 5
-        },
-        {
-          "number": 75,
-          "title": "Run the Qt Quick port on a GPU (Windows, macOS, Linux)",
-          "url": "https://github.com/shayann07/liquidglass/issues/75",
-          "kind": "help wanted",
-          "createdAt": "2026-10-19T22:58:03Z",
+          "createdAt": "2026-06-25T02:16:38Z",
           "comments": 1
         },
         {
-          "number": 74,
-          "title": "Run the Unity package in Unity (Built-in and URP)",
-          "url": "https://github.com/shayann07/liquidglass/issues/74",
+          "number": 42,
+          "title": "GPU Debugging and Accelerator Support",
+          "url": "https://github.com/bnorthern42/GridLock/issues/42",
           "kind": "help wanted",
-          "createdAt": "2026-10-19T22:58:00Z",
+          "createdAt": "2026-12-07T07:13:46Z",
           "comments": 0
         },
         {
-          "number": 67,
-          "title": "Linux desktop on real GPUs (Wayland and X11)",
-          "url": "https://github.com/shayann07/liquidglass/issues/67",
+          "number": 32,
+          "title": "[TRACKING] Debugger Backend & MI Compatibility Testing",
+          "url": "https://github.com/bnorthern42/GridLock/issues/32",
           "kind": "help wanted",
-          "createdAt": "2026-10-19T21:52:31Z",
+          "createdAt": "2026-11-24T18:34:48Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
+      "repo": "krapcys1-maker/adaptive-agent-memory-research",
+      "slug": "krapcys1-maker--adaptive-agent-memory-research",
+      "lastCommitAt": "2026-12-28T14:29:17Z",
+      "signals": {
+        "outsidePRsMerged": 2,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 13,
+      "issues": [
+        {
+          "number": 436,
+          "title": "Does a complex memory engine beat simple search? Check our Hindsight re-test",
+          "url": "https://github.com/krapcys1-maker/adaptive-agent-memory-research/issues/436",
+          "kind": "good first issue",
+          "createdAt": "2026-12-16T08:48:30Z",
+          "comments": 5
+        },
+        {
+          "number": 163,
+          "title": "Record which games each study has used: four lists and one check (laptop, an afternoon)",
+          "url": "https://github.com/krapcys1-maker/adaptive-agent-memory-research/issues/163",
+          "kind": "good first issue",
+          "createdAt": "2026-11-14T18:13:38Z",
+          "comments": 5
+        },
+        {
+          "number": 541,
+          "title": "Two papers, the same agents without memory: 79.10 and 48.51. How do the setups differ? (two hours, in a browser)",
+          "url": "https://github.com/krapcys1-maker/adaptive-agent-memory-research/issues/541",
+          "kind": "good first issue",
+          "createdAt": "2026-12-24T09:58:45Z",
           "comments": 0
         },
         {
-          "number": 64,
-          "title": "Check the <liquid-glass> web component in Safari",
-          "url": "https://github.com/shayann07/liquidglass/issues/64",
-          "kind": "help wanted",
-          "createdAt": "2026-10-19T21:52:23Z",
+          "number": 540,
+          "title": "Does the agent leave a step out when the goal only hints at it? Count it in Llama and Luna (laptop, half a day)",
+          "url": "https://github.com/krapcys1-maker/adaptive-agent-memory-research/issues/540",
+          "kind": "good first issue",
+          "createdAt": "2026-12-24T09:58:41Z",
           "comments": 0
+        },
+        {
+          "number": 113,
+          "title": "Read our front page as a newcomer: what is the first thing you did not understand? (15 minutes, in a browser)",
+          "url": "https://github.com/krapcys1-maker/adaptive-agent-memory-research/issues/113",
+          "kind": "good first issue",
+          "createdAt": "2026-11-13T05:19:16Z",
+          "comments": 5
         }
       ]
     },
@@ -985,6 +1055,50 @@
           "url": "https://github.com/KaykCaputo/Whats3DS/issues/11",
           "kind": "help wanted",
           "createdAt": "2026-12-01T14:14:14Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "vevcom/omegaweb-next",
+      "slug": "vevcom--omegaweb-next",
+      "lastCommitAt": "2026-12-28T14:28:42Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 9,
+      "issues": [
+        {
+          "number": 830,
+          "title": "feat: Add a fitler on sivilstatus",
+          "url": "https://github.com/vevcom/omegaweb-next/issues/830",
+          "kind": "good first issue",
+          "createdAt": "2026-10-26T10:25:15Z",
+          "comments": 0
+        },
+        {
+          "number": 566,
+          "title": "Feat/ add sivilstatus to the user search",
+          "url": "https://github.com/vevcom/omegaweb-next/issues/566",
+          "kind": "good first issue",
+          "createdAt": "2026-09-28T09:16:47Z",
+          "comments": 0
+        },
+        {
+          "number": 535,
+          "title": "feat/birthdays",
+          "url": "https://github.com/vevcom/omegaweb-next/issues/535",
+          "kind": "good first issue",
+          "createdAt": "2026-05-23T12:46:27Z",
+          "comments": 1
+        },
+        {
+          "number": 438,
+          "title": "feat/Applications under committee page",
+          "url": "https://github.com/vevcom/omegaweb-next/issues/438",
+          "kind": "good first issue",
+          "createdAt": "2025-09-04T13:48:55Z",
           "comments": 0
         }
       ]
@@ -1072,9 +1186,9 @@
       ]
     },
     {
-      "repo": "yj-yu/koreaworld-rpg",
-      "slug": "yj-yu--koreaworld-rpg",
-      "lastCommitAt": "2026-12-28T13:56:12Z",
+      "repo": "OliverRomhagen/vrigstad-joyride",
+      "slug": "oliverromhagen--vrigstad-joyride",
+      "lastCommitAt": "2026-12-28T13:55:32Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
@@ -1082,28 +1196,20 @@
       "goodFirstIssueCount": 3,
       "issues": [
         {
-          "number": 65,
-          "title": "Add your neighborhood spot as one JSON file",
-          "url": "https://github.com/yj-yu/koreaworld-rpg/issues/65",
+          "number": 68,
+          "title": "If the game script fails to load, the page shows an error instead of a dead Start button",
+          "url": "https://github.com/OliverRomhagen/vrigstad-joyride/issues/68",
           "kind": "good first issue",
-          "createdAt": "2026-12-11T03:57:35Z",
+          "createdAt": "2026-11-12T12:46:41Z",
           "comments": 1
         },
         {
-          "number": 63,
-          "title": "Asset wishlist: props, landmarks and textures open for contribution",
-          "url": "https://github.com/yj-yu/koreaworld-rpg/issues/63",
+          "number": 199,
+          "title": "People in Vrigstad have a range of skin tones",
+          "url": "https://github.com/OliverRomhagen/vrigstad-joyride/issues/199",
           "kind": "good first issue",
-          "createdAt": "2026-12-11T03:47:53Z",
+          "createdAt": "2026-11-17T14:45:04Z",
           "comments": 1
-        },
-        {
-          "number": 66,
-          "title": "Improve English UI translations",
-          "url": "https://github.com/yj-yu/koreaworld-rpg/issues/66",
-          "kind": "good first issue",
-          "createdAt": "2026-12-11T03:57:36Z",
-          "comments": 0
         }
       ]
     },
@@ -1244,7 +1350,7 @@
     {
       "repo": "HuggingMath/theorem-os-harness",
       "slug": "huggingmath--theorem-os-harness",
-      "lastCommitAt": "2026-12-28T06:42:19Z",
+      "lastCommitAt": "2026-12-28T14:02:04Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
@@ -1264,7 +1370,7 @@
     {
       "repo": "HuggingMath/theorem-os-harness",
       "slug": "huggingmath--theorem-os-harness",
-      "lastCommitAt": "2026-12-28T06:42:19Z",
+      "lastCommitAt": "2026-12-28T14:02:04Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
@@ -1277,6 +1383,63 @@
           "url": "https://github.com/HuggingMath/theorem-os-harness/issues/107",
           "kind": "good first issue",
           "createdAt": "2026-12-05T08:57:40Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "Magier/Ran",
+      "slug": "magier--ran",
+      "lastCommitAt": "2026-12-28T14:27:53Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 60,
+          "title": "Graph icons for Adversary, C2, Listener and Session are invisible in light mode",
+          "url": "https://github.com/Magier/Ran/issues/60",
+          "kind": "good first issue",
+          "createdAt": "2026-09-10T11:14:55Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "changchangwoo/TokenCats",
+      "slug": "changchangwoo--tokencats",
+      "lastCommitAt": "2026-12-28T14:30:18Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false,
+        "approxKloc": 33
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 3,
+          "title": "More agents: which one should be next?",
+          "url": "https://github.com/changchangwoo/TokenCats/issues/3",
+          "kind": "help wanted",
+          "createdAt": "2026-10-25T07:22:30Z",
+          "comments": 0
+        },
+        {
+          "number": 2,
+          "title": "New room themes: ideas and art welcome",
+          "url": "https://github.com/changchangwoo/TokenCats/issues/2",
+          "kind": "help wanted",
+          "createdAt": "2026-10-25T07:22:28Z",
+          "comments": 0
+        },
+        {
+          "number": 1,
+          "title": "New cats: ideas and art welcome",
+          "url": "https://github.com/changchangwoo/TokenCats/issues/1",
+          "kind": "help wanted",
+          "createdAt": "2026-10-25T07:22:26Z",
           "comments": 0
         }
       ]
@@ -1306,46 +1469,6 @@
           "url": "https://github.com/DamienDrash/404me/issues/1",
           "kind": "help wanted",
           "createdAt": "2026-11-30T17:56:26Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "beeblastco/broods",
-      "slug": "beeblastco--broods",
-      "lastCommitAt": "2026-12-28T13:11:00Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 58,
-          "title": "Feat: add a skills for the agent to interact to the core system, self create agent, crons-job, dreaming, etc..",
-          "url": "https://github.com/beeblastco/broods/issues/58",
-          "kind": "help wanted",
-          "createdAt": "2026-06-15T19:39:12Z",
-          "comments": 4
-        }
-      ]
-    },
-    {
-      "repo": "bluemoon-o2/TensorPlay",
-      "slug": "bluemoon-o2--tensorplay",
-      "lastCommitAt": "2026-12-28T13:51:38Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 175,
-          "title": "[FEAT] Intel GPU (XPU) backend: not implemented, approach still open",
-          "url": "https://github.com/bluemoon-o2/TensorPlay/issues/175",
-          "kind": "help wanted",
-          "createdAt": "2026-12-07T15:39:29Z",
           "comments": 0
         }
       ]

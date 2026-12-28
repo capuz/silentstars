@@ -1,7 +1,7 @@
 ---
 repo: "gqy20/TrumanWorld"
 name: "TrumanWorld"
-description: "🎭 Truman World — An open-source AI society in Unreal Engine 5. Up to 30 residents with memories, relationships and lives of their own. Play the director, become a resident, or simply watch their world unfold. Multi-agent social simulation · Truman World AI Edition"
+description: "🎭 Truman World — An open-source AI society in Unreal Engine 5. Up to 30 residents with memories, relationships and lives of their own. Play the director, become a resident, or simply watch their world unfold. Multi-agent social simulation · 楚门的世界 AI 版"
 originalDescription: "🎭 Truman World — An open-source AI society in Unreal Engine 5. Up to 30 residents with memories, relationships and lives of their own. Play the director, become a resident, or simply watch their world unfold. Multi-agent social simulation · 楚门的世界 AI 版"
 descriptionLang: "zh"
 readmeQualityOk: true
@@ -19,7 +19,7 @@ watchers: 0
 contributors: 2
 recentReleases: 0
 createdAt: "2026-03-07T09:33:56Z"
-lastCommitAt: "2026-12-27T18:08:17Z"
+lastCommitAt: "2026-12-28T13:56:13Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 93
@@ -30,17 +30,17 @@ discussionCount: 1
 promoted: true
 ---
 
-In this UE5 seaside town, 6 core residents and up to 24 ordinary residents have their own schedules. You can cause them a little trouble, or walk through the neighborhood and ask them yourself what just happened.
+In this UE5 seaside town, 6 core residents and up to 24 ordinary residents have their own schedules. You can cause them a bit of trouble, or walk into the streets and ask them yourself what just happened.
 
-## The Same Blackout, Two Notebooks
+## One Blackout, Two Notebooks
 
 | 06:15 · Truman meets Emma at the apartment door | 07:10 · Switch to Emma and walk into the café |
 |---|---|
 |  |  |
-| **What you see, and what others tell you.** Truman investigates the scene, then asks Emma. Both records point to the same blackout. He shared the one he witnessed with Emma. | **Same round, different knowledge for each person.** After taking over Emma, you can only read the secondhand account she received. |
+| **What you see, and what others tell you.** Truman investigates the scene, then questions Emma. Both records point to the same blackout. He shared the one he experienced with Emma. | **Same session, different knowledge.** After taking over Emma, you can only flip to the secondhand account she received. |
 
-These images come from a [30-person independent client test](https://github.com/gqy20/TrumanWorld/blob/HEAD/docs/engineering/INTEGRATION_TESTING.md#可玩小镇-int-019). At 07:15, Emma bought a coffee for 1.50 yuan. After quitting and restarting, the town resumed from step 17.
+These scenes come from a [30-person independent client test](https://github.com/gqy20/TrumanWorld/blob/HEAD/docs/engineering/INTEGRATION_TESTING.md#可玩小镇-int-019). At 07:15, Emma bought a 1.50 yuan coffee. After quitting and restarting, the town resumed from step 17.
 
-You know who turned off the lights. Truman only knows that the lights went out.
+You know who turned off the lights. Truman only knows the lights went out.
 
-In *The Truman Show*, when Truman reached that door, the director was still trying to persuade him to stay. What lay beyond the door, Truman did not know.
+In *The Truman Show*, when Truman reaches that door, the director is still trying to persuade him to stay. What lies outside, Truman does not know.
