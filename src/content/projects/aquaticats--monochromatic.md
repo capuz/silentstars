@@ -10,7 +10,7 @@ languagePcts: [36, 30, 25]
 topics: ["ai-agents", "claude-code", "developer-tools", "linter", "mcp", "mise", "monorepo", "oxlint", "pnpm", "wayland"]
 stars: 8
 forks: 5
-openIssues: 687
+openIssues: 689
 closedIssues: 6632
 watchers: 1
 contributors: 5

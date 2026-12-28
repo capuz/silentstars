@@ -17,13 +17,13 @@ watchers: 1
 contributors: 7
 recentReleases: 0
 createdAt: "2026-06-19T12:54:59Z"
-lastCommitAt: "2026-12-28T12:24:30Z"
+lastCommitAt: "2026-12-28T13:47:10Z"
 lastReleaseAt: "2026-06-24T19:30:53Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 96
+healthScore: 98
 undervaluedScore: 41
-maintainers: ["ali-master"]
+maintainers: ["ali-master", "AboalfazlForooghi2004"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1274373874/5f3496db-5a56-426b-9ab7-b4242ccf9bdf"
 discussionCount: 0
 promoted: true

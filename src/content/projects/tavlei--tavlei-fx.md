@@ -1,7 +1,7 @@
 ---
 repo: "tavlei/tavlei-fx"
 name: "tavlei-fx"
-description: "461 three.js game effects and 1,100 playable previews. 123 animated GLBs, 96 sprite sheets, WebGL mixer, PixiJS, Vue, React and Svelte demos. MIT. Unity 6 URP preview."
+description: "3D game effects for coding agents. Search by phrase, preview an effect and get the call for Unity 6 URP or three.js. Includes a skill, CLI and local MCP server. MIT, public preview."
 readmeQualityOk: true
 url: "https://github.com/tavlei/tavlei-fx"
 homepage: "https://tavlei.github.io/tavlei-fx/"
@@ -15,22 +15,37 @@ openIssues: 197
 closedIssues: 24
 watchers: 0
 contributors: 2
-recentReleases: 1
+recentReleases: 2
 createdAt: "2026-12-04T15:49:03Z"
-lastCommitAt: "2026-12-27T11:23:39Z"
-lastReleaseAt: "2026-12-26T23:22:19Z"
+lastCommitAt: "2026-12-28T13:39:30Z"
+lastReleaseAt: "2026-12-28T13:41:01Z"
 status: "newborn"
 tags: ["hidden_gem", "under_pressure"]
-healthScore: 77
-undervaluedScore: 53
+healthScore: 78
+undervaluedScore: 56
 maintainers: ["denmalbas007", "sashaboriskin"]
-openGraphImageUrl: "https://opengraph.githubassets.com/d3949f2d9b83e105712641f2eb66bca7813eb22eaa9b112cbabdf08e4f3061f8/tavlei/tavlei-fx"
+openGraphImageUrl: "https://opengraph.githubassets.com/4c093bbfa9f2af0a2c14d7c03cfafbfed1d1c858e88e8999e7114c7ff01b1156/tavlei/tavlei-fx"
 promoted: true
 postedAt: "2026-12-27T07:58:15.883Z"
 ---
 
 # Tavlei FX
 
-**461 game effects for three.js and [1,000+ playable previews](https://tavlei.github.io/tavlei-fx/preview/).** Cast a spell, swap its element and download the scene as an editable project. MIT licensed. Unity 6 URP is in preview.
+**3D game effects for coding agents.** Describe an effect, preview it and get the call for an existing Unity 6 URP or three.js game. Both engines read the same effect definition. MIT licensed.
 
-[Play the arena](https://tavlei.github.io/tavlei-fx/) · [Browse 461 effects](https://tavlei.github.io/tavlei-fx/catalog/) · [1,000+ previews](https://tavlei.github.io/tavlei-fx/preview/) · [3D town](https://tavlei.github.io/tavlei-fx/town/) · [Mix a spell](https://tavlei.github.io/tavlei-fx/mix/) · [Get sprites](https://tavlei.github.io/tavlei-fx/sprites/) · [Ask a coding agent](#ask-a-coding-agent)
+[Search effects](https://tavlei.github.io/tavlei-fx/) · [Install the skill](#ask-a-coding-agent) · [Unity](#unity) · [three.js](#threejs) · [CLI and MCP](#cli-and-mcp)
+
+> When the wizard lands, send an ice ring out from her feet. Keep the landing and damage logic as it is. Check a second jump.
+
+[**Ice nova**](https://tavlei.github.io/tavlei-fx/?fx=nova%2Fring%3Aice&style=toon) resolves to `nova/ring` with element `ice`. Run one call from the landing event.
+
+```js
+const { x, y, z } = player.getWorldPosition(new THREE.Vector3())
+fx.play('nova/ring:ice', { at: [x, y, z], style: 'toon' })
+```
+
+```csharp
+Fx.Play("nova/ring", transform.position, element: "ice", style: "toon");
+```
+
+[Browse 461 effects](https://tavlei.github.io/tavlei-fx/catalog/) across 639 effect and style combinations. The browser previews use three.js WebGL. Unity 6 URP support is in preview and visual parity is under review.

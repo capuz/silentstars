@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-28T10:32:24Z"
 lastReleaseAt: "2026-12-23T14:04:04Z"
 status: "newborn"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "fork_magnet"]
-healthScore: 93
+healthScore: 90
 undervaluedScore: 68
 maintainers: ["sleepfin", "eliasravnkilde", "shivam6392"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1498887342/7bdee105-9c66-40b8-9530-100bb751ea7b"

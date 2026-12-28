@@ -11,7 +11,7 @@ languagePcts: [74]
 topics: ["home-automation", "iot", "iot-device", "iot-platform", "managed", "management", "management-system", "self-hosted", "self-service", "shelly"]
 stars: 8
 forks: 3
-openIssues: 12
+openIssues: 16
 closedIssues: 373
 watchers: 0
 contributors: 3

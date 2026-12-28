@@ -11,7 +11,7 @@ languagePcts: [96]
 topics: ["bittensor", "bittensor-subnets", "endpoint-monitoring", "metagraph", "openapi", "public-infrastructure", "registry", "schema-registry", "status-page", "subtensor"]
 stars: 11
 forks: 91
-openIssues: 3
+openIssues: 4
 closedIssues: 5205
 watchers: 0
 contributors: 84
