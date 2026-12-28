@@ -172,5 +172,11 @@
     "issue": 233,
     "since": "2026-12-27",
     "until": "2027-03-27"
+  },
+  {
+    "repo": "saromanov/tadash",
+    "issue": 234,
+    "since": "2026-12-28",
+    "until": "2027-03-28"
   }
 ]
