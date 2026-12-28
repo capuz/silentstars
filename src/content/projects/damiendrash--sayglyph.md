@@ -15,16 +15,16 @@ openIssues: 0
 closedIssues: 0
 watchers: 0
 contributors: 2
-recentReleases: 5
+recentReleases: 6
 createdAt: "2026-12-02T14:06:16Z"
-lastCommitAt: "2026-12-27T16:24:03Z"
-lastReleaseAt: "2026-12-27T01:13:58Z"
+lastCommitAt: "2026-12-28T07:57:40Z"
+lastReleaseAt: "2026-12-27T18:45:59Z"
 status: "thriving"
 tags: ["solo_builder", "release_machine"]
-healthScore: 85
+healthScore: 86
 undervaluedScore: 53
 maintainers: ["DamienDrash"]
-openGraphImageUrl: "https://opengraph.githubassets.com/9fc430cacd1358ed5dbafc2d0f08f9f7e38eb09e0741c960314add88ede4980f/DamienDrash/sayglyph"
+openGraphImageUrl: "https://repository-images.githubusercontent.com/1480820004/e4ce293c-606d-439b-bcfe-c8b07d86416d"
 discussionCount: 0
 promoted: true
 postedAt: "2026-12-23T01:24:24.016Z"

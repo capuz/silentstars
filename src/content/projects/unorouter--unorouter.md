@@ -13,17 +13,17 @@ stars: 29
 forks: 14
 openIssues: 1
 closedIssues: 1
-watchers: 2
+watchers: 3
 contributors: 2
 recentReleases: 0
 createdAt: "2026-02-15T22:40:51Z"
-lastCommitAt: "2026-12-27T05:14:40Z"
+lastCommitAt: "2026-12-28T01:01:25Z"
 status: "thriving"
 tags: ["hidden_gem"]
 healthScore: 90
-undervaluedScore: 55
+undervaluedScore: 54
 maintainers: ["0-don"]
-openGraphImageUrl: "https://opengraph.githubassets.com/f5ead8524d5588231081cf578c09f6c6669ac7e4cdb0bbb6f9add546efc7ea43/unorouter/unorouter"
+openGraphImageUrl: "https://opengraph.githubassets.com/68c8ac6542df8fa7ebcdd1404e17d0f9f57c109826d891977b6642beb2fe3cac/unorouter/unorouter"
 postedAt: "2026-11-13T18:45:06.666Z"
 ---
 

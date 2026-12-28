@@ -10,7 +10,7 @@ homepage: "https://alterlk.github.io/keelson/"
 language: "Python"
 languages: ["Python"]
 languagePcts: [80]
-topics: ["agent-harness", "ai-agent", "benchmark", "llm", "mcp", "python", "self-evolving", "tool-calling", "cli", "coding-agent"]
+topics: ["agent-harness", "ai-agent", "benchmark", "llm", "mcp", "python", "tool-calling", "cli", "coding-agent", "deepseek"]
 stars: 2
 forks: 0
 openIssues: 0
@@ -19,19 +19,20 @@ watchers: 0
 contributors: 1
 recentReleases: 2
 createdAt: "2026-09-11T05:58:32Z"
-lastCommitAt: "2026-12-27T16:03:34Z"
+lastCommitAt: "2026-12-28T07:23:03Z"
 lastReleaseAt: "2026-11-18T04:30:55Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 72
-undervaluedScore: 53
+healthScore: 73
+undervaluedScore: 55
 maintainers: ["ALTERLK"]
-openGraphImageUrl: "https://opengraph.githubassets.com/4efd50a883bebac460cfc654e10d3f2f4db97fe5b07555d527f5ae343365110c/ALTERLK/keelson"
+openGraphImageUrl: "https://opengraph.githubassets.com/d7d570f8e9cbf56cbf1a16525d1857a3822166044c19a54d9f49ff1b12dc6d77/ALTERLK/keelson"
 promoted: true
+postedAt: "2026-12-28T01:05:44.705Z"
 ---
 
-Keelson is a coding assistant for Windows, with a desktop version and a command-line version, using DeepSeek by default. At the start of each turn, it takes a snapshot of the project files in a separate Git repository, so `/undo` can restore all the changes from that turn, including files the Agent changed with PowerShell. After changing code, it runs the project's check commands on its own and marks in the answer whether they passed.
+Keelson is a coding assistant with a Windows desktop app and a command-line version that runs on Windows, Linux, and macOS. It uses DeepSeek by default. At the start of each turn, it takes a snapshot of the project using a separate Git repository, so `/undo` can revert that turn's changes to project files, including files the Agent changed with PowerShell. After changing code, it runs the project's check commands on its own and states in its answer whether they passed.
 
-Undo only covers files. Operations that have already been sent, such as network requests and database writes, cannot be undone. See [Safety and Undo](https://github.com/ALTERLK/keelson/blob/HEAD/docs/zh/safety.md) for details.
+The snapshot excludes files ignored by `.gitignore`, `node_modules`, virtual environments, and new files larger than 50 MB. Operations that have already been sent, such as network requests and database writes, cannot be undone. See [Safety and Undo](https://github.com/ALTERLK/keelson/blob/HEAD/docs/zh/safety.md).
 
-You can watch two real recorded replays without installing or needing an API key: [Edit files with PowerShell, then undo](https://alterlk.github.io/keelson/?lang=zh&trace=04-undo-shell#/console) (24 seconds), and [Fix a failing test](https://alterlk.github.io/keelson/?lang=zh&trace=01-fix-failing-test#/console).
+You can watch two real recorded runs without installing anything or needing an API Key: [Undo file changes made with PowerShell](https://alterlk.github.io/keelson/?lang=zh&trace=04-undo-shell#/console) (24 seconds), and [Fix a failing test](https://alterlk.github.io/keelson/?lang=zh&trace=01-fix-failing-test#/console).

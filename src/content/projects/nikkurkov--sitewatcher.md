@@ -20,7 +20,7 @@ createdAt: "2025-08-26T06:47:08Z"
 lastCommitAt: "2026-12-07T23:22:34Z"
 status: "quiet"
 tags: ["solo_builder", "hidden_gem", "fork_magnet"]
-healthScore: 81
+healthScore: 80
 undervaluedScore: 83
 maintainers: ["NikKurkov", "0xJoba", "rpuls"]
 openGraphImageUrl: "https://opengraph.githubassets.com/50da4af3ed02fee4246bc70ceddf0798e90a0e3cc7c3caba9dad140d55234bcc/NikKurkov/sitewatcher"

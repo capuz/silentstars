@@ -19,11 +19,12 @@ lastCommitAt: "2026-12-26T20:27:20Z"
 lastReleaseAt: "2026-10-24T21:34:01Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem"]
-healthScore: 53
+healthScore: 52
 undervaluedScore: 15
 maintainers: ["Berserk-hub150"]
 openGraphImageUrl: "https://opengraph.githubassets.com/7d9c336cf8755b08b0fa9cb1305c07d00c61221c8d357b15222fe74fc3b29026/Berserk-hub150/CircuitCraft"
 promoted: true
+postedAt: "2026-12-28T01:05:50.144Z"
 ---
 
 # CircuitCraft

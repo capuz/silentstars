@@ -1,14 +1,14 @@
 ---
 repo: "cixxwastaken/larp-rtx"
 name: "larp-rtx"
-description: "Personal fork of LarpCity for NVIDIA RTX with ray tracing: adds the mesh-shader stale-data fix (#2811), keeps loose memory windows clear of GPU-owned buffers (#392 + review fixes), and makes the LARP_HOST_FLOAT min/max shortcut exact. See FORK.md."
+description: "Built for two things: running on as much hardware as possible and real gains in rendered frames. NVIDIA RTX tested, AMD RDNA 2+ and Linux experimental, 8 GB cards supported. Comes with a launcher, an installer, in-app updates and a News tab."
 readmeQualityOk: true
 url: "https://github.com/cixxwastaken/larp-rtx"
 homepage: "https://git.gtahub.st/github/cixxwastaken--larp-rtx"
 language: "HLSL"
 languages: ["HLSL", "Rust"]
 languagePcts: [73, 25]
-stars: 13
+stars: 16
 forks: 0
 openIssues: 0
 closedIssues: 0
@@ -21,9 +21,9 @@ lastReleaseAt: "2026-12-21T20:47:43Z"
 status: "newborn"
 tags: ["hidden_gem", "release_machine"]
 healthScore: 77
-undervaluedScore: 51
+undervaluedScore: 49
 maintainers: ["cixxwastaken", "vanya890", "Yahiake"]
-openGraphImageUrl: "https://opengraph.githubassets.com/2d885feb05c8e0d89ac02d1f7c887969fdfbcf5d9919fa34875b22b5fc7dfb57/cixxwastaken/larp-rtx"
+openGraphImageUrl: "https://opengraph.githubassets.com/3a7aeb793a6aa15184d10681ea0cac819faa4a0abe729c34a43df6642eaf7da3/cixxwastaken/larp-rtx"
 discussionCount: 5
 promoted: true
 postedAt: "2026-12-16T01:15:25.487Z"

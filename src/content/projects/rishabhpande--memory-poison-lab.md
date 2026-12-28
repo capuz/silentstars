@@ -20,7 +20,7 @@ createdAt: "2026-10-31T13:21:57Z"
 lastCommitAt: "2026-12-27T12:46:02Z"
 status: "newborn"
 tags: ["solo_builder", "needs_contributors", "hidden_gem"]
-healthScore: 69
+healthScore: 68
 undervaluedScore: 49
 maintainers: ["RishabhPande"]
 openGraphImageUrl: "https://opengraph.githubassets.com/15fa003cf35df08e4c61a561e1caca5f27dede5c962921bcecce3c1e3f8a02d4/RishabhPande/memory-poison-lab"

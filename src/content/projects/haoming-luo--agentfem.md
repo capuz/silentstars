@@ -9,7 +9,7 @@ language: "Python"
 languages: ["Python"]
 languagePcts: [98]
 topics: ["abaqus", "ai-agents", "ai-native", "cae", "cast3m", "dolfinx", "fem", "fenicsx", "finite-element-method", "mpi"]
-stars: 56
+stars: 57
 forks: 4
 openIssues: 23
 closedIssues: 0
@@ -17,14 +17,14 @@ watchers: 1
 contributors: 1
 recentReleases: 0
 createdAt: "2026-07-23T02:43:51Z"
-lastCommitAt: "2026-12-25T04:28:50Z"
+lastCommitAt: "2026-12-28T05:51:45Z"
 lastReleaseAt: "2026-08-31T11:32:14Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "under_pressure"]
 healthScore: 79
 undervaluedScore: 28
 maintainers: ["haoming-luo"]
-openGraphImageUrl: "https://opengraph.githubassets.com/70faf47be0c0322610dad497b7c6134f6461868d90cb5230db8b323f481fcc45/haoming-luo/agentfem"
+openGraphImageUrl: "https://opengraph.githubassets.com/3dd55488816d3aaddba5a24885aab278890c2ddf3a91b64082412b7a0eb8d38d/haoming-luo/agentfem"
 discussionCount: 12
 postedAt: "2026-10-26T21:15:22.508Z"
 ---
@@ -40,6 +40,7 @@ checks in a separate directory.
 The solver and viewer run without WSL or a compiler. Use the same project
 on Linux and macOS. [Run on a workstation and bring back the results](https://github.com/haoming-luo/agentfem/blob/HEAD/docs/release_060.md).
 
-[Install with an agent](#install-with-an-ai-agent) · [Manual setup](#install) · [First model](#run-your-first-model) · [Examples](#release-examples) · [Documentation](https://haoming-luo.github.io/agentfem/) · [中文快速入门](https://github.com/haoming-luo/agentfem/blob/HEAD/docs/get_started/zh.md)
+**[Inside 0.6.2 · From Material Points to GPU Solvers](https://github.com/haoming-luo/agentfem/blob/HEAD/docs/release_062.md)** · Add a custom
+equation, check each field and see how CPU and GPU work together in one model.
 
-**Explore before installing** · [Replay steel springback](https://lab.haoming-luo.com/springback/?frame=71) · [Browser demos and datasets](https://lab.haoming-luo.com/open-science/) · [AI in finite element analysis](https://lab.haoming-luo.com/ai-finite-element/)
+[Install with an agent](#install-with-an-ai-agent) · [Manual setup](#install) · [First model](#run-your-first-model) · [Examples](#release-examples) · [Documentation](https://haoming-luo.github.io/agentfem/) · [中文快速入门](https://github.com/haoming-luo/agentfem/blob/HEAD/docs/get_started/zh.md)

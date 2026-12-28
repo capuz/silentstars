@@ -11,19 +11,19 @@ languagePcts: [97]
 topics: ["ai-agents", "claude-code", "codex", "coding-agent", "developer-tools", "devsecops", "local-first", "mcp", "multi-agent", "self-hosted"]
 stars: 145
 forks: 52
-openIssues: 47
-closedIssues: 87
+openIssues: 45
+closedIssues: 91
 watchers: 0
-contributors: 34
+contributors: 35
 recentReleases: 2
 createdAt: "2026-11-22T09:57:29Z"
-lastCommitAt: "2026-12-27T02:02:23Z"
+lastCommitAt: "2026-12-28T03:57:07Z"
 lastReleaseAt: "2026-12-25T01:01:05Z"
 status: "newborn"
 tags: ["needs_contributors"]
-healthScore: 91
+healthScore: 92
 undervaluedScore: 35
-maintainers: ["DibbayajyotiRoy", "rajharsh81070", "5himq"]
+maintainers: ["DibbayajyotiRoy", "rajharsh81070", "GoyalSidhant"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1467419772/5e4f3d32-46d3-47de-8d27-98b87289b9f4"
 discussionCount: 2
 promoted: true

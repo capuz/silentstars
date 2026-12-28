@@ -10,7 +10,7 @@ languages: ["TypeScript", "JavaScript"]
 languagePcts: [60, 36]
 topics: ["full-stack", "mongodb", "nodejs", "react", "socket-io", "tailwindcss", "typescript", "campus-portal"]
 stars: 17
-forks: 57
+forks: 56
 openIssues: 46
 closedIssues: 125
 watchers: 1

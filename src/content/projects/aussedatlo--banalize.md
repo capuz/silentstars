@@ -19,7 +19,7 @@ lastCommitAt: "2026-12-27T08:52:47Z"
 lastReleaseAt: "2026-12-26T16:07:34Z"
 status: "thriving"
 tags: []
-healthScore: 98
+healthScore: 97
 undervaluedScore: 86
 maintainers: ["aussedatlo-bot", "aussedatlo", "renovate-bot"]
 openGraphImageUrl: "https://opengraph.githubassets.com/5c56795096c3d2c7b57c16f0c391a56ec8a54b9004d0992d96bf6dabca395b30/aussedatlo/banalize"

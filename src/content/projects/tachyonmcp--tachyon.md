@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-21T15:59:05Z"
 lastReleaseAt: "2026-07-08T14:20:16Z"
 status: "thriving"
 tags: ["needs_contributors", "hidden_gem"]
-healthScore: 92
+healthScore: 91
 undervaluedScore: 43
 maintainers: ["renovate[bot]", "kpavlov", "seregamorph"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1270386613/08d29278-7e81-4a1e-9362-17197246830f"

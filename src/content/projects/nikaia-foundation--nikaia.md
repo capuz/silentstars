@@ -10,17 +10,17 @@ languages: ["Rust"]
 languagePcts: [84]
 stars: 5
 forks: 1
-openIssues: 1615
-closedIssues: 4102
+openIssues: 1622
+closedIssues: 4282
 watchers: 0
 contributors: 3
 recentReleases: 0
 createdAt: "2026-01-09T19:07:09Z"
-lastCommitAt: "2026-12-27T16:52:36Z"
+lastCommitAt: "2026-12-28T06:45:30Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 94
-undervaluedScore: 78
+undervaluedScore: 79
 maintainers: ["claude"]
 openGraphImageUrl: "https://opengraph.githubassets.com/eb1e1c339340cf86d8f2aa23fb0576aad10938416ec5673139e5c89e06826a68/Nikaia-Foundation/Nikaia"
 postedAt: "2026-12-19T09:45:10.458Z"

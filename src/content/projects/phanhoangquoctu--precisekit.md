@@ -9,7 +9,7 @@ language: "TypeScript"
 languages: ["TypeScript", "JavaScript"]
 languagePcts: [76, 24]
 topics: ["bigint", "bun", "timezone", "tree-shakeable", "typescript", "zero-dependency", "business-days", "circuit-breaker", "cloudflare-workers", "csv-injection"]
-stars: 15
+stars: 16
 forks: 1
 openIssues: 0
 closedIssues: 0
@@ -21,10 +21,10 @@ lastCommitAt: "2026-12-25T10:41:16Z"
 lastReleaseAt: "2026-12-14T08:45:04Z"
 status: "thriving"
 tags: ["hidden_gem", "release_machine"]
-healthScore: 86
+healthScore: 85
 undervaluedScore: 72
 maintainers: ["PhanHoangQuocTu", "dependabot[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/8d54890b2e9f5b743e7bce63794817e1d554d66a5f1c4da9ec0ceeec9e750fcd/PhanHoangQuocTu/precisekit"
+openGraphImageUrl: "https://opengraph.githubassets.com/6692e0fd29b3f627f3c28c13253ae59ccfeef6de919d00be6767a965db7c8c64/PhanHoangQuocTu/precisekit"
 discussionCount: 1
 postedAt: "2026-12-22T10:49:28.014Z"
 ---

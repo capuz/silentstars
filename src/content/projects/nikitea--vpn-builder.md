@@ -19,7 +19,7 @@ watchers: 0
 contributors: 1
 recentReleases: 10
 createdAt: "2026-12-14T21:11:52Z"
-lastCommitAt: "2026-12-27T16:48:18Z"
+lastCommitAt: "2026-12-28T06:27:49Z"
 lastReleaseAt: "2026-12-25T11:13:00Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
@@ -34,8 +34,12 @@ postedAt: "2026-12-22T12:58:32.676Z"
 
 # VPN Builder
 
-**Create your own VPN in 4 simple steps with a free, open-source app.** No programming, no VPS rental, and no paid subscription to a commercial VPN. Follow the instructions on Windows, macOS, or Linux, then connect a compatible client on your phone by QR code.
+**Create your own VPN in 4 simple steps with a free, open-source app.** No programming, no VPS rental, and no paid subscription to a commercial VPN. Follow the instructions on Windows, macOS, or Linux, then connect a compatible client on your phone via QR code.
 
-**Before setup:** you need your own Cloudflare and Gcore accounts. [Cloudflare Self-Serve Agreement, section 2.2.1(j)](https://www.cloudflare.com/terms/) prohibits providing VPN and similar proxy services without explicit written permission. Deploy this project only where such use is permitted. Whether usage is free depends on the plans, quotas, and terms of both providers; costs are possible. [Gcore pricing](https://gcore.com/pricing/edge-network).
+**Before setup:** you need your own Cloudflare and Gcore accounts.
+[Download release 1.4.4](https://github.com/NikiTea/vpn-builder/releases/tag/v1.4.4) · [Official website](https://nikitea.github.io/vpn-builder/) · [Verify SHA-256](https://nikitea.github.io/vpn-builder/verify/) · [English](https://github.com/NikiTea/vpn-builder/blob/HEAD/README.en.md)
 
-[Download release 1.4.3](https://github.com/NikiTea/vpn-builder/releases/tag/v1.4.3) · [Official site](https://nikitea.github.io/vpn-builder/) · [Verify SHA-256](https://nikitea.github.io/vpn-builder/verify/) · [English](https://github.com/NikiTea/vpn-builder/blob/HEAD/README.en.md)
+VPN Builder (MIT) uses sing-box. The wizard helps set up your own Cloudflare Pages (BPB) and Gcore CDN. By default, the system proxy covers applications that use it. The additional TUN mode requires privileges and depends on routes, exclusions, and OS support. The app does not provide a ready-made VPN service or free unlimited traffic.
+
+---
+

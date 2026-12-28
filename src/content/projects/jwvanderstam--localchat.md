@@ -6,7 +6,7 @@ readmeQualityOk: true
 url: "https://github.com/jwvanderstam/LocalChat"
 language: "Python"
 languages: ["Python"]
-languagePcts: [84]
+languagePcts: [83]
 stars: 7
 forks: 2
 openIssues: 0
@@ -15,12 +15,12 @@ watchers: 0
 contributors: 3
 recentReleases: 9
 createdAt: "2025-12-28T00:15:48Z"
-lastCommitAt: "2026-12-24T17:06:33Z"
+lastCommitAt: "2026-12-28T01:17:17Z"
 lastReleaseAt: "2026-12-20T15:56:37Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 98
-undervaluedScore: 86
+healthScore: 99
+undervaluedScore: 87
 maintainers: ["jwvanderstam", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/a8919d042bf389f155b21f8798f20f0a472cca7dda8e26f8ffb130d431f17fac/jwvanderstam/LocalChat"
 discussionCount: 3

@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-10T05:20:16Z"
 lastReleaseAt: "2026-11-08T08:59:09Z"
 status: "quiet"
 tags: ["solo_builder", "hidden_gem", "funded", "community_hub"]
-healthScore: 92
+healthScore: 91
 undervaluedScore: 67
 maintainers: ["oleksii-shepel", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/f1900e0022bcdef8004d5a21855c80121469873e7f422f70fcfa6c626a9a8902/epikodelabs/streamix"
