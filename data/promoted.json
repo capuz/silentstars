@@ -270,5 +270,9 @@
   {
     "repo": "Daronely/jx-connect",
     "until": "2027-01-27"
+  },
+  {
+    "repo": "QuoteMem/QuoteMem",
+    "until": "2027-01-27"
   }
 ]
