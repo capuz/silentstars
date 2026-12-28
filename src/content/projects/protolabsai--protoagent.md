@@ -11,13 +11,13 @@ languagePcts: [68, 28]
 topics: ["a2a", "agent-framework", "agent2agent", "ai-agent", "ai-agents", "autonomous-agents", "langgraph", "llm-agent", "mcp", "multi-agent-systems"]
 stars: 20
 forks: 13
-openIssues: 8
-closedIssues: 1423
+openIssues: 6
+closedIssues: 1425
 watchers: 0
 contributors: 5
 recentReleases: 0
 createdAt: "2026-04-17T16:45:59Z"
-lastCommitAt: "2026-12-28T07:46:51Z"
+lastCommitAt: "2026-12-28T09:12:49Z"
 lastReleaseAt: "2026-05-27T09:09:20Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "fork_magnet"]

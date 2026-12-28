@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-28T01:01:25Z"
 status: "thriving"
 tags: ["hidden_gem"]
 healthScore: 90
-undervaluedScore: 54
+undervaluedScore: 55
 maintainers: ["0-don"]
 openGraphImageUrl: "https://opengraph.githubassets.com/68c8ac6542df8fa7ebcdd1404e17d0f9f57c109826d891977b6642beb2fe3cac/unorouter/unorouter"
 postedAt: "2026-11-13T18:45:06.666Z"

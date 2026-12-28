@@ -7,7 +7,7 @@ url: "https://github.com/jenssenc/skylark-saas"
 homepage: "https://jinpen-g.github.io/Zelo-website/"
 language: "TypeScript"
 languages: ["TypeScript"]
-languagePcts: [81]
+languagePcts: [82]
 stars: 45
 forks: 11
 openIssues: 3
@@ -16,13 +16,13 @@ watchers: 0
 contributors: 3
 recentReleases: 7
 createdAt: "2026-08-12T17:37:46Z"
-lastCommitAt: "2026-12-25T04:24:04Z"
+lastCommitAt: "2026-12-28T09:11:03Z"
 lastReleaseAt: "2026-11-27T16:22:22Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine"]
 healthScore: 75
 undervaluedScore: 37
-maintainers: ["jenssenc"]
+maintainers: []
 openGraphImageUrl: "https://opengraph.githubassets.com/aa63ea80657efd7e70eca6affe3a00ebbd1f49c4c04fc8702d19423a1eef5e66/jenssenc/skylark-saas"
 discussionCount: 3
 postedAt: "2026-11-30T12:50:21.420Z"

@@ -7,10 +7,10 @@ url: "https://github.com/Nikaia-Foundation/Nikaia"
 homepage: "https://nikaia-lang.org/"
 language: "Rust"
 languages: ["Rust"]
-languagePcts: [84]
+languagePcts: [87]
 stars: 5
 forks: 1
-openIssues: 1622
+openIssues: 1648
 closedIssues: 4282
 watchers: 0
 contributors: 3

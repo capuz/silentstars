@@ -9,7 +9,7 @@ language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [90]
 topics: ["observability", "typescript", "ai-agents", "cli", "debugging", "devtools", "evidence", "jsonl", "langchain", "langgraph"]
-stars: 228
+stars: 229
 forks: 68
 openIssues: 16
 closedIssues: 184
@@ -24,7 +24,7 @@ tags: ["needs_contributors"]
 healthScore: 97
 undervaluedScore: 34
 maintainers: ["rajudandigam", "github-actions[bot]", "dependabot[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/3ce6270d3f06aca6293550a0f63fd63a4a99909359ad4a741a3902001e94e499/rajudandigam/agent-inspect"
+openGraphImageUrl: "https://opengraph.githubassets.com/c7bc4912df23b8638d81a8d83438e70474ceffe87d9169e2023e136896deb0f8/rajudandigam/agent-inspect"
 discussionCount: 6
 promoted: true
 postedAt: "2026-12-16T02:22:02.125Z"

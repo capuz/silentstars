@@ -9,7 +9,7 @@ language: "C"
 languages: ["C", "Shell"]
 languagePcts: [55, 39]
 topics: ["capsicum", "landlock", "programming-language", "sandbox", "seccomp", "security", "h-lang", "ai", "freebsd", "linux"]
-stars: 1
+stars: 2
 forks: 0
 openIssues: 0
 closedIssues: 0
@@ -22,7 +22,7 @@ lastReleaseAt: "2026-12-26T23:24:52Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 79
-undervaluedScore: 55
+undervaluedScore: 53
 maintainers: ["buntatoes"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1506350615/124324cc-265d-4bce-99d9-0b101d7caf0a"
 discussionCount: 1

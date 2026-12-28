@@ -9,9 +9,9 @@ language: "Rust"
 languages: ["Rust"]
 languagePcts: [96]
 topics: ["ai-agents", "code-editor", "developer-tools", "ide", "mcp", "rust", "sql", "llm", "open-source", "ai-coding"]
-stars: 127
+stars: 128
 forks: 8
-openIssues: 0
+openIssues: 2
 closedIssues: 2
 watchers: 1
 contributors: 2
@@ -21,8 +21,8 @@ lastCommitAt: "2026-12-27T19:19:22Z"
 lastReleaseAt: "2026-12-22T09:08:43Z"
 status: "thriving"
 tags: ["solo_builder", "funded", "release_machine"]
-healthScore: 96
-undervaluedScore: 32
+healthScore: 85
+undervaluedScore: 28
 maintainers: ["DamienDrash"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1460394874/e23282c7-6403-44f6-9571-d425a85245ed"
 fundingLinks: ["GITHUB:https://github.com/DamienDrash"]

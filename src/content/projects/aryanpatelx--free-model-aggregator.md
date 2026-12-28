@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-28T06:40:24Z"
 lastReleaseAt: "2026-12-27T11:56:39Z"
 status: "newborn"
 tags: ["needs_contributors", "hidden_gem", "release_machine", "fork_magnet"]
-healthScore: 100
+healthScore: 99
 undervaluedScore: 60
 maintainers: ["AryanPatelx", "AKSHAYKUMAR1505", "jinshanshan1237"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1457540595/fe91ffc8-904b-44c3-ad5b-fa294565914f"

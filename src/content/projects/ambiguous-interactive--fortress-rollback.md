@@ -10,7 +10,7 @@ languages: ["Rust", "Python"]
 languagePcts: [72, 21]
 stars: 5
 forks: 1
-openIssues: 81
+openIssues: 83
 closedIssues: 367
 watchers: 0
 contributors: 15

@@ -16,15 +16,15 @@ forks: 0
 openIssues: 0
 closedIssues: 0
 watchers: 0
-contributors: 1
+contributors: 2
 recentReleases: 2
 createdAt: "2026-09-11T05:58:32Z"
-lastCommitAt: "2026-12-28T07:23:03Z"
+lastCommitAt: "2026-12-28T11:46:52Z"
 lastReleaseAt: "2026-11-18T04:30:55Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 73
-undervaluedScore: 55
+undervaluedScore: 57
 maintainers: ["ALTERLK"]
 openGraphImageUrl: "https://opengraph.githubassets.com/d7d570f8e9cbf56cbf1a16525d1857a3822166044c19a54d9f49ff1b12dc6d77/ALTERLK/keelson"
 promoted: true
