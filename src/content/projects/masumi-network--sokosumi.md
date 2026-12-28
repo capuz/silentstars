@@ -16,10 +16,10 @@ watchers: 1
 contributors: 16
 recentReleases: 9
 createdAt: "2025-02-03T12:40:15Z"
-lastCommitAt: "2026-12-28T11:36:54Z"
+lastCommitAt: "2026-12-28T12:36:13Z"
 lastReleaseAt: "2026-12-01T19:48:53Z"
 status: "thriving"
-tags: ["solo_builder", "hidden_gem", "release_machine", "fork_magnet"]
+tags: ["hidden_gem", "release_machine", "fork_magnet"]
 healthScore: 95
 undervaluedScore: 82
 maintainers: ["mrosberghaus", "schaier-io", "PatrickTobler"]

@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-28T11:17:39Z"
 lastReleaseAt: "2026-11-07T04:08:20Z"
 status: "thriving"
 tags: ["solo_builder", "release_machine"]
-healthScore: 91
+healthScore: 90
 undervaluedScore: 63
 maintainers: ["jerry73204"]
 openGraphImageUrl: "https://opengraph.githubassets.com/3ccfab6020802eaf7fa2c170db5ad5ce0982624553346726b83b5c97f2e3eadb/nano-ros-project/nano-ros"

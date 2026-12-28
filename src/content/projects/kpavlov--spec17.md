@@ -17,13 +17,13 @@ watchers: 0
 contributors: 2
 recentReleases: 10
 createdAt: "2026-11-16T11:21:25Z"
-lastCommitAt: "2026-12-28T11:57:10Z"
+lastCommitAt: "2026-12-28T12:42:41Z"
 lastReleaseAt: "2026-12-05T11:57:21Z"
 status: "newborn"
 tags: ["hidden_gem", "release_machine"]
 healthScore: 89
 undervaluedScore: 59
-maintainers: ["kpavlov", "renovate[bot]", "github-actions[bot]"]
+maintainers: ["kpavlov", "github-actions[bot]", "renovate[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/82792024a4a7978894140a461cecdd8a7a7ee3e46b21f58d443c6e179185e24b/kpavlov/spec17"
 discussionCount: 0
 promoted: true

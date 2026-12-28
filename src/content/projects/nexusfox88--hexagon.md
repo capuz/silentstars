@@ -7,7 +7,7 @@ url: "https://github.com/NexusFox88/Hexagon"
 homepage: "https://hexagon.autos"
 language: "TypeScript"
 languages: ["TypeScript", "JavaScript"]
-languagePcts: [65, 20]
+languagePcts: [64, 22]
 topics: ["agent-infrastructure", "agent-sdk", "ai-agents", "python", "sandbox", "self-hosted", "typescript"]
 stars: 23
 forks: 0
@@ -15,13 +15,14 @@ openIssues: 1
 closedIssues: 0
 watchers: 2
 contributors: 1
-recentReleases: 0
+recentReleases: 1
 createdAt: "2026-11-20T04:17:47Z"
-lastCommitAt: "2026-11-30T12:44:12Z"
-status: "quiet"
+lastCommitAt: "2026-12-28T12:22:22Z"
+lastReleaseAt: "2026-12-28T12:29:21Z"
+status: "newborn"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 57
-undervaluedScore: 16
+healthScore: 65
+undervaluedScore: 25
 maintainers: ["NexusFox88"]
 openGraphImageUrl: "https://opengraph.githubassets.com/b88ffdd037a88dc5cb23eeb7873b4521108b079494276ea75e1f2b3ef34fd5fe/NexusFox88/Hexagon"
 postedAt: "2026-11-22T02:21:53.340Z"

@@ -24,6 +24,7 @@ healthScore: 99
 undervaluedScore: 76
 maintainers: ["Aethdv"]
 openGraphImageUrl: "https://opengraph.githubassets.com/b47ec29108d84699a7f351f8a237de428d07e8af44804ebca6a091850c1fbdde/Aethdv/Soul"
+postedAt: "2026-12-28T12:27:54.276Z"
 ---
 
 Soul

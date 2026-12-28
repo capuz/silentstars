@@ -9,7 +9,7 @@ languages: ["Go", "TypeScript"]
 languagePcts: [49, 43]
 stars: 4
 forks: 0
-openIssues: 6
+openIssues: 7
 closedIssues: 143
 watchers: 0
 contributors: 3
