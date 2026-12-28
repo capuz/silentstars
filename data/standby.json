@@ -178,5 +178,11 @@
     "issue": 234,
     "since": "2026-12-28",
     "until": "2027-03-28"
+  },
+  {
+    "repo": "shifteddevlabs/overdrive-lab-agents",
+    "issue": 235,
+    "since": "2026-12-28",
+    "until": "2027-03-28"
   }
 ]
