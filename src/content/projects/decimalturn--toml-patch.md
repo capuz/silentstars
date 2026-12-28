@@ -12,16 +12,16 @@ topics: ["comment-preserving", "toml", "toml-config", "toml-parser", "toml-parsi
 stars: 11
 forks: 2
 openIssues: 8
-closedIssues: 25
+closedIssues: 26
 watchers: 1
 contributors: 4
 recentReleases: 0
 createdAt: "2025-03-24T20:46:33Z"
-lastCommitAt: "2026-12-27T05:04:51Z"
+lastCommitAt: "2026-12-28T16:06:01Z"
 lastReleaseAt: "2026-01-18T04:55:37Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "funded"]
-healthScore: 94
+healthScore: 95
 undervaluedScore: 74
 maintainers: ["DecimalTurn"]
 openGraphImageUrl: "https://opengraph.githubassets.com/57901e3a3d79e0de1e78eeb1672ac726ac3c6af58e36bea2e309e3eca3f36eef/DecimalTurn/toml-patch"

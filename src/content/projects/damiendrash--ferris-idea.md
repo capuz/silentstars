@@ -9,7 +9,7 @@ language: "Rust"
 languages: ["Rust"]
 languagePcts: [96]
 topics: ["ai-agents", "code-editor", "developer-tools", "ide", "mcp", "rust", "sql", "llm", "open-source", "ai-coding"]
-stars: 129
+stars: 131
 forks: 8
 openIssues: 2
 closedIssues: 2

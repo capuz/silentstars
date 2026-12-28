@@ -17,7 +17,7 @@ watchers: 0
 contributors: 5
 recentReleases: 0
 createdAt: "2020-03-24T13:03:28Z"
-lastCommitAt: "2026-12-28T08:24:55Z"
+lastCommitAt: "2026-12-28T16:09:29Z"
 lastReleaseAt: "2026-04-17T15:51:01Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "legacy_hero"]
@@ -39,7 +39,7 @@ go-backlog
 - **Idiomatic Go structs** — API responses are mapped to Go structs with proper types (`time.Time` values, typed constants, etc.) instead of raw JSON.
 - **Context support** — Every API method accepts `context.Context` for cancellation and timeout control.
 - **Pagination iterators** — The `All` methods, such as `Issue.All`, `PullRequest.All` and `Issue.Comment.All`, return an iterator that fetches the results page by page, so you can range over every item without handling offsets.
-- **Structured error types** — Errors are returned as typed values (e.g. `*APIError` for API errors, `*ValidationError` for invalid arguments), enabling precise handling with `errors.As`.
+- **Structured error types** — API errors and invalid arguments are returned as typed values (e.g. `*APIError`, `*ValidationError`), enabling precise handling with `errors.As`.
 
 ## Requirements
 

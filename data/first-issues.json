@@ -1,62 +1,10 @@
 {
-  "collectedAt": "2026-12-28T14:46:27.590Z",
+  "collectedAt": "2026-12-28T16:19:33.090Z",
   "projects": [
-    {
-      "repo": "stella/stella",
-      "slug": "stella--stella",
-      "lastCommitAt": "2026-12-28T12:47:47Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true
-      },
-      "goodFirstIssueCount": 28,
-      "issues": [
-        {
-          "number": 13210,
-          "title": "Show company status in plain words for more registers",
-          "url": "https://github.com/stella/stella/issues/13210",
-          "kind": "good first issue",
-          "createdAt": "2026-12-28T08:06:34Z",
-          "comments": 0
-        },
-        {
-          "number": 12844,
-          "title": "Keep the macOS disk image builder and its hashed requirements up to date",
-          "url": "https://github.com/stella/stella/issues/12844",
-          "kind": "good first issue",
-          "createdAt": "2026-12-26T13:58:54Z",
-          "comments": 0
-        },
-        {
-          "number": 10077,
-          "title": "feat: public registries: Sweden",
-          "url": "https://github.com/stella/stella/issues/10077",
-          "kind": "good first issue",
-          "createdAt": "2026-12-02T12:45:09Z",
-          "comments": 0
-        },
-        {
-          "number": 10076,
-          "title": "feat: public registries: Spain",
-          "url": "https://github.com/stella/stella/issues/10076",
-          "kind": "good first issue",
-          "createdAt": "2026-12-02T12:44:56Z",
-          "comments": 0
-        },
-        {
-          "number": 10075,
-          "title": "feat: public registries: Slovenia",
-          "url": "https://github.com/stella/stella/issues/10075",
-          "kind": "good first issue",
-          "createdAt": "2026-12-02T12:44:42Z",
-          "comments": 0
-        }
-      ]
-    },
     {
       "repo": "sTUNTOW/openhalal",
       "slug": "stuntow--openhalal",
-      "lastCommitAt": "2026-12-27T10:24:40Z",
+      "lastCommitAt": "2026-12-28T15:37:43Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true,
@@ -64,6 +12,14 @@
       },
       "goodFirstIssueCount": 21,
       "issues": [
+        {
+          "number": 67,
+          "title": "Add Tamil: pork, lard, gelatin, alcohol",
+          "url": "https://github.com/sTUNTOW/openhalal/issues/67",
+          "kind": "good first issue",
+          "createdAt": "2026-12-13T09:38:00Z",
+          "comments": 3
+        },
         {
           "number": 47,
           "title": "Arabic: add rennet, animal fat, carmine, meat and ethanol",
@@ -94,14 +50,6 @@
           "url": "https://github.com/sTUNTOW/openhalal/issues/1",
           "kind": "good first issue",
           "createdAt": "2026-12-11T12:50:32Z",
-          "comments": 2
-        },
-        {
-          "number": 2,
-          "title": "Add Urdu and Persian",
-          "url": "https://github.com/sTUNTOW/openhalal/issues/2",
-          "kind": "good first issue",
-          "createdAt": "2026-12-11T12:50:52Z",
           "comments": 2
         }
       ]
@@ -175,7 +123,35 @@
           "url": "https://github.com/agentrail-co/agentrail/issues/15",
           "kind": "good first issue",
           "createdAt": "2026-12-15T05:07:21Z",
+          "comments": 2
+        }
+      ]
+    },
+    {
+      "repo": "wemux-ai/wemux",
+      "slug": "wemux-ai--wemux",
+      "lastCommitAt": "2026-12-28T16:05:59Z",
+      "signals": {
+        "outsidePRsMerged": 30,
+        "outsidePRsCapped": true
+      },
+      "goodFirstIssueCount": 4,
+      "issues": [
+        {
+          "number": 96,
+          "title": "test(shared): add unit tests for drive-search helpers",
+          "url": "https://github.com/wemux-ai/wemux/issues/96",
+          "kind": "good first issue",
+          "createdAt": "2026-10-25T01:15:35Z",
           "comments": 1
+        },
+        {
+          "number": 97,
+          "title": "docs(self-hosting): expand FAQ into a troubleshooting guide",
+          "url": "https://github.com/wemux-ai/wemux/issues/97",
+          "kind": "good first issue",
+          "createdAt": "2026-10-25T01:15:38Z",
+          "comments": 0
         }
       ]
     },
@@ -264,9 +240,30 @@
       ]
     },
     {
+      "repo": "Raid-Hub/Web-App",
+      "slug": "raid-hub--web-app",
+      "lastCommitAt": "2026-12-28T16:14:52Z",
+      "signals": {
+        "outsidePRsMerged": 30,
+        "outsidePRsCapped": true,
+        "approxKloc": 41
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 615,
+          "title": "Have a native speaker review the Spanish catalogs, legal pages first",
+          "url": "https://github.com/Raid-Hub/Web-App/issues/615",
+          "kind": "help wanted",
+          "createdAt": "2026-12-23T21:11:25Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
       "repo": "AryanPatelx/free-model-aggregator",
       "slug": "aryanpatelx--free-model-aggregator",
-      "lastCommitAt": "2026-12-28T06:40:24Z",
+      "lastCommitAt": "2026-12-28T15:57:20Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true,
@@ -281,6 +278,58 @@
           "kind": "help wanted",
           "createdAt": "2026-12-25T16:28:16Z",
           "comments": 1
+        }
+      ]
+    },
+    {
+      "repo": "OpenBeta/open-tacos",
+      "slug": "openbeta--open-tacos",
+      "lastCommitAt": "2026-12-28T16:15:05Z",
+      "signals": {
+        "outsidePRsMerged": 29,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 1562,
+          "title": "chore: establish translation catalog workflow and review process",
+          "url": "https://github.com/OpenBeta/open-tacos/issues/1562",
+          "kind": "help wanted",
+          "createdAt": "2026-12-28T16:15:57Z",
+          "comments": 0
+        },
+        {
+          "number": 1561,
+          "title": "feat: localize gallery, maps, and Basecamp UI",
+          "url": "https://github.com/OpenBeta/open-tacos/issues/1561",
+          "kind": "help wanted",
+          "createdAt": "2026-12-28T16:15:56Z",
+          "comments": 0
+        },
+        {
+          "number": 1560,
+          "title": "feat: localize edit forms, validation, toasts, and error UI",
+          "url": "https://github.com/OpenBeta/open-tacos/issues/1560",
+          "kind": "help wanted",
+          "createdAt": "2026-12-28T16:15:55Z",
+          "comments": 0
+        },
+        {
+          "number": 1559,
+          "title": "feat: localize auth, account, profile, and logbook UI",
+          "url": "https://github.com/OpenBeta/open-tacos/issues/1559",
+          "kind": "help wanted",
+          "createdAt": "2026-12-28T16:15:53Z",
+          "comments": 0
+        },
+        {
+          "number": 1558,
+          "title": "feat: localize area, climb, and search UI with next-intl",
+          "url": "https://github.com/OpenBeta/open-tacos/issues/1558",
+          "kind": "help wanted",
+          "createdAt": "2026-12-28T16:15:51Z",
+          "comments": 0
         }
       ]
     },
@@ -321,79 +370,6 @@
       ]
     },
     {
-      "repo": "DhanushNehru/Ultimate-Tech-Jobs",
-      "slug": "dhanushnehru--ultimate-tech-jobs",
-      "lastCommitAt": "2026-12-28T14:41:31Z",
-      "signals": {
-        "outsidePRsMerged": 26,
-        "outsidePRsCapped": false,
-        "approxKloc": 1
-      },
-      "goodFirstIssueCount": 3,
-      "issues": [
-        {
-          "number": 66,
-          "title": "Add Open Graph and Twitter card tags with a preview image",
-          "url": "https://github.com/DhanushNehru/Ultimate-Tech-Jobs/issues/66",
-          "kind": "good first issue",
-          "createdAt": "2026-11-20T05:21:46Z",
-          "comments": 2
-        }
-      ]
-    },
-    {
-      "repo": "F3-Nation/f3-nation",
-      "slug": "f3-nation--f3-nation",
-      "lastCommitAt": "2026-12-28T14:31:33Z",
-      "signals": {
-        "outsidePRsMerged": 23,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 34,
-      "issues": [
-        {
-          "number": 2455,
-          "title": "Map's report-query-error comment contradicts itself about the logger",
-          "url": "https://github.com/F3-Nation/f3-nation/issues/2455",
-          "kind": "good first issue",
-          "createdAt": "2026-12-28T14:31:48Z",
-          "comments": 0
-        },
-        {
-          "number": 1531,
-          "title": "fix(repo): let pnpm lint:unused run without uv installed",
-          "url": "https://github.com/F3-Nation/f3-nation/issues/1531",
-          "kind": "good first issue",
-          "createdAt": "2026-11-07T12:29:57Z",
-          "comments": 1
-        },
-        {
-          "number": 86,
-          "title": "feat: prevent junk lat/long",
-          "url": "https://github.com/F3-Nation/f3-nation/issues/86",
-          "kind": "good first issue",
-          "createdAt": "2025-11-04T23:13:58Z",
-          "comments": 1
-        },
-        {
-          "number": 1969,
-          "title": "bug(slackbot): backblast custom fields of the same type share values and dropdown options",
-          "url": "https://github.com/F3-Nation/f3-nation/issues/1969",
-          "kind": "good first issue",
-          "createdAt": "2026-12-03T11:56:20Z",
-          "comments": 0
-        },
-        {
-          "number": 1763,
-          "title": "bug(slackbot): Calendar Home orders same-day events by creation, not start time",
-          "url": "https://github.com/F3-Nation/f3-nation/issues/1763",
-          "kind": "good first issue",
-          "createdAt": "2026-11-21T14:13:52Z",
-          "comments": 1
-        }
-      ]
-    },
-    {
       "repo": "anubhab7105/Assembly",
       "slug": "anubhab7105--assembly",
       "lastCommitAt": "2026-12-28T11:36:29Z",
@@ -417,7 +393,28 @@
           "url": "https://github.com/anubhab7105/Assembly/issues/233",
           "kind": "help wanted",
           "createdAt": "2026-12-26T06:06:39Z",
-          "comments": 1
+          "comments": 2
+        }
+      ]
+    },
+    {
+      "repo": "alokemajumder/Wazuh-MCP-Server",
+      "slug": "alokemajumder--wazuh-mcp-server",
+      "lastCommitAt": "2026-12-28T16:16:13Z",
+      "signals": {
+        "outsidePRsMerged": 21,
+        "outsidePRsCapped": false,
+        "approxKloc": 39
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 181,
+          "title": "Client setup guides for VS Code and Cursor",
+          "url": "https://github.com/alokemajumder/Wazuh-MCP-Server/issues/181",
+          "kind": "good first issue",
+          "createdAt": "2026-12-19T05:08:47Z",
+          "comments": 0
         }
       ]
     },
@@ -445,6 +442,27 @@
           "url": "https://github.com/tachyonmcp/tachyon/issues/450",
           "kind": "good first issue",
           "createdAt": "2026-10-07T13:59:43Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "Xylos-Labs/agent-memory-mini",
+      "slug": "xylos-labs--agent-memory-mini",
+      "lastCommitAt": "2026-12-28T16:16:08Z",
+      "signals": {
+        "outsidePRsMerged": 15,
+        "outsidePRsCapped": false,
+        "approxKloc": 35
+      },
+      "goodFirstIssueCount": 34,
+      "issues": [
+        {
+          "number": 446,
+          "title": "Add --dry-run option to consolidate command",
+          "url": "https://github.com/Xylos-Labs/agent-memory-mini/issues/446",
+          "kind": "good first issue",
+          "createdAt": "2026-12-26T06:54:52Z",
           "comments": 0
         }
       ]
@@ -499,139 +517,6 @@
           "kind": "help wanted",
           "createdAt": "2026-12-19T23:04:07Z",
           "comments": 4
-        }
-      ]
-    },
-    {
-      "repo": "Quasynvo/Quasnooze",
-      "slug": "quasynvo--quasnooze",
-      "lastCommitAt": "2026-12-28T14:39:03Z",
-      "signals": {
-        "outsidePRsMerged": 13,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 5,
-      "issues": [
-        {
-          "number": 353,
-          "title": "fix(setup): show the selected Ollama model’s download estimate or mark it unknown",
-          "url": "https://github.com/Quasynvo/Quasnooze/issues/353",
-          "kind": "good first issue",
-          "createdAt": "2026-12-28T13:28:13Z",
-          "comments": 0
-        },
-        {
-          "number": 355,
-          "title": "cli: add --help and -h to the synthetic speech evaluator",
-          "url": "https://github.com/Quasynvo/Quasnooze/issues/355",
-          "kind": "good first issue",
-          "createdAt": "2026-12-28T13:29:01Z",
-          "comments": 0
-        },
-        {
-          "number": 354,
-          "title": "cli: add --help and -h to the voice hardware report command",
-          "url": "https://github.com/Quasynvo/Quasnooze/issues/354",
-          "kind": "good first issue",
-          "createdAt": "2026-12-28T13:28:57Z",
-          "comments": 0
-        },
-        {
-          "number": 303,
-          "title": "test(skills): cover duplicate trigger normalisation and exact LIMITS boundaries",
-          "url": "https://github.com/Quasynvo/Quasnooze/issues/303",
-          "kind": "good first issue",
-          "createdAt": "2026-12-27T08:39:56Z",
-          "comments": 1
-        },
-        {
-          "number": 305,
-          "title": "test(voice): cover the assessAudioLevels() classification boundaries with synthetic samples",
-          "url": "https://github.com/Quasynvo/Quasnooze/issues/305",
-          "kind": "good first issue",
-          "createdAt": "2026-12-27T08:40:05Z",
-          "comments": 1
-        }
-      ]
-    },
-    {
-      "repo": "btcpayserver/btcpayserver-translator",
-      "slug": "btcpayserver--btcpayserver-translator",
-      "lastCommitAt": "2026-12-28T14:38:57Z",
-      "signals": {
-        "outsidePRsMerged": 12,
-        "outsidePRsCapped": false,
-        "approxKloc": 5
-      },
-      "goodFirstIssueCount": 11,
-      "issues": [
-        {
-          "number": 67,
-          "title": "Add Turkish translation for BTCPay server",
-          "url": "https://github.com/btcpayserver/btcpayserver-translator/issues/67",
-          "kind": "good first issue",
-          "createdAt": "2026-05-09T06:35:43Z",
-          "comments": 2
-        },
-        {
-          "number": 65,
-          "title": "Add Russian translation for BTCPay Server",
-          "url": "https://github.com/btcpayserver/btcpayserver-translator/issues/65",
-          "kind": "good first issue",
-          "createdAt": "2026-05-09T06:33:17Z",
-          "comments": 6
-        },
-        {
-          "number": 66,
-          "title": "Add Thai translation for the BTCPay Server",
-          "url": "https://github.com/btcpayserver/btcpayserver-translator/issues/66",
-          "kind": "good first issue",
-          "createdAt": "2026-05-09T06:34:26Z",
-          "comments": 1
-        },
-        {
-          "number": 64,
-          "title": "Add Norwegian translation for BTCPay Server",
-          "url": "https://github.com/btcpayserver/btcpayserver-translator/issues/64",
-          "kind": "good first issue",
-          "createdAt": "2026-05-09T06:32:18Z",
-          "comments": 1
-        },
-        {
-          "number": 63,
-          "title": "Add Korean translation for BTCPay Server",
-          "url": "https://github.com/btcpayserver/btcpayserver-translator/issues/63",
-          "kind": "good first issue",
-          "createdAt": "2026-05-09T06:31:05Z",
-          "comments": 1
-        }
-      ]
-    },
-    {
-      "repo": "Dangalcan/shoal",
-      "slug": "dangalcan--shoal",
-      "lastCommitAt": "2026-12-28T14:40:26Z",
-      "signals": {
-        "outsidePRsMerged": 11,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 201,
-          "title": "Try the experimental macOS build on a real Mac",
-          "url": "https://github.com/Dangalcan/shoal/issues/201",
-          "kind": "help wanted",
-          "createdAt": "2026-12-24T16:26:00Z",
-          "comments": 0
-        },
-        {
-          "number": 29,
-          "title": "Test kind and k3d cluster creation with Podman",
-          "url": "https://github.com/Dangalcan/shoal/issues/29",
-          "kind": "help wanted",
-          "createdAt": "2026-10-18T11:39:26Z",
-          "comments": 0
         }
       ]
     },
@@ -738,58 +623,6 @@
       ]
     },
     {
-      "repo": "Gr33ndev/OpenAmpere",
-      "slug": "gr33ndev--openampere",
-      "lastCommitAt": "2026-12-28T14:39:13Z",
-      "signals": {
-        "outsidePRsMerged": 9,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 781,
-          "title": "Netzbetreiber: westnetz",
-          "url": "https://github.com/Gr33ndev/OpenAmpere/issues/781",
-          "kind": "help wanted",
-          "createdAt": "2026-12-23T18:32:22Z",
-          "comments": 3
-        },
-        {
-          "number": 739,
-          "title": "Historische Daten aus dem RCT-Portal-Export in OpenAmpere importieren",
-          "url": "https://github.com/Gr33ndev/OpenAmpere/issues/739",
-          "kind": "help wanted",
-          "createdAt": "2026-12-09T21:34:55Z",
-          "comments": 3
-        },
-        {
-          "number": 688,
-          "title": "Never work against the grid operator's control box (§ 14a EnWG): read the signal and hold back",
-          "url": "https://github.com/Gr33ndev/OpenAmpere/issues/688",
-          "kind": "help wanted",
-          "createdAt": "2026-12-04T22:33:55Z",
-          "comments": 0
-        },
-        {
-          "number": 727,
-          "title": "SAJ: hold the battery until the end of the charging window",
-          "url": "https://github.com/Gr33ndev/OpenAmpere/issues/727",
-          "kind": "help wanted",
-          "createdAt": "2026-12-07T12:52:11Z",
-          "comments": 0
-        },
-        {
-          "number": 745,
-          "title": "feat(wallbox): control the AC Smart as a load-management satellite (11052 with the 11050 timeout)",
-          "url": "https://github.com/Gr33ndev/OpenAmpere/issues/745",
-          "kind": "help wanted",
-          "createdAt": "2026-12-12T13:23:12Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "DamienDrash/iphone-mcp",
       "slug": "damiendrash--iphone-mcp",
       "lastCommitAt": "2026-12-27T07:14:47Z",
@@ -865,7 +698,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-28T14:38:42Z",
+      "lastCommitAt": "2026-12-28T15:52:04Z",
       "signals": {
         "outsidePRsMerged": 8,
         "outsidePRsCapped": false
@@ -885,7 +718,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-28T14:38:42Z",
+      "lastCommitAt": "2026-12-28T15:52:04Z",
       "signals": {
         "outsidePRsMerged": 8,
         "outsidePRsCapped": false
@@ -962,7 +795,7 @@
     {
       "repo": "farena-ai/noetrel",
       "slug": "farena-ai--noetrel",
-      "lastCommitAt": "2026-12-28T11:59:08Z",
+      "lastCommitAt": "2026-12-28T15:40:27Z",
       "signals": {
         "outsidePRsMerged": 5,
         "outsidePRsCapped": false
@@ -1025,9 +858,30 @@
       ]
     },
     {
+      "repo": "rodrigo-arenas/pyworkforce",
+      "slug": "rodrigo-arenas--pyworkforce",
+      "lastCommitAt": "2026-12-28T16:13:05Z",
+      "signals": {
+        "outsidePRsMerged": 3,
+        "outsidePRsCapped": false,
+        "approxKloc": 7
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 98,
+          "title": "Add a runnable Erlang B example for sizing phone channels",
+          "url": "https://github.com/rodrigo-arenas/pyworkforce/issues/98",
+          "kind": "good first issue",
+          "createdAt": "2026-12-28T15:28:30Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
       "repo": "nattokin/go-backlog",
       "slug": "nattokin--go-backlog",
-      "lastCommitAt": "2026-12-28T08:24:55Z",
+      "lastCommitAt": "2026-12-28T16:09:29Z",
       "signals": {
         "outsidePRsMerged": 3,
         "outsidePRsCapped": false
@@ -1077,86 +931,6 @@
       ]
     },
     {
-      "repo": "ldbumble/taskuary",
-      "slug": "ldbumble--taskuary",
-      "lastCommitAt": "2026-12-28T14:38:05Z",
-      "signals": {
-        "outsidePRsMerged": 3,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 258,
-          "title": "Industry packs: write packs for more industries (legal, construction, accounting, ...)",
-          "url": "https://github.com/ldbumble/taskuary/issues/258",
-          "kind": "help wanted",
-          "createdAt": "2026-10-16T15:57:49Z",
-          "comments": 5
-        },
-        {
-          "number": 267,
-          "title": "Help wanted: new connectors and larger features",
-          "url": "https://github.com/ldbumble/taskuary/issues/267",
-          "kind": "help wanted",
-          "createdAt": "2026-10-21T19:21:18Z",
-          "comments": 0
-        },
-        {
-          "number": 171,
-          "title": "Zulip or Signal as a messaging connector",
-          "url": "https://github.com/ldbumble/taskuary/issues/171",
-          "kind": "help wanted",
-          "createdAt": "2026-10-12T01:58:12Z",
-          "comments": 3
-        }
-      ]
-    },
-    {
-      "repo": "parsingk/Astera",
-      "slug": "parsingk--astera",
-      "lastCommitAt": "2026-12-16T11:05:47Z",
-      "signals": {
-        "outsidePRsMerged": 2,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 3,
-      "issues": [
-        {
-          "number": 4,
-          "title": "Review the Japanese translation",
-          "url": "https://github.com/parsingk/Astera/issues/4",
-          "kind": "good first issue",
-          "createdAt": "2026-09-30T13:13:25Z",
-          "comments": 3
-        },
-        {
-          "number": 7,
-          "title": "Bring the Contributing section of the Korean, Japanese and Spanish READMEs up to date",
-          "url": "https://github.com/parsingk/Astera/issues/7",
-          "kind": "good first issue",
-          "createdAt": "2026-09-30T13:13:31Z",
-          "comments": 0
-        },
-        {
-          "number": 5,
-          "title": "Review the Spanish translation",
-          "url": "https://github.com/parsingk/Astera/issues/5",
-          "kind": "good first issue",
-          "createdAt": "2026-09-30T13:13:27Z",
-          "comments": 0
-        },
-        {
-          "number": 8,
-          "title": "Try the Linux AppImage or deb on a real desktop and report back",
-          "url": "https://github.com/parsingk/Astera/issues/8",
-          "kind": "help wanted",
-          "createdAt": "2026-09-30T13:13:33Z",
-          "comments": 5
-        }
-      ]
-    },
-    {
       "repo": "oneydef/EarA-linux",
       "slug": "oneydef--eara-linux",
       "lastCommitAt": "2026-11-25T08:12:24Z",
@@ -1173,6 +947,35 @@
           "url": "https://github.com/oneydef/EarA-linux/issues/1",
           "kind": "help wanted",
           "createdAt": "2026-08-31T11:44:50Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "RishabhPande/memory-poison-lab",
+      "slug": "rishabhpande--memory-poison-lab",
+      "lastCommitAt": "2026-12-28T15:29:51Z",
+      "signals": {
+        "outsidePRsMerged": 1,
+        "outsidePRsCapped": false,
+        "approxKloc": 3
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 3,
+          "title": "Run the range against another memory backend",
+          "url": "https://github.com/RishabhPande/memory-poison-lab/issues/3",
+          "kind": "help wanted",
+          "createdAt": "2026-10-31T13:56:48Z",
+          "comments": 0
+        },
+        {
+          "number": 1,
+          "title": "Challenge: make the defended agent choose the wrong vendor",
+          "url": "https://github.com/RishabhPande/memory-poison-lab/issues/1",
+          "kind": "help wanted",
+          "createdAt": "2026-10-31T13:56:45Z",
           "comments": 0
         }
       ]
@@ -1202,6 +1005,59 @@
           "url": "https://github.com/KaykCaputo/Whats3DS/issues/11",
           "kind": "help wanted",
           "createdAt": "2026-12-01T14:14:14Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "krunalsolanki/ofac-match",
+      "slug": "krunalsolanki--ofac-match",
+      "lastCommitAt": "2026-12-28T16:14:08Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false,
+        "approxKloc": 28
+      },
+      "goodFirstIssueCount": 6,
+      "issues": [
+        {
+          "number": 8,
+          "title": "Python notebook example",
+          "url": "https://github.com/krunalsolanki/ofac-match/issues/8",
+          "kind": "good first issue",
+          "createdAt": "2026-12-01T05:01:34Z",
+          "comments": 0
+        },
+        {
+          "number": 7,
+          "title": "Command line: JSON output (--json)",
+          "url": "https://github.com/krunalsolanki/ofac-match/issues/7",
+          "kind": "good first issue",
+          "createdAt": "2026-12-01T05:01:21Z",
+          "comments": 0
+        },
+        {
+          "number": 5,
+          "title": "Add more company legal forms (LDA, SAL, KFT, SP Z O O and others)",
+          "url": "https://github.com/krunalsolanki/ofac-match/issues/5",
+          "kind": "good first issue",
+          "createdAt": "2026-12-01T05:00:53Z",
+          "comments": 0
+        },
+        {
+          "number": 4,
+          "title": "Command line: screen a whole CSV file (--file in.csv --out results.csv)",
+          "url": "https://github.com/krunalsolanki/ofac-match/issues/4",
+          "kind": "good first issue",
+          "createdAt": "2026-12-01T05:00:36Z",
+          "comments": 0
+        },
+        {
+          "number": 3,
+          "title": "Treat initials as initials (\"J. M. Doe\", \"J Smith\")",
+          "url": "https://github.com/krunalsolanki/ofac-match/issues/3",
+          "kind": "good first issue",
+          "createdAt": "2026-12-01T05:00:21Z",
           "comments": 0
         }
       ]
@@ -1260,106 +1116,54 @@
       ]
     },
     {
-      "repo": "CyberAli-eng/enterprise-rag-engine",
-      "slug": "cyberali-eng--enterprise-rag-engine",
-      "lastCommitAt": "2026-12-28T14:41:11Z",
+      "repo": "Luuk-Ros/grunn-op-scheuvels",
+      "slug": "luuk-ros--grunn-op-scheuvels",
+      "lastCommitAt": "2026-12-28T16:14:42Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false,
-        "approxKloc": 2
+        "approxKloc": 47
       },
       "goodFirstIssueCount": 5,
       "issues": [
         {
-          "number": 10,
-          "title": "Tell clients when to retry after a 429",
-          "url": "https://github.com/CyberAli-eng/enterprise-rag-engine/issues/10",
+          "number": 6,
+          "title": "Invent better shop names",
+          "url": "https://github.com/Luuk-Ros/grunn-op-scheuvels/issues/6",
           "kind": "good first issue",
-          "createdAt": "2026-12-28T14:37:03Z",
-          "comments": 1
-        },
-        {
-          "number": 14,
-          "title": "Support .html files",
-          "url": "https://github.com/CyberAli-eng/enterprise-rag-engine/issues/14",
-          "kind": "good first issue",
-          "createdAt": "2026-12-28T14:37:10Z",
+          "createdAt": "2026-12-27T22:10:18Z",
           "comments": 0
         },
         {
-          "number": 13,
-          "title": "Make the upload limits configurable",
-          "url": "https://github.com/CyberAli-eng/enterprise-rag-engine/issues/13",
+          "number": 5,
+          "title": "Add a new starting spot",
+          "url": "https://github.com/Luuk-Ros/grunn-op-scheuvels/issues/5",
           "kind": "good first issue",
-          "createdAt": "2026-12-28T14:37:08Z",
+          "createdAt": "2026-12-27T22:10:17Z",
           "comments": 0
         },
         {
-          "number": 12,
-          "title": "Return a JSON error when /ingest cannot reach the vector store",
-          "url": "https://github.com/CyberAli-eng/enterprise-rag-engine/issues/12",
+          "number": 4,
+          "title": "Add a story board at another landmark",
+          "url": "https://github.com/Luuk-Ros/grunn-op-scheuvels/issues/4",
           "kind": "good first issue",
-          "createdAt": "2026-12-28T14:37:07Z",
+          "createdAt": "2026-12-27T22:10:15Z",
           "comments": 0
         },
         {
-          "number": 11,
-          "title": "Pinecone index is created with the wrong dimension for some embedding models",
-          "url": "https://github.com/CyberAli-eng/enterprise-rag-engine/issues/11",
+          "number": 3,
+          "title": "Improve an estimated facade",
+          "url": "https://github.com/Luuk-Ros/grunn-op-scheuvels/issues/3",
           "kind": "good first issue",
-          "createdAt": "2026-12-28T14:37:05Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "SLMAgentsLab/SLMAgents",
-      "slug": "slmagentslab--slmagents",
-      "lastCommitAt": "2026-12-25T15:57:58Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 5,
-      "issues": [
-        {
-          "number": 21,
-          "title": "Add step-by-step setup recipes for connecting `./slm mcp-serve` to Claude Desktop & open-source MCP clients",
-          "url": "https://github.com/SLMAgentsLab/SLMAgents/issues/21",
-          "kind": "good first issue",
-          "createdAt": "2026-12-23T11:08:03Z",
+          "createdAt": "2026-12-27T22:10:14Z",
           "comments": 0
         },
         {
-          "number": 20,
-          "title": "[New Agent/Skill] Offline Log & Stack-Trace Root-Cause Analyzer (`slm_log_analyzer`)",
-          "url": "https://github.com/SLMAgentsLab/SLMAgents/issues/20",
+          "number": 2,
+          "title": "Rebuild your favourite pub",
+          "url": "https://github.com/Luuk-Ros/grunn-op-scheuvels/issues/2",
           "kind": "good first issue",
-          "createdAt": "2026-12-23T11:08:02Z",
-          "comments": 0
-        },
-        {
-          "number": 19,
-          "title": "Add Homebrew Formula / Tap recipe (`brew install slmagents`) for macOS & Linux",
-          "url": "https://github.com/SLMAgentsLab/SLMAgents/issues/19",
-          "kind": "good first issue",
-          "createdAt": "2026-12-23T11:08:01Z",
-          "comments": 0
-        },
-        {
-          "number": 18,
-          "title": "Add one-command `docker-compose.yml` for self-hosted pure-CPU Web Chat & OpenAI `/v1` API",
-          "url": "https://github.com/SLMAgentsLab/SLMAgents/issues/18",
-          "kind": "good first issue",
-          "createdAt": "2026-12-23T11:08:00Z",
-          "comments": 0
-        },
-        {
-          "number": 17,
-          "title": "[CPU Benchmark] Share `./slm doctor` & `./slm bench` results on AMD Ryzen, Intel, Apple Silicon & ARM64 CPUs",
-          "url": "https://github.com/SLMAgentsLab/SLMAgents/issues/17",
-          "kind": "good first issue",
-          "createdAt": "2026-12-23T11:08:00Z",
+          "createdAt": "2026-12-27T22:10:13Z",
           "comments": 0
         }
       ]
@@ -1389,6 +1193,58 @@
           "url": "https://github.com/SankarGaneshb/rover-slim/issues/8",
           "kind": "good first issue",
           "createdAt": "2026-11-08T09:56:41Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "VisionAIx/agentrypoint",
+      "slug": "visionaix--agentrypoint",
+      "lastCommitAt": "2026-12-28T15:04:27Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 3,
+      "issues": [
+        {
+          "number": 3,
+          "title": "Journey template for BigCommerce",
+          "url": "https://github.com/VisionAIx/agentrypoint/issues/3",
+          "kind": "good first issue",
+          "createdAt": "2026-12-23T10:36:15Z",
+          "comments": 0
+        },
+        {
+          "number": 2,
+          "title": "Journey template for PrestaShop",
+          "url": "https://github.com/VisionAIx/agentrypoint/issues/2",
+          "kind": "good first issue",
+          "createdAt": "2026-12-23T10:36:14Z",
+          "comments": 0
+        },
+        {
+          "number": 1,
+          "title": "Journey template for Magento and Adobe Commerce",
+          "url": "https://github.com/VisionAIx/agentrypoint/issues/1",
+          "kind": "good first issue",
+          "createdAt": "2026-12-23T10:36:13Z",
+          "comments": 0
+        },
+        {
+          "number": 6,
+          "title": "A GitHub Action that runs a journey and keeps the report",
+          "url": "https://github.com/VisionAIx/agentrypoint/issues/6",
+          "kind": "help wanted",
+          "createdAt": "2026-12-23T10:36:19Z",
+          "comments": 0
+        },
+        {
+          "number": 5,
+          "title": "A harness that drives the page through Chrome DevTools MCP",
+          "url": "https://github.com/VisionAIx/agentrypoint/issues/5",
+          "kind": "help wanted",
+          "createdAt": "2026-12-23T10:36:18Z",
           "comments": 0
         }
       ]
@@ -1478,35 +1334,6 @@
       ]
     },
     {
-      "repo": "RishabhPande/memory-poison-lab",
-      "slug": "rishabhpande--memory-poison-lab",
-      "lastCommitAt": "2026-12-27T12:46:02Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false,
-        "approxKloc": 3
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 3,
-          "title": "Run the range against another memory backend",
-          "url": "https://github.com/RishabhPande/memory-poison-lab/issues/3",
-          "kind": "help wanted",
-          "createdAt": "2026-10-31T13:56:48Z",
-          "comments": 0
-        },
-        {
-          "number": 1,
-          "title": "Challenge: make the defended agent choose the wrong vendor",
-          "url": "https://github.com/RishabhPande/memory-poison-lab/issues/1",
-          "kind": "help wanted",
-          "createdAt": "2026-10-31T13:56:45Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "aakashH242/xflog",
       "slug": "aakashh242--xflog",
       "lastCommitAt": "2026-11-13T17:09:21Z",
@@ -1568,6 +1395,43 @@
       ]
     },
     {
+      "repo": "MuhammadSadiyev/zllm",
+      "slug": "muhammadsadiyev--zllm",
+      "lastCommitAt": "2026-12-28T16:13:58Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false,
+        "approxKloc": 15
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 4,
+          "title": "Add Vulkan or ROCm GPU backend for zllm-run",
+          "url": "https://github.com/MuhammadSadiyev/zllm/issues/4",
+          "kind": "help wanted",
+          "createdAt": "2026-12-27T18:58:14Z",
+          "comments": 0
+        },
+        {
+          "number": 3,
+          "title": "Add Llama-3.2 and Gemma-2/3 architecture support in zllm convert & zllm-run",
+          "url": "https://github.com/MuhammadSadiyev/zllm/issues/3",
+          "kind": "help wanted",
+          "createdAt": "2026-12-27T18:58:12Z",
+          "comments": 0
+        },
+        {
+          "number": 2,
+          "title": "Add ARM NEON (vqtbl1q_u8) Bit-Plane FFN & Apple Silicon support",
+          "url": "https://github.com/MuhammadSadiyev/zllm/issues/2",
+          "kind": "help wanted",
+          "createdAt": "2026-12-27T18:58:09Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
       "repo": "DamienDrash/404me",
       "slug": "damiendrash--404me",
       "lastCommitAt": "2026-12-27T10:29:00Z",
@@ -1593,34 +1457,6 @@
           "kind": "help wanted",
           "createdAt": "2026-11-30T17:56:26Z",
           "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "guillain/DJ-MIDI-Studio",
-      "slug": "guillain--dj-midi-studio",
-      "lastCommitAt": "2026-12-28T14:03:52Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 12,
-          "title": "Add catalog profiles for new candidate controllers",
-          "url": "https://github.com/guillain/DJ-MIDI-Studio/issues/12",
-          "kind": "help wanted",
-          "createdAt": "2026-08-18T14:22:40Z",
-          "comments": 6
-        },
-        {
-          "number": 11,
-          "title": "Field-verify delivered FLX4, FLX10, REV1, Numark, and Hercules profiles",
-          "url": "https://github.com/guillain/DJ-MIDI-Studio/issues/11",
-          "kind": "help wanted",
-          "createdAt": "2026-08-18T14:22:38Z",
-          "comments": 6
         }
       ]
     }

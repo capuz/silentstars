@@ -14,15 +14,15 @@ forks: 2
 openIssues: 3
 closedIssues: 0
 watchers: 0
-contributors: 1
+contributors: 2
 recentReleases: 0
 createdAt: "2026-10-31T13:21:57Z"
-lastCommitAt: "2026-12-27T12:46:02Z"
+lastCommitAt: "2026-12-28T15:29:51Z"
 status: "newborn"
 tags: ["solo_builder", "needs_contributors", "hidden_gem"]
-healthScore: 68
-undervaluedScore: 49
-maintainers: ["RishabhPande"]
+healthScore: 71
+undervaluedScore: 55
+maintainers: ["RishabhPande", "NipunaRanasinghe"]
 openGraphImageUrl: "https://opengraph.githubassets.com/15fa003cf35df08e4c61a561e1caca5f27dede5c962921bcecce3c1e3f8a02d4/RishabhPande/memory-poison-lab"
 postedAt: "2026-11-07T22:58:48.052Z"
 ---

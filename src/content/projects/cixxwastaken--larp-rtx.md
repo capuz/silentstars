@@ -9,7 +9,7 @@ language: "HLSL"
 languages: ["HLSL", "Rust"]
 languagePcts: [73, 25]
 stars: 17
-forks: 0
+forks: 1
 openIssues: 0
 closedIssues: 0
 watchers: 0
@@ -21,7 +21,7 @@ lastReleaseAt: "2026-12-21T20:47:43Z"
 status: "newborn"
 tags: ["hidden_gem", "release_machine"]
 healthScore: 77
-undervaluedScore: 49
+undervaluedScore: 50
 maintainers: ["cixxwastaken", "vanya890", "Yahiake"]
 openGraphImageUrl: "https://opengraph.githubassets.com/161afe0d4942c528d7274aec472d6d91ca4cde3f31dc1c80d6dad576c6378b95/cixxwastaken/larp-rtx"
 discussionCount: 5

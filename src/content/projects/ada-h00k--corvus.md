@@ -6,7 +6,7 @@ readmeQualityOk: true
 url: "https://github.com/ada-h00k/Corvus"
 language: "C++"
 languages: ["C++"]
-languagePcts: [77]
+languagePcts: [78]
 stars: 7
 forks: 3
 openIssues: 0
@@ -15,11 +15,11 @@ watchers: 1
 contributors: 5
 recentReleases: 10
 createdAt: "2026-10-10T13:26:39Z"
-lastCommitAt: "2026-12-28T14:32:59Z"
+lastCommitAt: "2026-12-28T15:03:54Z"
 lastReleaseAt: "2026-10-11T17:00:59Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 99
+healthScore: 100
 undervaluedScore: 67
 maintainers: ["ada-h00k", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/c77f661047d03927cbe46f43a707352b9039ac38f5206f4ec60291b515990ee0/ada-h00k/Corvus"

@@ -20,7 +20,7 @@ lastCommitAt: "2026-12-28T06:45:30Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 94
-undervaluedScore: 78
+undervaluedScore: 79
 maintainers: ["claude"]
 openGraphImageUrl: "https://opengraph.githubassets.com/eb1e1c339340cf86d8f2aa23fb0576aad10938416ec5673139e5c89e06826a68/Nikaia-Foundation/Nikaia"
 postedAt: "2026-12-19T09:45:10.458Z"

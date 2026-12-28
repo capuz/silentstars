@@ -7,12 +7,12 @@ url: "https://github.com/2AMLogic/klayout-tools"
 homepage: "https://klayout-tools.org"
 language: "Python"
 languages: ["Python"]
-languagePcts: [79]
+languagePcts: [80]
 topics: ["asap7", "eda", "gf180mcu", "ic-design", "klayout", "open-silicon", "sg13g2", "sky130"]
 stars: 6
 forks: 3
-openIssues: 113
-closedIssues: 5740
+openIssues: 118
+closedIssues: 5741
 watchers: 0
 contributors: 3
 recentReleases: 7

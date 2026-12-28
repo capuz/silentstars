@@ -9,7 +9,7 @@ url: "https://github.com/gqy20/TrumanWorld"
 homepage: "https://home.gqy20.top/projects/trumanworld/"
 language: "Python"
 languages: ["Python"]
-languagePcts: [68]
+languagePcts: [67]
 topics: ["agent", "ai", "claude", "fastapi", "generative-agents", "llm", "multi-agent-system", "nextjs", "python", "simulation"]
 stars: 18
 forks: 2
@@ -22,7 +22,7 @@ createdAt: "2026-03-07T09:33:56Z"
 lastCommitAt: "2026-12-28T13:56:13Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 93
+healthScore: 90
 undervaluedScore: 56
 maintainers: ["gqy20"]
 openGraphImageUrl: "https://opengraph.githubassets.com/f43402f8f2ad84fdb568a54e771db8d9379ec9f77a4ba792f166d2f9de706a57/gqy20/TrumanWorld"
