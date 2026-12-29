@@ -7,7 +7,7 @@ url: "https://github.com/NodeSpaceAI/nodespace-core"
 homepage: "https://nodespace.ai"
 language: "Rust"
 languages: ["Rust", "TypeScript"]
-languagePcts: [67, 28]
+languagePcts: [68, 28]
 topics: ["ai-coding", "claude-code", "codex", "cursor", "developer-tools", "gemini", "knowledge-graph", "knowledge-management", "local-first", "mcp"]
 stars: 7
 forks: 1
@@ -17,7 +17,7 @@ watchers: 0
 contributors: 3
 recentReleases: 0
 createdAt: "2025-08-04T14:46:49Z"
-lastCommitAt: "2026-12-29T14:13:01Z"
+lastCommitAt: "2026-12-29T14:57:49Z"
 lastReleaseAt: "2026-08-24T12:46:29Z"
 status: "thriving"
 tags: ["hidden_gem"]

@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-27T12:11:52Z"
 lastReleaseAt: "2026-10-31T15:03:30Z"
 status: "thriving"
 tags: ["hidden_gem", "release_machine"]
-healthScore: 88
+healthScore: 87
 undervaluedScore: 55
 maintainers: ["seifip"]
 openGraphImageUrl: "https://opengraph.githubassets.com/d8d8e54c1f752fdf09fe6597e0af8cb3b01056ec9e7c7ebfce71344da41b670d/72-Hands/kilobat-cli"

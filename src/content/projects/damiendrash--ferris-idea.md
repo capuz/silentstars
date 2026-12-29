@@ -7,12 +7,12 @@ url: "https://github.com/DamienDrash/ferris-idea"
 homepage: "https://damiendrash.github.io/ferris-idea/"
 language: "Rust"
 languages: ["Rust"]
-languagePcts: [96]
+languagePcts: [95]
 topics: ["ai-agents", "code-editor", "developer-tools", "ide", "mcp", "rust", "sql", "llm", "open-source", "ai-coding"]
 stars: 137
 forks: 8
-openIssues: 2
-closedIssues: 4
+openIssues: 1
+closedIssues: 5
 watchers: 1
 contributors: 4
 recentReleases: 10
@@ -21,8 +21,8 @@ lastCommitAt: "2026-12-29T14:05:54Z"
 lastReleaseAt: "2026-12-22T09:08:43Z"
 status: "thriving"
 tags: ["solo_builder", "funded", "release_machine"]
-healthScore: 90
-undervaluedScore: 29
+healthScore: 93
+undervaluedScore: 31
 maintainers: ["DamienDrash"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1460394874/e23282c7-6403-44f6-9571-d425a85245ed"
 fundingLinks: ["GITHUB:https://github.com/DamienDrash"]

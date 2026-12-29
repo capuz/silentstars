@@ -9,7 +9,7 @@ url: "https://github.com/NikiTea/vpn-builder"
 homepage: "https://nikitea.github.io/vpn-builder/"
 language: "TypeScript"
 languages: ["TypeScript", "JavaScript"]
-languagePcts: [70, 25]
+languagePcts: [70, 26]
 topics: ["bpb-worker-panel", "cloudflare", "cloudflare-pages", "electron", "gcore", "linux", "macos", "proxy", "sing-box", "socks5"]
 stars: 3
 forks: 0

@@ -7,7 +7,7 @@ url: "https://github.com/ginsys/shelly-manager"
 homepage: "https://ginsys.github.io/shelly-manager/"
 language: "Go"
 languages: ["Go"]
-languagePcts: [74]
+languagePcts: [75]
 topics: ["home-automation", "iot", "iot-device", "iot-platform", "managed", "management", "management-system", "self-hosted", "self-service", "shelly"]
 stars: 8
 forks: 4

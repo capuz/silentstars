@@ -20,7 +20,7 @@ lastCommitAt: "2026-12-28T17:16:33Z"
 lastReleaseAt: "2026-12-28T21:16:53Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 95
+healthScore: 94
 undervaluedScore: 41
 maintainers: ["thalin6502"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1466563576/02dcf59e-1828-4dcf-a51f-0b4ebef64e50"

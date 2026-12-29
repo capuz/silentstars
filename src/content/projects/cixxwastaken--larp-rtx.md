@@ -16,7 +16,7 @@ watchers: 0
 contributors: 269
 recentReleases: 10
 createdAt: "2026-12-11T10:00:50Z"
-lastCommitAt: "2026-12-28T18:53:42Z"
+lastCommitAt: "2026-12-29T14:31:32Z"
 lastReleaseAt: "2026-12-21T20:47:43Z"
 status: "newborn"
 tags: ["hidden_gem", "release_machine"]
@@ -31,7 +31,7 @@ postedAt: "2026-12-16T01:15:25.487Z"
 
 # LarpRTX
 
-**[⬇ Download](https://github.com/cixxwastaken/larp-rtx/releases/latest)** · **[💬 Community on Fluxer](https://fluxer.gg/pyn9buDF)** · **[🐞 Report a problem](https://github.com/cixxwastaken/larp-rtx/issues)**
+**[⬇ Download](https://github.com/cixxwastaken/larp-rtx/releases/latest)** · **[💬 Community on Fluxer](https://fluxer.gg/at8ZSuGC)** · **[🐞 Report a problem](https://github.com/cixxwastaken/larp-rtx/issues)**
 
 > **Caution**
 >

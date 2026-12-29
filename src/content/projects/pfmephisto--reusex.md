@@ -15,14 +15,14 @@ openIssues: 0
 closedIssues: 381
 watchers: 0
 contributors: 3
-recentReleases: 2
+recentReleases: 1
 createdAt: "2023-10-20T12:24:17Z"
 lastCommitAt: "2026-10-13T12:28:46Z"
 lastReleaseAt: "2026-11-16T14:00:59Z"
 status: "quiet"
 tags: ["solo_builder"]
 healthScore: 70
-undervaluedScore: 81
+undervaluedScore: 78
 maintainers: ["pfmephisto"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/707678990/a747bd6b-c265-419f-a7a6-e5f0f22fa2b4"
 discussionCount: 2
