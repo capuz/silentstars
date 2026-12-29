@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-29T22:57:01.239Z",
+  "collectedAt": "2026-12-29T23:05:40.801Z",
   "projects": [
     {
       "repo": "sTUNTOW/openhalal",
@@ -108,58 +108,6 @@
       ]
     },
     {
-      "repo": "simantic-dev/esp-open-radio",
-      "slug": "simantic-dev--esp-open-radio",
-      "lastCommitAt": "2026-12-29T17:48:55Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true
-      },
-      "goodFirstIssueCount": 8,
-      "issues": [
-        {
-          "number": 175,
-          "title": "Wi-Fi: a repeated frame is sometimes delivered twice",
-          "url": "https://github.com/simantic-dev/esp-open-radio/issues/175",
-          "kind": "good first issue",
-          "createdAt": "2026-12-29T22:40:59Z",
-          "comments": 0
-        },
-        {
-          "number": 139,
-          "title": "Run it on a second board or another silicon revision",
-          "url": "https://github.com/simantic-dev/esp-open-radio/issues/139",
-          "kind": "good first issue",
-          "createdAt": "2026-12-28T18:18:44Z",
-          "comments": 0
-        },
-        {
-          "number": 138,
-          "title": "Try it with Android, Linux and Windows",
-          "url": "https://github.com/simantic-dev/esp-open-radio/issues/138",
-          "kind": "good first issue",
-          "createdAt": "2026-12-28T18:18:42Z",
-          "comments": 0
-        },
-        {
-          "number": 68,
-          "title": "Open Wi-Fi (tracker)",
-          "url": "https://github.com/simantic-dev/esp-open-radio/issues/68",
-          "kind": "help wanted",
-          "createdAt": "2026-12-14T23:11:51Z",
-          "comments": 3
-        },
-        {
-          "number": 161,
-          "title": "S3 and C3 Wi-Fi: first frame in and out through our own registers",
-          "url": "https://github.com/simantic-dev/esp-open-radio/issues/161",
-          "kind": "help wanted",
-          "createdAt": "2026-12-29T04:28:40Z",
-          "comments": 1
-        }
-      ]
-    },
-    {
       "repo": "benelabs/crucible",
       "slug": "benelabs--crucible",
       "lastCommitAt": "2026-12-27T17:56:58Z",
@@ -216,42 +164,6 @@
       ]
     },
     {
-      "repo": "CambrianTech/continuum",
-      "slug": "cambriantech--continuum",
-      "lastCommitAt": "2026-12-29T21:50:36Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true
-      },
-      "goodFirstIssueCount": 2,
-      "issues": [
-        {
-          "number": 954,
-          "title": "Pre-commit hook does not auto-install on fresh clones (contributors silently skip the gate)",
-          "url": "https://github.com/CambrianTech/continuum/issues/954",
-          "kind": "good first issue",
-          "createdAt": "2026-04-23T22:10:14Z",
-          "comments": 0
-        },
-        {
-          "number": 956,
-          "title": "install.sh: HTTP_PORT/WS_PORT/CONTINUUM_DATA hardcoded — blocks multi-Carl-on-one-host (testing)",
-          "url": "https://github.com/CambrianTech/continuum/issues/956",
-          "kind": "good first issue",
-          "createdAt": "2026-04-23T22:10:52Z",
-          "comments": 0
-        },
-        {
-          "number": 896,
-          "title": "Open invitation: ModelBackend adapters we'd welcome (MLX, vLLM, ort-LLM, custom)",
-          "url": "https://github.com/CambrianTech/continuum/issues/896",
-          "kind": "help wanted",
-          "createdAt": "2026-04-15T22:53:53Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "Human-Cognome-Project/human-cognome-project",
       "slug": "human-cognome-project--human-cognome-project",
       "lastCommitAt": "2026-12-23T12:00:13Z",
@@ -275,6 +187,42 @@
           "url": "https://github.com/Human-Cognome-Project/human-cognome-project/issues/59",
           "kind": "good first issue",
           "createdAt": "2026-08-30T19:17:03Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "tangebricks/tangebricks",
+      "slug": "tangebricks--tangebricks",
+      "lastCommitAt": "2026-12-29T22:52:43Z",
+      "signals": {
+        "outsidePRsMerged": 30,
+        "outsidePRsCapped": true
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 220,
+          "title": "Move proof artifacts out of the repository root",
+          "url": "https://github.com/tangebricks/tangebricks/issues/220",
+          "kind": "good first issue",
+          "createdAt": "2026-12-10T04:55:18Z",
+          "comments": 0
+        },
+        {
+          "number": 174,
+          "title": "Typed client for built apps and an optional starter UI",
+          "url": "https://github.com/tangebricks/tangebricks/issues/174",
+          "kind": "help wanted",
+          "createdAt": "2026-12-08T09:58:40Z",
+          "comments": 0
+        },
+        {
+          "number": 173,
+          "title": "Billing: recurring subscriptions, customer portal, failed-payment handling and plan gates",
+          "url": "https://github.com/tangebricks/tangebricks/issues/173",
+          "kind": "help wanted",
+          "createdAt": "2026-12-08T09:58:38Z",
           "comments": 0
         }
       ]
@@ -333,35 +281,6 @@
           "kind": "good first issue",
           "createdAt": "2026-08-06T08:31:01Z",
           "comments": 1
-        }
-      ]
-    },
-    {
-      "repo": "brunnojob/stackatlas",
-      "slug": "brunnojob--stackatlas",
-      "lastCommitAt": "2026-12-29T22:54:47Z",
-      "signals": {
-        "outsidePRsMerged": 26,
-        "outsidePRsCapped": false,
-        "approxKloc": 14
-      },
-      "goodFirstIssueCount": 6,
-      "issues": [
-        {
-          "number": 92,
-          "title": "feat(queue): add quick 'Last Stopped / Next Step' Markdown handoff snippet per card",
-          "url": "https://github.com/brunnojob/stackatlas/issues/92",
-          "kind": "good first issue",
-          "createdAt": "2026-12-28T00:29:55Z",
-          "comments": 2
-        },
-        {
-          "number": 71,
-          "title": "feat(import): drag-and-drop docker-compose.yml to auto-generate the topology map",
-          "url": "https://github.com/brunnojob/stackatlas/issues/71",
-          "kind": "good first issue",
-          "createdAt": "2026-12-27T14:59:50Z",
-          "comments": 0
         }
       ]
     },
@@ -442,58 +361,6 @@
           "kind": "help wanted",
           "createdAt": "2026-12-26T06:06:39Z",
           "comments": 3
-        }
-      ]
-    },
-    {
-      "repo": "Ruchin-Audichya/velo",
-      "slug": "ruchin-audichya--velo",
-      "lastCommitAt": "2026-12-29T22:53:43Z",
-      "signals": {
-        "outsidePRsMerged": 19,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 8,
-      "issues": [
-        {
-          "number": 157,
-          "title": "A page that shows every keyboard shortcut",
-          "url": "https://github.com/Ruchin-Audichya/velo/issues/157",
-          "kind": "good first issue",
-          "createdAt": "2026-12-29T22:46:03Z",
-          "comments": 0
-        },
-        {
-          "number": 156,
-          "title": "A Favourites filter above the chat list",
-          "url": "https://github.com/Ruchin-Audichya/velo/issues/156",
-          "kind": "good first issue",
-          "createdAt": "2026-12-29T22:46:00Z",
-          "comments": 0
-        },
-        {
-          "number": 155,
-          "title": "Export a chat to a text file",
-          "url": "https://github.com/Ruchin-Audichya/velo/issues/155",
-          "kind": "good first issue",
-          "createdAt": "2026-12-29T22:45:57Z",
-          "comments": 0
-        },
-        {
-          "number": 154,
-          "title": "Change your name and about text in Velo",
-          "url": "https://github.com/Ruchin-Audichya/velo/issues/154",
-          "kind": "good first issue",
-          "createdAt": "2026-12-29T22:45:55Z",
-          "comments": 0
-        },
-        {
-          "number": 153,
-          "title": "Post a text status from the window",
-          "url": "https://github.com/Ruchin-Audichya/velo/issues/153",
-          "kind": "good first issue",
-          "createdAt": "2026-12-29T22:45:52Z",
-          "comments": 0
         }
       ]
     },
@@ -1113,42 +980,6 @@
       ]
     },
     {
-      "repo": "fuseraft/fuseraft-cli",
-      "slug": "fuseraft--fuseraft-cli",
-      "lastCommitAt": "2026-12-29T22:50:16Z",
-      "signals": {
-        "outsidePRsMerged": 1,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 4,
-      "issues": [
-        {
-          "number": 116,
-          "title": "Add unit tests for SessionContextPlugin",
-          "url": "https://github.com/fuseraft/fuseraft-cli/issues/116",
-          "kind": "good first issue",
-          "createdAt": "2026-09-15T02:55:16Z",
-          "comments": 0
-        },
-        {
-          "number": 115,
-          "title": "Add unit tests for ObjectivePlugin",
-          "url": "https://github.com/fuseraft/fuseraft-cli/issues/115",
-          "kind": "good first issue",
-          "createdAt": "2026-09-15T02:55:11Z",
-          "comments": 0
-        },
-        {
-          "number": 114,
-          "title": "Add unit tests for ScratchpadPlugin",
-          "url": "https://github.com/fuseraft/fuseraft-cli/issues/114",
-          "kind": "good first issue",
-          "createdAt": "2026-09-15T02:55:07Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "RishabhPande/memory-poison-lab",
       "slug": "rishabhpande--memory-poison-lab",
       "lastCommitAt": "2026-12-28T15:29:51Z",
@@ -1255,50 +1086,6 @@
           "url": "https://github.com/Berserk-hub150/CircuitCraft/issues/18",
           "kind": "good first issue",
           "createdAt": "2026-12-27T14:45:06Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "ChrisVip001/Jeeves",
-      "slug": "chrisvip001--jeeves",
-      "lastCommitAt": "2026-12-29T21:47:39Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 4,
-      "issues": [
-        {
-          "number": 4,
-          "title": "Add a replay eval case for a new failure mode",
-          "url": "https://github.com/ChrisVip001/Jeeves/issues/4",
-          "kind": "good first issue",
-          "createdAt": "2026-11-12T15:26:07Z",
-          "comments": 1
-        },
-        {
-          "number": 5,
-          "title": "Screenshots and a 10-second terminal demo",
-          "url": "https://github.com/ChrisVip001/Jeeves/issues/5",
-          "kind": "good first issue",
-          "createdAt": "2026-11-12T15:26:08Z",
-          "comments": 1
-        },
-        {
-          "number": 2,
-          "title": "Windows writable-boundary support",
-          "url": "https://github.com/ChrisVip001/Jeeves/issues/2",
-          "kind": "good first issue",
-          "createdAt": "2026-11-12T15:26:05Z",
-          "comments": 0
-        },
-        {
-          "number": 1,
-          "title": "Connect the Discord gateway to a real Discord bot",
-          "url": "https://github.com/ChrisVip001/Jeeves/issues/1",
-          "kind": "good first issue",
-          "createdAt": "2026-11-12T15:26:04Z",
           "comments": 0
         }
       ]
@@ -1470,9 +1257,9 @@
       ]
     },
     {
-      "repo": "Hexagon/hemulator",
-      "slug": "hexagon--hemulator",
-      "lastCommitAt": "2026-12-29T22:49:26Z",
+      "repo": "ambicuity/New-Grad-Jobs",
+      "slug": "ambicuity--new-grad-jobs",
+      "lastCommitAt": "2026-12-29T23:04:04Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
@@ -1480,44 +1267,44 @@
       "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 1090,
-          "title": "Atari 7800: remaining differences from the MiSTer core",
-          "url": "https://github.com/Hexagon/hemulator/issues/1090",
+          "number": 476,
+          "title": "[Feature]: Complete the guides library — non-tech roles and thin sections",
+          "url": "https://github.com/ambicuity/New-Grad-Jobs/issues/476",
           "kind": "help wanted",
-          "createdAt": "2026-12-26T17:26:07Z",
-          "comments": 0
-        },
-        {
-          "number": 1093,
-          "title": "PC Engine: check the time of the raster and sprite table interrupts",
-          "url": "https://github.com/Hexagon/hemulator/issues/1093",
-          "kind": "help wanted",
-          "createdAt": "2026-12-26T17:28:48Z",
-          "comments": 0
-        },
-        {
-          "number": 1125,
-          "title": "Export a project as one file and import it again (.hemupack)",
-          "url": "https://github.com/Hexagon/hemulator/issues/1125",
-          "kind": "help wanted",
-          "createdAt": "2026-12-26T22:48:36Z",
-          "comments": 0
-        },
-        {
-          "number": 1095,
-          "title": "Volume: measure PC Engine, PC and Nintendo DS, and raise Game Boy Advance",
-          "url": "https://github.com/Hexagon/hemulator/issues/1095",
-          "kind": "help wanted",
-          "createdAt": "2026-12-26T17:28:49Z",
+          "createdAt": "2026-11-24T18:24:33Z",
           "comments": 1
         },
         {
-          "number": 1155,
-          "title": "Network for guests: bridge to the local network",
-          "url": "https://github.com/Hexagon/hemulator/issues/1155",
+          "number": 113,
+          "title": "[Beginner]: feat(frontend): replace <select> dropdowns with chip buttons for Country/State filters to match Category/Tier UX",
+          "url": "https://github.com/ambicuity/New-Grad-Jobs/issues/113",
           "kind": "help wanted",
-          "createdAt": "2026-12-26T23:51:19Z",
-          "comments": 0
+          "createdAt": "2026-03-06T17:00:46Z",
+          "comments": 1
+        },
+        {
+          "number": 246,
+          "title": "[Feature]: add backend/frontend location taxonomy contract checks to prevent filter drift",
+          "url": "https://github.com/ambicuity/New-Grad-Jobs/issues/246",
+          "kind": "help wanted",
+          "createdAt": "2026-04-08T15:03:55Z",
+          "comments": 1
+        },
+        {
+          "number": 188,
+          "title": "[Advanced]: make fetch orchestration adapt to live source health instead of static worker counts",
+          "url": "https://github.com/ambicuity/New-Grad-Jobs/issues/188",
+          "kind": "help wanted",
+          "createdAt": "2026-03-14T15:36:33Z",
+          "comments": 2
+        },
+        {
+          "number": 185,
+          "title": "[Intermediate]: summarize HTTP failure classes by source in generated health output",
+          "url": "https://github.com/ambicuity/New-Grad-Jobs/issues/185",
+          "kind": "help wanted",
+          "createdAt": "2026-03-14T15:36:30Z",
+          "comments": 1
         }
       ]
     },
@@ -1546,47 +1333,6 @@
           "url": "https://github.com/DamienDrash/404me/issues/1",
           "kind": "help wanted",
           "createdAt": "2026-11-30T17:56:26Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "MikMik1011/menzomat",
-      "slug": "mikmik1011--menzomat",
-      "lastCommitAt": "2026-12-29T22:48:46Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false,
-        "approxKloc": 15
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 1,
-          "title": "Enumerate the faculty and school ids",
-          "url": "https://github.com/MikMik1011/menzomat/issues/1",
-          "kind": "help wanted",
-          "createdAt": "2026-10-29T22:38:21Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "NoaCG/NoaCG-Studio",
-      "slug": "noacg--noacg-studio",
-      "lastCommitAt": "2026-12-29T22:33:00Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 4220,
-          "title": "Testers wanted: does NoaCG work with your mixer through Companion?",
-          "url": "https://github.com/NoaCG/NoaCG-Studio/issues/4220",
-          "kind": "help wanted",
-          "createdAt": "2026-12-24T11:34:53Z",
           "comments": 0
         }
       ]

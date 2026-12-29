@@ -11,8 +11,8 @@ languagePcts: [55]
 topics: ["cm1", "cmsystem", "content-creation", "content-generation", "content-management", "content-management-system", "content-marketing", "content-platform", "percussion", "percussioncms"]
 stars: 11
 forks: 2
-openIssues: 50
-closedIssues: 4248
+openIssues: 44
+closedIssues: 4254
 watchers: 0
 contributors: 16
 recentReleases: 1
