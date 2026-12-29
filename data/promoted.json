@@ -290,5 +290,9 @@
   {
     "repo": "shipkeepdev/shipkeep",
     "until": "2027-01-28"
+  },
+  {
+    "repo": "defai-digital/ax-engine-sglang",
+    "until": "2027-01-28"
   }
 ]

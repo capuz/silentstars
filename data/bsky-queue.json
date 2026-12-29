@@ -68,5 +68,12 @@
     "submitter": "samuelmbabhazi",
     "since": "2026-12-29",
     "ackCommentId": 8184775422
+  },
+  {
+    "repo": "defai-digital/ax-engine-sglang",
+    "issue": 162,
+    "submitter": "Pzalms",
+    "since": "2026-12-29",
+    "ackCommentId": 8187454584
   }
 ]
