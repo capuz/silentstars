@@ -274,5 +274,9 @@
   {
     "repo": "QuoteMem/QuoteMem",
     "until": "2027-01-27"
+  },
+  {
+    "repo": "kuma0128/az2aws",
+    "until": "2027-01-28"
   }
 ]

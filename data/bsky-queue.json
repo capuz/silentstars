@@ -40,5 +40,12 @@
     "submitter": "edsml-jz2321",
     "since": "2026-12-28",
     "ackCommentId": 8156535292
+  },
+  {
+    "repo": "kuma0128/az2aws",
+    "issue": 245,
+    "submitter": "kuma0128",
+    "since": "2026-12-29",
+    "ackCommentId": 8175659190
   }
 ]
