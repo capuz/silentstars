@@ -354,5 +354,9 @@
   {
     "repo": "MasihMoafi/rustidian",
     "until": "2027-01-28"
+  },
+  {
+    "repo": "its-zain-dev/TermuxFileManager",
+    "until": "2027-01-28"
   }
 ]
