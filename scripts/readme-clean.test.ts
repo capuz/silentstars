@@ -97,3 +97,9 @@ test('clipReadme drops a half-written table row instead of breaking the table', 
   assert.ok(lines.every(l => l.startsWith('|') && l.endsWith('|')), out);
   assert.ok(!out.endsWith('…'));
 });
+
+test('stripReadmeNoise strips a markdown image whose alt text has brackets (94soon/agent-guard)', () => {
+  const md = 'Intro\n\n![Agent Guard: `cat .env` prints the key as [REDACTED] (shell integration)](docs/demo.gif)\n\nMore';
+  assert.equal(stripReadmeNoise(md), 'Intro\n\nMore');
+  assert.equal(stripReadmeNoise('a ![x [y] z][ref] b'), 'a  b');
+});

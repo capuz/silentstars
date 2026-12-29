@@ -6,12 +6,14 @@
 
 /** Rewrite relative markdown links to point at the source repo on GitHub instead of
  *  this site's domain (README links to docs/other files 404 otherwise). */
+import { BRACKETED } from './readme-clean.ts';
+
 export function rewriteRelativeLinks(markdown: string, repoUrl: string): string {
   return markdown.replace(
-    /\[([^\]]+)\]\((?!https?:\/\/|mailto:|tel:|#)([^)\s]+)(\s+"[^"]*")?\)/g,
+    new RegExp(String.raw`(${BRACKETED})\((?!https?:\/\/|mailto:|tel:|#)([^)\s]+)(\s+"[^"]*")?\)`, 'g'),
     (_match, text, path, title = '') => {
       const cleanPath = path.replace(/^\.?\//, '');
-      return `[${text}](${repoUrl}/blob/HEAD/${cleanPath}${title})`;
+      return `${text}(${repoUrl}/blob/HEAD/${cleanPath}${title})`;
     }
   );
 }
