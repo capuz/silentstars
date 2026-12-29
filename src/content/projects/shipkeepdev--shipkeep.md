@@ -10,7 +10,7 @@ languages: ["TypeScript", "Go"]
 languagePcts: [73, 20]
 topics: ["angular", "deployment", "devops", "docker", "golang", "nestjs", "paas", "self-hosted", "wireguard", "caddy"]
 stars: 12
-forks: 18
+forks: 19
 openIssues: 96
 closedIssues: 187
 watchers: 2

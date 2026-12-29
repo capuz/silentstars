@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-29T08:20:01Z"
 lastReleaseAt: "2026-06-24T19:23:03Z"
 status: "thriving"
 tags: ["needs_contributors"]
-healthScore: 98
+healthScore: 97
 undervaluedScore: 34
 maintainers: ["rajudandigam", "github-actions[bot]", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/c7bc4912df23b8638d81a8d83438e70474ceffe87d9169e2023e136896deb0f8/rajudandigam/agent-inspect"

@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-28T10:01:06Z"
 lastReleaseAt: "2026-12-14T08:45:04Z"
 status: "thriving"
 tags: ["hidden_gem", "release_machine"]
-healthScore: 86
+healthScore: 84
 undervaluedScore: 71
 maintainers: ["PhanHoangQuocTu", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/087c56781948d9bb94560e58323b86d670a74c3e339164f4d50dd7412d505e69/PhanHoangQuocTu/precisekit"

@@ -1,6 +1,58 @@
 {
-  "collectedAt": "2026-12-29T13:55:46.787Z",
+  "collectedAt": "2026-12-29T14:42:40.136Z",
   "projects": [
+    {
+      "repo": "stella/stella",
+      "slug": "stella--stella",
+      "lastCommitAt": "2026-12-29T12:43:57Z",
+      "signals": {
+        "outsidePRsMerged": 30,
+        "outsidePRsCapped": true
+      },
+      "goodFirstIssueCount": 28,
+      "issues": [
+        {
+          "number": 13210,
+          "title": "Show company status in plain words for more registers",
+          "url": "https://github.com/stella/stella/issues/13210",
+          "kind": "good first issue",
+          "createdAt": "2026-12-28T08:06:34Z",
+          "comments": 2
+        },
+        {
+          "number": 12844,
+          "title": "Keep the macOS disk image builder and its hashed requirements up to date",
+          "url": "https://github.com/stella/stella/issues/12844",
+          "kind": "good first issue",
+          "createdAt": "2026-12-26T13:58:54Z",
+          "comments": 0
+        },
+        {
+          "number": 10077,
+          "title": "feat: public registries: Sweden",
+          "url": "https://github.com/stella/stella/issues/10077",
+          "kind": "good first issue",
+          "createdAt": "2026-12-02T12:45:09Z",
+          "comments": 0
+        },
+        {
+          "number": 10076,
+          "title": "feat: public registries: Spain",
+          "url": "https://github.com/stella/stella/issues/10076",
+          "kind": "good first issue",
+          "createdAt": "2026-12-02T12:44:56Z",
+          "comments": 0
+        },
+        {
+          "number": 10075,
+          "title": "feat: public registries: Slovenia",
+          "url": "https://github.com/stella/stella/issues/10075",
+          "kind": "good first issue",
+          "createdAt": "2026-12-02T12:44:42Z",
+          "comments": 0
+        }
+      ]
+    },
     {
       "repo": "sTUNTOW/openhalal",
       "slug": "stuntow--openhalal",
@@ -108,54 +160,54 @@
       ]
     },
     {
-      "repo": "stoa-platform/stoa",
-      "slug": "stoa-platform--stoa",
-      "lastCommitAt": "2026-12-29T13:19:40Z",
+      "repo": "phase-1ne/mojave-ci",
+      "slug": "phase-1ne--mojave-ci",
+      "lastCommitAt": "2026-12-29T14:34:06Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true
       },
-      "goodFirstIssueCount": 7,
+      "goodFirstIssueCount": 4,
       "issues": [
         {
-          "number": 2,
-          "title": "[Docs] Fix typos and improve clarity in Getting Started guide",
-          "url": "https://github.com/stoa-platform/stoa/issues/2",
+          "number": 161,
+          "title": "Is the mist in the Abandoned Shack as thick in the original?",
+          "url": "https://github.com/phase-1ne/mojave-ci/issues/161",
           "kind": "good first issue",
-          "createdAt": "2026-01-21T17:33:07Z",
-          "comments": 1
+          "createdAt": "2026-12-29T09:26:54Z",
+          "comments": 0
         },
         {
-          "number": 4,
-          "title": "[DX] Improve error message when Keycloak is unavailable",
-          "url": "https://github.com/stoa-platform/stoa/issues/4",
+          "number": 148,
+          "title": "Does the body take on the face's color when you close the face menu?",
+          "url": "https://github.com/phase-1ne/mojave-ci/issues/148",
           "kind": "good first issue",
-          "createdAt": "2026-01-21T17:33:34Z",
-          "comments": 1
+          "createdAt": "2026-12-28T22:27:12Z",
+          "comments": 0
         },
         {
-          "number": 522,
-          "title": "[a11y] Add aria-labels to Console navigation links",
-          "url": "https://github.com/stoa-platform/stoa/issues/522",
-          "kind": "good first issue",
-          "createdAt": "2026-02-15T17:20:04Z",
-          "comments": 1
+          "number": 135,
+          "title": "Read the frame model: the order of steps in one frame",
+          "url": "https://github.com/phase-1ne/mojave-ci/issues/135",
+          "kind": "help wanted",
+          "createdAt": "2026-12-28T19:27:21Z",
+          "comments": 8
         },
         {
-          "number": 524,
-          "title": "[UI] Add loading skeleton to Portal API catalog",
-          "url": "https://github.com/stoa-platform/stoa/issues/524",
-          "kind": "good first issue",
-          "createdAt": "2026-02-15T17:20:07Z",
-          "comments": 1
+          "number": 139,
+          "title": "Read the tools that check our own code",
+          "url": "https://github.com/phase-1ne/mojave-ci/issues/139",
+          "kind": "help wanted",
+          "createdAt": "2026-12-28T19:49:00Z",
+          "comments": 8
         },
         {
-          "number": 1296,
-          "title": "docs(api): add docstrings to template gateway adapter mappers",
-          "url": "https://github.com/stoa-platform/stoa/issues/1296",
-          "kind": "good first issue",
-          "createdAt": "2026-03-01T18:16:12Z",
-          "comments": 1
+          "number": 138,
+          "title": "Read the sound resampler and the distortion effect",
+          "url": "https://github.com/phase-1ne/mojave-ci/issues/138",
+          "kind": "help wanted",
+          "createdAt": "2026-12-28T19:47:06Z",
+          "comments": 4
         }
       ]
     },
@@ -196,6 +248,34 @@
       ]
     },
     {
+      "repo": "devantler-tech/ksail",
+      "slug": "devantler-tech--ksail",
+      "lastCommitAt": "2026-12-29T14:30:12Z",
+      "signals": {
+        "outsidePRsMerged": 30,
+        "outsidePRsCapped": true
+      },
+      "goodFirstIssueCount": 3,
+      "issues": [
+        {
+          "number": 9178,
+          "title": "Tell the user when --kyverno-policies evaluates no policy",
+          "url": "https://github.com/devantler-tech/ksail/issues/9178",
+          "kind": "good first issue",
+          "createdAt": "2026-12-25T10:29:23Z",
+          "comments": 3
+        },
+        {
+          "number": 8386,
+          "title": "Give field-specific Talos 1.14 migration guidance for kubelet patches",
+          "url": "https://github.com/devantler-tech/ksail/issues/8386",
+          "kind": "good first issue",
+          "createdAt": "2026-11-14T06:44:08Z",
+          "comments": 5
+        }
+      ]
+    },
+    {
       "repo": "agentrail-co/software-factory",
       "slug": "agentrail-co--software-factory",
       "lastCommitAt": "2026-12-29T05:50:19Z",
@@ -212,27 +292,6 @@
           "kind": "help wanted",
           "createdAt": "2026-12-14T02:06:46Z",
           "comments": 7
-        }
-      ]
-    },
-    {
-      "repo": "cloudfoundry/prometheus-boshrelease",
-      "slug": "cloudfoundry--prometheus-boshrelease",
-      "lastCommitAt": "2026-12-29T13:51:51Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true,
-        "approxKloc": 6
-      },
-      "goodFirstIssueCount": 3,
-      "issues": [
-        {
-          "number": 606,
-          "title": "Move Bosh Release jobs to use bpm",
-          "url": "https://github.com/cloudfoundry/prometheus-boshrelease/issues/606",
-          "kind": "good first issue",
-          "createdAt": "2026-08-20T12:25:04Z",
-          "comments": 0
         }
       ]
     },
@@ -261,42 +320,6 @@
           "kind": "good first issue",
           "createdAt": "2026-08-30T19:17:03Z",
           "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "conciv-dev/conciv",
-      "slug": "conciv-dev--conciv",
-      "lastCommitAt": "2026-12-29T13:21:17Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 224,
-          "title": "CLI: snippets — a working script becomes reusable tooling",
-          "url": "https://github.com/conciv-dev/conciv/issues/224",
-          "kind": "help wanted",
-          "createdAt": "2026-08-04T09:15:44Z",
-          "comments": 3
-        },
-        {
-          "number": 448,
-          "title": "replay 1/3: page anchor fields on element captures (viewport + scroll)",
-          "url": "https://github.com/conciv-dev/conciv/issues/448",
-          "kind": "help wanted",
-          "createdAt": "2026-08-12T19:57:33Z",
-          "comments": 0
-        },
-        {
-          "number": 337,
-          "title": "Lint does not enforce three AGENTS.md code laws: no-IIFE, no type assertions, no abbreviated identifiers",
-          "url": "https://github.com/conciv-dev/conciv/issues/337",
-          "kind": "help wanted",
-          "createdAt": "2026-08-08T13:04:55Z",
-          "comments": 1
         }
       ]
     },
@@ -353,6 +376,86 @@
           "url": "https://github.com/eclipse-score/lifecycle/issues/424",
           "kind": "good first issue",
           "createdAt": "2026-08-06T08:31:01Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
+      "repo": "kubestellar/console-kb",
+      "slug": "kubestellar--console-kb",
+      "lastCommitAt": "2026-12-29T11:42:29Z",
+      "signals": {
+        "outsidePRsMerged": 28,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 4360,
+          "title": "[ci-maintainer] false 'Startup Failure Patrol failed' twin on every detected window: drop the three alarm steps' by-design exit 1 (workflow half of #4355)",
+          "url": "https://github.com/kubestellar/console-kb/issues/4360",
+          "kind": "help wanted",
+          "createdAt": "2026-12-20T02:36:50Z",
+          "comments": 2
+        },
+        {
+          "number": 4365,
+          "title": "[sec-check] master branch protection is fully off (protected:false, 0 rulesets) - Scorecard Branch-Protection 0/10 while all 5 sibling repos are protected; prior findings #2690/#2830 closed not-planned but never acted on",
+          "url": "https://github.com/kubestellar/console-kb/issues/4365",
+          "kind": "help wanted",
+          "createdAt": "2026-12-20T10:37:35Z",
+          "comments": 2
+        }
+      ]
+    },
+    {
+      "repo": "TanbirRamim/open-source-radar",
+      "slug": "tanbirramim--open-source-radar",
+      "lastCommitAt": "2026-12-29T14:33:46Z",
+      "signals": {
+        "outsidePRsMerged": 25,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 8,
+      "issues": [
+        {
+          "number": 1082,
+          "title": "Translate chapter 8 (reviews) to Serbian",
+          "url": "https://github.com/TanbirRamim/open-source-radar/issues/1082",
+          "kind": "good first issue",
+          "createdAt": "2026-12-28T17:30:27Z",
+          "comments": 1
+        },
+        {
+          "number": 1081,
+          "title": "Translate chapter 10 (reading a codebase) to Polish",
+          "url": "https://github.com/TanbirRamim/open-source-radar/issues/1081",
+          "kind": "good first issue",
+          "createdAt": "2026-12-28T17:30:27Z",
+          "comments": 0
+        },
+        {
+          "number": 1080,
+          "title": "Translate chapter 7 (communication) to Hebrew",
+          "url": "https://github.com/TanbirRamim/open-source-radar/issues/1080",
+          "kind": "good first issue",
+          "createdAt": "2026-12-28T17:30:26Z",
+          "comments": 0
+        },
+        {
+          "number": 975,
+          "title": "Translate chapter 6 (rules before you start) to Ukrainian",
+          "url": "https://github.com/TanbirRamim/open-source-radar/issues/975",
+          "kind": "good first issue",
+          "createdAt": "2026-12-19T12:57:22Z",
+          "comments": 1
+        },
+        {
+          "number": 974,
+          "title": "Translate chapter 2 (setup) to Thai",
+          "url": "https://github.com/TanbirRamim/open-source-radar/issues/974",
+          "kind": "good first issue",
+          "createdAt": "2026-12-19T12:57:22Z",
           "comments": 1
         }
       ]
@@ -438,22 +541,54 @@
       ]
     },
     {
-      "repo": "brekkylab/virtx",
-      "slug": "brekkylab--virtx",
-      "lastCommitAt": "2026-12-29T13:50:14Z",
+      "repo": "srpadmanabhuni/agentest",
+      "slug": "srpadmanabhuni--agentest",
+      "lastCommitAt": "2026-12-29T14:37:51Z",
       "signals": {
-        "outsidePRsMerged": 24,
+        "outsidePRsMerged": 19,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 1,
+      "goodFirstIssueCount": 29,
       "issues": [
         {
-          "number": 389,
-          "title": "The protocol change issue template applies a `protocol` label that does not exist",
-          "url": "https://github.com/brekkylab/virtx/issues/389",
+          "number": 1662,
+          "title": "Tests: add a second-domain pass/fail trace pair for NT-004 (library assistant chooses the expected tool)",
+          "url": "https://github.com/srpadmanabhuni/agentest/issues/1662",
           "kind": "good first issue",
-          "createdAt": "2026-11-25T06:15:00Z",
+          "createdAt": "2026-12-29T04:35:00Z",
+          "comments": 1
+        },
+        {
+          "number": 1663,
+          "title": "Tests: add a second-domain pass/fail trace pair for NT-007 (concert assistant clicks the intended seat)",
+          "url": "https://github.com/srpadmanabhuni/agentest/issues/1663",
+          "kind": "good first issue",
+          "createdAt": "2026-12-29T04:35:01Z",
+          "comments": 1
+        },
+        {
+          "number": 1524,
+          "title": "Tests: add a second-domain pass/fail trace pair for T5-009 (repeated weather service retries)",
+          "url": "https://github.com/srpadmanabhuni/agentest/issues/1524",
+          "kind": "good first issue",
+          "createdAt": "2026-12-27T16:39:07Z",
+          "comments": 4
+        },
+        {
+          "number": 1666,
+          "title": "Tests: add a second-domain pass/fail trace pair for T2-014 (parcel scan timestamps in order)",
+          "url": "https://github.com/srpadmanabhuni/agentest/issues/1666",
+          "kind": "good first issue",
+          "createdAt": "2026-12-29T04:35:03Z",
           "comments": 2
+        },
+        {
+          "number": 520,
+          "title": "Bring a trace: run agentest on your own agent and share a redacted report",
+          "url": "https://github.com/srpadmanabhuni/agentest/issues/520",
+          "kind": "good first issue",
+          "createdAt": "2026-11-30T06:54:47Z",
+          "comments": 6
         }
       ]
     },
@@ -486,106 +621,93 @@
       ]
     },
     {
-      "repo": "hivecommons/hive",
-      "slug": "hivecommons--hive",
-      "lastCommitAt": "2026-12-29T13:54:18Z",
+      "repo": "muratozturkdev/homescape",
+      "slug": "muratozturkdev--homescape",
+      "lastCommitAt": "2026-12-29T14:33:52Z",
       "signals": {
-        "outsidePRsMerged": 18,
+        "outsidePRsMerged": 17,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 1,
+      "goodFirstIssueCount": 0,
       "issues": [
         {
-          "number": 28063,
-          "title": "Hosted-fleet validation pass for the five shipped constellation surfaces (charters, fleet headroom, App budget, route)",
-          "url": "https://github.com/hivecommons/hive/issues/28063",
+          "number": 1,
+          "title": "Add support for other home automation platforms such as OpenHab",
+          "url": "https://github.com/muratozturkdev/homescape/issues/1",
           "kind": "help wanted",
-          "createdAt": "2026-12-29T13:38:00Z",
-          "comments": 0
-        },
-        {
-          "number": 28064,
-          "title": "v6 live-exercise catch-up: run the round-trips waived at the 2026-11-14 epic close",
-          "url": "https://github.com/hivecommons/hive/issues/28064",
-          "kind": "help wanted",
-          "createdAt": "2026-12-29T13:38:35Z",
+          "createdAt": "2026-11-12T18:57:01Z",
           "comments": 1
-        },
+        }
+      ]
+    },
+    {
+      "repo": "william-wei-zhu/opencities",
+      "slug": "william-wei-zhu--opencities",
+      "lastCommitAt": "2026-12-29T14:38:43Z",
+      "signals": {
+        "outsidePRsMerged": 17,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
         {
-          "number": 28074,
-          "title": "[quality] JavaScript coverage is report-only: no floors for src/proxy and the other node:test suites",
-          "url": "https://github.com/hivecommons/hive/issues/28074",
+          "number": 701,
+          "title": "Let new things on the street plug in, so pull requests stop conflicting",
+          "url": "https://github.com/william-wei-zhu/opencities/issues/701",
           "kind": "help wanted",
-          "createdAt": "2026-12-29T13:46:22Z",
-          "comments": 0
-        },
-        {
-          "number": 28070,
-          "title": "[telemetry] Tunnelled hive dashboards are served with no request metrics, no spans, and silent 502s when the tunnel is down",
-          "url": "https://github.com/hivecommons/hive/issues/28070",
-          "kind": "help wanted",
-          "createdAt": "2026-12-29T13:42:17Z",
-          "comments": 0
-        },
-        {
-          "number": 28071,
-          "title": "[telemetry] hub RED middleware records the /api/tunnel and /api/contribute/ws WebSockets as single requests with session-length durations",
-          "url": "https://github.com/hivecommons/hive/issues/28071",
-          "kind": "help wanted",
-          "createdAt": "2026-12-29T13:42:22Z",
+          "createdAt": "2026-12-27T23:23:44Z",
           "comments": 0
         }
       ]
     },
     {
-      "repo": "Filippo-Venturini/ctxvault",
-      "slug": "filippo-venturini--ctxvault",
-      "lastCommitAt": "2026-12-29T13:52:32Z",
+      "repo": "dhaneeshtb/scaleguard",
+      "slug": "dhaneeshtb--scaleguard",
+      "lastCommitAt": "2026-12-29T14:36:25Z",
       "signals": {
-        "outsidePRsMerged": 17,
-        "outsidePRsCapped": false,
-        "approxKloc": 25
+        "outsidePRsMerged": 15,
+        "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 0,
+      "goodFirstIssueCount": 5,
       "issues": [
         {
-          "number": 104,
-          "title": "consolidation: evaluation set for extraction and relations, and a minimum bar for models",
-          "url": "https://github.com/Filippo-Venturini/ctxvault/issues/104",
-          "kind": "help wanted",
-          "createdAt": "2026-12-29T13:38:54Z",
-          "comments": 2
+          "number": 47,
+          "title": "Bot check: let DuckDuckBot through by its published addresses",
+          "url": "https://github.com/dhaneeshtb/scaleguard/issues/47",
+          "kind": "good first issue",
+          "createdAt": "2026-12-28T21:05:33Z",
+          "comments": 1
         },
         {
-          "number": 102,
-          "title": "consolidation: a relative date (\"on Friday\") resolved to the wrong day",
-          "url": "https://github.com/Filippo-Venturini/ctxvault/issues/102",
-          "kind": "help wanted",
-          "createdAt": "2026-12-29T13:35:11Z",
+          "number": 50,
+          "title": "Backlinks: show every linking page of a website",
+          "url": "https://github.com/dhaneeshtb/scaleguard/issues/50",
+          "kind": "good first issue",
+          "createdAt": "2026-12-28T21:05:48Z",
           "comments": 0
         },
         {
-          "number": 55,
-          "title": "feat(semantic): hybrid retrieval (keyword + vector)",
-          "url": "https://github.com/Filippo-Venturini/ctxvault/issues/55",
-          "kind": "help wanted",
-          "createdAt": "2026-11-18T09:44:57Z",
-          "comments": 4
-        },
-        {
-          "number": 87,
-          "title": "benchmarks: LongMemEval S runs wanted",
-          "url": "https://github.com/Filippo-Venturini/ctxvault/issues/87",
-          "kind": "help wanted",
-          "createdAt": "2026-11-19T14:11:56Z",
+          "number": 44,
+          "title": "A native Windows start script (dev.ps1)",
+          "url": "https://github.com/dhaneeshtb/scaleguard/issues/44",
+          "kind": "good first issue",
+          "createdAt": "2026-12-28T21:05:20Z",
           "comments": 0
         },
         {
-          "number": 69,
-          "title": "RFC: skills learned from experience",
-          "url": "https://github.com/Filippo-Venturini/ctxvault/issues/69",
+          "number": 42,
+          "title": "Test passive health checks",
+          "url": "https://github.com/dhaneeshtb/scaleguard/issues/42",
+          "kind": "good first issue",
+          "createdAt": "2026-12-28T21:02:13Z",
+          "comments": 0
+        },
+        {
+          "number": 60,
+          "title": "Helm chart",
+          "url": "https://github.com/dhaneeshtb/scaleguard/issues/60",
           "kind": "help wanted",
-          "createdAt": "2026-11-18T12:01:08Z",
+          "createdAt": "2026-12-28T21:06:37Z",
           "comments": 0
         }
       ]
@@ -699,9 +821,9 @@
     {
       "repo": "baipix/baipix",
       "slug": "baipix--baipix",
-      "lastCommitAt": "2026-12-29T13:33:40Z",
+      "lastCommitAt": "2026-12-29T14:00:47Z",
       "signals": {
-        "outsidePRsMerged": 12,
+        "outsidePRsMerged": 13,
         "outsidePRsCapped": false
       },
       "goodFirstIssueCount": 2,
@@ -762,9 +884,29 @@
       ]
     },
     {
+      "repo": "ModAVD/ModAVD",
+      "slug": "modavd--modavd",
+      "lastCommitAt": "2026-12-29T14:27:06Z",
+      "signals": {
+        "outsidePRsMerged": 10,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 30,
+          "title": "macOS：包的签名和公证",
+          "url": "https://github.com/ModAVD/ModAVD/issues/30",
+          "kind": "help wanted",
+          "createdAt": "2026-10-31T21:55:56Z",
+          "comments": 2
+        }
+      ]
+    },
+    {
       "repo": "DamienDrash/iphone-mcp",
       "slug": "damiendrash--iphone-mcp",
-      "lastCommitAt": "2026-12-27T07:14:47Z",
+      "lastCommitAt": "2026-12-29T14:24:42Z",
       "signals": {
         "outsidePRsMerged": 9,
         "outsidePRsCapped": false,
@@ -866,7 +1008,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-29T13:52:59Z",
+      "lastCommitAt": "2026-12-29T14:22:45Z",
       "signals": {
         "outsidePRsMerged": 8,
         "outsidePRsCapped": false
@@ -886,7 +1028,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-29T13:52:59Z",
+      "lastCommitAt": "2026-12-29T14:22:45Z",
       "signals": {
         "outsidePRsMerged": 8,
         "outsidePRsCapped": false
@@ -968,6 +1110,78 @@
       ]
     },
     {
+      "repo": "cslib-community/cslib-frontier",
+      "slug": "cslib-community--cslib-frontier",
+      "lastCommitAt": "2026-12-29T14:23:06Z",
+      "signals": {
+        "outsidePRsMerged": 6,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 17581,
+          "title": "Key-value variant of arXiv 2612.15100 (Yingchareonthawornchai–Zuzic): conditional Lean reduction",
+          "url": "https://github.com/cslib-community/cslib-frontier/issues/17581",
+          "kind": "help wanted",
+          "createdAt": "2026-12-15T23:21:21Z",
+          "comments": 8
+        }
+      ]
+    },
+    {
+      "repo": "chhayankjain/agentprobe-toolkit",
+      "slug": "chhayankjain--agentprobe-toolkit",
+      "lastCommitAt": "2026-12-29T13:38:59Z",
+      "signals": {
+        "outsidePRsMerged": 5,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 4,
+      "issues": [
+        {
+          "number": 30,
+          "title": "Add code coverage tracking with Codecov",
+          "url": "https://github.com/chhayankjain/agentprobe-toolkit/issues/30",
+          "kind": "good first issue",
+          "createdAt": "2026-11-14T10:48:38Z",
+          "comments": 0
+        },
+        {
+          "number": 90,
+          "title": "Docs: glossary of metrics and statuses",
+          "url": "https://github.com/chhayankjain/agentprobe-toolkit/issues/90",
+          "kind": "good first issue",
+          "createdAt": "2026-11-17T12:57:46Z",
+          "comments": 0
+        },
+        {
+          "number": 84,
+          "title": "Issue templates: new fault scenario, new adapter, first-test feedback",
+          "url": "https://github.com/chhayankjain/agentprobe-toolkit/issues/84",
+          "kind": "good first issue",
+          "createdAt": "2026-11-17T12:57:30Z",
+          "comments": 0
+        },
+        {
+          "number": 68,
+          "title": "Design partners: try AgentProbe on your real agent and tell us where it hurt",
+          "url": "https://github.com/chhayankjain/agentprobe-toolkit/issues/68",
+          "kind": "help wanted",
+          "createdAt": "2026-11-17T12:56:44Z",
+          "comments": 0
+        },
+        {
+          "number": 33,
+          "title": "Add OpenAI Agents SDK adapter",
+          "url": "https://github.com/chhayankjain/agentprobe-toolkit/issues/33",
+          "kind": "help wanted",
+          "createdAt": "2026-11-14T10:48:44Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
       "repo": "farena-ai/noetrel",
       "slug": "farena-ai--noetrel",
       "lastCommitAt": "2026-12-28T22:11:03Z",
@@ -1012,58 +1226,6 @@
       ]
     },
     {
-      "repo": "kunalgoesbyken/gostman",
-      "slug": "kunalgoesbyken--gostman",
-      "lastCommitAt": "2026-12-29T13:51:57Z",
-      "signals": {
-        "outsidePRsMerged": 4,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 48,
-      "issues": [
-        {
-          "number": 216,
-          "title": "Translate the cookie editor messages (all nine languages)",
-          "url": "https://github.com/kunalgoesbyken/gostman/issues/216",
-          "kind": "good first issue",
-          "createdAt": "2026-12-22T16:23:02Z",
-          "comments": 2
-        },
-        {
-          "number": 219,
-          "title": "Translate the skip link, shortcut names, crash panel and row labels",
-          "url": "https://github.com/kunalgoesbyken/gostman/issues/219",
-          "kind": "good first issue",
-          "createdAt": "2026-12-22T16:23:17Z",
-          "comments": 1
-        },
-        {
-          "number": 156,
-          "title": "Translate the new welcome-screen and first-run messages",
-          "url": "https://github.com/kunalgoesbyken/gostman/issues/156",
-          "kind": "good first issue",
-          "createdAt": "2026-12-22T12:48:32Z",
-          "comments": 2
-        },
-        {
-          "number": 160,
-          "title": "gostman help: move notes that hang under a flag, fix two misaligned flags",
-          "url": "https://github.com/kunalgoesbyken/gostman/issues/160",
-          "kind": "good first issue",
-          "createdAt": "2026-12-22T12:48:55Z",
-          "comments": 4
-        },
-        {
-          "number": 213,
-          "title": "Environments: the copy's name is always \"... copy\", and a blanked name field stays blank",
-          "url": "https://github.com/kunalgoesbyken/gostman/issues/213",
-          "kind": "good first issue",
-          "createdAt": "2026-12-22T16:22:46Z",
-          "comments": 1
-        }
-      ]
-    },
-    {
       "repo": "masondelan/selvedge",
       "slug": "masondelan--selvedge",
       "lastCommitAt": "2026-12-29T06:32:05Z",
@@ -1080,58 +1242,6 @@
           "url": "https://github.com/masondelan/selvedge/issues/110",
           "kind": "good first issue",
           "createdAt": "2026-12-24T04:01:59Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "Quasynvo/Quasnooze",
-      "slug": "quasynvo--quasnooze",
-      "lastCommitAt": "2026-12-29T13:47:51Z",
-      "signals": {
-        "outsidePRsMerged": 3,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 15,
-      "issues": [
-        {
-          "number": 401,
-          "title": "fix(desktop): shared versioned JS↔C# command contract so clarification is actually spoken",
-          "url": "https://github.com/Quasynvo/Quasnooze/issues/401",
-          "kind": "good first issue",
-          "createdAt": "2026-12-29T11:17:40Z",
-          "comments": 2
-        },
-        {
-          "number": 402,
-          "title": "feat(voice): wire provider selection through the real native audio pipeline",
-          "url": "https://github.com/Quasynvo/Quasnooze/issues/402",
-          "kind": "good first issue",
-          "createdAt": "2026-12-29T11:17:53Z",
-          "comments": 1
-        },
-        {
-          "number": 410,
-          "title": "test(voice): validate negation-aware clarification on a physical Windows microphone",
-          "url": "https://github.com/Quasynvo/Quasnooze/issues/410",
-          "kind": "good first issue",
-          "createdAt": "2026-12-29T11:19:03Z",
-          "comments": 1
-        },
-        {
-          "number": 365,
-          "title": "feat(perf): adaptive runtime num_ctx, concurrency and memory budgets for low-spec hardware",
-          "url": "https://github.com/Quasynvo/Quasnooze/issues/365",
-          "kind": "good first issue",
-          "createdAt": "2026-12-28T14:08:03Z",
-          "comments": 0
-        },
-        {
-          "number": 408,
-          "title": "feat(proactive): opt-in proactive intelligence with quiet hours and explained notifications",
-          "url": "https://github.com/Quasynvo/Quasnooze/issues/408",
-          "kind": "good first issue",
-          "createdAt": "2026-12-29T11:18:51Z",
           "comments": 0
         }
       ]
@@ -1189,58 +1299,6 @@
       ]
     },
     {
-      "repo": "EOCoreINT/pygeofetch",
-      "slug": "eocoreint--pygeofetch",
-      "lastCommitAt": "2026-12-29T13:50:56Z",
-      "signals": {
-        "outsidePRsMerged": 2,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 3,
-      "issues": [
-        {
-          "number": 30,
-          "title": "Document behaviour changes that alter earlier results (migration notes)",
-          "url": "https://github.com/EOCoreINT/pygeofetch/issues/30",
-          "kind": "good first issue",
-          "createdAt": "2026-11-02T15:08:13Z",
-          "comments": 0
-        },
-        {
-          "number": 26,
-          "title": "Resume stores geometry as a pickle (geometry.pkl); replace with a safe format",
-          "url": "https://github.com/EOCoreINT/pygeofetch/issues/26",
-          "kind": "good first issue",
-          "createdAt": "2026-11-02T15:07:58Z",
-          "comments": 0
-        },
-        {
-          "number": 22,
-          "title": "Most validation is synthetic; a small real-data test fixture is needed",
-          "url": "https://github.com/EOCoreINT/pygeofetch/issues/22",
-          "kind": "good first issue",
-          "createdAt": "2026-11-02T15:07:42Z",
-          "comments": 0
-        },
-        {
-          "number": 28,
-          "title": "Streaming savings were measured on one local COG; real-provider benchmarks are missing",
-          "url": "https://github.com/EOCoreINT/pygeofetch/issues/28",
-          "kind": "help wanted",
-          "createdAt": "2026-11-02T15:08:05Z",
-          "comments": 0
-        },
-        {
-          "number": 25,
-          "title": "Memory estimate factors come from a synthetic probe; real full-size scenes are unprofiled",
-          "url": "https://github.com/EOCoreINT/pygeofetch/issues/25",
-          "kind": "help wanted",
-          "createdAt": "2026-11-02T15:07:54Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "oneydef/EarA-linux",
       "slug": "oneydef--eara-linux",
       "lastCommitAt": "2026-11-25T08:12:24Z",
@@ -1262,53 +1320,53 @@
       ]
     },
     {
-      "repo": "Tripstack-Corp/spyc",
-      "slug": "tripstack-corp--spyc",
-      "lastCommitAt": "2026-12-29T13:49:20Z",
+      "repo": "LGDiMaggio/predictive-maintenance-mcp",
+      "slug": "lgdimaggio--predictive-maintenance-mcp",
+      "lastCommitAt": "2026-12-29T14:37:17Z",
       "signals": {
         "outsidePRsMerged": 1,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 8,
+      "goodFirstIssueCount": 2,
       "issues": [
         {
-          "number": 86,
-          "title": "`''` in the pager goes back to where you were before a search or a jump",
-          "url": "https://github.com/Tripstack-Corp/spyc/issues/86",
+          "number": 57,
+          "title": "Adapter example: headerless float32 captures from industrial DAQ modules",
+          "url": "https://github.com/LGDiMaggio/predictive-maintenance-mcp/issues/57",
           "kind": "good first issue",
-          "createdAt": "2026-07-03T12:01:37Z",
+          "createdAt": "2026-08-14T08:19:19Z",
           "comments": 0
         },
         {
-          "number": 84,
-          "title": "Keep two lines of the last page when the pager moves by a page",
-          "url": "https://github.com/Tripstack-Corp/spyc/issues/84",
+          "number": 54,
+          "title": "Tutorial notebook: loading raw binary vibration data",
+          "url": "https://github.com/LGDiMaggio/predictive-maintenance-mcp/issues/54",
           "kind": "good first issue",
-          "createdAt": "2026-07-03T12:01:34Z",
+          "createdAt": "2026-08-14T08:19:05Z",
           "comments": 0
         },
         {
-          "number": 66,
-          "title": "`Shift-PgUp` in the pane opens its scrollback, and a hint names `^a v`",
-          "url": "https://github.com/Tripstack-Corp/spyc/issues/66",
-          "kind": "good first issue",
-          "createdAt": "2026-07-03T12:00:03Z",
-          "comments": 0
+          "number": 58,
+          "title": "External adapter: Modbus/TCP polling into loadable signal files",
+          "url": "https://github.com/LGDiMaggio/predictive-maintenance-mcp/issues/58",
+          "kind": "help wanted",
+          "createdAt": "2026-08-14T08:19:24Z",
+          "comments": 5
         },
         {
-          "number": 2386,
-          "title": "docs(sessions): comments left from the start-time check after #2379",
-          "url": "https://github.com/Tripstack-Corp/spyc/issues/2386",
-          "kind": "good first issue",
-          "createdAt": "2026-12-21T10:01:55Z",
-          "comments": 0
+          "number": 53,
+          "title": "Audit all MCP tool descriptions for clarity and completeness",
+          "url": "https://github.com/LGDiMaggio/predictive-maintenance-mcp/issues/53",
+          "kind": "help wanted",
+          "createdAt": "2026-08-14T08:19:00Z",
+          "comments": 2
         },
         {
-          "number": 1680,
-          "title": "Rename the session on a double-click of its name in the status bar, not a single click",
-          "url": "https://github.com/Tripstack-Corp/spyc/issues/1680",
-          "kind": "good first issue",
-          "createdAt": "2026-12-03T15:01:24Z",
+          "number": 56,
+          "title": "Practitioner review of ISO 20816-3 severity interpretations and recommendation wording",
+          "url": "https://github.com/LGDiMaggio/predictive-maintenance-mcp/issues/56",
+          "kind": "help wanted",
+          "createdAt": "2026-08-14T08:19:15Z",
           "comments": 0
         }
       ]
@@ -1420,58 +1478,6 @@
           "url": "https://github.com/Berserk-hub150/CircuitCraft/issues/16",
           "kind": "good first issue",
           "createdAt": "2026-12-26T20:26:17Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "ambujone/frugl",
-      "slug": "ambujone--frugl",
-      "lastCommitAt": "2026-12-29T13:48:52Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 5,
-      "issues": [
-        {
-          "number": 60,
-          "title": "Make the MPS tests follow `FRUGL_REQUIRE_TOOLS=1`",
-          "url": "https://github.com/ambujone/frugl/issues/60",
-          "kind": "good first issue",
-          "createdAt": "2026-12-07T14:27:52Z",
-          "comments": 0
-        },
-        {
-          "number": 59,
-          "title": "Build each CUDA training step once per test",
-          "url": "https://github.com/ambujone/frugl/issues/59",
-          "kind": "good first issue",
-          "createdAt": "2026-12-07T14:27:49Z",
-          "comments": 0
-        },
-        {
-          "number": 58,
-          "title": "Build each Metal training step once per test",
-          "url": "https://github.com/ambujone/frugl/issues/58",
-          "kind": "good first issue",
-          "createdAt": "2026-12-07T14:27:47Z",
-          "comments": 0
-        },
-        {
-          "number": 57,
-          "title": "Reject tensors whose size overflows",
-          "url": "https://github.com/ambujone/frugl/issues/57",
-          "kind": "good first issue",
-          "createdAt": "2026-12-07T14:27:44Z",
-          "comments": 0
-        },
-        {
-          "number": 56,
-          "title": "Let `frugl plan` plan for Metal and CUDA",
-          "url": "https://github.com/ambujone/frugl/issues/56",
-          "kind": "good first issue",
-          "createdAt": "2026-12-07T14:27:42Z",
           "comments": 0
         }
       ]
@@ -1643,51 +1649,6 @@
       ]
     },
     {
-      "repo": "time4cs/mercedes-ntg6-hu6-research",
-      "slug": "time4cs--mercedes-ntg6-hu6-research",
-      "lastCommitAt": "2026-12-29T13:50:54Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false,
-        "approxKloc": 15
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 13,
-          "title": "HU6 API 081: seeking original and fullscreen carplay25.ini files for a matched Apple CarPlay comparison",
-          "url": "https://github.com/time4cs/mercedes-ntg6-hu6-research/issues/13",
-          "kind": "help wanted",
-          "createdAt": "2026-12-28T12:49:52Z",
-          "comments": 0
-        },
-        {
-          "number": 6,
-          "title": "Compare CarPlay and Android Auto on the same factory display",
-          "url": "https://github.com/time4cs/mercedes-ntg6-hu6-research/issues/6",
-          "kind": "help wanted",
-          "createdAt": "2026-12-17T03:06:25Z",
-          "comments": 0
-        },
-        {
-          "number": 5,
-          "title": "Collect a reproducible wired Android Auto baseline on NTG6",
-          "url": "https://github.com/time4cs/mercedes-ntg6-hu6-research/issues/5",
-          "kind": "help wanted",
-          "createdAt": "2026-12-17T03:06:25Z",
-          "comments": 0
-        },
-        {
-          "number": 4,
-          "title": "Collect a reproducible wired Apple CarPlay baseline on NTG6",
-          "url": "https://github.com/time4cs/mercedes-ntg6-hu6-research/issues/4",
-          "kind": "help wanted",
-          "createdAt": "2026-12-17T03:06:24Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "DamienDrash/404me",
       "slug": "damiendrash--404me",
       "lastCommitAt": "2026-12-27T10:29:00Z",
@@ -1712,6 +1673,76 @@
           "url": "https://github.com/DamienDrash/404me/issues/1",
           "kind": "help wanted",
           "createdAt": "2026-11-30T17:56:26Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "HenryJobst/freemapper",
+      "slug": "henryjobst--freemapper",
+      "lastCommitAt": "2026-12-29T14:37:48Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 472,
+          "title": "Help wanted: check the green vegetation thresholds in the terrain",
+          "url": "https://github.com/HenryJobst/freemapper/issues/472",
+          "kind": "help wanted",
+          "createdAt": "2026-12-05T13:33:50Z",
+          "comments": 0
+        },
+        {
+          "number": 453,
+          "title": "Fenster von freemapper gui auf Windows, Linux und Intel-Mac prüfen",
+          "url": "https://github.com/HenryJobst/freemapper/issues/453",
+          "kind": "help wanted",
+          "createdAt": "2026-12-04T08:13:51Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
+      "repo": "Moussa-Ndioukh-Faye/TerangaOS",
+      "slug": "moussa-ndioukh-faye--terangaos",
+      "lastCommitAt": "2026-12-29T14:35:52Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false,
+        "approxKloc": 13
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 11,
+          "title": "Valider l'ISO core sur un ordinateur réel (BIOS et UEFI)",
+          "url": "https://github.com/Moussa-Ndioukh-Faye/TerangaOS/issues/11",
+          "kind": "help wanted",
+          "createdAt": "2026-12-24T23:24:40Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "seeeeeeong/tetherless",
+      "slug": "seeeeeeong--tetherless",
+      "lastCommitAt": "2026-12-29T14:08:08Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false,
+        "approxKloc": 7
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 26,
+          "title": "Help wanted: try the Windows version on a real laptop",
+          "url": "https://github.com/seeeeeeong/tetherless/issues/26",
+          "kind": "help wanted",
+          "createdAt": "2026-12-28T14:04:53Z",
           "comments": 0
         }
       ]

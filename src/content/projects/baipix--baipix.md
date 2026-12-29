@@ -11,13 +11,13 @@ languagePcts: [84]
 topics: ["design-tool", "open-source", "pixel-art", "pixel-art-editor", "react", "svg", "typescript", "animation", "aseprite-alternative", "browser"]
 stars: 25
 forks: 18
-openIssues: 50
+openIssues: 53
 closedIssues: 354
 watchers: 1
 contributors: 18
 recentReleases: 9
 createdAt: "2026-09-25T22:33:47Z"
-lastCommitAt: "2026-12-29T13:33:40Z"
+lastCommitAt: "2026-12-29T14:00:47Z"
 lastReleaseAt: "2026-10-20T23:26:57Z"
 status: "thriving"
 tags: ["needs_contributors", "hidden_gem", "release_machine", "fork_magnet"]

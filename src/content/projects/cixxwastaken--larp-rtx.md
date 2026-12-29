@@ -4,7 +4,7 @@ name: "larp-rtx"
 description: "Built for two things: running on as much hardware as possible and real gains in rendered frames. NVIDIA RTX tested, AMD RDNA 2+ and Linux experimental, 8 GB cards supported. Comes with a launcher, an installer, in-app updates and a News tab."
 readmeQualityOk: true
 url: "https://github.com/cixxwastaken/larp-rtx"
-homepage: "https://github.com/cixxwastaken/larp-rtx/releases/latest"
+homepage: "https://fluxer.gg/at8ZSuGC"
 language: "HLSL"
 languages: ["HLSL", "Rust"]
 languagePcts: [73, 25]
@@ -23,7 +23,7 @@ tags: ["hidden_gem", "release_machine"]
 healthScore: 79
 undervaluedScore: 49
 maintainers: ["cixxwastaken", "vanya890", "Yahiake"]
-openGraphImageUrl: "https://opengraph.githubassets.com/f1713b59a54627e686efc70c67f322524eb0acf6b03bae31384d4d412304c023/cixxwastaken/larp-rtx"
+openGraphImageUrl: "https://opengraph.githubassets.com/c75ef52e1f2b3fc1e5077cee7def382e1bfe72bf39868560fd723f10bad0ac2c/cixxwastaken/larp-rtx"
 discussionCount: 5
 promoted: true
 postedAt: "2026-12-16T01:15:25.487Z"

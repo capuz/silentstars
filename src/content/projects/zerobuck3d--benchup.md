@@ -20,10 +20,10 @@ lastCommitAt: "2026-12-28T17:16:33Z"
 lastReleaseAt: "2026-12-28T21:16:53Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 96
+healthScore: 95
 undervaluedScore: 41
 maintainers: ["thalin6502"]
-openGraphImageUrl: "https://opengraph.githubassets.com/002c79dde5a6a664c186e07abb756701d0fe9ee6186cbb66412e44e181bbe05d/zerobuck3d/benchup"
+openGraphImageUrl: "https://repository-images.githubusercontent.com/1466563576/02dcf59e-1828-4dcf-a51f-0b4ebef64e50"
 promoted: true
 postedAt: "2026-12-27T12:56:36.080Z"
 ---
