@@ -184,5 +184,11 @@
     "issue": 242,
     "since": "2026-12-28",
     "until": "2027-03-28"
+  },
+  {
+    "repo": "tengbot/nene-video-mcp",
+    "issue": 244,
+    "since": "2026-12-29",
+    "until": "2027-03-29"
   }
 ]
