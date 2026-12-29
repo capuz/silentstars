@@ -159,5 +159,12 @@
     "submitter": "lw-xiong",
     "since": "2026-12-29",
     "ackCommentId": 8194531794
+  },
+  {
+    "repo": "luqman-v1/9router-go",
+    "issue": 261,
+    "submitter": "lw-xiong",
+    "since": "2026-12-29",
+    "ackCommentId": 8194533444
   }
 ]
