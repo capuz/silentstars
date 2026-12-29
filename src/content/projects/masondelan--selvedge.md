@@ -17,14 +17,14 @@ watchers: 0
 contributors: 5
 recentReleases: 0
 createdAt: "2026-04-22T03:34:11Z"
-lastCommitAt: "2026-12-29T05:29:33Z"
+lastCommitAt: "2026-12-29T06:32:05Z"
 lastReleaseAt: "2026-06-17T03:54:28Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem"]
 healthScore: 92
 undervaluedScore: 48
 maintainers: ["masondelan", "dependabot[bot]", "Daronely"]
-openGraphImageUrl: "https://opengraph.githubassets.com/2c625e06369e6538ee913a6a16885ce98837da36f5e23c60b15954c2c30da2df/masondelan/selvedge"
+openGraphImageUrl: "https://opengraph.githubassets.com/71e8c52550bc4d7f9a57ad4a28b4f8b6940b63fc2205c7f12ccfc5518bc43ebe/masondelan/selvedge"
 discussionCount: 9
 postedAt: "2026-11-14T22:12:08.760Z"
 ---

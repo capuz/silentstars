@@ -15,12 +15,12 @@ openIssues: 20
 closedIssues: 19
 watchers: 0
 contributors: 3
-recentReleases: 5
+recentReleases: 4
 createdAt: "2026-09-30T06:35:51Z"
 lastCommitAt: "2026-12-28T09:58:03Z"
 lastReleaseAt: "2026-11-04T03:51:45Z"
 status: "thriving"
-tags: ["solo_builder", "needs_contributors", "hidden_gem", "funded", "release_machine"]
+tags: ["solo_builder", "needs_contributors", "hidden_gem", "funded"]
 healthScore: 88
 undervaluedScore: 52
 maintainers: ["suirindo", "claude"]

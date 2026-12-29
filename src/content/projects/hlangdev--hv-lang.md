@@ -17,14 +17,14 @@ watchers: 0
 contributors: 1
 recentReleases: 7
 createdAt: "2026-12-22T00:02:37Z"
-lastCommitAt: "2026-12-29T02:46:33Z"
+lastCommitAt: "2026-12-29T07:47:30Z"
 lastReleaseAt: "2026-12-29T03:18:22Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 80
 undervaluedScore: 55
 maintainers: ["buntatoes"]
-openGraphImageUrl: "https://repository-images.githubusercontent.com/1506350615/91ea4858-2c97-4dfa-a3ee-cf69dc8d1a11"
+openGraphImageUrl: "https://repository-images.githubusercontent.com/1506350615/5365d841-11e4-449c-a0e7-f785566729cd"
 discussionCount: 1
 promoted: true
 postedAt: "2026-12-25T04:07:27.453Z"

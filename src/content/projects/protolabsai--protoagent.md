@@ -11,7 +11,7 @@ languagePcts: [68, 28]
 topics: ["a2a", "agent-framework", "agent2agent", "ai-agent", "ai-agents", "autonomous-agents", "langgraph", "llm-agent", "mcp", "multi-agent-systems"]
 stars: 20
 forks: 13
-openIssues: 7
+openIssues: 8
 closedIssues: 1425
 watchers: 0
 contributors: 5

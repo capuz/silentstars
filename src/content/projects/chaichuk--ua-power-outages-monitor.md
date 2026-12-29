@@ -9,7 +9,7 @@ url: "https://github.com/chaichuk/UA-power-outages-monitor"
 language: "JavaScript"
 languages: ["JavaScript"]
 languagePcts: [100]
-stars: 9
+stars: 10
 forks: 2
 openIssues: 0
 closedIssues: 0
@@ -17,13 +17,13 @@ watchers: 1
 contributors: 2
 recentReleases: 0
 createdAt: "2025-11-27T11:24:06Z"
-lastCommitAt: "2026-12-29T05:35:49Z"
+lastCommitAt: "2026-12-29T08:05:47Z"
 status: "thriving"
 tags: ["solo_builder"]
 healthScore: 90
-undervaluedScore: 69
+undervaluedScore: 67
 maintainers: ["chaichuk"]
-openGraphImageUrl: "https://opengraph.githubassets.com/6f3629c392aae26a8967e48aec0c5bf7990f184d9bc05baa42f981d0deffc165/chaichuk/UA-power-outages-monitor"
+openGraphImageUrl: "https://opengraph.githubassets.com/2c6bba4b1ee220f4ccf6b9ecac168c1468a121566fa4da1dd1771d79e4ed3ddf/chaichuk/UA-power-outages-monitor"
 postedAt: "2026-12-17T10:34:12.082Z"
 ---
 
