@@ -10,14 +10,14 @@ languages: ["Python", "JavaScript"]
 languagePcts: [63, 36]
 topics: ["agent-memory", "ai-agents", "auditability", "deepseek-harness", "dsh-plugin", "forgetting", "llm", "llm-memory", "long-term-memory", "provenance"]
 stars: 90
-forks: 8
+forks: 9
 openIssues: 1
 closedIssues: 9
 watchers: 1
 contributors: 2
 recentReleases: 10
 createdAt: "2026-11-19T14:36:51Z"
-lastCommitAt: "2026-12-28T17:08:10Z"
+lastCommitAt: "2026-12-29T07:45:45Z"
 lastReleaseAt: "2026-12-09T02:07:34Z"
 status: "newborn"
 tags: ["hidden_gem", "release_machine"]

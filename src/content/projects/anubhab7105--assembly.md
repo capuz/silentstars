@@ -11,7 +11,7 @@ languagePcts: [51, 37]
 topics: ["multi-agent-ai", "open-source", "python", "ai-agents", "fastapi", "llm-orchestration", "nextjs", "typescript"]
 stars: 21
 forks: 31
-openIssues: 26
+openIssues: 27
 closedIssues: 81
 watchers: 0
 contributors: 25

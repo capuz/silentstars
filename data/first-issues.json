@@ -1,58 +1,6 @@
 {
-  "collectedAt": "2026-12-29T08:12:26.156Z",
+  "collectedAt": "2026-12-29T10:33:25.482Z",
   "projects": [
-    {
-      "repo": "TrusTrove/TrusTrove-contract",
-      "slug": "trustrove--trustrove-contract",
-      "lastCommitAt": "2026-12-29T08:08:05Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true
-      },
-      "goodFirstIssueCount": 28,
-      "issues": [
-        {
-          "number": 1372,
-          "title": "pool: _burn writes a zero LPShares entry instead of removing it",
-          "url": "https://github.com/TrusTrove/TrusTrove-contract/issues/1372",
-          "kind": "good first issue",
-          "createdAt": "2026-12-21T12:03:23Z",
-          "comments": 1
-        },
-        {
-          "number": 1381,
-          "title": "escrow: add an admin setter and view for the minimum lock period",
-          "url": "https://github.com/TrusTrove/TrusTrove-contract/issues/1381",
-          "kind": "good first issue",
-          "createdAt": "2026-12-21T12:03:58Z",
-          "comments": 3
-        },
-        {
-          "number": 1397,
-          "title": "tests(invoice): transfer_ownership has no tests",
-          "url": "https://github.com/TrusTrove/TrusTrove-contract/issues/1397",
-          "kind": "good first issue",
-          "createdAt": "2026-12-21T12:04:59Z",
-          "comments": 3
-        },
-        {
-          "number": 1390,
-          "title": "pool: read the escrow asset through get_funding_asset in the constructor",
-          "url": "https://github.com/TrusTrove/TrusTrove-contract/issues/1390",
-          "kind": "good first issue",
-          "createdAt": "2026-12-21T12:04:32Z",
-          "comments": 2
-        },
-        {
-          "number": 1371,
-          "title": "pool: handle_default leaves the FundedInvoiceBuyer entry behind and adds the loss without a checked add",
-          "url": "https://github.com/TrusTrove/TrusTrove-contract/issues/1371",
-          "kind": "good first issue",
-          "createdAt": "2026-12-21T12:03:20Z",
-          "comments": 2
-        }
-      ]
-    },
     {
       "repo": "sTUNTOW/openhalal",
       "slug": "stuntow--openhalal",
@@ -329,6 +277,59 @@
       ]
     },
     {
+      "repo": "Mayanknishad9/agentleak",
+      "slug": "mayanknishad9--agentleak",
+      "lastCommitAt": "2026-12-29T10:25:52Z",
+      "signals": {
+        "outsidePRsMerged": 20,
+        "outsidePRsCapped": false,
+        "approxKloc": 5
+      },
+      "goodFirstIssueCount": 13,
+      "issues": [
+        {
+          "number": 3,
+          "title": "Rule: detect Vercel tokens",
+          "url": "https://github.com/Mayanknishad9/agentleak/issues/3",
+          "kind": "good first issue",
+          "createdAt": "2026-12-22T09:32:19Z",
+          "comments": 3
+        },
+        {
+          "number": 63,
+          "title": "db-url-password: find passwords in SQL Server URLs",
+          "url": "https://github.com/Mayanknishad9/agentleak/issues/63",
+          "kind": "good first issue",
+          "createdAt": "2026-12-28T17:10:15Z",
+          "comments": 1
+        },
+        {
+          "number": 42,
+          "title": "dashboard: sort the findings",
+          "url": "https://github.com/Mayanknishad9/agentleak/issues/42",
+          "kind": "good first issue",
+          "createdAt": "2026-12-28T15:57:07Z",
+          "comments": 1
+        },
+        {
+          "number": 45,
+          "title": "dashboard: show scan progress",
+          "url": "https://github.com/Mayanknishad9/agentleak/issues/45",
+          "kind": "help wanted",
+          "createdAt": "2026-12-28T15:57:13Z",
+          "comments": 3
+        },
+        {
+          "number": 43,
+          "title": "dashboard: redact several findings at once",
+          "url": "https://github.com/Mayanknishad9/agentleak/issues/43",
+          "kind": "help wanted",
+          "createdAt": "2026-12-28T15:57:09Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
       "repo": "tachyonmcp/tachyon",
       "slug": "tachyonmcp--tachyon",
       "lastCommitAt": "2026-12-21T15:59:05Z",
@@ -410,79 +411,6 @@
       ]
     },
     {
-      "repo": "william-wei-zhu/opencities",
-      "slug": "william-wei-zhu--opencities",
-      "lastCommitAt": "2026-12-29T07:45:17Z",
-      "signals": {
-        "outsidePRsMerged": 15,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 701,
-          "title": "Let new things on the street plug in, so pull requests stop conflicting",
-          "url": "https://github.com/william-wei-zhu/opencities/issues/701",
-          "kind": "help wanted",
-          "createdAt": "2026-12-27T23:23:44Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "GekkGo/gekkzero",
-      "slug": "gekkgo--gekkzero",
-      "lastCommitAt": "2026-12-29T07:55:51Z",
-      "signals": {
-        "outsidePRsMerged": 14,
-        "outsidePRsCapped": false,
-        "approxKloc": 24
-      },
-      "goodFirstIssueCount": 18,
-      "issues": [
-        {
-          "number": 61,
-          "title": "Make invalid --seed errors explain the accepted range",
-          "url": "https://github.com/GekkGo/gekkzero/issues/61",
-          "kind": "good first issue",
-          "createdAt": "2026-12-28T05:43:14Z",
-          "comments": 1
-        },
-        {
-          "number": 67,
-          "title": "Support Home and End in the demo’s integration tabs",
-          "url": "https://github.com/GekkGo/gekkzero/issues/67",
-          "kind": "good first issue",
-          "createdAt": "2026-12-28T05:43:42Z",
-          "comments": 0
-        },
-        {
-          "number": 71,
-          "title": "Show how to read a road tile inspection report",
-          "url": "https://github.com/GekkGo/gekkzero/issues/71",
-          "kind": "good first issue",
-          "createdAt": "2026-12-28T05:43:46Z",
-          "comments": 0
-        },
-        {
-          "number": 70,
-          "title": "Explain how to compare two benchmark runs without comparing timing noise",
-          "url": "https://github.com/GekkGo/gekkzero/issues/70",
-          "kind": "good first issue",
-          "createdAt": "2026-12-28T05:43:45Z",
-          "comments": 0
-        },
-        {
-          "number": 66,
-          "title": "Document and test how small benchmark samples produce p50 and p99",
-          "url": "https://github.com/GekkGo/gekkzero/issues/66",
-          "kind": "good first issue",
-          "createdAt": "2026-12-28T05:43:18Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "itsjayeshk/ContestX",
       "slug": "itsjayeshk--contestx",
       "lastCommitAt": "2026-12-28T17:36:11Z",
@@ -502,6 +430,22 @@
           "comments": 2
         },
         {
+          "number": 50,
+          "title": "Add a jump-to-date control to the web calendar",
+          "url": "https://github.com/itsjayeshk/ContestX/issues/50",
+          "kind": "help wanted",
+          "createdAt": "2026-12-28T18:41:33Z",
+          "comments": 4
+        },
+        {
+          "number": 35,
+          "title": "Advanced UI/UX: show one bead per platform on the rotating homepage globe",
+          "url": "https://github.com/itsjayeshk/ContestX/issues/35",
+          "kind": "help wanted",
+          "createdAt": "2026-12-28T08:19:18Z",
+          "comments": 1
+        },
+        {
           "number": 53,
           "title": "Pause reminders for a date range without losing preferences",
           "url": "https://github.com/itsjayeshk/ContestX/issues/53",
@@ -516,50 +460,6 @@
           "kind": "help wanted",
           "createdAt": "2026-12-28T18:41:40Z",
           "comments": 3
-        },
-        {
-          "number": 51,
-          "title": "Print a clean agenda for the selected calendar week",
-          "url": "https://github.com/itsjayeshk/ContestX/issues/51",
-          "kind": "help wanted",
-          "createdAt": "2026-12-28T18:41:36Z",
-          "comments": 3
-        },
-        {
-          "number": 50,
-          "title": "Add a jump-to-date control to the web calendar",
-          "url": "https://github.com/itsjayeshk/ContestX/issues/50",
-          "kind": "help wanted",
-          "createdAt": "2026-12-28T18:41:33Z",
-          "comments": 3
-        }
-      ]
-    },
-    {
-      "repo": "Lelu-ai/lelu",
-      "slug": "lelu-ai--lelu",
-      "lastCommitAt": "2026-12-29T08:06:36Z",
-      "signals": {
-        "outsidePRsMerged": 13,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 2,
-      "issues": [
-        {
-          "number": 452,
-          "title": "Recipe: add approvals to the GitHub MCP server",
-          "url": "https://github.com/Lelu-ai/lelu/issues/452",
-          "kind": "good first issue",
-          "createdAt": "2026-12-17T07:00:05Z",
-          "comments": 0
-        },
-        {
-          "number": 238,
-          "title": "More SDKs and integrations: Java, Ruby, Google ADK, OpenAI Agents SDK, Mastra, LlamaIndex, Cursor, Copilot",
-          "url": "https://github.com/Lelu-ai/lelu/issues/238",
-          "kind": "help wanted",
-          "createdAt": "2026-12-05T12:03:22Z",
-          "comments": 0
         }
       ]
     },
@@ -608,23 +508,108 @@
       ]
     },
     {
-      "repo": "shaise/FreeCAD_SheetMetal",
-      "slug": "shaise--freecad-sheetmetal",
-      "lastCommitAt": "2026-12-29T08:04:11Z",
+      "repo": "tisankanj/slop-check",
+      "slug": "tisankanj--slop-check",
+      "lastCommitAt": "2026-12-29T10:30:58Z",
       "signals": {
-        "outsidePRsMerged": 11,
+        "outsidePRsMerged": 10,
         "outsidePRsCapped": false,
-        "approxKloc": 18
+        "approxKloc": 26
       },
-      "goodFirstIssueCount": 0,
+      "goodFirstIssueCount": 17,
       "issues": [
         {
-          "number": 549,
-          "title": "UI: Missing Scroll Buttons on panel when it is smaller than the tab's width",
-          "url": "https://github.com/shaise/FreeCAD_SheetMetal/issues/549",
+          "number": 728,
+          "title": "An empty --path value selects the whole current folder",
+          "url": "https://github.com/tisankanj/slop-check/issues/728",
+          "kind": "good first issue",
+          "createdAt": "2026-12-29T10:30:24Z",
+          "comments": 0
+        },
+        {
+          "number": 722,
+          "title": "Action: add outputs for findings hidden by markers and by the baseline",
+          "url": "https://github.com/tisankanj/slop-check/issues/722",
+          "kind": "good first issue",
+          "createdAt": "2026-12-29T10:27:13Z",
+          "comments": 1
+        },
+        {
+          "number": 720,
+          "title": "--output can overwrite the baseline that .slopcheckrc.json names",
+          "url": "https://github.com/tisankanj/slop-check/issues/720",
+          "kind": "good first issue",
+          "createdAt": "2026-12-29T10:26:34Z",
+          "comments": 0
+        },
+        {
+          "number": 714,
+          "title": "A low diff.renameLimit makes a moved and renamed file score as all new code",
+          "url": "https://github.com/tisankanj/slop-check/issues/714",
+          "kind": "good first issue",
+          "createdAt": "2026-12-29T10:22:45Z",
+          "comments": 0
+        },
+        {
+          "number": 729,
+          "title": "Action: add a stats input that shows findings by rule and file",
+          "url": "https://github.com/tisankanj/slop-check/issues/729",
           "kind": "help wanted",
-          "createdAt": "2025-12-24T15:36:06Z",
-          "comments": 4
+          "createdAt": "2026-12-29T10:31:03Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "Pranav-Conova/video-reverse-engineer",
+      "slug": "pranav-conova--video-reverse-engineer",
+      "lastCommitAt": "2026-12-29T10:25:39Z",
+      "signals": {
+        "outsidePRsMerged": 10,
+        "outsidePRsCapped": false,
+        "approxKloc": 37
+      },
+      "goodFirstIssueCount": 3,
+      "issues": [
+        {
+          "number": 22,
+          "title": "Try an exported timeline in DaVinci Resolve or Final Cut Pro and report back",
+          "url": "https://github.com/Pranav-Conova/video-reverse-engineer/issues/22",
+          "kind": "good first issue",
+          "createdAt": "2026-12-09T19:33:01Z",
+          "comments": 0
+        },
+        {
+          "number": 4,
+          "title": "Add an example dataset for a new niche (anime, gaming, fitness, travel …)",
+          "url": "https://github.com/Pranav-Conova/video-reverse-engineer/issues/4",
+          "kind": "good first issue",
+          "createdAt": "2026-12-02T09:06:20Z",
+          "comments": 0
+        },
+        {
+          "number": 5,
+          "title": "Test and document the install on Windows and macOS",
+          "url": "https://github.com/Pranav-Conova/video-reverse-engineer/issues/5",
+          "kind": "good first issue",
+          "createdAt": "2026-12-02T09:06:31Z",
+          "comments": 0
+        },
+        {
+          "number": 10,
+          "title": "Beat tracker can lock onto off-beats",
+          "url": "https://github.com/Pranav-Conova/video-reverse-engineer/issues/10",
+          "kind": "help wanted",
+          "createdAt": "2026-12-02T09:08:09Z",
+          "comments": 0
+        },
+        {
+          "number": 9,
+          "title": "Improve speed-ramp recall",
+          "url": "https://github.com/Pranav-Conova/video-reverse-engineer/issues/9",
+          "kind": "help wanted",
+          "createdAt": "2026-12-02T09:07:59Z",
+          "comments": 0
         }
       ]
     },
@@ -702,7 +687,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-29T08:06:43Z",
+      "lastCommitAt": "2026-12-29T10:27:57Z",
       "signals": {
         "outsidePRsMerged": 8,
         "outsidePRsCapped": false
@@ -722,7 +707,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-29T08:06:43Z",
+      "lastCommitAt": "2026-12-29T10:27:57Z",
       "signals": {
         "outsidePRsMerged": 8,
         "outsidePRsCapped": false
@@ -742,7 +727,7 @@
     {
       "repo": "rajudandigam/agent-inspect",
       "slug": "rajudandigam--agent-inspect",
-      "lastCommitAt": "2026-12-29T07:51:56Z",
+      "lastCommitAt": "2026-12-29T08:20:01Z",
       "signals": {
         "outsidePRsMerged": 7,
         "outsidePRsCapped": false
@@ -799,87 +784,6 @@
           "url": "https://github.com/MeshLive/meshlive-android/issues/3",
           "kind": "help wanted",
           "createdAt": "2026-10-11T13:40:21Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "MatthewPDingle/GTOpen",
-      "slug": "matthewpdingle--gtopen",
-      "lastCommitAt": "2026-12-29T08:03:30Z",
-      "signals": {
-        "outsidePRsMerged": 6,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 483,
-          "title": "AMD gpu support",
-          "url": "https://github.com/MatthewPDingle/GTOpen/issues/483",
-          "kind": "help wanted",
-          "createdAt": "2026-12-29T01:42:08Z",
-          "comments": 5
-        },
-        {
-          "number": 529,
-          "title": "Help wanted: a PLO player to help bring PLO4 and PLO5 to GTOpen",
-          "url": "https://github.com/MatthewPDingle/GTOpen/issues/529",
-          "kind": "help wanted",
-          "createdAt": "2026-12-29T06:38:08Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "mitarthpathak/yap-render",
-      "slug": "mitarthpathak--yap-render",
-      "lastCommitAt": "2026-12-29T07:51:30Z",
-      "signals": {
-        "outsidePRsMerged": 5,
-        "outsidePRsCapped": false,
-        "approxKloc": 43
-      },
-      "goodFirstIssueCount": 22,
-      "issues": [
-        {
-          "number": 100,
-          "title": "Recognise more everyday English verbs",
-          "url": "https://github.com/mitarthpathak/yap-render/issues/100",
-          "kind": "good first issue",
-          "createdAt": "2026-12-28T17:29:50Z",
-          "comments": 1
-        },
-        {
-          "number": 119,
-          "title": "Write a Hindi version of the README",
-          "url": "https://github.com/mitarthpathak/yap-render/issues/119",
-          "kind": "good first issue",
-          "createdAt": "2026-12-28T17:30:22Z",
-          "comments": 0
-        },
-        {
-          "number": 117,
-          "title": "Resolve three lint warnings about generation.current",
-          "url": "https://github.com/mitarthpathak/yap-render/issues/117",
-          "kind": "good first issue",
-          "createdAt": "2026-12-28T17:30:18Z",
-          "comments": 0
-        },
-        {
-          "number": 116,
-          "title": "Remove an unused logo picture",
-          "url": "https://github.com/mitarthpathak/yap-render/issues/116",
-          "kind": "good first issue",
-          "createdAt": "2026-12-28T17:30:17Z",
-          "comments": 0
-        },
-        {
-          "number": 115,
-          "title": "Find signs by Hindi words typed in English letters",
-          "url": "https://github.com/mitarthpathak/yap-render/issues/115",
-          "kind": "good first issue",
-          "createdAt": "2026-12-28T17:30:15Z",
           "comments": 0
         }
       ]
@@ -950,74 +854,53 @@
       ]
     },
     {
-      "repo": "TheLLMshop/taste",
-      "slug": "thellmshop--taste",
-      "lastCommitAt": "2026-12-29T08:07:29Z",
-      "signals": {
-        "outsidePRsMerged": 3,
-        "outsidePRsCapped": false,
-        "approxKloc": 1
-      },
-      "goodFirstIssueCount": 7,
-      "issues": [
-        {
-          "number": 4,
-          "title": "Add a taste: the hand-painted signs of your town",
-          "url": "https://github.com/TheLLMshop/taste/issues/4",
-          "kind": "good first issue",
-          "createdAt": "2026-12-27T21:51:24Z",
-          "comments": 0
-        },
-        {
-          "number": 6,
-          "title": "Add a taste: a room you grew up in",
-          "url": "https://github.com/TheLLMshop/taste/issues/6",
-          "kind": "good first issue",
-          "createdAt": "2026-12-27T21:51:25Z",
-          "comments": 0
-        },
-        {
-          "number": 7,
-          "title": "Correct a starter: do you know any of the first 18?",
-          "url": "https://github.com/TheLLMshop/taste/issues/7",
-          "kind": "good first issue",
-          "createdAt": "2026-12-27T21:51:25Z",
-          "comments": 0
-        },
-        {
-          "number": 5,
-          "title": "Add a taste: lettering in a script other than Latin",
-          "url": "https://github.com/TheLLMshop/taste/issues/5",
-          "kind": "good first issue",
-          "createdAt": "2026-12-27T21:51:24Z",
-          "comments": 0
-        },
-        {
-          "number": 2,
-          "title": "Add a taste: Warli painting",
-          "url": "https://github.com/TheLLMshop/taste/issues/2",
-          "kind": "good first issue",
-          "createdAt": "2026-12-27T21:51:23Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "jonathanbae1/basa",
-      "slug": "jonathanbae1--basa",
-      "lastCommitAt": "2026-12-29T08:07:20Z",
+      "repo": "rishav-raj-genx/Hireable",
+      "slug": "rishav-raj-genx--hireable",
+      "lastCommitAt": "2026-12-29T10:27:42Z",
       "signals": {
         "outsidePRsMerged": 3,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 1,
+      "goodFirstIssueCount": 63,
       "issues": [
         {
-          "number": 5,
-          "title": "Add `basa --version`",
-          "url": "https://github.com/jonathanbae1/basa/issues/5",
+          "number": 147,
+          "title": "Feature — Keyless contributor quickstart and canonical route map",
+          "url": "https://github.com/rishav-raj-genx/Hireable/issues/147",
           "kind": "good first issue",
-          "createdAt": "2026-12-09T15:26:24Z",
+          "createdAt": "2026-12-24T17:20:01Z",
+          "comments": 0
+        },
+        {
+          "number": 146,
+          "title": "Feature — Landing page repetition, microcopy polish, and 404 nested link button",
+          "url": "https://github.com/rishav-raj-genx/Hireable/issues/146",
+          "kind": "good first issue",
+          "createdAt": "2026-12-24T17:19:59Z",
+          "comments": 0
+        },
+        {
+          "number": 145,
+          "title": "Maintenance — Duplicate oversized brand icon assets in frontend-core/public/",
+          "url": "https://github.com/rishav-raj-genx/Hireable/issues/145",
+          "kind": "good first issue",
+          "createdAt": "2026-12-24T17:19:57Z",
+          "comments": 0
+        },
+        {
+          "number": 144,
+          "title": "Maintenance — Orphaned /api/livekit/token contract mismatch, uninstalled livekit-agents extra, legacy worker copy, and unguarded missing-STT WS error fragment voice runtimes",
+          "url": "https://github.com/rishav-raj-genx/Hireable/issues/144",
+          "kind": "good first issue",
+          "createdAt": "2026-12-24T17:19:55Z",
+          "comments": 0
+        },
+        {
+          "number": 142,
+          "title": "Bug — Competitor copy on dashboard and missing job detail view",
+          "url": "https://github.com/rishav-raj-genx/Hireable/issues/142",
+          "kind": "good first issue",
+          "createdAt": "2026-12-24T17:19:51Z",
           "comments": 0
         }
       ]
@@ -1071,6 +954,27 @@
           "kind": "help wanted",
           "createdAt": "2026-12-25T04:46:38Z",
           "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "babo-jeonguk/paseo-usage-auto-resume",
+      "slug": "babo-jeonguk--paseo-usage-auto-resume",
+      "lastCommitAt": "2026-12-29T10:27:27Z",
+      "signals": {
+        "outsidePRsMerged": 2,
+        "outsidePRsCapped": false,
+        "approxKloc": 49
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 3,
+          "title": "Support more providers",
+          "url": "https://github.com/babo-jeonguk/paseo-usage-auto-resume/issues/3",
+          "kind": "help wanted",
+          "createdAt": "2026-10-14T08:24:02Z",
+          "comments": 2
         }
       ]
     },
@@ -1207,58 +1111,6 @@
       ]
     },
     {
-      "repo": "blackmouse572/ecbot",
-      "slug": "blackmouse572--ecbot",
-      "lastCommitAt": "2026-12-29T07:33:01Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 6,
-      "issues": [
-        {
-          "number": 673,
-          "title": "Followups shows raw reason slugs and an empty Customer cell",
-          "url": "https://github.com/blackmouse572/ecbot/issues/673",
-          "kind": "good first issue",
-          "createdAt": "2026-11-29T12:05:11Z",
-          "comments": 3
-        },
-        {
-          "number": 677,
-          "title": "Nav calls the page \"Suggestion\", and \"Fires in\" and the empty state do not match the filter",
-          "url": "https://github.com/blackmouse572/ecbot/issues/677",
-          "kind": "good first issue",
-          "createdAt": "2026-11-29T12:05:11Z",
-          "comments": 1
-        },
-        {
-          "number": 676,
-          "title": "API channel detail shows the callback URL with no edit action, and an unmasked Account key",
-          "url": "https://github.com/blackmouse572/ecbot/issues/676",
-          "kind": "good first issue",
-          "createdAt": "2026-11-29T12:05:11Z",
-          "comments": 1
-        },
-        {
-          "number": 80,
-          "title": "adapter slot: LINE (LINE Official Account, Messaging API)",
-          "url": "https://github.com/blackmouse572/ecbot/issues/80",
-          "kind": "good first issue",
-          "createdAt": "2026-09-27T13:13:44Z",
-          "comments": 0
-        },
-        {
-          "number": 24,
-          "title": "adapter slot: Shopee (chat API)",
-          "url": "https://github.com/blackmouse572/ecbot/issues/24",
-          "kind": "good first issue",
-          "createdAt": "2026-09-22T08:02:36Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "SankarGaneshb/rover-slim",
       "slug": "sankarganeshb--rover-slim",
       "lastCommitAt": "2026-12-07T18:06:39Z",
@@ -1288,42 +1140,6 @@
       ]
     },
     {
-      "repo": "yj-yu/koreaworld-rpg",
-      "slug": "yj-yu--koreaworld-rpg",
-      "lastCommitAt": "2026-12-29T08:03:46Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 3,
-      "issues": [
-        {
-          "number": 65,
-          "title": "Add your neighborhood spot as one JSON file",
-          "url": "https://github.com/yj-yu/koreaworld-rpg/issues/65",
-          "kind": "good first issue",
-          "createdAt": "2026-12-11T03:57:35Z",
-          "comments": 1
-        },
-        {
-          "number": 63,
-          "title": "Asset wishlist: props, landmarks and textures open for contribution",
-          "url": "https://github.com/yj-yu/koreaworld-rpg/issues/63",
-          "kind": "good first issue",
-          "createdAt": "2026-12-11T03:47:53Z",
-          "comments": 1
-        },
-        {
-          "number": 66,
-          "title": "Improve English UI translations",
-          "url": "https://github.com/yj-yu/koreaworld-rpg/issues/66",
-          "kind": "good first issue",
-          "createdAt": "2026-12-11T03:57:36Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "jenssenc/skylark-saas",
       "slug": "jenssenc--skylark-saas",
       "lastCommitAt": "2026-12-28T09:11:03Z",
@@ -1375,6 +1191,50 @@
           "url": "https://github.com/jenssenc/skylark-saas/issues/5",
           "kind": "good first issue",
           "createdAt": "2026-11-26T05:49:29Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "Ale-Newport/AfterFall",
+      "slug": "ale-newport--afterfall",
+      "lastCommitAt": "2026-12-29T10:27:49Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 3,
+          "title": "Draw power cables between linked structures in the world view",
+          "url": "https://github.com/Ale-Newport/AfterFall/issues/3",
+          "kind": "good first issue",
+          "createdAt": "2026-11-19T13:05:51Z",
+          "comments": 0
+        },
+        {
+          "number": 1,
+          "title": "Playtest the full loop by hand and report pacing and confusion points",
+          "url": "https://github.com/Ale-Newport/AfterFall/issues/1",
+          "kind": "help wanted",
+          "createdAt": "2026-11-19T13:05:48Z",
+          "comments": 1
+        },
+        {
+          "number": 2,
+          "title": "Build and test the Windows player",
+          "url": "https://github.com/Ale-Newport/AfterFall/issues/2",
+          "kind": "help wanted",
+          "createdAt": "2026-11-19T13:05:49Z",
+          "comments": 1
+        },
+        {
+          "number": 8,
+          "title": "WebGL browser demo: port the threaded generators, saves and quality settings",
+          "url": "https://github.com/Ale-Newport/AfterFall/issues/8",
+          "kind": "help wanted",
+          "createdAt": "2026-11-19T22:09:16Z",
           "comments": 0
         }
       ]
@@ -1396,26 +1256,6 @@
           "url": "https://github.com/aakashH242/xflog/issues/3",
           "kind": "good first issue",
           "createdAt": "2026-11-05T17:49:22Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "dowdiness/canopy",
-      "slug": "dowdiness--canopy",
-      "lastCommitAt": "2026-12-29T07:44:18Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 807,
-          "title": "JSON editor: per-node inline editing in tree view",
-          "url": "https://github.com/dowdiness/canopy/issues/807",
-          "kind": "good first issue",
-          "createdAt": "2026-06-28T04:44:16Z",
           "comments": 0
         }
       ]
@@ -1505,47 +1345,6 @@
           "url": "https://github.com/DamienDrash/404me/issues/1",
           "kind": "help wanted",
           "createdAt": "2026-11-30T17:56:26Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "fr0ster/mcp-abap-adt-clients",
-      "slug": "fr0ster--mcp-abap-adt-clients",
-      "lastCommitAt": "2026-12-29T08:06:02Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 131,
-          "title": "FeatureToggle create/update/delete are untested: no system available where the framework accepts writes",
-          "url": "https://github.com/fr0ster/mcp-abap-adt-clients/issues/131",
-          "kind": "help wanted",
-          "createdAt": "2026-09-01T08:10:51Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "JarlPenguin/blockheads-android-patches",
-      "slug": "jarlpenguin--blockheads-android-patches",
-      "lastCommitAt": "2026-12-29T08:06:12Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false,
-        "approxKloc": 12
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 6,
-          "title": "Possible rendering issues when swapping multi-window on Samsung devices running Android 7-10",
-          "url": "https://github.com/JarlPenguin/blockheads-android-patches/issues/6",
-          "kind": "help wanted",
-          "createdAt": "2026-09-10T23:24:08Z",
           "comments": 0
         }
       ]

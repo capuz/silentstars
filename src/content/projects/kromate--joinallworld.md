@@ -8,7 +8,7 @@ homepage: "https://3d.joinallworld.com"
 language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [96]
-stars: 8
+stars: 9
 forks: 5
 openIssues: 2
 closedIssues: 0
@@ -21,9 +21,9 @@ lastReleaseAt: "2026-10-14T00:58:43Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "fork_magnet"]
 healthScore: 73
-undervaluedScore: 52
+undervaluedScore: 50
 maintainers: ["kromate"]
-openGraphImageUrl: "https://opengraph.githubassets.com/a0b1aa07428b71af8c0204db41f5de2fc6cb5f834b605574720a7449b409b3f1/kromate/joinallworld"
+openGraphImageUrl: "https://opengraph.githubassets.com/7e55ae677d2573754b6196f84ff2619d292ed79611c71db7447a659578312f13/kromate/joinallworld"
 postedAt: "2026-10-21T23:41:38.422Z"
 ---
 

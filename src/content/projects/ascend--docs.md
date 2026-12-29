@@ -7,7 +7,7 @@ url: "https://github.com/Ascend/docs"
 homepage: "https://ascend.github.io/docs/"
 language: "Python"
 languages: ["Python", "Shell"]
-languagePcts: [59, 38]
+languagePcts: [61, 36]
 topics: ["ascend", "docs", "npu", "pytorch"]
 stars: 18
 forks: 28

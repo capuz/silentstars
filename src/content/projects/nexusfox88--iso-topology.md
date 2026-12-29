@@ -1,13 +1,13 @@
 ---
 repo: "NexusFox88/iso-topology"
 name: "iso-topology"
-description: "Draw and edit cloud and network diagrams with your coding agent. Keep a wiring plan and a 2.5D isometric presentation in one project. Trace cables, check a switch shutdown and review changes in Git. Local CLI, MCP server and Studio."
+description: "Draw AWS architecture and network diagrams in plan and 2.5D isometric views from one editable project. Make changes with Claude Code or Studio and review the diff in Git. Local CLI and MCP server."
 readmeQualityOk: true
 url: "https://github.com/NexusFox88/iso-topology"
 homepage: "https://iso-topology.beauty/"
 language: "Go"
 languages: ["Go"]
-languagePcts: [66]
+languagePcts: [65]
 topics: ["d2", "diagram", "dsl", "go", "isometric", "svg", "topology", "yaml", "ai-agents", "architecture-diagram"]
 stars: 334
 forks: 4
@@ -17,14 +17,14 @@ watchers: 3
 contributors: 2
 recentReleases: 0
 createdAt: "2026-06-09T14:00:17Z"
-lastCommitAt: "2026-12-29T07:47:25Z"
+lastCommitAt: "2026-12-29T09:34:10Z"
 lastReleaseAt: "2026-06-16T23:44:53Z"
 status: "thriving"
 tags: ["solo_builder"]
 healthScore: 86
 undervaluedScore: 24
-maintainers: ["NexusFox88"]
-openGraphImageUrl: "https://opengraph.githubassets.com/1354cb3dae8fb7d9385f06d38da59b1fce5c2d6722bf134fd27537ca529d0889/NexusFox88/iso-topology"
+maintainers: []
+openGraphImageUrl: "https://opengraph.githubassets.com/0da8d479ef4f5ea55f1babb9eeb8914be2624470704f0482cb2c3c184f470802/NexusFox88/iso-topology"
 discussionCount: 0
 promoted: true
 postedAt: "2026-12-07T10:46:05.858Z"

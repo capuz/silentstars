@@ -11,13 +11,13 @@ languagePcts: [97]
 topics: ["payloadcms", "portal", "react", "typescript", "website"]
 stars: 7
 forks: 0
-openIssues: 23
-closedIssues: 1074
+openIssues: 24
+closedIssues: 1077
 watchers: 0
 contributors: 4
 recentReleases: 0
 createdAt: "2025-02-14T21:56:07Z"
-lastCommitAt: "2026-12-28T21:38:42Z"
+lastCommitAt: "2026-12-29T10:06:01Z"
 lastReleaseAt: "2025-07-04T06:43:15Z"
 status: "thriving"
 tags: ["solo_builder"]

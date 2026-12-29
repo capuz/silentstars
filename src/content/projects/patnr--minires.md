@@ -14,15 +14,15 @@ forks: 11
 openIssues: 0
 closedIssues: 0
 watchers: 0
-contributors: 8
+contributors: 9
 recentReleases: 1
 createdAt: "2022-11-04T16:06:51Z"
-lastCommitAt: "2026-12-27T14:00:19Z"
+lastCommitAt: "2026-12-29T09:12:20Z"
 lastReleaseAt: "2026-12-03T10:18:02Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "fork_magnet"]
-healthScore: 79
-undervaluedScore: 56
+healthScore: 84
+undervaluedScore: 57
 maintainers: ["patnr", "JeffreyCN282", "tstotzer"]
 openGraphImageUrl: "https://opengraph.githubassets.com/b72f53914fc693aed217b01b02c22421662b5e088b4539085afa8a5d485e8b7f/patnr/MiniRes"
 postedAt: "2026-09-15T08:59:38.490Z"

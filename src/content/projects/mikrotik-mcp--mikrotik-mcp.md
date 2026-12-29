@@ -11,13 +11,13 @@ languagePcts: [71]
 topics: ["ai", "mcp", "mikrotik", "mikrotik-mcp", "claude", "mikrotik-router", "mikrotik-routeros", "openai", "claude-code", "codex"]
 stars: 52
 forks: 12
-openIssues: 15
+openIssues: 16
 closedIssues: 46
 watchers: 1
 contributors: 7
 recentReleases: 0
 createdAt: "2026-06-19T12:54:59Z"
-lastCommitAt: "2026-12-29T07:59:27Z"
+lastCommitAt: "2026-12-29T10:17:01Z"
 lastReleaseAt: "2026-06-24T19:30:53Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]

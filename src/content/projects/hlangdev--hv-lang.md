@@ -17,12 +17,12 @@ watchers: 0
 contributors: 1
 recentReleases: 7
 createdAt: "2026-12-22T00:02:37Z"
-lastCommitAt: "2026-12-29T07:47:30Z"
+lastCommitAt: "2026-12-29T10:28:10Z"
 lastReleaseAt: "2026-12-29T03:18:22Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 80
-undervaluedScore: 55
+undervaluedScore: 56
 maintainers: ["buntatoes"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1506350615/5365d841-11e4-449c-a0e7-f785566729cd"
 discussionCount: 1
@@ -38,10 +38,6 @@ postedAt: "2026-12-25T04:07:27.453Z"
 | [H Language](https://h-lang.dev)
 
 `hv-lang` is the repository for **HV ("H Vigil")** (`.hlv`), a security-hardened userspace dialect of the **H** programming language ([h-lang.dev/hv/](https://h-lang.dev/hv/)).
-
-> **Note**
->
-> AI has been used for codegen/docs throughout the project, but it is routinely audited by humans.
 
 > **Note**
 >

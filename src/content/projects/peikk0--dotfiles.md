@@ -7,7 +7,7 @@ url: "https://github.com/peikk0/dotfiles"
 homepage: "https://gitlab.com/peikk0/dotfiles"
 language: "Lua"
 languages: ["Lua"]
-languagePcts: [71]
+languagePcts: [70]
 topics: ["dotfiles", "vim", "mutt", "git", "tmux", "bash", "linux", "osx", "wezterm", "fish"]
 stars: 6
 forks: 3
@@ -17,7 +17,7 @@ watchers: 1
 contributors: 2
 recentReleases: 0
 createdAt: "2013-02-03T22:10:38Z"
-lastCommitAt: "2026-12-29T03:45:13Z"
+lastCommitAt: "2026-12-29T10:07:54Z"
 status: "thriving"
 tags: ["solo_builder", "legacy_hero"]
 healthScore: 80
@@ -48,3 +48,7 @@ My `~/.config/` directory, for Arch Linux and macOS, managed with [yadm](https:/
 ```sh
 yadm clone https://gitlab.com/peikk0/dotfiles.git -w ~/.config --bootstrap
 ```
+
+## Development
+
+Commits are checked by [pre-commit](https://pre-commit.com/), which `mise` installs. In a clone, set it up with:
