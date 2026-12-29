@@ -294,5 +294,9 @@
   {
     "repo": "defai-digital/ax-engine-sglang",
     "until": "2027-01-28"
+  },
+  {
+    "repo": "AtsukiMC/WinHarbor",
+    "until": "2027-01-28"
   }
 ]
