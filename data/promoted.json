@@ -278,5 +278,9 @@
   {
     "repo": "kuma0128/az2aws",
     "until": "2027-01-28"
+  },
+  {
+    "repo": "gowthamkudupudi/texject",
+    "until": "2027-01-28"
   }
 ]
