@@ -7,7 +7,7 @@ url: "https://github.com/abucnasty/clock-generator"
 homepage: "https://clock.abucnasty.dev/"
 language: "TypeScript"
 languages: ["TypeScript"]
-languagePcts: [82]
+languagePcts: [81]
 stars: 19
 forks: 2
 openIssues: 0
@@ -16,7 +16,7 @@ watchers: 0
 contributors: 3
 recentReleases: 10
 createdAt: "2025-11-05T05:56:21Z"
-lastCommitAt: "2026-12-28T16:05:13Z"
+lastCommitAt: "2026-12-29T00:16:31Z"
 lastReleaseAt: "2026-10-12T22:06:21Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]

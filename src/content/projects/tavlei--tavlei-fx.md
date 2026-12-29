@@ -7,7 +7,7 @@ url: "https://github.com/tavlei/tavlei-fx"
 homepage: "https://tavlei.github.io/tavlei-fx/"
 language: "TypeScript"
 languages: ["TypeScript"]
-languagePcts: [96]
+languagePcts: [95]
 topics: ["game-development", "glsl", "mcp", "particle-system", "particles", "shaders", "threejs", "typescript", "unity", "unity3d"]
 stars: 1
 forks: 0
@@ -15,15 +15,15 @@ openIssues: 197
 closedIssues: 24
 watchers: 0
 contributors: 2
-recentReleases: 2
+recentReleases: 5
 createdAt: "2026-12-04T15:49:03Z"
-lastCommitAt: "2026-12-28T15:58:18Z"
-lastReleaseAt: "2026-12-28T13:41:01Z"
+lastCommitAt: "2026-12-29T00:09:06Z"
+lastReleaseAt: "2026-12-28T22:21:19Z"
 status: "newborn"
-tags: ["hidden_gem", "under_pressure"]
+tags: ["hidden_gem", "release_machine", "under_pressure"]
 healthScore: 78
-undervaluedScore: 56
-maintainers: ["denmalbas007", "sashaboriskin"]
+undervaluedScore: 60
+maintainers: ["sashaboriskin", "denmalbas007"]
 openGraphImageUrl: "https://opengraph.githubassets.com/4c093bbfa9f2af0a2c14d7c03cfafbfed1d1c858e88e8999e7114c7ff01b1156/tavlei/tavlei-fx"
 promoted: true
 postedAt: "2026-12-27T07:58:15.883Z"
@@ -37,15 +37,14 @@ postedAt: "2026-12-27T07:58:15.883Z"
 
 > When the wizard lands, send an ice ring out from her feet. Keep the landing and damage logic as it is. Check a second jump.
 
-[**Ice nova**](https://tavlei.github.io/tavlei-fx/?fx=nova%2Fring%3Aice&style=toon) resolves to `nova/ring` with element `ice`. Run one call from the landing event.
+[**Ice nova on landing**](https://tavlei.github.io/tavlei-fx/?fx=nova%2Fring%3Aice&style=toon&event=landing) resolves to `nova/ring` with element `ice`. Run one call from the landing event.
 
 ```js
-const { x, y, z } = player.getWorldPosition(new THREE.Vector3())
-fx.play('nova/ring:ice', { at: [x, y, z], style: 'toon' })
+// landingPoint is the world-space ground contact [x, y, z].
+fx.play('nova/ring:ice', { at: landingPoint, style: 'toon' })
 ```
 
 ```csharp
-Fx.Play("nova/ring", transform.position, element: "ice", style: "toon");
+// landingPoint is the world-space ground contact (Vector3).
+Fx.Play("nova/ring", landingPoint, element: "ice", style: "toon");
 ```
-
-[Browse 461 effects](https://tavlei.github.io/tavlei-fx/catalog/) across 639 effect and style combinations. The browser previews use three.js WebGL. Unity 6 URP support is in preview and visual parity is under review.

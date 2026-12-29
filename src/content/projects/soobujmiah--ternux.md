@@ -15,15 +15,15 @@ openIssues: 0
 closedIssues: 0
 watchers: 0
 contributors: 4
-recentReleases: 5
+recentReleases: 6
 createdAt: "2026-08-13T01:02:33Z"
-lastCommitAt: "2026-12-28T15:29:45Z"
-lastReleaseAt: "2026-12-23T19:33:19Z"
+lastCommitAt: "2026-12-28T18:15:46Z"
+lastReleaseAt: "2026-12-28T18:16:06Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 90
+healthScore: 89
 undervaluedScore: 56
-maintainers: ["soobujmiah", "github-actions[bot]"]
+maintainers: ["soobujmiah"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1332570864/2bdbb754-fc2d-4962-b9f0-040c6910494e"
 postedAt: "2026-11-19T05:15:56.039Z"
 ---

@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-24T18:49:00Z"
 lastReleaseAt: "2026-12-02T13:47:42Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 76
+healthScore: 75
 undervaluedScore: 31
 maintainers: ["fallintodusk"]
 openGraphImageUrl: "https://opengraph.githubassets.com/e0cf22cf6a471c745444c1910a6af90d2e49768bfc8291378bde98d465272a05/fallintodusk/alis"

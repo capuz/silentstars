@@ -12,12 +12,12 @@ topics: ["cefr", "education", "language-learning", "open-source", "ukrainian", "
 stars: 12
 forks: 5
 openIssues: 163
-closedIssues: 4824
+closedIssues: 4825
 watchers: 0
 contributors: 6
 recentReleases: 1
 createdAt: "2025-12-21T16:34:27Z"
-lastCommitAt: "2026-12-28T15:11:15Z"
+lastCommitAt: "2026-12-28T23:37:57Z"
 lastReleaseAt: "2026-10-20T12:59:47Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]

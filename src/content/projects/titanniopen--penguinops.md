@@ -7,7 +7,7 @@ url: "https://github.com/TitanniOpen/PenguinOps"
 language: "Shell"
 languages: ["Shell", "Python"]
 languagePcts: [71, 29]
-stars: 4
+stars: 5
 forks: 1
 openIssues: 0
 closedIssues: 0
@@ -20,9 +20,9 @@ lastReleaseAt: "2026-12-27T23:02:07Z"
 status: "newborn"
 tags: ["hidden_gem"]
 healthScore: 90
-undervaluedScore: 19
+undervaluedScore: 17
 maintainers: ["anderbytes"]
-openGraphImageUrl: "https://opengraph.githubassets.com/6b5e2d39576e9a1e859cb855fb90e63bf54c9d3d7afbac40e7696ec24e74c70d/TitanniOpen/PenguinOps"
+openGraphImageUrl: "https://opengraph.githubassets.com/e43c320d01412e3acb2f34ce76c428b9992d4f1da7e66fd49322631268658a9a/TitanniOpen/PenguinOps"
 promoted: true
 ---
 

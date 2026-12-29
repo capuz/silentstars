@@ -9,7 +9,7 @@ languages: ["Rust"]
 languagePcts: [98]
 stars: 81
 forks: 0
-openIssues: 6
+openIssues: 8
 closedIssues: 0
 watchers: 0
 contributors: 1

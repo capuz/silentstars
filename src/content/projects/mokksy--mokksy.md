@@ -7,7 +7,7 @@ url: "https://github.com/mokksy/mokksy"
 homepage: "https://mokksy.dev"
 language: "Kotlin"
 languages: ["Kotlin", "Rust"]
-languagePcts: [30, 23]
+languagePcts: [29, 25]
 topics: ["kotlin", "ktor", "ktor-server", "langchain4j", "llm", "mock", "mock-server", "openai-api", "a2a-protocol", "agent-to-agent"]
 stars: 56
 forks: 4
@@ -17,7 +17,7 @@ watchers: 0
 contributors: 2
 recentReleases: 0
 createdAt: "2025-01-30T09:34:08Z"
-lastCommitAt: "2026-12-28T14:41:38Z"
+lastCommitAt: "2026-12-28T21:30:18Z"
 lastReleaseAt: "2025-03-12T00:46:28Z"
 status: "thriving"
 tags: ["hidden_gem", "funded", "community_hub"]

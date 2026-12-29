@@ -17,7 +17,7 @@ watchers: 1
 contributors: 5
 recentReleases: 10
 createdAt: "2026-10-28T03:17:03Z"
-lastCommitAt: "2026-12-28T15:40:27Z"
+lastCommitAt: "2026-12-28T22:11:03Z"
 lastReleaseAt: "2026-10-29T02:48:43Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine"]
@@ -36,7 +36,7 @@ Run local models (Ollama, vLLM, llama.cpp), cloud APIs, or the Claude, ChatGPT, 
 git clone https://github.com/farena-ai/noetrel && cd noetrel && sudo docker compose up -d
 ```
 
-> **Status:** 9.4.0 — **The Living Personal AI OS + Shared Discord Polish & Reliability** · Catches trailing human-to-human Discord addressing (even with `LOL` or emojis), keeps cross-speaker grounding cleanly in system instructions so local models never echo tags, fixes casual `"I dropped it"` false-positive attachment retries, propagates room photo descriptions into owner context, and keeps local room summaries fresh all day. [See what changed](#whats-new)
+> **Status:** 9.4.1 — **The Living Personal AI OS + Shared Discord Polish & Reliability** · Catches trailing human-to-human Discord addressing (even with `LOL` or emojis), keeps cross-speaker grounding cleanly in system instructions so local models never echo tags, fixes casual `"I dropped it"` false-positive attachment retries, propagates room photo descriptions into owner context, and keeps local room summaries fresh all day. [See what changed](#whats-new)
 >
 > See the [latest release](https://github.com/farena-ai/noetrel/releases/latest) for available installers and signing details. [Android](https://play.google.com/store/apps/details?id=com.backstagecoding.sara) · [iPhone](https://github.com/farena-ai/noetrel/blob/HEAD/docs/PHONE.md).
 

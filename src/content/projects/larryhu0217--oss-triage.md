@@ -11,7 +11,7 @@ languagePcts: [100]
 topics: ["cli", "code-review", "continuous-integration", "developer-tools", "github-actions", "pull-requests", "python"]
 stars: 3
 forks: 12
-openIssues: 12
+openIssues: 13
 closedIssues: 46
 watchers: 0
 contributors: 13

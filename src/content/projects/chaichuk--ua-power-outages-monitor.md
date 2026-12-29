@@ -17,7 +17,7 @@ watchers: 1
 contributors: 2
 recentReleases: 0
 createdAt: "2025-11-27T11:24:06Z"
-lastCommitAt: "2026-12-28T16:15:45Z"
+lastCommitAt: "2026-12-29T00:15:45Z"
 status: "thriving"
 tags: ["solo_builder"]
 healthScore: 90
@@ -29,18 +29,18 @@ postedAt: "2026-12-17T10:34:12.082Z"
 
 # 🇺🇦 Power Outages Monitor (Data Aggregator)
 
-This project is an aggregator of data on power outage schedules in Ukraine. It collects data from various sources (DTEK websites, the YASNO API, and official JSON from regional power distribution companies (oblenergo)) and normalizes it into a single format for further use (for example, for the Home Assistant integration [svitlo_live](https://github.com/chaichuk/svitlo_live) and Cloudflare Workers).
+This project is an aggregator of data on electricity outage schedules in Ukraine. It collects data from various sources (DTEK websites, YASNO API, official JSON from regional electricity distribution companies (oblenergo)) and normalizes it into a single format for further use (for example, for the Home Assistant integration [svitlo_live](https://github.com/chaichuk/svitlo_live) and Cloudflare Workers).
 
 ## 🌍 Supported Regions and Sources
 
 The script collects data for **17 oblasts** and **2 cities**:
 
-### 🏢 DTEK (Official Website)
+### 🏢 DTEK (Official website)
 - Kyiv Oblast
 - Odesa Oblast
 - Dnipropetrovsk Oblast
 
-### 💡 YASNO (API)
-- City of Kyiv
-- City of Dnipro (DnEM)
+### 💡 YASNO (API + DTEK fallback during emergency outages)
+- City of Kyiv (fallback to the scheduled timetable from `dtek-kem.com.ua`, when Yasno returns `EmergencyShutdowns`)
+- City of Dnipro (DnEM) (fallback to the scheduled timetable from `dtek-dnem.com.ua`, when Yasno returns `EmergencyShutdowns`)
 - City of Dnipro (CEK)

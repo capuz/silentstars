@@ -6,22 +6,22 @@ readmeQualityOk: true
 url: "https://github.com/bigtcze/tendo"
 language: "Go"
 languages: ["Go", "TypeScript"]
-languagePcts: [49, 43]
+languagePcts: [50, 42]
 stars: 4
 forks: 0
-openIssues: 7
-closedIssues: 143
+openIssues: 4
+closedIssues: 146
 watchers: 0
 contributors: 3
 recentReleases: 10
 createdAt: "2026-10-05T14:51:33Z"
-lastCommitAt: "2026-12-28T10:40:01Z"
+lastCommitAt: "2026-12-28T22:02:11Z"
 lastReleaseAt: "2026-12-22T07:26:36Z"
 status: "thriving"
 tags: ["hidden_gem", "release_machine"]
 healthScore: 99
 undervaluedScore: 65
-maintainers: ["renovate[bot]", "bigtcze"]
+maintainers: ["bigtcze", "renovate[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/da5d99c7739685e55e4b3d6b00f92ffa6fa437849d0f822e939a431c93983cbd/bigtcze/tendo"
 promoted: true
 postedAt: "2026-12-17T01:47:31.537Z"

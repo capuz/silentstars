@@ -18,7 +18,7 @@ contributors: 2
 recentReleases: 0
 createdAt: "2026-11-19T01:39:36Z"
 lastCommitAt: "2026-12-14T23:31:51Z"
-status: "newborn"
+status: "quiet"
 tags: ["solo_builder"]
 healthScore: 63
 undervaluedScore: 22

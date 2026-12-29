@@ -7,16 +7,16 @@ url: "https://github.com/ausginer/material-x"
 homepage: "https://ausginer.github.io/material-x/"
 language: "TypeScript"
 languages: ["TypeScript"]
-languagePcts: [79]
+languagePcts: [78]
 stars: 8
 forks: 0
-openIssues: 113
-closedIssues: 482
+openIssues: 112
+closedIssues: 492
 watchers: 0
 contributors: 3
 recentReleases: 0
 createdAt: "2025-07-11T16:25:36Z"
-lastCommitAt: "2026-12-28T15:43:57Z"
+lastCommitAt: "2026-12-28T23:24:09Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 96

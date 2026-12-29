@@ -20,7 +20,7 @@ lastCommitAt: "2026-12-26T19:45:47Z"
 lastReleaseAt: "2026-11-09T15:30:45Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 96
+healthScore: 95
 undervaluedScore: 87
 maintainers: ["CamiloMartinezM"]
 openGraphImageUrl: "https://opengraph.githubassets.com/c6375e202c945785dfd617614f1ac669e8ae856046564dadc3784fc1fc179550/CamiloMartinezM/site2md"

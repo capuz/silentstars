@@ -15,15 +15,15 @@ openIssues: 0
 closedIssues: 0
 watchers: 0
 contributors: 7
-recentReleases: 4
+recentReleases: 5
 createdAt: "2025-07-30T16:46:08Z"
-lastCommitAt: "2026-12-28T15:57:59Z"
-lastReleaseAt: "2026-12-28T15:33:32Z"
+lastCommitAt: "2026-12-28T21:39:59Z"
+lastReleaseAt: "2026-12-28T21:41:31Z"
 status: "thriving"
-tags: ["solo_builder", "hidden_gem"]
-healthScore: 90
+tags: ["solo_builder", "hidden_gem", "release_machine"]
+healthScore: 89
 undervaluedScore: 88
-maintainers: ["ChernegaSergiy", "dependabot[bot]", "claude"]
+maintainers: ["ChernegaSergiy", "dependabot[bot]", "ampagent"]
 openGraphImageUrl: "https://opengraph.githubassets.com/8ad772c41132118f40fb14a2636b099ae3d3187dde8b7154f8ce3f37a076a61f/newlandpe/xauth-pmmp"
 postedAt: "2026-12-14T20:04:36.504Z"
 ---

@@ -5,9 +5,9 @@ description: "Explainable halal screening of food ingredient lists in 15+ langua
 readmeQualityOk: true
 url: "https://github.com/sTUNTOW/openhalal"
 homepage: "https://stuntow.github.io/openhalal/"
-language: "Python"
-languages: ["Python"]
-languagePcts: [41]
+language: "JavaScript"
+languages: ["JavaScript", "Python"]
+languagePcts: [60, 21]
 topics: ["food", "food-additives", "good-first-issue", "halal", "ingredients", "javascript", "muslim", "open-food-facts", "python", "sdg-12"]
 stars: 6
 forks: 44
@@ -24,7 +24,7 @@ tags: ["needs_contributors", "hidden_gem", "release_machine", "fork_magnet"]
 healthScore: 94
 undervaluedScore: 78
 maintainers: ["ajaycodesitbetter", "sTUNTOW", "Anushri488"]
-openGraphImageUrl: "https://opengraph.githubassets.com/ac3d986fe8631003d24f33bccf1f09e665f8cefdd233f599617c5f970648e038/sTUNTOW/openhalal"
+openGraphImageUrl: "https://opengraph.githubassets.com/4a69525989c2830cabc0765cfd682f1f2b6699395d95d97b8fef3b0b3893f869/sTUNTOW/openhalal"
 discussionCount: 0
 promoted: true
 postedAt: "2026-12-12T19:07:19.383Z"

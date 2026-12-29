@@ -5,9 +5,9 @@ description: "Offline release auditing for static sites. Verify ZIPs against SHA
 readmeQualityOk: true
 url: "https://github.com/S1e1K/colophon"
 homepage: "https://kexiangxiong.com/zh/works/colophon"
-language: "Python"
-languages: ["Python"]
-languagePcts: [100]
+language: "JavaScript"
+languages: ["JavaScript", "Python"]
+languagePcts: [55, 45]
 topics: ["agent-skills", "link-checker", "python", "quality-assurance", "static-site"]
 stars: 1
 forks: 0
@@ -17,19 +17,19 @@ watchers: 0
 contributors: 1
 recentReleases: 0
 createdAt: "2026-12-19T23:21:26Z"
-lastCommitAt: "2026-12-21T16:10:30Z"
+lastCommitAt: "2026-12-28T18:29:43Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 77
-undervaluedScore: 22
+healthScore: 78
+undervaluedScore: 23
 maintainers: ["S1e1K"]
-openGraphImageUrl: "https://opengraph.githubassets.com/4713116ac57f2afb601c0339bbe6a831fbcab1dca5b68c52d96cb5d7f6cbf1c4/S1e1K/colophon"
+openGraphImageUrl: "https://opengraph.githubassets.com/e745c93e3caf617a184a94f81a64e9e8a8b3886d4d896291eca0440a88d1d818/S1e1K/colophon"
 promoted: true
 ---
 
 # Colophon
 
-[中文](https://github.com/S1e1K/colophon/blob/HEAD/README.zh-CN.md) · [Checks and limits](https://github.com/S1e1K/colophon/blob/HEAD/docs/checks.md) · [Skill](https://github.com/S1e1K/colophon/blob/HEAD/skills/colophon/SKILL.md)
+[中文](https://github.com/S1e1K/colophon/blob/HEAD/README.zh-CN.md) · [Checks and limits](https://github.com/S1e1K/colophon/blob/HEAD/docs/checks.md) · [Skill](https://github.com/S1e1K/colophon/blob/HEAD/skills/colophon/SKILL.md) · [Standalone engine · R42](https://github.com/S1e1K/colophon/blob/HEAD/skills/colophon/engine/README.md)
 
 **Static release auditing and ordered list regression**
 

@@ -28,7 +28,7 @@ discussionCount: 2
 postedAt: "2026-08-19T04:12:56.778Z"
 ---
 
-# Awesome IIUM [](https://awesome.re) [](https://github.com/iiumstudent/Awesome-IIUM/actions/workflows/deploy.yml) [](LICENSE.md) [](http://makeapullrequest.com)
+# Awesome IIUM [](https://awesome.re) [](https://github.com/iiumstudent/Awesome-IIUM/actions/workflows/deploy.yml) [](https://github.com/IIUMstudent/Awesome-IIUM/blob/HEAD/LICENSE.md) [](http://makeapullrequest.com)
 
 > A curated list of resources, tools, and guides for the **International Islamic
 > University Malaysia (IIUM)** community, also known in Malay as Universiti

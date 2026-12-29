@@ -10,7 +10,7 @@ languages: ["Rust"]
 languagePcts: [98]
 topics: ["new-programming-language", "programming-language", "compiler", "compiled-language", "concurrency", "cranelift", "garbage-collection", "goroutines", "native-code", "package-manager"]
 stars: 118
-forks: 33
+forks: 34
 openIssues: 5
 closedIssues: 629
 watchers: 2

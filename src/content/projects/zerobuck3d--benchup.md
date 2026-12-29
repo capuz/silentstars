@@ -8,22 +8,22 @@ homepage: "https://benchup.io/"
 language: "Rust"
 languages: ["Rust"]
 languagePcts: [89]
-stars: 78
+stars: 79
 forks: 12
 openIssues: 5
 closedIssues: 32
 watchers: 1
 contributors: 16
-recentReleases: 6
+recentReleases: 7
 createdAt: "2026-11-21T13:18:58Z"
-lastCommitAt: "2026-12-28T16:14:40Z"
-lastReleaseAt: "2026-12-27T04:03:41Z"
+lastCommitAt: "2026-12-28T17:16:33Z"
+lastReleaseAt: "2026-12-28T21:16:53Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 97
 undervaluedScore: 41
 maintainers: ["thalin6502"]
-openGraphImageUrl: "https://opengraph.githubassets.com/11ad3b677f358e6193ae4145800359ed744cbf317a484cca76380aea4d36a90e/zerobuck3d/benchup"
+openGraphImageUrl: "https://opengraph.githubassets.com/002c79dde5a6a664c186e07abb756701d0fe9ee6186cbb66412e44e181bbe05d/zerobuck3d/benchup"
 promoted: true
 postedAt: "2026-12-27T12:56:36.080Z"
 ---

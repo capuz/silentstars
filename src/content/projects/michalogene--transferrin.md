@@ -20,7 +20,7 @@ lastCommitAt: "2026-12-27T09:40:05Z"
 lastReleaseAt: "2026-12-27T09:41:54Z"
 status: "thriving"
 tags: []
-healthScore: 80
+healthScore: 79
 undervaluedScore: 14
 maintainers: ["Michalogene"]
 openGraphImageUrl: "https://opengraph.githubassets.com/b5546a6396acd65bcc2114daf92870125b3e52836244b5394d1cde29ca4799d1/Michalogene/transferrin"
