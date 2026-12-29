@@ -10,7 +10,7 @@ languages: ["C++", "Python"]
 languagePcts: [60, 23]
 topics: ["cpp", "data-driven-design", "dialogue-systems", "game-architecture", "game-development", "inventory-system", "modular-architecture", "plugin-architecture", "survival-game", "ui-framework"]
 stars: 34
-forks: 5
+forks: 6
 openIssues: 5
 closedIssues: 0
 watchers: 3

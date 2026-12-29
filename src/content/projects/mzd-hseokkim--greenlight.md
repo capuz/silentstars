@@ -26,6 +26,7 @@ healthScore: 98
 undervaluedScore: 75
 maintainers: ["mzd-hseokkim"]
 openGraphImageUrl: "https://opengraph.githubassets.com/d92caebdd2fa046db2da63a4535a18a6d6ecc6f67b15973ee2e6cb7665382ad5/mzd-hseokkim/greenlight"
+postedAt: "2026-12-29T11:41:11.648Z"
 ---
 
 # Greenlight

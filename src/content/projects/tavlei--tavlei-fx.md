@@ -7,7 +7,7 @@ url: "https://github.com/tavlei/tavlei-fx"
 homepage: "https://tavlei.github.io/tavlei-fx/"
 language: "TypeScript"
 languages: ["TypeScript"]
-languagePcts: [95]
+languagePcts: [94]
 topics: ["game-development", "glsl", "mcp", "particle-system", "particles", "shaders", "threejs", "typescript", "unity", "unity3d"]
 stars: 1
 forks: 0
@@ -17,7 +17,7 @@ watchers: 0
 contributors: 2
 recentReleases: 7
 createdAt: "2026-12-04T15:49:03Z"
-lastCommitAt: "2026-12-29T11:14:42Z"
+lastCommitAt: "2026-12-29T11:48:03Z"
 lastReleaseAt: "2026-12-29T04:46:34Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine", "under_pressure"]

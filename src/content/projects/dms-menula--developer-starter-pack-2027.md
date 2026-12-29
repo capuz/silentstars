@@ -8,7 +8,7 @@ topics: ["2027", "awesome", "awesome-list", "developer-tools", "frontend", "prod
 stars: 160
 forks: 88
 openIssues: 0
-closedIssues: 3
+closedIssues: 2
 watchers: 7
 contributors: 79
 recentReleases: 2

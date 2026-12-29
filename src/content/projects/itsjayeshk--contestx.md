@@ -23,7 +23,7 @@ tags: ["needs_contributors", "hidden_gem", "fork_magnet"]
 healthScore: 78
 undervaluedScore: 72
 maintainers: ["itsjayeshk", "kushagraks-io", "sapeya-dev"]
-openGraphImageUrl: "https://opengraph.githubassets.com/de397b0c0746f10542a1cb825871bab371efd34ce2c531a67c696b7dd600abbd/itsjayeshk/ContestX"
+openGraphImageUrl: "https://opengraph.githubassets.com/e89ea074e83928251df47c39f8b21921a30156fa31130917b9273d5a0ff935af/itsjayeshk/ContestX"
 promoted: true
 ---
 

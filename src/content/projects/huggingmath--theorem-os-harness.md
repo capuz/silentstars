@@ -7,7 +7,7 @@ url: "https://github.com/HuggingMath/theorem-os-harness"
 homepage: "https://theoremos.huggingmath.com/en/"
 language: "Lean"
 languages: ["Lean", "TypeScript"]
-languagePcts: [65, 31]
+languagePcts: [65, 32]
 topics: ["ai-agents", "ai-for-math", "formal-verification", "lean4", "mathlib", "theorem-proving", "westlakenlp", "human-ai-collaboration", "llm-agents", "neuro-symbolic"]
 stars: 8
 forks: 4
@@ -17,7 +17,7 @@ watchers: 0
 contributors: 8
 recentReleases: 2
 createdAt: "2026-10-08T09:03:59Z"
-lastCommitAt: "2026-12-29T10:47:47Z"
+lastCommitAt: "2026-12-29T11:50:39Z"
 lastReleaseAt: "2026-12-04T07:04:43Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem"]
