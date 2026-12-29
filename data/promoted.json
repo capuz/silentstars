@@ -322,5 +322,9 @@
   {
     "repo": "lw-xiong/Silica",
     "until": "2027-01-28"
+  },
+  {
+    "repo": "lw-xiong/silica-android",
+    "until": "2027-01-28"
   }
 ]
