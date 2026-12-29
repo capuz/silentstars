@@ -173,5 +173,12 @@
     "submitter": "lw-xiong",
     "since": "2026-12-29",
     "ackCommentId": 8194535141
+  },
+  {
+    "repo": "MasihMoafi/rustidian",
+    "issue": 262,
+    "submitter": "MasihMoafi",
+    "since": "2026-12-29",
+    "ackCommentId": 8194640286
   }
 ]

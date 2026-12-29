@@ -350,5 +350,9 @@
   {
     "repo": "lw-xiong/wenshu",
     "until": "2027-01-28"
+  },
+  {
+    "repo": "MasihMoafi/rustidian",
+    "until": "2027-01-28"
   }
 ]
