@@ -10,13 +10,13 @@ languages: ["C++"]
 languagePcts: [81]
 stars: 5
 forks: 0
-openIssues: 261
-closedIssues: 1092
+openIssues: 264
+closedIssues: 1097
 watchers: 1
 contributors: 2
 recentReleases: 0
 createdAt: "2025-03-03T13:50:36Z"
-lastCommitAt: "2026-12-29T18:01:55Z"
+lastCommitAt: "2026-12-29T21:33:30Z"
 lastReleaseAt: "2026-08-12T17:17:57Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "under_pressure"]
@@ -30,12 +30,10 @@ postedAt: "2026-08-14T05:19:31.863Z"
 
 # libtracer
 
-**A decentralized, zero-copy, graph-based pub/sub protocol — one wire format from a 16 KB Cortex‑M0 to a GPU, across vendors and transports.**
+**A decentralized, zero-copy, graph-based pub/sub protocol — one wire format from a 16 KB microcontroller to a GPU host, across vendors and transports.**
 
-A libtracer node is a graph of addressable **vertices**. The load‑bearing idea: **the same TLV bytes are the wire encoding, the in‑memory value, *and* the graph node** — so publishing moves **zero bytes** (a refcount bump), and any node can route, translate, or relay another node's state without understanding it. Big things connect to small things; small things connect to each other over whatever transport is available (UART, CAN, BLE, Wi‑Fi, WebSocket, UDP, QUIC) or through any node bridging to something incompatible.
+libtracer is the C++ reference implementation of **Tracer**, a protocol for distributed state and messaging. A node is a graph of addressable **vertices**, and the same TLV bytes are the wire encoding, the in‑memory value *and* the graph node, so publishing moves **zero bytes** (a refcount bump) and any node can route or relay another node's state without understanding it. It runs on Linux, on ESP‑IDF and on bare‑metal microcontrollers; a Rust and a TypeScript core speak the same bytes.
 
-This repo is not just a library — it **defines a protocol the community can implement, extend, and interoperate around**, including across competing products and proprietary ecosystems.
+**The top use case: a fast board‑to‑board link with the remote graph mounted.** Node A links to node B, and B's whole graph appears under a path on A (`/net/<module>/b/…`). A binds its own sink to B's source, and reads and writes B's vertices by path; every hop is one self‑routing frame. **[Two nodes, one value](https://libtracer.avatarsd.com/docs/examples/two-nodes-one-value.html)** walks it with a program CI builds and runs.
 
-> **📖 Full documentation:** **[libtracer.avatarsd.com](https://libtracer.avatarsd.com/)** — architecture, the normative spec, reproducible benchmarks, worked examples, and the [implementation capability matrix](https://libtracer.avatarsd.com/docs/capability-matrix.html).
-
----
+**Three cornerstones** hold everywhere in the library:

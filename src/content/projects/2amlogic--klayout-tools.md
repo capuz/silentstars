@@ -11,16 +11,16 @@ languagePcts: [81]
 topics: ["asap7", "eda", "gf180mcu", "ic-design", "klayout", "open-silicon", "sg13g2", "sky130"]
 stars: 7
 forks: 2
-openIssues: 107
-closedIssues: 5924
+openIssues: 115
+closedIssues: 5963
 watchers: 0
 contributors: 4
 recentReleases: 7
 createdAt: "2026-07-28T20:56:04Z"
-lastCommitAt: "2026-12-29T16:20:00Z"
+lastCommitAt: "2026-12-29T22:03:21Z"
 lastReleaseAt: "2026-12-05T04:30:12Z"
 status: "thriving"
-tags: ["hidden_gem", "release_machine"]
+tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 99
 undervaluedScore: 69
 maintainers: ["loom-fleet-dispatch[bot]", "rjwalters"]

@@ -11,19 +11,19 @@ languagePcts: [73, 20]
 topics: ["angular", "deployment", "devops", "docker", "golang", "nestjs", "paas", "self-hosted", "wireguard", "caddy"]
 stars: 12
 forks: 21
-openIssues: 102
-closedIssues: 189
+openIssues: 100
+closedIssues: 192
 watchers: 2
-contributors: 13
+contributors: 14
 recentReleases: 10
 createdAt: "2026-11-03T09:53:09Z"
-lastCommitAt: "2026-12-29T16:00:56Z"
+lastCommitAt: "2026-12-29T19:28:04Z"
 lastReleaseAt: "2026-12-02T14:04:28Z"
 status: "newborn"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "funded", "release_machine", "fork_magnet"]
 healthScore: 93
 undervaluedScore: 67
-maintainers: ["samuelmbabhazi", "j-w-i", "iyuzhang"]
+maintainers: ["samuelmbabhazi", "Memedunth", "j-w-i"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1444096955/bf907be9-fa44-4dec-b1a8-d4889add6435"
 fundingLinks: ["GITHUB:https://github.com/samuelmbabhazi"]
 discussionCount: 2

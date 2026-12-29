@@ -11,13 +11,13 @@ languagePcts: [90]
 topics: ["observability", "typescript", "ai-agents", "cli", "debugging", "devtools", "evidence", "jsonl", "langchain", "langgraph"]
 stars: 229
 forks: 68
-openIssues: 16
-closedIssues: 184
+openIssues: 14
+closedIssues: 186
 watchers: 24
 contributors: 26
 recentReleases: 0
 createdAt: "2026-05-02T06:07:29Z"
-lastCommitAt: "2026-12-29T17:23:38Z"
+lastCommitAt: "2026-12-29T22:48:22Z"
 lastReleaseAt: "2026-06-24T19:23:03Z"
 status: "thriving"
 tags: ["needs_contributors"]

@@ -21,7 +21,7 @@ lastReleaseAt: "2026-07-16T13:07:00Z"
 status: "thriving"
 tags: ["solo_builder", "legacy_hero", "funded"]
 healthScore: 88
-undervaluedScore: 70
+undervaluedScore: 68
 maintainers: ["coderaiser"]
 openGraphImageUrl: "https://opengraph.githubassets.com/11e147b6928a493f8fc63223ea90d72d1559e89931c00b4bb7414af769fded3c/coderaiser/putout-editor"
 fundingLinks: ["OPEN_COLLECTIVE:https://opencollective.com/cloudcmd"]

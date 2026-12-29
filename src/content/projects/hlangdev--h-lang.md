@@ -9,7 +9,7 @@ language: "Ruby"
 languages: ["Ruby", "C"]
 languagePcts: [61, 34]
 topics: ["compiler", "linux", "llvm", "programming-language", "self-hosted", "systems-programming", "windows", "freebsd", "macos", "github"]
-stars: 37
+stars: 38
 forks: 1
 openIssues: 0
 closedIssues: 1

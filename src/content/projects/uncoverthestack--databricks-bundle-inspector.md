@@ -11,12 +11,12 @@ topics: ["azure-databricks", "databricks", "databricks-asset-bundles", "declarat
 stars: 9
 forks: 3
 openIssues: 3
-closedIssues: 605
+closedIssues: 616
 watchers: 0
 contributors: 2
 recentReleases: 2
 createdAt: "2026-03-09T22:47:19Z"
-lastCommitAt: "2026-12-28T23:45:25Z"
+lastCommitAt: "2026-12-29T22:31:23Z"
 lastReleaseAt: "2026-10-13T21:54:30Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]

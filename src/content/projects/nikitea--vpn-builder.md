@@ -9,7 +9,7 @@ url: "https://github.com/NikiTea/vpn-builder"
 homepage: "https://nikitea.github.io/vpn-builder/"
 language: "TypeScript"
 languages: ["TypeScript", "JavaScript"]
-languagePcts: [70, 26]
+languagePcts: [69, 26]
 topics: ["bpb-worker-panel", "cloudflare", "cloudflare-pages", "electron", "gcore", "linux", "macos", "proxy", "sing-box", "socks5"]
 stars: 3
 forks: 0
@@ -19,11 +19,11 @@ watchers: 0
 contributors: 1
 recentReleases: 10
 createdAt: "2026-12-14T21:11:52Z"
-lastCommitAt: "2026-12-29T14:28:58Z"
+lastCommitAt: "2026-12-29T20:06:56Z"
 lastReleaseAt: "2026-12-25T11:13:00Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 69
+healthScore: 70
 undervaluedScore: 63
 maintainers: ["NikiTea"]
 openGraphImageUrl: "https://opengraph.githubassets.com/6940c957c6a673ffe0756ed9ba3c16ef1c6c00891c5a9e79fadb0647fa22cfbf/NikiTea/vpn-builder"

@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-29T09:36:15Z"
 lastReleaseAt: "2026-12-22T03:01:36Z"
 status: "newborn"
 tags: ["needs_contributors", "hidden_gem", "release_machine", "fork_magnet"]
-healthScore: 92
+healthScore: 91
 undervaluedScore: 89
 maintainers: ["AtsukiMC", "lw-liuwang", "zhll6502-glitch"]
 openGraphImageUrl: "https://opengraph.githubassets.com/188fb89bb4dec6b11af86859ce095b15e62cbac8dc3bfb049df74c221b924c0e/AtsukiMC/WinHarbor"

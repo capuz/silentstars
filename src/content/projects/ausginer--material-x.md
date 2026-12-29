@@ -4,25 +4,25 @@ name: "material-x"
 description: "Material 3 Expressive implementation for web"
 readmeQualityOk: true
 url: "https://github.com/ausginer/material-x"
-homepage: "https://ausginer.github.io/material-x/"
+homepage: "https://ydinjs.ausginer.com/"
 language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [78]
 stars: 8
 forks: 0
-openIssues: 114
-closedIssues: 497
+openIssues: 124
+closedIssues: 499
 watchers: 0
 contributors: 3
 recentReleases: 0
 createdAt: "2025-07-11T16:25:36Z"
-lastCommitAt: "2026-12-29T17:04:21Z"
+lastCommitAt: "2026-12-29T18:29:15Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 96
-undervaluedScore: 77
+healthScore: 95
+undervaluedScore: 76
 maintainers: ["Lodin"]
-openGraphImageUrl: "https://opengraph.githubassets.com/0075b71ff801b02b838ae049ce5932f025228209528dc4be27050891b39ae9e5/ausginer/material-x"
+openGraphImageUrl: "https://opengraph.githubassets.com/1436f53cdac8c88f6799ae6ed639f4b8f60df39be320a2f8b6929f2d8a40e1c9/ausginer/material-x"
 postedAt: "2026-12-07T14:13:59.888Z"
 ---
 

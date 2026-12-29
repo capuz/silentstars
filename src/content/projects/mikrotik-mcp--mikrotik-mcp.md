@@ -7,9 +7,9 @@ url: "https://github.com/mikrotik-mcp/mikrotik-mcp"
 homepage: "https://mikrotik-mcp.usestrict.dev"
 language: "TypeScript"
 languages: ["TypeScript"]
-languagePcts: [71]
+languagePcts: [72]
 topics: ["ai", "mcp", "mikrotik", "mikrotik-mcp", "claude", "mikrotik-router", "mikrotik-routeros", "openai", "claude-code", "codex"]
-stars: 53
+stars: 55
 forks: 12
 openIssues: 0
 closedIssues: 72
@@ -17,7 +17,7 @@ watchers: 1
 contributors: 7
 recentReleases: 0
 createdAt: "2026-06-19T12:54:59Z"
-lastCommitAt: "2026-12-29T15:15:24Z"
+lastCommitAt: "2026-12-29T20:53:36Z"
 lastReleaseAt: "2026-06-24T19:30:53Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]

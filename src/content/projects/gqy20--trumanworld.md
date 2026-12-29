@@ -11,7 +11,7 @@ language: "Python"
 languages: ["Python"]
 languagePcts: [68]
 topics: ["agent", "ai", "claude", "fastapi", "generative-agents", "llm", "multi-agent-system", "nextjs", "python", "simulation"]
-stars: 18
+stars: 19
 forks: 2
 openIssues: 1
 closedIssues: 2
@@ -23,9 +23,9 @@ lastCommitAt: "2026-12-29T02:15:12Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 93
-undervaluedScore: 57
+undervaluedScore: 56
 maintainers: ["gqy20", "dependabot[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/f43402f8f2ad84fdb568a54e771db8d9379ec9f77a4ba792f166d2f9de706a57/gqy20/TrumanWorld"
+openGraphImageUrl: "https://opengraph.githubassets.com/7c3e5c7359378f15409d9d69c222462b72901aca4485af5074ff21a1d43cbabe/gqy20/TrumanWorld"
 discussionCount: 2
 promoted: true
 ---

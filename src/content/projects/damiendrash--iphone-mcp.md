@@ -4,10 +4,10 @@ name: "iphone-mcp"
 description: "MCP server that lets AI agents (Claude Code, Codex, …) see and control a real iPhone over USB or Wi-Fi"
 readmeQualityOk: true
 url: "https://github.com/DamienDrash/iphone-mcp"
-homepage: "https://github.com/DamienDrash/iphone-mcp"
+homepage: "https://damiendrash.github.io/iphone-mcp/"
 language: "Python"
 languages: ["Python"]
-languagePcts: [99]
+languagePcts: [87]
 topics: ["ai-agents", "automation", "claude-code", "codex", "ios", "iphone", "mcp", "mcp-server", "model-context-protocol", "webdriveragent"]
 stars: 8
 forks: 2
@@ -17,14 +17,14 @@ watchers: 0
 contributors: 4
 recentReleases: 10
 createdAt: "2026-11-19T00:22:09Z"
-lastCommitAt: "2026-12-29T14:24:42Z"
+lastCommitAt: "2026-12-29T20:51:09Z"
 lastReleaseAt: "2026-12-01T01:22:09Z"
 status: "newborn"
 tags: ["needs_contributors", "hidden_gem", "funded", "release_machine"]
-healthScore: 89
+healthScore: 90
 undervaluedScore: 61
 maintainers: ["DamienDrash", "dependabot[bot]", "UKIbash"]
-openGraphImageUrl: "https://opengraph.githubassets.com/10f1518904b1fd71897f461b97c5a5cef1367ad48b90dbbe92e91114b94126d3/DamienDrash/iphone-mcp"
+openGraphImageUrl: "https://opengraph.githubassets.com/a1ffa51a1374b483da93eba92864afa51d59c100d83a725af06d9f7d3d0985c1/DamienDrash/iphone-mcp"
 fundingLinks: ["GITHUB:https://github.com/DamienDrash"]
 promoted: true
 postedAt: "2026-12-23T01:24:29.855Z"
@@ -32,7 +32,7 @@ postedAt: "2026-12-23T01:24:29.855Z"
 
 **An [MCP](https://modelcontextprotocol.io) server that gives Claude Code, OpenAI Codex and any other MCP client<br>eyes and hands on a real, physical iPhone – over a cable or Wi-Fi.**
 
-[Quick start](#-quick-start) · [Tools](#-tools) · [Wi-Fi](#-wi-fi) · [Linux & Windows](#-linux--windows) · [Reliability](#-reliability) · [Safety](#-safety) · [Teams & companies](#-teams--companies) · [Troubleshooting](#-troubleshooting) · [Comparison](https://github.com/DamienDrash/iphone-mcp/blob/HEAD/docs/COMPARISON.md) · [Sponsor ❤](#-support-the-project)
+[Quick start](#-quick-start) · [Tools](#-tools) · [Guide for agents](#-guide-for-agents-skillmd) · [Live mirror](#-live-mirror) · [Wi-Fi](#-wi-fi) · [Linux & Windows](#-linux--windows) · [Reliability](#-reliability) · [Safety](#-safety) · [Teams & companies](#-teams--companies) · [Troubleshooting](#-troubleshooting) · [Comparison](https://github.com/DamienDrash/iphone-mcp/blob/HEAD/docs/COMPARISON.md) · [Sponsor ❤](#-support-the-project)
 
 > **Tip**
 >

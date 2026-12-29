@@ -17,14 +17,14 @@ watchers: 0
 contributors: 3
 recentReleases: 10
 createdAt: "2026-12-28T16:26:06Z"
-lastCommitAt: "2026-12-29T18:00:51Z"
+lastCommitAt: "2026-12-29T18:52:41Z"
 lastReleaseAt: "2026-12-28T19:04:41Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 100
 undervaluedScore: 57
 maintainers: ["lw-xiong", "imgbot[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/15f26736801fd290b92060849ba823a0948b80fe9181c0dd10c2db42a03cb03c/lw-xiong/blood-anything"
+openGraphImageUrl: "https://repository-images.githubusercontent.com/1515393719/48c83326-d9dc-4b67-9b3b-cfe90fe1b78d"
 discussionCount: 0
 promoted: true
 ---

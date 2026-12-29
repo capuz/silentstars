@@ -8,7 +8,7 @@ language: "Kotlin"
 languages: ["Kotlin"]
 languagePcts: [100]
 topics: ["android", "android-app", "file-sync", "knowledge-base", "kotlin", "lan-sync", "local-first", "markdown", "native-android", "note-taking"]
-stars: 2
+stars: 3
 forks: 0
 openIssues: 0
 closedIssues: 0
@@ -16,12 +16,12 @@ watchers: 0
 contributors: 2
 recentReleases: 0
 createdAt: "2026-12-18T06:54:43Z"
-lastCommitAt: "2026-12-28T15:45:37Z"
+lastCommitAt: "2026-12-29T18:06:04Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 78
-undervaluedScore: 30
-maintainers: ["lw-xiong", "ImgBotApp"]
+healthScore: 89
+undervaluedScore: 35
+maintainers: ["lw-xiong", "codspeed[bot]", "ImgBotApp"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1501665699/eb42da08-d29d-4162-ae4c-42fb050b145b"
 promoted: true
 ---

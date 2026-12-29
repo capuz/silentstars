@@ -11,13 +11,13 @@ languagePcts: [62, 29]
 topics: ["api-client", "api-testing", "api-workbench", "csharp", "developer-tools", "dotnet", "graphql", "grpc", "http-client", "mcp"]
 stars: 16
 forks: 1
-openIssues: 29
-closedIssues: 801
+openIssues: 35
+closedIssues: 802
 watchers: 0
 contributors: 3
 recentReleases: 0
 createdAt: "2026-05-02T20:06:21Z"
-lastCommitAt: "2026-12-29T05:34:56Z"
+lastCommitAt: "2026-12-29T21:32:35Z"
 lastReleaseAt: "2026-05-04T21:44:30Z"
 status: "thriving"
 tags: ["hidden_gem", "community_hub"]
