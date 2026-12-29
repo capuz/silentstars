@@ -4111,5 +4111,41 @@
         "postedAt": "2026-12-28T12:27:54.276Z"
       }
     }
+  },
+  {
+    "repo": "octer-ai/skydive_worker",
+    "slug": "octer-ai--skydive-worker",
+    "postedAt": "2026-12-29T03:42:29.899Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5rqe7nmiq2g",
+        "postedAt": "2026-12-29T03:42:29.899Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "S1e1K/colophon",
+    "slug": "s1e1k--colophon",
+    "postedAt": "2026-12-29T03:42:34.723Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5rqee4nmu2a",
+        "postedAt": "2026-12-29T03:42:34.723Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "fallintodusk/alis",
+    "slug": "fallintodusk--alis",
+    "postedAt": "2026-12-29T03:42:39.446Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5rqeisbzg2f",
+        "postedAt": "2026-12-29T03:42:39.446Z"
+      }
+    },
+    "communityPick": true
   }
 ]
