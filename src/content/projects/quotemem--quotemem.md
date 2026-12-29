@@ -17,7 +17,7 @@ watchers: 1
 contributors: 2
 recentReleases: 10
 createdAt: "2026-11-19T14:36:51Z"
-lastCommitAt: "2026-12-29T07:45:45Z"
+lastCommitAt: "2026-12-29T11:21:44Z"
 lastReleaseAt: "2026-12-09T02:07:34Z"
 status: "newborn"
 tags: ["hidden_gem", "release_machine"]
@@ -28,26 +28,30 @@ openGraphImageUrl: "https://repository-images.githubusercontent.com/1464264141/a
 promoted: true
 ---
 
-One local, long-term memory for Claude Code, Codex, Cursor and your other AI tools.<br>
-  Each new memory quotes the words it came from and is reviewed before it is saved.
+## Did I really say that?
 
-```bash
-npm install -g quotemem
-quotemem setup
-```
+With QuoteMem, Claude Code, Codex and Cursor share one memory on your
+computer. Each new entry quotes the words it came from.
 
-Then [connect your tools](#works-with-your-tools). No terminal? Get the
-[desktop app](#desktop-app) for Windows or Mac. On 0.6.9 or earlier?
-[Update by hand once more](#updates).
+[Quick start](#quick-start) · [Desktop app](#desktop-app) · [Website](https://quotemem.github.io/QuoteMem/) · [简体中文](https://quotemem.github.io/QuoteMem/zh/)
 
-[Quick start](#quick-start) · [Website](https://quotemem.github.io/QuoteMem/) · [Simplified Chinese](https://quotemem.github.io/QuoteMem/zh/) · [Changelog](https://github.com/QuoteMem/QuoteMem/blob/main/CHANGELOG.md)
+Open the Harbor launch and read the original message. Then ask how long the
+project took. The assistant cites the September 14 kickoff and the November 28
+launch, **75 days** apart.
 
-## Ask your memories
+**Which day was "today"?** You wrote "Project Harbor launched today" on
+November 28. Claude Code saved the memory on December 13. "Today" still means
+November 28.
 
-Ask the memory assistant. It links to the memories it cites. Open one and
-choose **Original text** to read the quoted words in context.
+## What did Emma and Noah do last time?
 
-## Watch your memory grow
+In **Parallel City**, select Emma and Noah. The golden arc between them
+carries the memories they share. Ask about their last visit. The assistant
+finds two memories from December 6. One is a board game night, the other an
+apple pie.
 
-Press play in the **Memory universe** to see when each person joins and
-how the connections grow.
+Then zoom out from Lyon into the Cosmos, and find the two again in Cloud
+Isles, Pixel and Comic.
+
+**Did they eat the pie?** The memory says "The user **baked** an apple pie for
+Emma and Noah." Whether they ate it, this entry doesn't say.

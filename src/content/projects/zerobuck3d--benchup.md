@@ -10,7 +10,7 @@ languages: ["Rust"]
 languagePcts: [89]
 stars: 79
 forks: 12
-openIssues: 5
+openIssues: 7
 closedIssues: 32
 watchers: 1
 contributors: 16
@@ -20,7 +20,7 @@ lastCommitAt: "2026-12-28T17:16:33Z"
 lastReleaseAt: "2026-12-28T21:16:53Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 97
+healthScore: 96
 undervaluedScore: 41
 maintainers: ["thalin6502"]
 openGraphImageUrl: "https://opengraph.githubassets.com/002c79dde5a6a664c186e07abb756701d0fe9ee6186cbb66412e44e181bbe05d/zerobuck3d/benchup"

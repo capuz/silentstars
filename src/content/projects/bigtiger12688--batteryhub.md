@@ -9,9 +9,9 @@ language: "Rust"
 languages: ["Rust"]
 languagePcts: [68]
 topics: ["airpods", "battery-history", "battery-level", "battery-monitor", "bluetooth", "bluetooth-battery", "bluetooth-le", "gamepad", "keychron", "low-battery-alert"]
-stars: 107
+stars: 110
 forks: 6
-openIssues: 10
+openIssues: 11
 closedIssues: 8
 watchers: 3
 contributors: 4
@@ -21,8 +21,8 @@ lastCommitAt: "2026-12-29T10:58:59Z"
 lastReleaseAt: "2026-12-24T10:56:57Z"
 status: "newborn"
 tags: ["solo_builder", "funded", "release_machine"]
-healthScore: 89
-undervaluedScore: 34
+healthScore: 88
+undervaluedScore: 33
 maintainers: ["BigTiger12688", "OpenDeernet"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1504490935/d5e8ba2d-078b-48a6-90b3-6a2d3d66298f"
 fundingLinks: ["CUSTOM:https://bigtiger12688.github.io/BatteryHub/sponsor/", "OPEN_COLLECTIVE:https://opencollective.com/batteryhub"]

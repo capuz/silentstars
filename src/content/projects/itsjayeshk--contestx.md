@@ -10,7 +10,7 @@ languages: ["TypeScript"]
 languagePcts: [88]
 topics: ["android", "competitive-programming", "nextjs", "postgresql", "prisma", "typescript", "competitive-coding", "contest-tracker", "good-first-issue", "help-wanted"]
 stars: 2
-forks: 10
+forks: 11
 openIssues: 23
 closedIssues: 13
 watchers: 0

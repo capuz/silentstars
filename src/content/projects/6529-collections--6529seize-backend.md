@@ -9,18 +9,18 @@ languages: ["TypeScript"]
 languagePcts: [98]
 stars: 7
 forks: 9
-openIssues: 17
-closedIssues: 116
+openIssues: 16
+closedIssues: 117
 watchers: 0
-contributors: 11
+contributors: 12
 recentReleases: 0
 createdAt: "2022-12-16T12:19:28Z"
-lastCommitAt: "2026-12-29T11:50:41Z"
+lastCommitAt: "2026-12-29T12:52:21Z"
 status: "thriving"
 tags: ["hidden_gem", "fork_magnet"]
 healthScore: 96
-undervaluedScore: 91
-maintainers: ["punk6529", "GelatoGenesis", "prxt6529"]
+undervaluedScore: 92
+maintainers: ["punk6529", "GelatoGenesis", "jjohndoe8891-bot"]
 openGraphImageUrl: "https://opengraph.githubassets.com/5069c6890668101e3283e7e40b034259cc58dbcef35d3b117628f0e3198dad27/6529-Collections/6529seize-backend"
 postedAt: "2026-07-23T06:23:21.217Z"
 ---
