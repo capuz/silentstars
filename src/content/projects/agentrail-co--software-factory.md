@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-29T05:50:19Z"
 lastReleaseAt: "2026-12-25T01:01:05Z"
 status: "newborn"
 tags: ["needs_contributors"]
-healthScore: 92
+healthScore: 91
 undervaluedScore: 35
 maintainers: ["DibbayajyotiRoy", "GoyalSidhant", "rajharsh81070"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1467419772/5e4f3d32-46d3-47de-8d27-98b87289b9f4"
