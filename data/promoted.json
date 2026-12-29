@@ -330,5 +330,9 @@
   {
     "repo": "lw-xiong/raphael-agent",
     "until": "2027-01-28"
+  },
+  {
+    "repo": "lw-xiong/TingDongLe",
+    "until": "2027-01-28"
   }
 ]
