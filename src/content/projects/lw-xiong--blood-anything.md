@@ -17,7 +17,7 @@ watchers: 0
 contributors: 3
 recentReleases: 10
 createdAt: "2026-12-28T16:26:06Z"
-lastCommitAt: "2026-12-29T17:40:57Z"
+lastCommitAt: "2026-12-29T17:50:25Z"
 lastReleaseAt: "2026-12-28T19:04:41Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
@@ -37,7 +37,7 @@ https://github.com/user-attachments/assets/92c53b70-9ff9-4110-96d5-97cc9335decf
 
 [Install](#quick-start) · [Modes](#two-modes) · [Compare](#compared-with-other-tools) · [Docs](https://lw-xiong.github.io/blood-anything/) · [Reference](https://github.com/lw-xiong/blood-anything/blob/HEAD/docs/reference.md)
 
-**Blood Anything** is an open source CLI that moves code into [Blood](https://github.com/anomalyco/blood), the systems programming language from Anomaly, and verifies each port against the original. Python, JavaScript, TypeScript, Go, C, C++, Rust, Ruby, Java, Bash, Lua and Perl work out of the box; any other language plugs in through a small JSON adapter.
+**Blood Anything** is an open source CLI that moves code into [Blood](https://github.com/anomalyco/blood), the systems programming language from Anomaly, and verifies each port against the original. Python, JavaScript, TypeScript, Go, C, C++, Rust, Ruby, Java, Bash, Lua, Perl and AWK work out of the box; any other language plugs in through a small JSON adapter.
 
 ## Before and after
 
