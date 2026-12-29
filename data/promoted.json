@@ -286,5 +286,9 @@
   {
     "repo": "TheGoldiestGoldy/Rusty",
     "until": "2027-01-28"
+  },
+  {
+    "repo": "shipkeepdev/shipkeep",
+    "until": "2027-01-28"
   }
 ]
