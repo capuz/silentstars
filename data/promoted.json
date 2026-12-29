@@ -358,5 +358,9 @@
   {
     "repo": "its-zain-dev/TermuxFileManager",
     "until": "2027-01-28"
+  },
+  {
+    "repo": "Cirnouo/skindex-avatar-drawer",
+    "until": "2027-01-28"
   }
 ]
