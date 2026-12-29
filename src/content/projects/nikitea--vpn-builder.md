@@ -23,7 +23,7 @@ lastCommitAt: "2026-12-29T14:28:58Z"
 lastReleaseAt: "2026-12-25T11:13:00Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 70
+healthScore: 69
 undervaluedScore: 63
 maintainers: ["NikiTea"]
 openGraphImageUrl: "https://opengraph.githubassets.com/6940c957c6a673ffe0756ed9ba3c16ef1c6c00891c5a9e79fadb0647fa22cfbf/NikiTea/vpn-builder"

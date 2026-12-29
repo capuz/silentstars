@@ -12,7 +12,7 @@ topics: ["api", "blockchain", "cryptocurrency", "payments", "webhooks"]
 stars: 22
 forks: 29
 openIssues: 0
-closedIssues: 96
+closedIssues: 97
 watchers: 0
 contributors: 23
 recentReleases: 0

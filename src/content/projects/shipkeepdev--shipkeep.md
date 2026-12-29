@@ -10,8 +10,8 @@ languages: ["TypeScript", "Go"]
 languagePcts: [73, 20]
 topics: ["angular", "deployment", "devops", "docker", "golang", "nestjs", "paas", "self-hosted", "wireguard", "caddy"]
 stars: 12
-forks: 19
-openIssues: 94
+forks: 20
+openIssues: 102
 closedIssues: 189
 watchers: 2
 contributors: 13
@@ -22,7 +22,7 @@ lastReleaseAt: "2026-12-02T14:04:28Z"
 status: "newborn"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "funded", "release_machine", "fork_magnet"]
 healthScore: 93
-undervaluedScore: 68
+undervaluedScore: 67
 maintainers: ["samuelmbabhazi", "j-w-i", "iyuzhang"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1444096955/bf907be9-fa44-4dec-b1a8-d4889add6435"
 fundingLinks: ["GITHUB:https://github.com/samuelmbabhazi"]

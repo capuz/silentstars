@@ -6,7 +6,7 @@ readmeQualityOk: true
 url: "https://github.com/Heming9/agenterm"
 language: "Go"
 languages: ["Go", "Rust"]
-languagePcts: [54, 33]
+languagePcts: [53, 34]
 topics: ["ai-agent", "mcp", "remote-assistance", "remote-control", "self-hosted", "terminal"]
 stars: 109
 forks: 4
