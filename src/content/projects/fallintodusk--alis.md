@@ -9,7 +9,7 @@ language: "C++"
 languages: ["C++", "Python"]
 languagePcts: [60, 23]
 topics: ["cpp", "data-driven-design", "dialogue-systems", "game-architecture", "game-development", "inventory-system", "modular-architecture", "plugin-architecture", "survival-game", "ui-framework"]
-stars: 33
+stars: 34
 forks: 5
 openIssues: 5
 closedIssues: 0
@@ -24,7 +24,7 @@ tags: ["solo_builder", "hidden_gem"]
 healthScore: 75
 undervaluedScore: 31
 maintainers: ["fallintodusk"]
-openGraphImageUrl: "https://opengraph.githubassets.com/e0cf22cf6a471c745444c1910a6af90d2e49768bfc8291378bde98d465272a05/fallintodusk/alis"
+openGraphImageUrl: "https://opengraph.githubassets.com/e1c3aad3b14dfbec93319eb958359326cfa391f2fbb9d11978e47eb8953f0111/fallintodusk/alis"
 discussionCount: 1
 promoted: true
 postedAt: "2026-12-29T03:42:39.446Z"

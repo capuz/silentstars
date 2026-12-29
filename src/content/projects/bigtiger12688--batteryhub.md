@@ -17,13 +17,13 @@ watchers: 3
 contributors: 4
 recentReleases: 10
 createdAt: "2026-12-20T14:59:26Z"
-lastCommitAt: "2026-12-29T06:56:29Z"
+lastCommitAt: "2026-12-29T10:58:59Z"
 lastReleaseAt: "2026-12-24T10:56:57Z"
 status: "newborn"
 tags: ["solo_builder", "funded", "release_machine"]
 healthScore: 89
 undervaluedScore: 34
-maintainers: ["BigTiger12688", "OpenDeernet", "krisgfx9"]
+maintainers: ["BigTiger12688", "OpenDeernet"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1504490935/d5e8ba2d-078b-48a6-90b3-6a2d3d66298f"
 fundingLinks: ["CUSTOM:https://bigtiger12688.github.io/BatteryHub/sponsor/", "OPEN_COLLECTIVE:https://opencollective.com/batteryhub"]
 discussionCount: 10

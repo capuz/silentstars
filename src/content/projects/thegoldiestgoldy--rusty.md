@@ -17,9 +17,9 @@ watchers: 0
 contributors: 7
 recentReleases: 0
 createdAt: "2026-11-17T18:49:58Z"
-lastCommitAt: "2026-12-29T03:05:59Z"
+lastCommitAt: "2026-12-29T10:41:02Z"
 status: "newborn"
-tags: ["solo_builder", "hidden_gem", "funded"]
+tags: ["hidden_gem", "funded"]
 healthScore: 100
 undervaluedScore: 55
 maintainers: ["TheGoldiestGoldy", "claude", "dependabot[bot]"]

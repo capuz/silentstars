@@ -19,7 +19,7 @@ createdAt: "2025-08-28T20:32:37Z"
 lastCommitAt: "2026-12-21T09:31:17Z"
 lastReleaseAt: "2025-09-25T07:02:34Z"
 status: "thriving"
-tags: []
+tags: ["solo_builder"]
 healthScore: 95
 undervaluedScore: 79
 maintainers: ["dependabot[bot]", "matzegebbe"]

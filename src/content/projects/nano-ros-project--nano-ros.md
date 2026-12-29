@@ -12,7 +12,7 @@ topics: ["cortex-m", "cyclonedds", "dds", "embedded", "esp32", "freertos", "micr
 stars: 22
 forks: 3
 openIssues: 645
-closedIssues: 745
+closedIssues: 746
 watchers: 1
 contributors: 3
 recentReleases: 9

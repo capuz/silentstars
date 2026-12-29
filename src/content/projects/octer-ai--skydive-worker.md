@@ -10,8 +10,8 @@ languages: ["Python", "HTML"]
 languagePcts: [63, 21]
 topics: ["agent-memory", "ai-agents", "chatgpt", "computer-use", "desktop-automation", "feishu", "macos", "octer", "openai", "openai-skydive"]
 stars: 9
-forks: 10
-openIssues: 2
+forks: 11
+openIssues: 3
 closedIssues: 8
 watchers: 1
 contributors: 8
@@ -21,8 +21,8 @@ lastCommitAt: "2026-12-29T02:35:43Z"
 lastReleaseAt: "2026-12-23T14:04:04Z"
 status: "newborn"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "fork_magnet"]
-healthScore: 96
-undervaluedScore: 69
+healthScore: 92
+undervaluedScore: 68
 maintainers: ["sleepfin", "eliasravnkilde", "ihprokinguni2042-crypto"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1498887342/7bdee105-9c66-40b8-9530-100bb751ea7b"
 promoted: true

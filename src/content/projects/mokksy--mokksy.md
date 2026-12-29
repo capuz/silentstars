@@ -7,7 +7,7 @@ url: "https://github.com/mokksy/mokksy"
 homepage: "https://mokksy.dev"
 language: "Kotlin"
 languages: ["Kotlin", "Rust"]
-languagePcts: [29, 25]
+languagePcts: [28, 27]
 topics: ["kotlin", "ktor", "ktor-server", "langchain4j", "llm", "mock", "mock-server", "openai-api", "a2a-protocol", "agent-to-agent"]
 stars: 56
 forks: 4

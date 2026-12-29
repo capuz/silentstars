@@ -20,7 +20,7 @@ createdAt: "2026-11-19T01:39:36Z"
 lastCommitAt: "2026-12-14T23:31:51Z"
 status: "quiet"
 tags: ["solo_builder"]
-healthScore: 63
+healthScore: 62
 undervaluedScore: 22
 maintainers: ["lordexa"]
 openGraphImageUrl: "https://opengraph.githubassets.com/d1e22b83fa46911a89fdf85a3fdf5cd1a1bc2650e3b2f33f28f7059579add525/Octosift/OctoSift"
