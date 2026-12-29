@@ -21,7 +21,7 @@ lastReleaseAt: "2026-09-11T03:22:30Z"
 status: "quiet"
 tags: ["solo_builder", "hidden_gem", "fork_magnet"]
 healthScore: 70
-undervaluedScore: 57
+undervaluedScore: 56
 maintainers: ["SN-Abdullah-Al-Noman", "AlfCraft07"]
 openGraphImageUrl: "https://opengraph.githubassets.com/03332022e3d0be5a9c84aa89a2f2670d6c26c0a6b833b202e72dc569fb24494a/SN-Abdullah-Al-Noman/QuantumROM"
 postedAt: "2026-09-19T08:22:57.857Z"

@@ -16,13 +16,13 @@ watchers: 2
 contributors: 1
 recentReleases: 10
 createdAt: "2026-11-26T03:54:20Z"
-lastCommitAt: "2026-12-29T14:25:09Z"
+lastCommitAt: "2026-12-29T17:02:46Z"
 lastReleaseAt: "2026-11-29T16:04:17Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 90
 undervaluedScore: 44
-maintainers: []
+maintainers: ["zhexusun10"]
 openGraphImageUrl: "https://opengraph.githubassets.com/da2873da8e641aef0166cefae3ae63196aa6c62f0a15f624e403b64764a7b905/zhexusun10/pi-n"
 promoted: true
 postedAt: "2026-12-18T00:35:23.272Z"
@@ -38,5 +38,3 @@ A local-first AI coding workbench powered by <a href="https://github.com/earendi
 **We love [Pi](https://github.com/earendil-works/pi).** Compared to bloated coding harnesses, Pi is remarkably token-efficient—no hardcoded few-shots, no baked-in prior bias, giving frontier models maximum room to reason and the broadest generality across real engineering work. To us, Pi is the cleanest, most elegant agent harness runtime built so far.
 
 Same Pi<sup>n</sup> repo, same GPT-6 Luna model (`max`), same `Hi` in a fresh session. Context after the first reply: **1.17k tokens in Pi<sup>n</sup> Direct vs. 18k in Codex**.
-
-Two independent studies compared **upstream Pi**, not Pi<sup>n</sup>, with other harnesses:

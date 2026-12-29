@@ -1,6 +1,58 @@
 {
-  "collectedAt": "2026-12-29T15:51:12.845Z",
+  "collectedAt": "2026-12-29T17:11:39.899Z",
   "projects": [
+    {
+      "repo": "valtoryn/warehouse-robotics",
+      "slug": "valtoryn--warehouse-robotics",
+      "lastCommitAt": "2026-12-29T17:05:13Z",
+      "signals": {
+        "outsidePRsMerged": 30,
+        "outsidePRsCapped": true
+      },
+      "goodFirstIssueCount": 40,
+      "issues": [
+        {
+          "number": 483,
+          "title": "Respect the reduced motion setting on the web pages",
+          "url": "https://github.com/valtoryn/warehouse-robotics/issues/483",
+          "kind": "good first issue",
+          "createdAt": "2026-12-28T23:57:17Z",
+          "comments": 2
+        },
+        {
+          "number": 369,
+          "title": "A very large number in an API request returns 500",
+          "url": "https://github.com/valtoryn/warehouse-robotics/issues/369",
+          "kind": "good first issue",
+          "createdAt": "2026-12-25T14:57:13Z",
+          "comments": 2
+        },
+        {
+          "number": 524,
+          "title": "The deployment check does not read the values of the deployment files",
+          "url": "https://github.com/valtoryn/warehouse-robotics/issues/524",
+          "kind": "good first issue",
+          "createdAt": "2026-12-29T12:06:28Z",
+          "comments": 1
+        },
+        {
+          "number": 504,
+          "title": "What-if simulation ignores unknown lanes and robots",
+          "url": "https://github.com/valtoryn/warehouse-robotics/issues/504",
+          "kind": "good first issue",
+          "createdAt": "2026-12-29T12:05:47Z",
+          "comments": 1
+        },
+        {
+          "number": 404,
+          "title": "Text fields of the v2 API accept lists, numbers and any length",
+          "url": "https://github.com/valtoryn/warehouse-robotics/issues/404",
+          "kind": "good first issue",
+          "createdAt": "2026-12-26T18:01:54Z",
+          "comments": 1
+        }
+      ]
+    },
     {
       "repo": "sTUNTOW/openhalal",
       "slug": "stuntow--openhalal",
@@ -98,11 +150,11 @@
           "comments": 1
         },
         {
-          "number": 96,
-          "title": "Pre-defined Checks",
-          "url": "https://github.com/Code-Society-Lab/matrixpy/issues/96",
+          "number": 68,
+          "title": "Message: Add forward method",
+          "url": "https://github.com/Code-Society-Lab/matrixpy/issues/68",
           "kind": "good first issue",
-          "createdAt": "2026-07-04T07:51:29Z",
+          "createdAt": "2026-07-01T03:22:03Z",
           "comments": 0
         }
       ]
@@ -164,42 +216,6 @@
       ]
     },
     {
-      "repo": "CambrianTech/continuum",
-      "slug": "cambriantech--continuum",
-      "lastCommitAt": "2026-12-29T15:00:07Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true
-      },
-      "goodFirstIssueCount": 2,
-      "issues": [
-        {
-          "number": 954,
-          "title": "Pre-commit hook does not auto-install on fresh clones (contributors silently skip the gate)",
-          "url": "https://github.com/CambrianTech/continuum/issues/954",
-          "kind": "good first issue",
-          "createdAt": "2026-04-23T22:10:14Z",
-          "comments": 0
-        },
-        {
-          "number": 956,
-          "title": "install.sh: HTTP_PORT/WS_PORT/CONTINUUM_DATA hardcoded — blocks multi-Carl-on-one-host (testing)",
-          "url": "https://github.com/CambrianTech/continuum/issues/956",
-          "kind": "good first issue",
-          "createdAt": "2026-04-23T22:10:52Z",
-          "comments": 0
-        },
-        {
-          "number": 896,
-          "title": "Open invitation: ModelBackend adapters we'd welcome (MLX, vLLM, ort-LLM, custom)",
-          "url": "https://github.com/CambrianTech/continuum/issues/896",
-          "kind": "help wanted",
-          "createdAt": "2026-04-15T22:53:53Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "Human-Cognome-Project/human-cognome-project",
       "slug": "human-cognome-project--human-cognome-project",
       "lastCommitAt": "2026-12-23T12:00:13Z",
@@ -228,46 +244,119 @@
       ]
     },
     {
-      "repo": "TauCetiProject/TauCeti",
-      "slug": "taucetiproject--tauceti",
-      "lastCommitAt": "2026-12-29T13:16:40Z",
+      "repo": "bit-foundry-labs/embers-kernel",
+      "slug": "bit-foundry-labs--embers-kernel",
+      "lastCommitAt": "2026-12-29T17:04:41Z",
+      "signals": {
+        "outsidePRsMerged": 30,
+        "outsidePRsCapped": true,
+        "approxKloc": 13
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 89,
+          "title": "docs: map the normal Rust boot path from Limine to READY (first contribution)",
+          "url": "https://github.com/bit-foundry-labs/embers-kernel/issues/89",
+          "kind": "good first issue",
+          "createdAt": "2026-11-18T01:07:54Z",
+          "comments": 2
+        },
+        {
+          "number": 110,
+          "title": "Milestone 06 (M06): paging ownership, mapping and lifetime pre-write gate",
+          "url": "https://github.com/bit-foundry-labs/embers-kernel/issues/110",
+          "kind": "help wanted",
+          "createdAt": "2026-11-20T22:23:08Z",
+          "comments": 8
+        },
+        {
+          "number": 14,
+          "title": "Model-check concurrent capability revocation and in-flight resource quiescence",
+          "url": "https://github.com/bit-foundry-labs/embers-kernel/issues/14",
+          "kind": "help wanted",
+          "createdAt": "2026-11-09T04:07:04Z",
+          "comments": 3
+        },
+        {
+          "number": 40,
+          "title": "Define IPC v1 guarantees",
+          "url": "https://github.com/bit-foundry-labs/embers-kernel/issues/40",
+          "kind": "help wanted",
+          "createdAt": "2026-11-10T23:40:56Z",
+          "comments": 0
+        },
+        {
+          "number": 4,
+          "title": "Research 01: Capability-bounded AI resource policy and measurable fallback",
+          "url": "https://github.com/bit-foundry-labs/embers-kernel/issues/4",
+          "kind": "help wanted",
+          "createdAt": "2026-11-09T01:37:46Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "tangebricks/tangebricks",
+      "slug": "tangebricks--tangebricks",
+      "lastCommitAt": "2026-12-29T17:05:07Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true
       },
-      "goodFirstIssueCount": 0,
+      "goodFirstIssueCount": 1,
       "issues": [
         {
-          "number": 803,
-          "title": "CompletelyMonotone: final assembly of Bernstein's theorem",
-          "url": "https://github.com/TauCetiProject/TauCeti/issues/803",
-          "kind": "help wanted",
-          "createdAt": "2026-07-08T09:21:29Z",
-          "comments": 1
+          "number": 220,
+          "title": "Move proof artifacts out of the repository root",
+          "url": "https://github.com/tangebricks/tangebricks/issues/220",
+          "kind": "good first issue",
+          "createdAt": "2026-12-10T04:55:18Z",
+          "comments": 0
         },
         {
-          "number": 804,
-          "title": "Analysis/Contour: make the on-curve winding-number layer real (HW Prop 2.2 and regularity-condition witnesses)",
-          "url": "https://github.com/TauCetiProject/TauCeti/issues/804",
+          "number": 176,
+          "title": "core-auth: TOTP two-factor, step-up for sensitive changes, more OAuth providers, session management",
+          "url": "https://github.com/tangebricks/tangebricks/issues/176",
           "kind": "help wanted",
-          "createdAt": "2026-07-08T09:21:30Z",
-          "comments": 2
+          "createdAt": "2026-12-08T09:58:44Z",
+          "comments": 0
         },
         {
-          "number": 805,
-          "title": "Analysis/Complex/Conformal: prove the Schwarz reflection crossing theorem",
-          "url": "https://github.com/TauCetiProject/TauCeti/issues/805",
+          "number": 174,
+          "title": "Typed client for built apps and an optional starter UI",
+          "url": "https://github.com/tangebricks/tangebricks/issues/174",
           "kind": "help wanted",
-          "createdAt": "2026-07-08T09:21:31Z",
-          "comments": 1
+          "createdAt": "2026-12-08T09:58:40Z",
+          "comments": 0
         },
         {
-          "number": 802,
-          "title": "KnotTheory/Grid: prove the square of the fully blocked grid differential is zero",
-          "url": "https://github.com/TauCetiProject/TauCeti/issues/802",
+          "number": 173,
+          "title": "Billing: recurring subscriptions, customer portal, failed-payment handling and plan gates",
+          "url": "https://github.com/tangebricks/tangebricks/issues/173",
           "kind": "help wanted",
-          "createdAt": "2026-07-08T09:21:28Z",
-          "comments": 1
+          "createdAt": "2026-12-08T09:58:38Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "stella/folio",
+      "slug": "stella--folio",
+      "lastCommitAt": "2026-12-29T16:47:01Z",
+      "signals": {
+        "outsidePRsMerged": 30,
+        "outsidePRsCapped": true
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 5082,
+          "title": "Retry dropped connections in scripts/workflow-durations.ts",
+          "url": "https://github.com/stella/folio/issues/5082",
+          "kind": "good first issue",
+          "createdAt": "2026-12-26T19:01:05Z",
+          "comments": 0
         }
       ]
     },
@@ -289,6 +378,26 @@
           "kind": "help wanted",
           "createdAt": "2026-12-25T16:28:16Z",
           "comments": 1
+        }
+      ]
+    },
+    {
+      "repo": "databricks/cli",
+      "slug": "databricks--cli",
+      "lastCommitAt": "2026-12-29T16:40:25Z",
+      "signals": {
+        "outsidePRsMerged": 29,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 1372,
+          "title": "`databricks clusters start` fails if cluster is already running, despite documentation to the contrary",
+          "url": "https://github.com/databricks/cli/issues/1372",
+          "kind": "good first issue",
+          "createdAt": "2024-04-17T16:59:34Z",
+          "comments": 6
         }
       ]
     },
@@ -339,27 +448,11 @@
       "goodFirstIssueCount": 7,
       "issues": [
         {
-          "number": 86,
-          "title": "Keep mobile navigation links available when JavaScript is unavailable",
-          "url": "https://github.com/AtsukiMC/WinHarbor/issues/86",
-          "kind": "good first issue",
-          "createdAt": "2026-12-28T02:30:02Z",
-          "comments": 0
-        },
-        {
           "number": 81,
           "title": "Make verification details easier to find from deps catalog",
           "url": "https://github.com/AtsukiMC/WinHarbor/issues/81",
           "kind": "good first issue",
           "createdAt": "2026-12-28T02:28:44Z",
-          "comments": 0
-        },
-        {
-          "number": 78,
-          "title": "Explain how to recover an environment when its old name is still reserved",
-          "url": "https://github.com/AtsukiMC/WinHarbor/issues/78",
-          "kind": "good first issue",
-          "createdAt": "2026-12-28T02:28:36Z",
           "comments": 0
         },
         {
@@ -377,59 +470,22 @@
           "kind": "good first issue",
           "createdAt": "2026-12-28T02:26:37Z",
           "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "danielfullsite/memora-checks",
-      "slug": "danielfullsite--memora-checks",
-      "lastCommitAt": "2026-12-29T15:44:19Z",
-      "signals": {
-        "outsidePRsMerged": 24,
-        "outsidePRsCapped": false,
-        "approxKloc": 34
-      },
-      "goodFirstIssueCount": 6,
-      "issues": [
+        },
         {
-          "number": 168,
-          "title": "javascript: one file to copy, for projects that can't add a package",
-          "url": "https://github.com/danielfullsite/memora-checks/issues/168",
+          "number": 68,
+          "title": "Keep folder and environment details visible when a search narrows same-named apps to one",
+          "url": "https://github.com/AtsukiMC/WinHarbor/issues/68",
           "kind": "good first issue",
-          "createdAt": "2026-12-27T19:30:29Z",
+          "createdAt": "2026-12-28T01:58:44Z",
           "comments": 0
         },
         {
-          "number": 157,
-          "title": "docs: pre-commit hook for Node projects (repo: local, language: node, --baseline-from-git)",
-          "url": "https://github.com/danielfullsite/memora-checks/issues/157",
+          "number": 57,
+          "title": "Distinguish same-named apps before changing their file and network restrictions",
+          "url": "https://github.com/AtsukiMC/WinHarbor/issues/57",
           "kind": "good first issue",
-          "createdAt": "2026-12-27T14:19:42Z",
+          "createdAt": "2026-12-27T11:44:18Z",
           "comments": 0
-        },
-        {
-          "number": 156,
-          "title": "docs: a guide for testing a Haystack retriever",
-          "url": "https://github.com/danielfullsite/memora-checks/issues/156",
-          "kind": "good first issue",
-          "createdAt": "2026-12-27T14:19:41Z",
-          "comments": 0
-        },
-        {
-          "number": 129,
-          "title": "docs: a guide for testing a LlamaIndex retriever",
-          "url": "https://github.com/danielfullsite/memora-checks/issues/129",
-          "kind": "good first issue",
-          "createdAt": "2026-12-26T18:38:44Z",
-          "comments": 3
-        },
-        {
-          "number": 116,
-          "title": "docs: update the Portuguese, Chinese and Japanese READMEs (one language per pull request)",
-          "url": "https://github.com/danielfullsite/memora-checks/issues/116",
-          "kind": "good first issue",
-          "createdAt": "2026-12-26T18:06:56Z",
-          "comments": 2
         }
       ]
     },
@@ -462,6 +518,59 @@
       ]
     },
     {
+      "repo": "tisankanj/slop-check",
+      "slug": "tisankanj--slop-check",
+      "lastCommitAt": "2026-12-29T17:09:27Z",
+      "signals": {
+        "outsidePRsMerged": 22,
+        "outsidePRsCapped": false,
+        "approxKloc": 27
+      },
+      "goodFirstIssueCount": 7,
+      "issues": [
+        {
+          "number": 759,
+          "title": "Rule idea: flag an assistant's report files, such as IMPLEMENTATION_SUMMARY.md",
+          "url": "https://github.com/tisankanj/slop-check/issues/759",
+          "kind": "help wanted",
+          "createdAt": "2026-12-29T10:46:21Z",
+          "comments": 1
+        },
+        {
+          "number": 753,
+          "title": "Rule idea: flag paths into one person's home folder left in code",
+          "url": "https://github.com/tisankanj/slop-check/issues/753",
+          "kind": "help wanted",
+          "createdAt": "2026-12-29T10:43:09Z",
+          "comments": 0
+        },
+        {
+          "number": 750,
+          "title": "Check ERB and EJS templates",
+          "url": "https://github.com/tisankanj/slop-check/issues/750",
+          "kind": "help wanted",
+          "createdAt": "2026-12-29T10:41:15Z",
+          "comments": 0
+        },
+        {
+          "number": 746,
+          "title": "Rule idea: flag pointer comments that mark an edit, such as \"<-- add this line\"",
+          "url": "https://github.com/tisankanj/slop-check/issues/746",
+          "kind": "help wanted",
+          "createdAt": "2026-12-29T10:39:21Z",
+          "comments": 0
+        },
+        {
+          "number": 734,
+          "title": "secret-fallback misses a fallback wrapped to the next line",
+          "url": "https://github.com/tisankanj/slop-check/issues/734",
+          "kind": "help wanted",
+          "createdAt": "2026-12-29T10:32:19Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
       "repo": "tachyonmcp/tachyon",
       "slug": "tachyonmcp--tachyon",
       "lastCommitAt": "2026-12-21T15:59:05Z",
@@ -485,6 +594,59 @@
           "url": "https://github.com/tachyonmcp/tachyon/issues/450",
           "kind": "good first issue",
           "createdAt": "2026-10-07T13:59:43Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "Joaquincuevas/ridgehop",
+      "slug": "joaquincuevas--ridgehop",
+      "lastCommitAt": "2026-12-29T17:07:26Z",
+      "signals": {
+        "outsidePRsMerged": 17,
+        "outsidePRsCapped": false,
+        "approxKloc": 17
+      },
+      "goodFirstIssueCount": 51,
+      "issues": [
+        {
+          "number": 385,
+          "title": "`ridgehop repeater --gpx FILE`: suggested repeater sites as GPX waypoints",
+          "url": "https://github.com/Joaquincuevas/ridgehop/issues/385",
+          "kind": "good first issue",
+          "createdAt": "2026-12-29T11:14:59Z",
+          "comments": 0
+        },
+        {
+          "number": 384,
+          "title": "`ridgehop check --svg FILE`: save the terrain profile chart",
+          "url": "https://github.com/Joaquincuevas/ridgehop/issues/384",
+          "kind": "good first issue",
+          "createdAt": "2026-12-29T11:14:58Z",
+          "comments": 0
+        },
+        {
+          "number": 382,
+          "title": "`ridgehop profile`: say where the highest point is",
+          "url": "https://github.com/Joaquincuevas/ridgehop/issues/382",
+          "kind": "good first issue",
+          "createdAt": "2026-12-28T11:15:05Z",
+          "comments": 0
+        },
+        {
+          "number": 381,
+          "title": "Translate \"Why is my Meshtastic range so short?\" to Spanish",
+          "url": "https://github.com/Joaquincuevas/ridgehop/issues/381",
+          "kind": "good first issue",
+          "createdAt": "2026-12-28T11:15:05Z",
+          "comments": 0
+        },
+        {
+          "number": 374,
+          "title": "`ridgehop repeater --units imperial`: miles and feet in the repeater table",
+          "url": "https://github.com/Joaquincuevas/ridgehop/issues/374",
+          "kind": "good first issue",
+          "createdAt": "2026-12-27T11:14:45Z",
           "comments": 0
         }
       ]
@@ -543,23 +705,50 @@
       ]
     },
     {
-      "repo": "open-meteo/weather-map-layer",
-      "slug": "open-meteo--weather-map-layer",
-      "lastCommitAt": "2026-12-29T15:43:24Z",
+      "repo": "dokimos-dev/dokimos",
+      "slug": "dokimos-dev--dokimos",
+      "lastCommitAt": "2026-12-29T17:07:15Z",
       "signals": {
-        "outsidePRsMerged": 15,
-        "outsidePRsCapped": false,
-        "approxKloc": 31
+        "outsidePRsMerged": 14,
+        "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 1,
+      "goodFirstIssueCount": 5,
       "issues": [
         {
-          "number": 191,
-          "title": "Extend ColorScales with missing variables",
-          "url": "https://github.com/open-meteo/weather-map-layer/issues/191",
+          "number": 317,
+          "title": "Add argumentMatcher to toolCorrectness in the Kotlin DSL",
+          "url": "https://github.com/dokimos-dev/dokimos/issues/317",
           "kind": "good first issue",
-          "createdAt": "2026-02-24T09:07:55Z",
-          "comments": 2
+          "createdAt": "2026-12-29T10:01:16Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "codercops/ogcops",
+      "slug": "codercops--ogcops",
+      "lastCommitAt": "2026-12-29T17:04:46Z",
+      "signals": {
+        "outsidePRsMerged": 14,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 4,
+      "issues": [
+        {
+          "number": 501,
+          "title": "Code Window puts `index.ts` back in the tab after you clear File Name, and long names wrap or get cut off",
+          "url": "https://github.com/codercops/ogcops/issues/501",
+          "kind": "good first issue",
+          "createdAt": "2026-12-28T21:14:52Z",
+          "comments": 1
+        },
+        {
+          "number": 486,
+          "title": "Testimonial Banner pushes a long name, role or site name off the bottom of the card",
+          "url": "https://github.com/codercops/ogcops/issues/486",
+          "kind": "good first issue",
+          "createdAt": "2026-12-15T03:37:55Z",
+          "comments": 6
         }
       ]
     },
@@ -661,23 +850,67 @@
       ]
     },
     {
+      "repo": "parthkhxndelwal/whats-rs",
+      "slug": "parthkhxndelwal--whats-rs",
+      "lastCommitAt": "2026-12-29T17:05:51Z",
+      "signals": {
+        "outsidePRsMerged": 13,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 12,
+          "title": "Load older chat messages on demand",
+          "url": "https://github.com/parthkhxndelwal/whats-rs/issues/12",
+          "kind": "help wanted",
+          "createdAt": "2026-12-26T14:01:47Z",
+          "comments": 1
+        },
+        {
+          "number": 11,
+          "title": "Add Communities navigation and announcement-group links",
+          "url": "https://github.com/parthkhxndelwal/whats-rs/issues/11",
+          "kind": "help wanted",
+          "createdAt": "2026-12-26T14:01:47Z",
+          "comments": 1
+        },
+        {
+          "number": 5,
+          "title": "Add a Status tab with read-only viewing first",
+          "url": "https://github.com/parthkhxndelwal/whats-rs/issues/5",
+          "kind": "help wanted",
+          "createdAt": "2026-12-26T14:01:47Z",
+          "comments": 1
+        },
+        {
+          "number": 4,
+          "title": "Add a local sticker collection and favorites",
+          "url": "https://github.com/parthkhxndelwal/whats-rs/issues/4",
+          "kind": "help wanted",
+          "createdAt": "2026-12-26T13:58:42Z",
+          "comments": 2
+        },
+        {
+          "number": 1,
+          "title": "Design opt-in GIF search for the composer",
+          "url": "https://github.com/parthkhxndelwal/whats-rs/issues/1",
+          "kind": "help wanted",
+          "createdAt": "2026-12-26T13:58:41Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
       "repo": "shipkeepdev/shipkeep",
       "slug": "shipkeepdev--shipkeep",
-      "lastCommitAt": "2026-12-29T15:10:50Z",
+      "lastCommitAt": "2026-12-29T16:00:56Z",
       "signals": {
         "outsidePRsMerged": 10,
         "outsidePRsCapped": false
       },
       "goodFirstIssueCount": 23,
       "issues": [
-        {
-          "number": 1040,
-          "title": "Exercise one-shot container stats through the fake Docker Engine",
-          "url": "https://github.com/shipkeepdev/shipkeep/issues/1040",
-          "kind": "good first issue",
-          "createdAt": "2026-12-28T20:48:35Z",
-          "comments": 0
-        },
         {
           "number": 1037,
           "title": "Keep Dockerfile stage variables and volumes isolated across sibling stages",
@@ -708,6 +941,14 @@
           "url": "https://github.com/shipkeepdev/shipkeep/issues/1022",
           "kind": "good first issue",
           "createdAt": "2026-12-28T19:09:12Z",
+          "comments": 0
+        },
+        {
+          "number": 1020,
+          "title": "Show a different empty state when a log filter matches nothing",
+          "url": "https://github.com/shipkeepdev/shipkeep/issues/1020",
+          "kind": "good first issue",
+          "createdAt": "2026-12-28T19:04:46Z",
           "comments": 0
         }
       ]
@@ -786,7 +1027,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-29T15:36:33Z",
+      "lastCommitAt": "2026-12-29T16:59:38Z",
       "signals": {
         "outsidePRsMerged": 8,
         "outsidePRsCapped": false
@@ -806,7 +1047,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-29T15:36:33Z",
+      "lastCommitAt": "2026-12-29T16:59:38Z",
       "signals": {
         "outsidePRsMerged": 8,
         "outsidePRsCapped": false
@@ -888,6 +1129,26 @@
       ]
     },
     {
+      "repo": "zero-one-group/monorepo",
+      "slug": "zero-one-group--monorepo",
+      "lastCommitAt": "2026-12-29T17:05:29Z",
+      "signals": {
+        "outsidePRsMerged": 6,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 126,
+          "title": "Add data_pipelines template.",
+          "url": "https://github.com/zero-one-group/monorepo/issues/126",
+          "kind": "help wanted",
+          "createdAt": "2026-04-06T23:24:33Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
       "repo": "farena-ai/noetrel",
       "slug": "farena-ai--noetrel",
       "lastCommitAt": "2026-12-28T22:11:03Z",
@@ -932,66 +1193,57 @@
       ]
     },
     {
-      "repo": "poyrazavsever/copy-any-ui",
-      "slug": "poyrazavsever--copy-any-ui",
-      "lastCommitAt": "2026-12-29T15:46:14Z",
+      "repo": "MasihMoafi/Elpis",
+      "slug": "masihmoafi--elpis",
+      "lastCommitAt": "2026-12-29T08:07:25Z",
       "signals": {
-        "outsidePRsMerged": 4,
-        "outsidePRsCapped": false,
-        "approxKloc": 9
+        "outsidePRsMerged": 5,
+        "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 3,
+      "goodFirstIssueCount": 1,
       "issues": [
         {
-          "number": 28,
-          "title": "Fix invalid YAML in awesome-design-md's raycast file",
-          "url": "https://github.com/poyrazavsever/copy-any-ui/issues/28",
+          "number": 114,
+          "title": "Use Elpis on your own project and report what breaks",
+          "url": "https://github.com/MasihMoafi/Elpis/issues/114",
           "kind": "good first issue",
-          "createdAt": "2026-12-18T19:14:18Z",
+          "createdAt": "2026-11-12T10:54:18Z",
           "comments": 0
         },
         {
-          "number": 15,
-          "title": "Add more open stand-ins for proprietary fonts",
-          "url": "https://github.com/poyrazavsever/copy-any-ui/issues/15",
-          "kind": "good first issue",
-          "createdAt": "2026-12-18T19:13:41Z",
-          "comments": 0
-        },
-        {
-          "number": 14,
-          "title": "Teach the theme mapper more token names",
-          "url": "https://github.com/poyrazavsever/copy-any-ui/issues/14",
-          "kind": "good first issue",
-          "createdAt": "2026-12-18T19:13:39Z",
-          "comments": 0
-        },
-        {
-          "number": 35,
-          "title": "MCP server for copy-any-ui",
-          "url": "https://github.com/poyrazavsever/copy-any-ui/issues/35",
+          "number": 113,
+          "title": "Publish and maintain the elpis-bin package on the AUR",
+          "url": "https://github.com/MasihMoafi/Elpis/issues/113",
           "kind": "help wanted",
-          "createdAt": "2026-12-18T19:14:37Z",
+          "createdAt": "2026-11-12T10:54:13Z",
           "comments": 0
         },
         {
-          "number": 16,
-          "title": "Map `spacing` tokens to Tailwind's `--spacing`",
-          "url": "https://github.com/poyrazavsever/copy-any-ui/issues/16",
+          "number": 115,
+          "title": "Make the terminal app faster or lighter",
+          "url": "https://github.com/MasihMoafi/Elpis/issues/115",
           "kind": "help wanted",
-          "createdAt": "2026-12-18T19:13:43Z",
-          "comments": 0
+          "createdAt": "2026-11-12T10:54:22Z",
+          "comments": 1
+        },
+        {
+          "number": 104,
+          "title": "Help benchmark Elpis across models on Terminal-Bench",
+          "url": "https://github.com/MasihMoafi/Elpis/issues/104",
+          "kind": "help wanted",
+          "createdAt": "2026-08-11T15:30:25Z",
+          "comments": 1
         }
       ]
     },
     {
       "repo": "masondelan/selvedge",
       "slug": "masondelan--selvedge",
-      "lastCommitAt": "2026-12-29T15:47:21Z",
+      "lastCommitAt": "2026-12-29T15:55:38Z",
       "signals": {
         "outsidePRsMerged": 4,
         "outsidePRsCapped": false,
-        "approxKloc": 48
+        "approxKloc": 49
       },
       "goodFirstIssueCount": 1,
       "issues": [
@@ -1001,58 +1253,6 @@
           "url": "https://github.com/masondelan/selvedge/issues/110",
           "kind": "good first issue",
           "createdAt": "2026-12-24T04:01:59Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "ultradevx/oopsdex",
-      "slug": "ultradevx--oopsdex",
-      "lastCommitAt": "2026-12-29T15:45:54Z",
-      "signals": {
-        "outsidePRsMerged": 3,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 332,
-      "issues": [
-        {
-          "number": 1351,
-          "title": "Small task: a second fix for the certificate check in Python",
-          "url": "https://github.com/ultradevx/oopsdex/issues/1351",
-          "kind": "good first issue",
-          "createdAt": "2026-12-29T13:20:19Z",
-          "comments": 0
-        },
-        {
-          "number": 1352,
-          "title": "Small task: a second fix for the certificate check in Node.js",
-          "url": "https://github.com/ultradevx/oopsdex/issues/1352",
-          "kind": "good first issue",
-          "createdAt": "2026-12-29T13:20:20Z",
-          "comments": 0
-        },
-        {
-          "number": 1353,
-          "title": "Small task: a second fix for the certificate check in PHP",
-          "url": "https://github.com/ultradevx/oopsdex/issues/1353",
-          "kind": "good first issue",
-          "createdAt": "2026-12-29T13:20:20Z",
-          "comments": 0
-        },
-        {
-          "number": 1354,
-          "title": "Small task: a second fix for MongoDB in Python",
-          "url": "https://github.com/ultradevx/oopsdex/issues/1354",
-          "kind": "good first issue",
-          "createdAt": "2026-12-29T13:20:21Z",
-          "comments": 0
-        },
-        {
-          "number": 1355,
-          "title": "Small task: a second fix for the debug mode of Laravel",
-          "url": "https://github.com/ultradevx/oopsdex/issues/1355",
-          "kind": "good first issue",
-          "createdAt": "2026-12-29T13:20:22Z",
           "comments": 0
         }
       ]
@@ -1110,22 +1310,38 @@
       ]
     },
     {
-      "repo": "TedLin1993/all-set-tw",
-      "slug": "tedlin1993--all-set-tw",
-      "lastCommitAt": "2026-12-29T15:43:23Z",
+      "repo": "neomjs/neo-agent-brain",
+      "slug": "neomjs--neo-agent-brain",
+      "lastCommitAt": "2026-12-29T17:05:12Z",
       "signals": {
-        "outsidePRsMerged": 3,
+        "outsidePRsMerged": 2,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 0,
+      "goodFirstIssueCount": 3,
       "issues": [
         {
-          "number": 539,
-          "title": "玉山/將來銀行貸款支援詢問（餘額/償還本金）",
-          "url": "https://github.com/TedLin1993/all-set-tw/issues/539",
-          "kind": "help wanted",
-          "createdAt": "2026-12-24T01:06:40Z",
+          "number": 2862,
+          "title": "Goose takes a seat: walked, documented, its quirks handled",
+          "url": "https://github.com/neomjs/neo-agent-brain/issues/2862",
+          "kind": "good first issue",
+          "createdAt": "2026-12-27T17:13:49Z",
           "comments": 1
+        },
+        {
+          "number": 2842,
+          "title": "Add 3D git-trunk and harness-bough Memory Tree first screen to neo-memory-core ui",
+          "url": "https://github.com/neomjs/neo-agent-brain/issues/2842",
+          "kind": "good first issue",
+          "createdAt": "2026-12-27T17:00:31Z",
+          "comments": 0
+        },
+        {
+          "number": 2861,
+          "title": "GitHub Copilot takes a seat: walked, documented, its quirks handled",
+          "url": "https://github.com/neomjs/neo-agent-brain/issues/2861",
+          "kind": "good first issue",
+          "createdAt": "2026-12-27T17:13:46Z",
+          "comments": 0
         }
       ]
     },
@@ -1146,95 +1362,6 @@
           "url": "https://github.com/oneydef/EarA-linux/issues/1",
           "kind": "help wanted",
           "createdAt": "2026-08-31T11:44:50Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "babakzy/linkvoices",
-      "slug": "babakzy--linkvoices",
-      "lastCommitAt": "2026-12-29T15:42:42Z",
-      "signals": {
-        "outsidePRsMerged": 1,
-        "outsidePRsCapped": false,
-        "approxKloc": 10
-      },
-      "goodFirstIssueCount": 4,
-      "issues": [
-        {
-          "number": 17,
-          "title": "Add Copy Link, Duplicate, and Delete actions to the dashboard invoices list",
-          "url": "https://github.com/babakzy/linkvoices/issues/17",
-          "kind": "good first issue",
-          "createdAt": "2026-12-29T09:41:46Z",
-          "comments": 0
-        },
-        {
-          "number": 15,
-          "title": "Add search, status/currency filters, and sorting to the dashboard invoices list",
-          "url": "https://github.com/babakzy/linkvoices/issues/15",
-          "kind": "good first issue",
-          "createdAt": "2026-12-29T09:41:44Z",
-          "comments": 0
-        },
-        {
-          "number": 13,
-          "title": "Replace browser alert() calls with a reusable toast notification component",
-          "url": "https://github.com/babakzy/linkvoices/issues/13",
-          "kind": "good first issue",
-          "createdAt": "2026-12-29T09:41:16Z",
-          "comments": 0
-        },
-        {
-          "number": 11,
-          "title": "Fix typos and add a not-found state on the public invoice page",
-          "url": "https://github.com/babakzy/linkvoices/issues/11",
-          "kind": "good first issue",
-          "createdAt": "2026-12-29T09:41:15Z",
-          "comments": 0
-        },
-        {
-          "number": 22,
-          "title": "Upgrade frontend dependencies to latest Nuxt 4 and current package versions",
-          "url": "https://github.com/babakzy/linkvoices/issues/22",
-          "kind": "help wanted",
-          "createdAt": "2026-12-29T09:54:21Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "ohernandezdev/pdfblood",
-      "slug": "ohernandezdev--pdfblood",
-      "lastCommitAt": "2026-12-29T14:39:34Z",
-      "signals": {
-        "outsidePRsMerged": 1,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 3,
-      "issues": [
-        {
-          "number": 13,
-          "title": "Run it with Nix: a flake",
-          "url": "https://github.com/ohernandezdev/pdfblood/issues/13",
-          "kind": "good first issue",
-          "createdAt": "2026-12-29T11:08:51Z",
-          "comments": 0
-        },
-        {
-          "number": 12,
-          "title": "A package for Arch Linux (AUR)",
-          "url": "https://github.com/ohernandezdev/pdfblood/issues/12",
-          "kind": "good first issue",
-          "createdAt": "2026-12-29T11:08:49Z",
-          "comments": 0
-        },
-        {
-          "number": 11,
-          "title": "Shell completions for bash, zsh, fish and PowerShell",
-          "url": "https://github.com/ohernandezdev/pdfblood/issues/11",
-          "kind": "good first issue",
-          "createdAt": "2026-12-29T11:08:47Z",
           "comments": 0
         }
       ]
@@ -1298,58 +1425,6 @@
       ]
     },
     {
-      "repo": "chadetov/glyph",
-      "slug": "chadetov--glyph",
-      "lastCommitAt": "2026-12-29T15:45:30Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 8,
-      "issues": [
-        {
-          "number": 189,
-          "title": "Fix the wrong negative-corpus path in CONTRIBUTING.md",
-          "url": "https://github.com/chadetov/glyph/issues/189",
-          "kind": "good first issue",
-          "createdAt": "2026-11-19T17:16:54Z",
-          "comments": 0
-        },
-        {
-          "number": 188,
-          "title": "`glyph check --help` contradicts itself about `@example`",
-          "url": "https://github.com/chadetov/glyph/issues/188",
-          "kind": "good first issue",
-          "createdAt": "2026-11-19T17:16:51Z",
-          "comments": 0
-        },
-        {
-          "number": 187,
-          "title": "Warn on members TypeScript marks `@deprecated` (G389)",
-          "url": "https://github.com/chadetov/glyph/issues/187",
-          "kind": "good first issue",
-          "createdAt": "2026-11-19T17:16:49Z",
-          "comments": 0
-        },
-        {
-          "number": 186,
-          "title": "Show source spelling, not Rust token names, in parse errors",
-          "url": "https://github.com/chadetov/glyph/issues/186",
-          "kind": "good first issue",
-          "createdAt": "2026-11-19T17:16:41Z",
-          "comments": 0
-        },
-        {
-          "number": 185,
-          "title": "Name invisible characters by code point in E0001 (G334, first half)",
-          "url": "https://github.com/chadetov/glyph/issues/185",
-          "kind": "good first issue",
-          "createdAt": "2026-11-19T17:16:39Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "Berserk-hub150/CircuitCraft",
       "slug": "berserk-hub150--circuitcraft",
       "lastCommitAt": "2026-12-26T20:27:20Z",
@@ -1358,8 +1433,24 @@
         "outsidePRsCapped": false,
         "approxKloc": 10
       },
-      "goodFirstIssueCount": 7,
+      "goodFirstIssueCount": 9,
       "issues": [
+        {
+          "number": 22,
+          "title": "Replace the top resistor with 2 kΩ. Predict the unloaded output. [LAB-ratio]",
+          "url": "https://github.com/Berserk-hub150/CircuitCraft/issues/22",
+          "kind": "good first issue",
+          "createdAt": "2026-12-29T15:55:09Z",
+          "comments": 0
+        },
+        {
+          "number": 21,
+          "title": "What output resistance does a load see with the source set to zero? [LAB-impedance]",
+          "url": "https://github.com/Berserk-hub150/CircuitCraft/issues/21",
+          "kind": "good first issue",
+          "createdAt": "2026-12-29T15:55:08Z",
+          "comments": 0
+        },
         {
           "number": 20,
           "title": "What power does each original resistor dissipate at 10 V DC? [LAB-power]",
@@ -1383,73 +1474,49 @@
           "kind": "good first issue",
           "createdAt": "2026-12-27T14:45:06Z",
           "comments": 0
-        },
-        {
-          "number": 17,
-          "title": "What phase shift do you expect at the cutoff? [LAB-phase]",
-          "url": "https://github.com/Berserk-hub150/CircuitCraft/issues/17",
-          "kind": "good first issue",
-          "createdAt": "2026-12-27T14:45:06Z",
-          "comments": 0
-        },
-        {
-          "number": 16,
-          "title": "What is VOUT one time constant after the first rising edge? [LAB-step]",
-          "url": "https://github.com/Berserk-hub150/CircuitCraft/issues/16",
-          "kind": "good first issue",
-          "createdAt": "2026-12-26T20:26:17Z",
-          "comments": 0
         }
       ]
     },
     {
-      "repo": "ambujone/frugl",
-      "slug": "ambujone--frugl",
-      "lastCommitAt": "2026-12-29T15:46:48Z",
+      "repo": "LlamachantTechnology/LlamaTree",
+      "slug": "llamachanttechnology--llamatree",
+      "lastCommitAt": "2026-12-29T17:05:55Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 5,
+      "goodFirstIssueCount": 4,
       "issues": [
         {
-          "number": 60,
-          "title": "Make the MPS tests follow `FRUGL_REQUIRE_TOOLS=1`",
-          "url": "https://github.com/ambujone/frugl/issues/60",
+          "number": 92,
+          "title": "Package LlamaTree for Arch Linux (AUR)",
+          "url": "https://github.com/LlamachantTechnology/LlamaTree/issues/92",
           "kind": "good first issue",
-          "createdAt": "2026-12-07T14:27:52Z",
+          "createdAt": "2026-11-05T05:07:25Z",
           "comments": 0
         },
         {
-          "number": 59,
-          "title": "Build each CUDA training step once per test",
-          "url": "https://github.com/ambujone/frugl/issues/59",
+          "number": 90,
+          "title": "Add a light theme to go with Nerds, Tron and Matrix",
+          "url": "https://github.com/LlamachantTechnology/LlamaTree/issues/90",
           "kind": "good first issue",
-          "createdAt": "2026-12-07T14:27:49Z",
+          "createdAt": "2026-11-05T05:07:24Z",
           "comments": 0
         },
         {
-          "number": 58,
-          "title": "Build each Metal training step once per test",
-          "url": "https://github.com/ambujone/frugl/issues/58",
+          "number": 89,
+          "title": "Add a high-contrast theme",
+          "url": "https://github.com/LlamachantTechnology/LlamaTree/issues/89",
           "kind": "good first issue",
-          "createdAt": "2026-12-07T14:27:47Z",
+          "createdAt": "2026-11-05T05:07:24Z",
           "comments": 0
         },
         {
-          "number": 57,
-          "title": "Reject tensors whose size overflows",
-          "url": "https://github.com/ambujone/frugl/issues/57",
+          "number": 88,
+          "title": "Docs: explain the three layouts (projects and sessions across the top, on the left, or both)",
+          "url": "https://github.com/LlamachantTechnology/LlamaTree/issues/88",
           "kind": "good first issue",
-          "createdAt": "2026-12-07T14:27:44Z",
-          "comments": 0
-        },
-        {
-          "number": 56,
-          "title": "Let `frugl plan` plan for Metal and CUDA",
-          "url": "https://github.com/ambujone/frugl/issues/56",
-          "kind": "good first issue",
-          "createdAt": "2026-12-07T14:27:42Z",
+          "createdAt": "2026-11-05T05:07:23Z",
           "comments": 0
         }
       ]
@@ -1646,6 +1713,26 @@
           "kind": "help wanted",
           "createdAt": "2026-11-30T17:56:26Z",
           "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "GlassworksHQ/glassworks",
+      "slug": "glassworkshq--glassworks",
+      "lastCommitAt": "2026-12-29T17:04:26Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 4052,
+          "title": "Listen to mini-graph and logbook cards with TalkBack on a phone or tablet",
+          "url": "https://github.com/GlassworksHQ/glassworks/issues/4052",
+          "kind": "help wanted",
+          "createdAt": "2026-12-24T02:27:41Z",
+          "comments": 1
         }
       ]
     },

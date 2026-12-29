@@ -11,12 +11,12 @@ topics: ["compiler", "simulation", "simulator", "systemverilog", "verilog", "eda
 stars: 8
 forks: 2
 openIssues: 522
-closedIssues: 544
+closedIssues: 545
 watchers: 1
 contributors: 4
 recentReleases: 0
 createdAt: "2025-04-22T05:42:03Z"
-lastCommitAt: "2026-12-29T14:35:20Z"
+lastCommitAt: "2026-12-29T17:06:20Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 90

@@ -8,7 +8,7 @@ homepage: "https://benchup.io/"
 language: "Rust"
 languages: ["Rust"]
 languagePcts: [89]
-stars: 79
+stars: 80
 forks: 12
 openIssues: 7
 closedIssues: 32

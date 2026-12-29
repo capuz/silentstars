@@ -11,8 +11,8 @@ languagePcts: [97]
 topics: ["ai-agents", "claude-code", "codex", "coding-agent", "developer-tools", "devsecops", "local-first", "mcp", "multi-agent", "self-hosted"]
 stars: 146
 forks: 52
-openIssues: 51
-closedIssues: 95
+openIssues: 50
+closedIssues: 97
 watchers: 0
 contributors: 35
 recentReleases: 2

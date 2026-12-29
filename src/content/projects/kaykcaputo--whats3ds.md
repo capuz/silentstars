@@ -6,7 +6,7 @@ readmeQualityOk: true
 url: "https://github.com/KaykCaputo/Whats3DS"
 language: "C"
 languages: ["C", "Go"]
-languagePcts: [60, 36]
+languagePcts: [60, 37]
 topics: ["3ds", "3ds-homebrew", "arm", "c", "devkitarm", "devkitpro", "embedded", "embedded-software", "embedded-systems", "golang"]
 stars: 38
 forks: 4

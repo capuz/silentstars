@@ -19,7 +19,7 @@ lastCommitAt: "2026-12-18T09:57:06Z"
 lastReleaseAt: "2026-09-24T22:01:31Z"
 status: "thriving"
 tags: ["hidden_gem"]
-healthScore: 92
+healthScore: 91
 undervaluedScore: 64
 maintainers: ["claude", "matskkolstad", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/963e8228cec6dd2b3b1b8e943719f76e963562735fca18ce050da82c962aefa8/matskkolstad/MMM-Sonos"
