@@ -346,5 +346,9 @@
   {
     "repo": "luqman-v1/9router-go",
     "until": "2027-01-28"
+  },
+  {
+    "repo": "lw-xiong/wenshu",
+    "until": "2027-01-28"
   }
 ]
