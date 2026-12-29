@@ -10,8 +10,8 @@ languagePcts: [77]
 topics: ["latex", "mathpix", "mathpix-ocr", "paddleocr", "paddleocr-vl", "paddlepaddle", "mathpix-alternative", "latex-ocr", "latex-ocr-document-ai", "math-ocr"]
 stars: 254
 forks: 44
-openIssues: 2
-closedIssues: 3
+openIssues: 1
+closedIssues: 4
 watchers: 27
 contributors: 1
 recentReleases: 8
@@ -20,8 +20,8 @@ lastCommitAt: "2026-12-28T17:57:53Z"
 lastReleaseAt: "2026-12-28T18:22:06Z"
 status: "thriving"
 tags: ["solo_builder", "release_machine"]
-healthScore: 80
-undervaluedScore: 29
+healthScore: 84
+undervaluedScore: 31
 maintainers: ["JhuoW"]
 openGraphImageUrl: "https://opengraph.githubassets.com/41f90993d26c74e19120c1c646949db9049bf7ebaddd11a88c6438f75294d893/JhuoW/OpenMathpix"
 postedAt: "2026-11-05T14:14:14.691Z"

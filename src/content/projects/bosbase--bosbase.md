@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-25T17:19:33Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 58
-undervaluedScore: 54
+undervaluedScore: 55
 maintainers: ["wmydz1", "ohwola"]
 openGraphImageUrl: "https://opengraph.githubassets.com/3ab8a436a528ae00d84f658b988c130ea1088fd66a448203e887cd81f2dd6b49/bosbase/bosbase"
 promoted: true

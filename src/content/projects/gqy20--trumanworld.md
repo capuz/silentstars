@@ -19,11 +19,11 @@ watchers: 0
 contributors: 2
 recentReleases: 0
 createdAt: "2026-03-07T09:33:56Z"
-lastCommitAt: "2026-12-28T16:23:53Z"
+lastCommitAt: "2026-12-29T02:15:12Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 93
-undervaluedScore: 56
+undervaluedScore: 57
 maintainers: ["gqy20", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/f43402f8f2ad84fdb568a54e771db8d9379ec9f77a4ba792f166d2f9de706a57/gqy20/TrumanWorld"
 discussionCount: 2

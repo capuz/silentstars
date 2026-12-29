@@ -17,13 +17,13 @@ watchers: 0
 contributors: 14
 recentReleases: 0
 createdAt: "2026-05-05T14:30:13Z"
-lastCommitAt: "2026-12-26T21:28:12Z"
+lastCommitAt: "2026-12-29T05:30:12Z"
 lastReleaseAt: "2026-09-08T16:32:14Z"
 status: "thriving"
 tags: ["solo_builder"]
-healthScore: 84
+healthScore: 85
 undervaluedScore: 31
-maintainers: ["kalibetre", "aai-labs-junior", "dominykas-aai-labs"]
+maintainers: ["kalibetre", "dominykas-aai-labs", "aai-labs-junior"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1229946638/86f3e469-7d92-4805-ae95-b4a638387c64"
 discussionCount: 0
 promoted: true

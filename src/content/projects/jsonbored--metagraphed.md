@@ -11,13 +11,13 @@ languagePcts: [96]
 topics: ["bittensor", "bittensor-subnets", "endpoint-monitoring", "metagraph", "openapi", "public-infrastructure", "registry", "schema-registry", "status-page", "subtensor"]
 stars: 11
 forks: 91
-openIssues: 5
-closedIssues: 5225
+openIssues: 4
+closedIssues: 5239
 watchers: 0
 contributors: 84
 recentReleases: 0
 createdAt: "2026-06-06T00:29:04Z"
-lastCommitAt: "2026-12-28T23:08:56Z"
+lastCommitAt: "2026-12-29T05:32:43Z"
 lastReleaseAt: "2026-06-16T01:40:07Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "funded", "fork_magnet"]

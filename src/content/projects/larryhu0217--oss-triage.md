@@ -17,7 +17,7 @@ watchers: 0
 contributors: 13
 recentReleases: 3
 createdAt: "2026-12-13T13:52:17Z"
-lastCommitAt: "2026-12-27T02:12:50Z"
+lastCommitAt: "2026-12-29T03:54:45Z"
 lastReleaseAt: "2026-12-21T02:39:36Z"
 status: "newborn"
 tags: ["needs_contributors", "hidden_gem", "fork_magnet"]
@@ -39,8 +39,4 @@ Pick two public PRs in the same repo. Choose one first, then paste both links in
 
 > My PRs were `___` and `___`. I picked `___`, the queue picked `___`, and I ended up starting with `___` because `___`.
 
-Only have one PR? [Share your next step in #1](https://github.com/LarryHu0217/oss-triage/issues/1).
-
-**28 checks passed. Why is the PR stuck?** [Pick your next move](https://larryhu0217.github.io/LarryHu0217/oss-triage/challenge.html), then try your own public PR.
-
-[Try the browser demo](https://larryhu0217.github.io/LarryHu0217/oss-triage/) · [Run the CLI offline](#try-it-offline) · [Use it on your next PR](#use-it-again) · [Help improve it](#help-improve-it)
+**Only have one PR?** Note what you plan to do. Paste the URL of an open public PR into the [inspector](https://larryhu0217.github.io/LarryHu0217/oss-triage/) and select **Inspect**. Compare the first suggestion under **Next steps** with GitHub on the same commit.

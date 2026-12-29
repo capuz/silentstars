@@ -9,7 +9,7 @@ language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [86]
 topics: ["ai-agents", "cloudflare-workers", "loom-alternative", "mcp", "screen-recorder", "self-hosted", "video-messaging"]
-stars: 589
+stars: 588
 forks: 9
 openIssues: 0
 closedIssues: 0
@@ -23,7 +23,7 @@ tags: []
 healthScore: 68
 undervaluedScore: 6
 maintainers: ["ankurmans"]
-openGraphImageUrl: "https://opengraph.githubassets.com/0cd04cfffb4665e9549d37ded3a6d62a01057abd7e93a7f5f587dd96ae65ce7b/ankurmans/vertov-screen-recorder"
+openGraphImageUrl: "https://opengraph.githubassets.com/a81d086b4efe0e99538c2b94c68b0d8f4f85f625a3b6b4891c5d0278829cf45a/ankurmans/vertov-screen-recorder"
 postedAt: "2026-11-26T23:45:52.021Z"
 ---
 

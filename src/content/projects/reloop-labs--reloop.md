@@ -10,7 +10,7 @@ languages: ["TypeScript", "Rust"]
 languagePcts: [56, 30]
 topics: ["mailchimp-alternative", "resend-alternative", "self-hosted", "sendgrid-alternative", "smtp", "transactional-email", "bun", "developer-tools", "docker", "email-api"]
 stars: 232
-forks: 48
+forks: 49
 openIssues: 13
 closedIssues: 40
 watchers: 1

@@ -27,6 +27,7 @@ maintainers: ["fallintodusk"]
 openGraphImageUrl: "https://opengraph.githubassets.com/e0cf22cf6a471c745444c1910a6af90d2e49768bfc8291378bde98d465272a05/fallintodusk/alis"
 discussionCount: 1
 promoted: true
+postedAt: "2026-12-29T03:42:39.446Z"
 ---
 
 # <a name="alis"></a>ALIS &mdash; World&nbsp;Reborn

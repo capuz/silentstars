@@ -17,7 +17,7 @@ watchers: 3
 contributors: 2
 recentReleases: 0
 createdAt: "2026-06-09T14:00:17Z"
-lastCommitAt: "2026-12-28T17:28:13Z"
+lastCommitAt: "2026-12-29T04:06:01Z"
 lastReleaseAt: "2026-06-16T23:44:53Z"
 status: "thriving"
 tags: ["solo_builder"]
@@ -30,10 +30,10 @@ promoted: true
 postedAt: "2026-12-07T10:46:05.858Z"
 ---
 
-iso-topology renders a flat network diagram and a 2.5D isometric view from one editable project. Let your coding agent change the wiring, review the affected ports in Git and fine-tune the layout in local Studio.
+Draw with your agent or edit in VS Code. Trace connections in plan view, review the change in Git and present the same project in 2.5D.
 
-| [Trace C17 in plan view](https://github.com/NexusFox88/iso-topology/blob/HEAD/docs/assets/office-network/office-network-flat.svg) | [Brief the team in 2.5D](https://github.com/NexusFox88/iso-topology/blob/HEAD/docs/assets/office-network/office-network.svg) |
-|:---:|:---:|
-| [](https://github.com/NexusFox88/iso-topology/blob/HEAD/docs/assets/office-network/office-network-flat.svg) | [](https://github.com/NexusFox88/iso-topology/blob/HEAD/docs/assets/office-network/office-network.svg) |
+## Find the line behind a node
 
-**Can you catch a wrong port?** Both proposals connect Build 02 to Access B. Only one uses jack B08. [Compare the two drawings offline](https://github.com/NexusFox88/iso-topology-diagrams-example/releases/download/office-c17-preview.1/Trace-C17.zip) or [make the change in VS Code and Obsidian](https://github.com/NexusFox88/iso-topology-diagrams-example/blob/main/office-wiring/try.md).
+Select **ClickPipes** in a ClickHouse diagram. VS Code jumps to its YAML. Switch to **Plan** to check the five external connections. Export **Isometric** for the design review.
+
+[Open the project](https://github.com/NexusFox88/iso-topology/blob/HEAD/docs/assets/plates/clickhouse.isotopo.json) · [38-second tour](https://iso-topology.beauty/assets/editor/tour.mp4) · [VS Code guide](https://iso-topology.beauty/integrations/vscode) · [Cursor](https://iso-topology.beauty/integrations/cursor) · [Obsidian](https://iso-topology.beauty/integrations/obsidian)

@@ -25,6 +25,7 @@ undervaluedScore: 23
 maintainers: ["S1e1K"]
 openGraphImageUrl: "https://opengraph.githubassets.com/e745c93e3caf617a184a94f81a64e9e8a8b3886d4d896291eca0440a88d1d818/S1e1K/colophon"
 promoted: true
+postedAt: "2026-12-29T03:42:34.723Z"
 ---
 
 # Colophon

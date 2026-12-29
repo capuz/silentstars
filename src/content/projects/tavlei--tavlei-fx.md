@@ -15,13 +15,13 @@ openIssues: 197
 closedIssues: 24
 watchers: 0
 contributors: 2
-recentReleases: 5
+recentReleases: 7
 createdAt: "2026-12-04T15:49:03Z"
-lastCommitAt: "2026-12-29T00:09:06Z"
-lastReleaseAt: "2026-12-28T22:21:19Z"
+lastCommitAt: "2026-12-29T05:25:02Z"
+lastReleaseAt: "2026-12-29T04:46:34Z"
 status: "newborn"
-tags: ["hidden_gem", "release_machine", "under_pressure"]
-healthScore: 78
+tags: ["solo_builder", "hidden_gem", "release_machine", "under_pressure"]
+healthScore: 77
 undervaluedScore: 60
 maintainers: ["sashaboriskin", "denmalbas007"]
 openGraphImageUrl: "https://opengraph.githubassets.com/4c093bbfa9f2af0a2c14d7c03cfafbfed1d1c858e88e8999e7114c7ff01b1156/tavlei/tavlei-fx"
