@@ -362,5 +362,9 @@
   {
     "repo": "Cirnouo/skindex-avatar-drawer",
     "until": "2027-01-28"
+  },
+  {
+    "repo": "hlangdev/hbench",
+    "until": "2027-01-29"
   }
 ]
