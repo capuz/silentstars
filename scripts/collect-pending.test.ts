@@ -32,7 +32,8 @@ globalThis.fetch = async (url, init) => {
     pullRequests: zero, goodFirstIssues: { totalCount: 1 }, helpWantedIssues: zero,
     contribIssues: { nodes: [{ number: 1, title: 'Add a flag', url: 'https://x', createdAt: recent, updatedAt: recent, locked: false,
       labels: { nodes: [{ name: 'good first issue' }] }, assignees: zero, comments: zero, closedByPullRequestsReferences: zero }] },
-    recentMergedPRs: { nodes: [] }, releases: { nodes: [] }, readme: { text: ${JSON.stringify(README)} }, hasLicense: { id: '1' },
+    recentMergedPRs: { nodes: [] }, releases: { nodes: [] }, readme0: owner === 'lower' ? null : { text: ${JSON.stringify(README)} }, readme1: owner === 'lower' ? { text: ${JSON.stringify(README)} } : null, readme2: null,
+    licenseFile: null, licenseInfo: { key: 'mit' },
     defaultBranchRef: { target: { history: { totalCount: 1, nodes: [{ committedDate: recent, author: { user: { login: owner } } }] } } },
   };
   return new Response(JSON.stringify({ data: { repository } }), { status: 200, headers: { 'Content-Type': 'application/json' } });
@@ -147,4 +148,13 @@ test('a project GitHub did not answer for keeps everything it had', t => {
   f.run();
   assert.ok(f.calls().length > 1, 'it was retried');
   assert.deepEqual(f.files(), before);
+});
+
+test('a readme.md and a license under another name count like the usual ones', t => {
+  const f = fixture(t, ['lower/case']);
+  f.run();
+  const page = readFileSync(join(f.dir, 'src/content/projects/lower--case.md'), 'utf8');
+  assert.match(page, /^readmeQualityOk: true$/m);
+  assert.match(page, /^tags: .*"hidden_gem"/m);
+  assert.match(page, /This tool reads a folder of notes/);
 });
