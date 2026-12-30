@@ -1,0 +1,45 @@
+name: Commit data
+description: >-
+  Commits the given paths and pushes to main, or does nothing when they didn't change.
+  Needs the setup action first.
+
+inputs:
+  message:
+    description: Commit message.
+    required: true
+  paths:
+    description: Space-separated paths to stage.
+    required: true
+
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        MESSAGE: ${{ inputs.message }}
+        PATHS: ${{ inputs.paths }}
+      run: |
+        git config user.name  "github-actions[bot]"
+        git config user.email "github-actions[bot]@users.noreply.github.com"
+        # Word splitting on purpose: PATHS is a list written in our own workflows.
+        git add $PATHS
+        if git diff --cached --quiet; then
+          echo "No changes to commit"
+          exit 0
+        fi
+        git commit -m "$MESSAGE"
+        # Two submissions accepted seconds apart both append to the end of
+        # promoted.json/standby.json, a textual conflict no retry can fix
+        # (issue #77). The driver merges those arrays by repo (.gitattributes).
+        git config merge.json-entries.driver "npx tsx scripts/merge-json-entries.ts %O %A %B"
+        # main may have moved since the checkout (another job, or a rerun pinned to the
+        # original commit), so a bare push would be rejected (run 28999134437). Fail
+        # loudly if every attempt loses the race: a lost posted.json means a post
+        # published twice.
+        for i in 1 2 3 4 5; do
+          git pull --rebase origin main && git push origin HEAD:main && exit 0
+          git rebase --abort 2>/dev/null || true
+          sleep $((RANDOM % 5 + 1))
+        done
+        echo "::error::Failed to push after 5 attempts: $MESSAGE"
+        exit 1

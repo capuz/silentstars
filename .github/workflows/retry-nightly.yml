@@ -1,14 +1,15 @@
-name: Retry nightly on runner starvation
+name: Retry on runner starvation
 
 # GitHub occasionally never assigns a hosted runner to a scheduled job
 # ("The job was not acquired by Runner of type hosted even after multiple
 # attempts", e.g. run 28999134437): the run is marked failure without a
 # single step executing, and that night's collect + post silently never
-# happens. This watchdog re-runs those — and only those — failures.
+# happens. Submissions run the same pipeline and lose their card the same way.
+# This watchdog re-runs those — and only those — failures.
 
 on:
   workflow_run:
-    workflows: ["Nightly collect + deploy"]
+    workflows: ["Nightly collect + deploy", "Process project submission"]
     types: [completed]
 
 permissions:
@@ -18,6 +19,7 @@ jobs:
   retry:
     name: Rerun if no runner was acquired
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     # run_attempt < 3 caps automatic retries at two, breaking any rerun loop.
     if: >-
       github.event.workflow_run.conclusion == 'failure' &&

@@ -26,6 +26,7 @@ jobs:
   post:
     name: Post weekly thread
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     environment: BSKY_IDENTIFIER
     steps:
       - name: Checkout

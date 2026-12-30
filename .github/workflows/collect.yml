@@ -1,5 +1,8 @@
 name: Nightly collect + deploy
 
+# The pipeline. What each run does comes from scripts/pipeline.ts: a mode (schedule,
+# push, issue) or a list of tasks. The jobs below only run when the plan turns them on.
+
 on:
   schedule:
     # 03:37 UTC every night. Off the top of the hour on purpose: GitHub's
@@ -11,207 +14,106 @@ on:
     branches: [main]
   workflow_call:
     inputs:
-      skip_collect:
+      tasks:
+        type: string
+        required: true
+      dry_run:
         type: boolean
         default: false
-      skip_post:
-        type: boolean
-        default: false
-      submission_repo:
-        type: string
-        default: ''
-      submission_project_name:
-        type: string
-        default: ''
-      # Issue author of an accepted submission — post.ts labels the post
-      # "Community pick" and mentions them if they have a Bluesky account.
-      submitter_login:
-        type: string
-        default: ''
-    outputs:
-      bsky_url:
-        description: "Bluesky post URL"
-        value: ${{ jobs.post.outputs.bsky_url }}
   workflow_dispatch:
     inputs:
-      skip_collect:
-        description: "Saltar collect (no actualiza datos de GitHub)"
-        type: boolean
-        default: false
-      skip_post:
-        description: "Saltar post a Bluesky"
-        type: boolean
-        default: false
+      tasks:
+        description: "Modo (schedule, issue, push) o tareas separadas por coma: discover, collect, submissions, history, graduates, notes, deploy, post, queue, redeploy"
+        type: string
+        default: schedule
       dry_run:
-        description: "Dry run — log post without sending to Bluesky"
+        description: "Dry run: no publica en Bluesky ni envía correos. Los datos sí se commitean y el sitio sí se despliega"
         type: boolean
         default: true
-      # Submission flow — set by process-submission.yml when a new project is accepted
-      submission_repo:
-        description: "owner/repo that triggered this run (submission flow)"
-        type: string
-        default: ''
-      submission_issue:
-        description: "Issue number of the original submission"
-        type: string
-        default: ''
-      submission_email:
-        description: "Submitter email to notify after deploy+post"
-        type: string
-        default: ''
-      submission_project_name:
-        description: "Project display name for the notification email"
-        type: string
-        default: ''
 
 permissions:
   contents: write
   pages: write
   id-token: write
 
+# One run at a time, the rest in line: by default GitHub keeps a single waiting run
+# and cancels the one before it, which left submissions without a card.
 concurrency:
   group: pages
   cancel-in-progress: false
+  queue: max
+
+env:
+  # github.event_name never says workflow_call: a called run sees its caller's event
+  # (github/actions/runner#3146), so callers always pass their tasks.
+  TASKS: ${{ inputs.tasks || github.event_name }}
+  # No BASE_URL here: Astro would take it as the base of every link in the build.
 
 jobs:
   # ─────────────────────────────────────────────────────────────
-  # Job 1: query GitHub API, update data/ and content/projects/
-  # Only runs on schedule or manual trigger (not on push)
+  # Plans the run, then runs its data tasks and commits the result.
   # ─────────────────────────────────────────────────────────────
-  collect:
+  data:
     name: Collect data
     runs-on: ubuntu-latest
-    # Boolean inputs must be compared as booleans: `!= 'true'` never matches a
-    # typed boolean input (GHA coerces true→1 vs 'true'→NaN), silently disabling
-    # the skip flags on manual dispatches.
-    # inputs.submission_repo is only set when process-submission.yml calls this
-    # workflow via workflow_call — github.event_name can't detect that case: it
-    # retains the ORIGINAL event that triggered the calling workflow ('issues'
-    # here), never becomes 'workflow_call' (github/actions/runner#3146).
-    if: (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || inputs.submission_repo != '') && inputs.skip_collect != true
+    timeout-minutes: 30
+    outputs:
+      # A submissions run may find there is nothing new to deploy.
+      deploy:   ${{ steps.run.outputs.deploy || steps.plan.outputs.deploy }}
+      post:     ${{ steps.plan.outputs.post }}
+      queue:    ${{ steps.plan.outputs.queue }}
+      redeploy: ${{ steps.plan.outputs.redeploy }}
     steps:
-      - name: Checkout
-        uses: actions/checkout@v7
+      # ref: main in every job: github.sha is the commit that triggered the run,
+      # older than what process-submission.yml or an earlier job just pushed
+      # (issues #8-#12).
+      - uses: actions/checkout@v7
         with:
-          # ref: main — on the submission flow this workflow is reached via
-          # workflow_call, so github.sha is the caller's commit, which predates
-          # the "Commit promoted.json" push that process-submission.yml's
-          # validate job just made. Without ref, collect.ts would read a stale
-          # promoted.json, never query the submitted repo, and post.ts would
-          # then throw "Project not found" (issues #9-#12). deploy/post/redeploy
-          # already pin ref: main for the same class of race (issue #8).
           ref: main
-          token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Setup Node 24
-        uses: actions/setup-node@v6
+      - uses: ./.github/actions/setup
         with:
-          node-version: '24'
-          cache: 'npm'
+          claude: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' && github.event_name != 'push' }}
 
-      - name: Install dependencies
-        run: npm ci
+      - name: Plan
+        id: plan
+        run: node scripts/pipeline.ts plan "$TASKS"
 
-      - name: Discover new candidates
-        run: npm run discover
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-      # Non-English descriptions/READMEs are translated by Claude Code on the
-      # maintainer's subscription, cached in data/translations.json. Without the
-      # secret the step is skipped and only cached translations are used.
-      - name: Install Claude Code CLI
-        env:
-          HAS_CLAUDE_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' }}
-        run: |
-          if [ "$HAS_CLAUDE_TOKEN" = "true" ]; then npm install -g @anthropic-ai/claude-code; fi
-
-      - name: Collect and update data
-        run: npm run collect
+      - name: Run data tasks
+        id: run
+        if: steps.plan.outputs.data == 'true'
+        run: node scripts/pipeline.ts run "$TASKS"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
 
-      # Folds tonight's latest.json into data/history.json as this ISO week's
-      # snapshot; the /weekly/ editions are computed from it at build time.
-      - name: Update weekly history
-        run: npm run history
-
-      # Today's stars for projects we last measured small and no longer track,
-      # for the graduates in the /weekly/ star trails (data/graduates.json).
-      - name: Check graduates
-        run: npm run graduates
-        # A nicety like the notes below: a failed night keeps yesterday's file.
-        continue-on-error: true
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-      # One Claude call per closed edition still missing its one-line notes
-      # (data/weekly-notes.json); skipped without the subscription secret.
-      - name: Write weekly notes
-        run: npm run weekly-notes
-        # Notes are a nicety: pages fall back to the template line, and the
-        # night's collected data must still be committed below.
-        continue-on-error: true
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-
-      - name: Commit updated data
-        run: |
-          git config user.name  "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          # promoted.json must be staged too: collect.ts prunes expired entries
-          # from it, and any file it touches but we don't stage blocks the
-          # pull --rebase below ("You have unstaged changes", 3 nights of
-          # failures starting when KoalaSync's 30-day entry expired 2026-07-26).
-          git add data/latest.json data/first-issues.json data/discovered.json data/promoted.json data/translations.json src/content/projects/ data/posted.json data/history.json data/weekly-notes.json data/graduates.json
-          git diff --cached --quiet || git commit -m "chore: nightly data collect [skip ci]"
-          # Two submissions accepted seconds apart both append to the end of
-          # promoted.json/standby.json, a textual conflict no retry can fix
-          # (issue #77). The driver merges those arrays by repo (.gitattributes).
-          git config merge.json-entries.driver "npx tsx scripts/merge-json-entries.ts %O %A %B"
-          # pull --rebase before pushing: reruns are pinned to the original
-          # commit, so main may have moved and a bare push is rejected as
-          # non-fast-forward (attempt 2 of run 28999134437). Same loop as the
-          # post/notify jobs — but fail loudly if all attempts lose the race,
-          # or the night's collected data would silently evaporate.
-          for i in 1 2 3 4 5; do
-            git pull --rebase origin main && git push && exit 0
-            git rebase --abort 2>/dev/null || true
-            sleep $((RANDOM % 5 + 1))
-          done
-          echo "Failed to push collected data after 5 attempts" >&2
-          exit 1
+      - uses: ./.github/actions/commit-data
+        if: steps.plan.outputs.data == 'true'
+        with:
+          message: "chore: update data (${{ env.TASKS }}) [skip ci]"
+          paths: data src/content/projects
 
   # ─────────────────────────────────────────────────────────────
-  # Job 2: Astro build + deploy to GitHub Pages
-  # Runs after collect (when scheduled) OR directly on push to main
+  # Astro build, OG cards and GitHub Pages.
   # ─────────────────────────────────────────────────────────────
   deploy:
     name: Build & deploy
+    needs: [data]
+    if: needs.data.outputs.deploy == 'true'
     runs-on: ubuntu-latest
-    needs: [collect]
-    if: always() && (needs.collect.result == 'success' || needs.collect.result == 'skipped')
+    # Two Pages attempts of up to 10 minutes each, plus the build.
+    timeout-minutes: 25
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
+      url: ${{ steps.pages.outputs.page_url }}
     outputs:
-      post_slug: ${{ steps.picks.outputs.post_slug }}
+      post_slug: ${{ steps.pick.outputs.post_slug }}
     steps:
-      - name: Checkout
-        uses: actions/checkout@v7
+      - uses: actions/checkout@v7
         with:
-          ref: main   # always build the latest commit (after collect may have pushed)
+          ref: main
 
-      - name: Setup Node 24
-        uses: actions/setup-node@v6
-        with:
-          node-version: '24'
-          cache: 'npm'
-
-      - name: Install dependencies
-        run: npm ci
+      - uses: ./.github/actions/setup
 
       - name: Get Playwright version
         id: pw-version
@@ -233,28 +135,21 @@ jobs:
 
       # Single source of truth for today's pick: the post job consumes post_slug
       # instead of re-running the selection and hoping it agrees. Runs before the
-      # build so the home page can feature today's pick (FEATURED_SLUG).
-      - name: Select today's picks
-        id: picks
+      # build so the home page can feature it, only when this run publishes it:
+      # otherwise the home falls back to the latest entry in posted.json.
+      - name: Select today's pick
+        id: pick
+        if: needs.data.outputs.post == 'true'
         env:
-          SUBMISSION_REPO: ${{ inputs.submission_repo }}
+          DRY_RUN: ${{ inputs.dry_run }}
         run: |
           # 'any' excludes projects already posted on any platform, including
           # the historical X posts still recorded in posted.json.
-          if [ -n "$SUBMISSION_REPO" ]; then
-            POST_SLUG=$(echo "$SUBMISSION_REPO" | tr '[:upper:]' '[:lower:]' | sed 's|/|--|; s|[^a-z0-9-]|-|g')
-          else
-            POST_SLUG=$(npx tsx scripts/select-post.ts any 2>/dev/null || true)
-          fi
+          POST_SLUG=$(npx tsx scripts/select-post.ts any 2>/dev/null || true)
           echo "POST_SLUG=${POST_SLUG}" >> $GITHUB_ENV
           echo "post_slug=${POST_SLUG}" >> $GITHUB_OUTPUT
-          echo "Today's pick — ${POST_SLUG:-none}"
-          # Feature today's pick on the home page only when this run will actually
-          # publish it (schedule always posts; dispatch/call only without dry-run
-          # and without skip_post). Otherwise the home falls back to the most
-          # recent entry in posted.json.
-          WILL_POST="${{ github.event_name == 'schedule' || ((github.event_name == 'workflow_dispatch' || github.event_name == 'workflow_call') && inputs.dry_run != true && inputs.skip_post != true) }}"
-          if [ "$WILL_POST" = "true" ]; then
+          echo "Today's pick: ${POST_SLUG:-none}"
+          if [ "$DRY_RUN" != "true" ]; then
             echo "FEATURED_SLUG=${POST_SLUG}" >> $GITHUB_ENV
           fi
 
@@ -290,7 +185,7 @@ jobs:
       - name: Generate OG screenshots
         run: npm run og
 
-      # Hand the PNGs to the post jobs directly — fetching them back through the
+      # Hand the PNGs to the later jobs directly — fetching them back through the
       # Pages CDN is unreliable right after a deploy (propagation lag, and Fastly
       # caches the interim 404s, poisoning every retry).
       - name: Upload OG images artifact
@@ -300,191 +195,110 @@ jobs:
           path: dist/og/
           retention-days: 1
 
-      - name: Setup Pages
-        uses: actions/configure-pages@v6
-
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v5
-        with:
-          path: dist/
-
-      # deploy-pages can query the artifact API before a just-finalized upload
-      # is visible ("Found 0 artifact(s)", runs 44900114638 and 45411183872),
-      # so give it one more try after a short wait. A second failure still
-      # fails the job.
-      - name: Deploy to GitHub Pages
-        id: deployment
-        continue-on-error: true
-        uses: actions/deploy-pages@v5
-
-      - name: Wait for artifact to become visible
-        if: steps.deployment.outcome == 'failure'
-        run: sleep 20
-
-      - name: Deploy to GitHub Pages (retry)
-        id: deployment_retry
-        if: steps.deployment.outcome == 'failure'
-        uses: actions/deploy-pages@v5
+      - name: Publish
+        id: pages
+        uses: ./.github/actions/publish-pages
 
   # ─────────────────────────────────────────────────────────────
-  # Job 3: Post daily highlight to Bluesky
-  # Only on nightly schedule — not on push or manual trigger
-  # Requires secrets: BSKY_IDENTIFIER, BSKY_APP_PASSWORD
+  # Bluesky: the daily pick (post) or the accepted submissions (queue).
   # ─────────────────────────────────────────────────────────────
   post:
-    name: Post daily highlight
+    name: Post to Bluesky
+    needs: [data, deploy]
+    # deploy is skipped when a submissions run found every card already online.
+    if: >-
+      !cancelled() && needs.data.result == 'success' &&
+      (needs.data.outputs.post == 'true' || needs.data.outputs.queue == 'true') &&
+      (needs.deploy.result == 'success' || needs.deploy.result == 'skipped')
     runs-on: ubuntu-latest
-    needs: [deploy]
+    timeout-minutes: 15
     environment: BSKY_IDENTIFIER
     # issues: the queue drain closes the issues of submissions it posts.
     permissions:
       contents: write
       issues: write
-    # One poster at a time across collect.yml and bsky-queue.yml, so the same
-    # queued submission can't be picked up twice.
+    # One poster at a time, here, in bsky-queue.yml and in the notify job of
+    # process-submission.yml, so nothing is posted or announced twice.
     concurrency:
       group: bsky-post
       cancel-in-progress: false
-    # !cancelled() breaks GHA's transitive skip propagation: with skip_collect,
-    # collect's skip would otherwise cascade past a successful deploy and skip
-    # this job too.
-    # github.event_name == 'workflow_call' never matches here — see the collect
-    # job's comment above — so submission-triggered runs are detected via
-    # inputs.submission_repo instead.
-    if: >-
-      !cancelled() && needs.deploy.result == 'success' &&
-      (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || inputs.submission_repo != '') &&
-      inputs.skip_post != true
+      queue: max
     outputs:
-      bsky_url: ${{ steps.post_bluesky.outputs.bsky_url }}
+      bsky_url: ${{ steps.pick.outputs.bsky_url }}
+    env:
+      DRY_RUN: ${{ inputs.dry_run }}
+      OG_DIR: og-images
     steps:
-      - name: Checkout
-        uses: actions/checkout@v7
+      - uses: actions/checkout@v7
         with:
           ref: main
 
-      - name: Setup Node 24
-        uses: actions/setup-node@v6
+      - uses: ./.github/actions/setup
         with:
-          node-version: '24'
-          cache: 'npm'
-
-      - name: Install dependencies
-        run: npm ci
-
-      # When triggered by a submission, compute the slug to feature that project.
-      - name: Compute submission slug
-        id: submission_slug
-        if: inputs.submission_repo != ''
-        env:
-          SUBMISSION_REPO: ${{ inputs.submission_repo }}
-        run: |
-          SLUG=$(echo "$SUBMISSION_REPO" | tr '[:upper:]' '[:lower:]' | sed 's|/|--|; s|[^a-z0-9-]|-|g')
-          echo "value=$SLUG" >> $GITHUB_OUTPUT
+          claude: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' }}
 
       - name: Download OG images
+        if: needs.deploy.result == 'success'
         uses: actions/download-artifact@v8
         with:
           name: og-images
           path: og-images
 
-      # The post's hook line is written by Claude Code on the maintainer's
-      # subscription. Without the secret the step is skipped and post.ts falls
-      # back to the README/description pitch.
-      - name: Install Claude Code CLI
-        env:
-          HAS_CLAUDE_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' }}
-        run: |
-          if [ "$HAS_CLAUDE_TOKEN" = "true" ]; then npm install -g @anthropic-ai/claude-code; fi
-
-      # A submission doesn't post itself: it drains the Bluesky queue
-      # (scripts/bsky-queue.ts), where process-submission already put it. On a
-      # quiet day that's just this submission, out right away; past the daily
-      # cap it waits for bsky-queue.yml. The daily pick posts as before.
-      - name: Post to Bluesky
-        id: post_bluesky
-        run: |
-          set +e
-          if [ -n "$SUBMISSION_REPO" ]; then
-            OUTPUT=$(npx tsx scripts/bsky-queue-drain.ts 2>&1)
-          else
-            OUTPUT=$(npx tsx scripts/post.ts 2>&1)
-          fi
-          EXIT_CODE=$?
-          set -e
-          echo "$OUTPUT"
-          BSKY_URL=$(echo "$OUTPUT" | grep "^BSKY_POST_URL=" | tail -1 | cut -d= -f2-)
-          echo "bsky_url=${BSKY_URL}" >> $GITHUB_OUTPUT
-          exit $EXIT_CODE
+      - name: Post the daily pick
+        id: pick
+        if: needs.data.outputs.post == 'true'
+        timeout-minutes: 10
+        run: npx tsx scripts/post.ts
         env:
           BSKY_IDENTIFIER:   ${{ secrets.BSKY_IDENTIFIER }}
           BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-          BASE_URL:          https://silentstars.dev
-          DRY_RUN:           ${{ inputs.dry_run }}
-          OG_DIR:            og-images
-          PROJECT_SLUG:      ${{ steps.submission_slug.outputs.value || needs.deploy.outputs.post_slug }}
-          SUBMITTER_LOGIN:   ${{ inputs.submitter_login }}
           GITHUB_TOKEN:      ${{ secrets.GITHUB_TOKEN }}
-          # Queue drain only: this submission's issue is closed by
-          # process-submission.yml's notify job; earlier ones by the drain.
-          SUBMISSION_REPO:   ${{ inputs.submission_repo }}
-          SKIP_NOTIFY_REPO:  ${{ inputs.submission_repo }}
+          PROJECT_SLUG:      ${{ needs.deploy.outputs.post_slug }}
+          SKIP_IF_POSTED:    'true'
+
+      - name: Drain the submissions queue
+        if: needs.data.outputs.queue == 'true'
+        timeout-minutes: 10
+        run: npx tsx scripts/bsky-queue-drain.ts
+        env:
+          BSKY_IDENTIFIER:   ${{ secrets.BSKY_IDENTIFIER }}
+          BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          GITHUB_TOKEN:      ${{ secrets.GITHUB_TOKEN }}
           REPO_OWNER:        ${{ github.repository_owner }}
           REPO_NAME:         ${{ github.event.repository.name }}
           RESEND_API_KEY:    ${{ secrets.RESEND_API_KEY }}
           NOTIFY_FROM_EMAIL: ${{ secrets.NOTIFY_FROM_EMAIL }}
 
-      - name: Commit posted.json
-        if: inputs.dry_run != true
-        run: |
-          git config user.name  "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/posted.json data/bsky-queue.json
-          git config merge.json-entries.driver "npx tsx scripts/merge-json-entries.ts %O %A %B"
-          git diff --cached --quiet || git commit -m "chore: record bsky post [skip ci]"
-          for i in 1 2 3 4 5; do
-            if git pull --rebase origin main && git push; then
-              break
-            fi
-            git rebase --abort 2>/dev/null || true
-            sleep $((RANDOM % 5 + 1))
-          done
+      # Also after a failure, a cancellation or a timeout: whatever was published has
+      # to be recorded, or it would be posted again.
+      - uses: ./.github/actions/commit-data
+        if: ${{ always() && inputs.dry_run != true }}
+        with:
+          message: "chore: record bsky post [skip ci]"
+          paths: data/posted.json data/bsky-queue.json
 
   # ─────────────────────────────────────────────────────────────
-  # Job 4: Rebuild + redeploy so tonight's project page shows the
-  # post URL. posted.json is written by the post job AFTER the
-  # first deploy — without this pass, the Bluesky pill on the
-  # project page always lags one night behind. Reuses the OG artifact
-  # from deploy instead of regenerating (no Playwright).
+  # Rebuild so tonight's project page shows its post URL, which is
+  # written after the first deploy. Reuses the OG images from it.
   # ─────────────────────────────────────────────────────────────
   redeploy:
     name: Redeploy with post URLs
+    needs: [data, deploy, post]
+    # Nothing to show unless the daily pick was really published.
+    if: needs.data.outputs.redeploy == 'true' && needs.post.outputs.bsky_url != ''
     runs-on: ubuntu-latest
-    needs: [deploy, post]
-    # Runs only when the post actually published (its record commit
-    # is what the rebuild picks up).
-    if: >-
-      !cancelled() && needs.deploy.result == 'success' &&
-      inputs.dry_run != true &&
-      needs.post.result == 'success'
+    timeout-minutes: 25
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
+      url: ${{ steps.pages.outputs.page_url }}
     steps:
-      - name: Checkout
-        uses: actions/checkout@v7
+      - uses: actions/checkout@v7
         with:
-          ref: main   # includes the record bsky post commit
+          ref: main
 
-      - name: Setup Node 24
-        uses: actions/setup-node@v6
-        with:
-          node-version: '24'
-          cache: 'npm'
-
-      - name: Install dependencies
-        run: npm ci
+      - uses: ./.github/actions/setup
 
       - name: Build Astro site
         run: npm run build
@@ -497,93 +311,8 @@ jobs:
           name: og-images
           path: dist/og
 
-      - name: Setup Pages
-        uses: actions/configure-pages@v6
-
-      # Distinct artifact name: deploy already uploaded "github-pages" in this
-      # same run, and deploy-pages@v5 refuses when two artifacts share a name
-      # ("Multiple artifacts named github-pages", run 29048959396).
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v5
+      - name: Publish
+        id: pages
+        uses: ./.github/actions/publish-pages
         with:
-          path: dist/
-          name: github-pages-redeploy
-
-      # deploy-pages can query the artifact API before a just-finalized upload
-      # is visible ("Found 0 artifact(s)", runs 44900114638 and 45411183872),
-      # so give it one more try after a short wait. A second failure still
-      # fails the job.
-      - name: Deploy to GitHub Pages
-        id: deployment
-        continue-on-error: true
-        uses: actions/deploy-pages@v5
-        with:
-          artifact_name: github-pages-redeploy
-
-      - name: Wait for artifact to become visible
-        if: steps.deployment.outcome == 'failure'
-        run: sleep 20
-
-      - name: Deploy to GitHub Pages (retry)
-        id: deployment_retry
-        if: steps.deployment.outcome == 'failure'
-        uses: actions/deploy-pages@v5
-        with:
-          artifact_name: github-pages-redeploy
-
-  # ─────────────────────────────────────────────────────────────
-  # Job 5: Notify tonight's featured project owner (organic picks only).
-  # Skipped for submission-triggered runs — that submitter already gets
-  # their own acceptance email from process-submission.yml, and emailing
-  # the repo owner too (often the same person) would be a redundant
-  # second email with different wording. Silent no-op if the owner has
-  # no public GitHub email (see scripts/notify-owners.ts).
-  # ─────────────────────────────────────────────────────────────
-  # Disabled: these go to people who never asked to hear from us, with no way
-  # to opt out. Needs an unsubscribe path before it comes back. Previous
-  # condition: !cancelled() && needs.deploy.result == 'success' &&
-  # inputs.dry_run != true && inputs.submission_repo == '' &&
-  # needs.deploy.outputs.post_slug != '' && needs.post.result == 'success'
-  notify-owner:
-    name: Notify featured project owner
-    runs-on: ubuntu-latest
-    needs: [deploy, post]
-    if: false
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v7
-        with:
-          ref: main
-
-      - name: Setup Node 24
-        uses: actions/setup-node@v6
-        with:
-          node-version: '24'
-          cache: 'npm'
-
-      - name: Install dependencies
-        run: npm ci
-
-      - name: Notify owner
-        env:
-          RESEND_API_KEY:    ${{ secrets.RESEND_API_KEY }}
-          NOTIFY_FROM_EMAIL: ${{ secrets.NOTIFY_FROM_EMAIL }}
-          NOTIFY_BCC:        fcapuz@gmail.com
-          GITHUB_TOKEN:      ${{ secrets.GITHUB_TOKEN }}
-          BASE_URL:          https://silentstars.dev
-          SLUGS:             ${{ needs.deploy.outputs.post_slug }}
-        run: npx tsx scripts/notify-owners.ts
-
-      - name: Commit posted.json
-        run: |
-          git config user.name  "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/posted.json
-          git diff --cached --quiet || git commit -m "chore: record owner outreach email [skip ci]"
-          for i in 1 2 3 4 5; do
-            if git pull --rebase origin main && git push; then
-              break
-            fi
-            git rebase --abort 2>/dev/null || true
-            sleep $((RANDOM % 5 + 1))
-          done
+          artifact-name: github-pages-redeploy

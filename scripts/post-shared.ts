@@ -88,8 +88,12 @@ const ACTIVE_STATUSES = ['thriving', 'newborn', 'revived', 'watched'];
 // Shared by select-post.ts and post.ts — the candidate pool for the daily highlight:
 // active status, a README with enough real prose, not already posted
 // ('any' excludes repos posted on any platform, including the historical X posts
-// still recorded in posted.json), ranked by undervaluedScore.
-export function selectTop20(projects: Project[], posted: PostedEntry[], platform: 'bsky' | 'any'): Project[] {
+// still recorded in posted.json), not waiting in the submissions queue (its post goes
+// out from there, and closes the issue), ranked by undervaluedScore.
+export function selectTop20(
+  projects: Project[], posted: PostedEntry[], platform: 'bsky' | 'any', queued: Array<{ repo: string }>,
+): Project[] {
+  const inQueue = new Set(queued.map(e => e.repo.toLowerCase()));
   const alreadyPosted = new Set(
     posted
       .filter(e => platform === 'any'
@@ -101,7 +105,7 @@ export function selectTop20(projects: Project[], posted: PostedEntry[], platform
     .filter(p => ACTIVE_STATUSES.includes(p.status))
     .filter(p => p.readmeQualityOk)
     .filter(p => p.hasPage)
-    .filter(p => !alreadyPosted.has(p.repo.toLowerCase()))
+    .filter(p => !alreadyPosted.has(p.repo.toLowerCase()) && !inQueue.has(p.repo.toLowerCase()))
     .filter(p => isListable(p.repo, p.stars))
     .sort((a, b) => b.undervaluedScore - a.undervaluedScore)
     .slice(0, 20);

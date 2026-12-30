@@ -110,7 +110,7 @@ edits the issue comment with the link, emails the submitter and closes the issue
    ```
 3. Run the pipeline:
    ```bash
-   npm run pipeline      # discover + collect in sequence
+   npm run pipeline discover,collect   # several tasks in order (see Automation)
    # or step by step:
    npm run discover      # writes data/discovered.json
    npm run collect       # merges sources → data/latest.json + src/content/projects/
@@ -214,10 +214,12 @@ inclusion, not `status`).
 
 | Workflow | Trigger | What it does |
 |---|---|---|
-| `collect.yml` | Nightly cron + push to `main` | Core pipeline: collect → deploy → post → redeploy → notify-owner (see [Deployment](#deployment)) |
-| `process-submission.yml` | Issue opened | Validates a community submission, adds it to `data/promoted.json`, runs the full pipeline, notifies the submitter |
+| `collect.yml` | Nightly cron, push to `main`, accepted submissions, manual | The pipeline: runs the tasks its trigger needs (see [Pipeline](#pipeline)) |
+| `ci.yml` | Pull requests | `npm test` and `astro check`, read-only |
+| `process-submission.yml` | Issue opened | Validates a community submission, adds it to `data/promoted.json` and the Bluesky queue, publishes its card, notifies the submitter |
 | `post-manual.yml` | Manual (`workflow_dispatch`) | Re-post a specific project or the daily pick to Bluesky, with a dry-run option |
-| `retry-nightly.yml` | On completion of `collect.yml` | Reruns the nightly job if GitHub never assigned it a hosted runner |
+| `bsky-queue.yml` | 3 times a day | Posts queued submissions up to the daily cap, closes their issue and emails the submitter |
+| `retry-nightly.yml` | On completion of `collect.yml` or `process-submission.yml` | Reruns it if GitHub never assigned a hosted runner |
 | `post-weekly.yml` | Mondays 13:17 UTC | Posts the latest closed `/weekly/` edition to Bluesky as a thread |
 | `standby-recheck.yml` | Daily | Drops expired standby submissions and reprocesses those that gained outside signal |
 
@@ -225,20 +227,34 @@ A handful of other `workflow_dispatch`-only workflows (OG previews, test emails,
 
 ---
 
+## Pipeline
+
+`collect.yml` runs a list of tasks. `scripts/pipeline.ts` holds the tasks, what each one
+depends on, and which ones each trigger needs:
+
+| Mode | Used by | Tasks |
+|---|---|---|
+| `schedule` | Nightly cron | `discover`, `collect`, `history`, `graduates`, `notes`, `deploy`, `post`, `redeploy` |
+| `issue` | Accepted submissions | `submissions`, `deploy`, `queue` |
+| `push` | Push to `main` | `deploy` |
+
+A manual run takes a mode or your own list, like `collect,history,deploy`. It fails if a task
+is missing one it depends on (`redeploy` needs `post`), and `dry_run`, on by default, only
+stops the Bluesky posts: data is still committed and the site deployed.
+
+The `issue` mode adds every accepted submission that isn't on the site yet and leaves the rest
+of last night's data as it was. When several arrive together, the first runs publish them all
+and the others finish without deploying.
+
+To add a mode, add a line to `MODES`. To add a data task, add it to `TASKS` with its command.
+
+---
+
 ## Deployment
 
-`collect.yml` ("Nightly collect + deploy") runs on a nightly cron and on push to `main`,
-with five jobs in sequence:
-
-1. **`collect`** — discover + collect, computes scores, commits `data/latest.json` +
-   content files + pruned `promoted.json` + `data/translations.json`.
-2. **`deploy`** — `astro build`, screenshots OG cards via Playwright
-   (`scripts/og-screenshot.ts`), deploys to GitHub Pages.
-3. **`post`** — posts the day's highlight to Bluesky.
-4. **`redeploy`** — rebuilds and redeploys so the project's page can show the Bluesky post
-   URL from step 3.
-5. **`notify-owner`** — emails the featured project's owner, for organically-discovered
-   picks only (submitters are already notified separately).
+The `deploy` task runs `astro build`, takes the OG card screenshots with Playwright
+(`scripts/og-screenshot.ts`) and publishes to GitHub Pages. After the daily post, `redeploy`
+rebuilds the site so the project's page shows its Bluesky link.
 
 Use `post-manual.yml` to trigger a manual (re)post outside the nightly schedule.
 

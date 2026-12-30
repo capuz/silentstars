@@ -12,6 +12,7 @@ jobs:
   study:
     name: Hashtag study
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     environment: BSKY_IDENTIFIER
     steps:
       - uses: actions/checkout@v4

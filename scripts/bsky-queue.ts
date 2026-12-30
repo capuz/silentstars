@@ -96,6 +96,17 @@ export function takeDue(
   return due;
 }
 
+/**
+ * Queued entries already on Bluesky: a manual post, or a daily pick chosen before the
+ * submission came in. takeDue skips them, so the drain still has to close their issue.
+ */
+export function postedElsewhere(entries: QueueEntry[], posted: PostedEntry[]): Array<{ entry: QueueEntry; bskyUrl: string }> {
+  return entries.flatMap(entry => {
+    const bskyUrl = posted.find(p => same(p.repo, entry.repo))?.platforms.bsky?.url;
+    return bskyUrl ? [{ entry, bskyUrl }] : [];
+  });
+}
+
 interface CommentParts { author: string; name: string; cardUrl: string }
 
 /**
