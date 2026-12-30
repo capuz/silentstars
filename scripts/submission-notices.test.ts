@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { announcePosted, announceQueued, type IssueApi } from './submission-notices.ts';
+import { announcePosted, announceQueued, githubIssueApi, type IssueApi } from './submission-notices.ts';
 
 const entry = { repo: 'o/tool', issue: 7, submitter: 'ana', since: '2026-12-29', ackCommentId: 99 };
 const BSKY = 'https://bsky.app/profile/x/post/1';
@@ -56,4 +56,22 @@ test('one failed step does not swallow the others: nobody retries them', async (
   assert.ok(calls.some(c => c.body?.state === 'closed'));
   assert.equal(failed.length, 1);
   assert.match(failed[0]!, /comment/);
+});
+
+test('githubIssueApi reads and writes through one place, and a GET returns the JSON', async t => {
+  const seen: Array<{ url: string; init: RequestInit }> = [];
+  let status = 200;
+  t.mock.method(globalThis, 'fetch', async (url: string, init: RequestInit) => {
+    seen.push({ url, init });
+    return new Response(status === 204 ? null : JSON.stringify({ body: 'hello' }), { status });
+  });
+  const api = githubIssueApi('me', 'site', 'tok');
+
+  assert.deepEqual(await api('GET', '/issues/7'), { body: 'hello' });
+  assert.equal(seen[0]!.url, 'https://api.github.com/repos/me/site/issues/7');
+  assert.equal(new Headers(seen[0]!.init.headers).get('authorization'), 'Bearer tok');
+
+  status = 404;
+  await assert.rejects(api('GET', '/issues/7'), /GET \/issues\/7: 404/);
+  await assert.doesNotReject(api('DELETE', '/issues/7/labels/gone'));
 });

@@ -46,10 +46,11 @@ async function sendAcceptanceEmail(entry: QueueEntry, name: string, bskyUrl: str
   const apiKey = process.env.RESEND_API_KEY;
   const from   = process.env.NOTIFY_FROM_EMAIL;
   if (!apiKey || !from) return;
-  const issue = await fetch(`https://api.github.com/repos/${process.env.REPO_OWNER}/${process.env.REPO_NAME}/issues/${entry.issue}`, {
-    headers: { Authorization: `Bearer ${TOKEN}`, Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28' },
-  });
-  const templateEmail = issue.ok ? parseIssueBody(((await issue.json()) as { body?: string }).body ?? '').email : '';
+  const issue = await api('GET', `/issues/${entry.issue}`).catch(err => {
+    console.warn(`  ⚠ #${entry.issue}: ${(err as Error).message}, trying the public GitHub email`);
+    return {};
+  }) as { body?: string | null };
+  const templateEmail = parseIssueBody(issue.body ?? '').email;
   const to = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(templateEmail)
     ? templateEmail
     : await resolveGithubPublicEmail(entry.submitter, TOKEN);

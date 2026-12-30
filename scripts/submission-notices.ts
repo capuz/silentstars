@@ -11,8 +11,8 @@
 import { queuedComment, postedComment, type QueueEntry } from './bsky-queue.ts';
 import { slugify, type PostedEntry } from './post-shared.ts';
 
-/** Throws when the request fails. A DELETE of something already gone is not a failure. */
-export type IssueApi = (method: 'POST' | 'PATCH' | 'DELETE', path: string, body?: Record<string, unknown>) => Promise<void>;
+/** Throws when the request fails. A DELETE of something already gone is not a failure. Only a GET resolves to the JSON. */
+export type IssueApi = (method: 'GET' | 'POST' | 'PATCH' | 'DELETE', path: string, body?: Record<string, unknown>) => Promise<unknown>;
 
 export function githubIssueApi(owner: string, repo: string, token: string): IssueApi {
   return async (method, path, body) => {
@@ -27,11 +27,12 @@ export function githubIssueApi(owner: string, repo: string, token: string): Issu
       ...(body ? { body: JSON.stringify(body) } : {}),
     });
     if (!res.ok && !(method === 'DELETE' && res.status === 404)) throw new Error(`${method} ${path}: ${res.status}`);
+    return method === 'GET' ? res.json() : undefined;
   };
 }
 
 /** Edits the bot's first comment, so the links land there; a new one only if its id is unknown. */
-function comment(api: IssueApi, entry: Pick<QueueEntry, 'issue' | 'ackCommentId'>, body: string): Promise<void> {
+function comment(api: IssueApi, entry: Pick<QueueEntry, 'issue' | 'ackCommentId'>, body: string): Promise<unknown> {
   return entry.ackCommentId
     ? api('PATCH', `/issues/comments/${entry.ackCommentId}`, { body })
     : api('POST', `/issues/${entry.issue}/comments`, { body });
@@ -73,7 +74,7 @@ export async function announceQueued(n: QueuedNotice): Promise<string[]> {
   return attempt([
     ['comment', () => comment(api, entry, body)],
     // Left by an earlier attempt of this run.
-    ...(cardOk ? [['needs-review label', () => api('DELETE', `/issues/${entry.issue}/labels/needs-review`)] as [string, () => Promise<void>]] : []),
+    ...(cardOk ? [['needs-review label', () => api('DELETE', `/issues/${entry.issue}/labels/needs-review`)] as [string, () => Promise<unknown>]] : []),
     ['labels', () => api('POST', `/issues/${entry.issue}/labels`, { labels: cardOk ? ['accepted', 'bsky-queued'] : ['needs-review'] })],
   ]);
 }
