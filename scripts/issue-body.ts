@@ -22,3 +22,14 @@ export function parseIssueBody(body: string): { repo: string; email: string; sub
     subscribe: /- \[x\] Subscribe me to the SilentStars/i.test(body),
   };
 }
+
+/**
+ * owner/repo from what people paste: bare, or a GitHub URL with anything after the
+ * name (/tree/main, ?tab=…, #readme, .git). The result ends up in workflow outputs, so
+ * it only ever holds the characters GitHub allows in a name. Null when there is none.
+ */
+export function normalizeRepo(raw: string): string | null {
+  const trimmed = raw.trim().replace(/\/$/, '');
+  const m = trimmed.match(/github\.com\/([\w-]+\/[\w.-]+)/i) ?? trimmed.match(/^([\w-]+\/[\w.-]+)$/);
+  return m ? m[1]!.replace(/\.git$/i, '') : null;
+}
