@@ -25,35 +25,25 @@ jobs:
   drain:
     name: Post queued submissions
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     environment: BSKY_IDENTIFIER
-    # Shared with collect.yml's post job: one poster at a time.
+    # Shared with collect.yml's post job and process-submission.yml's notify job.
     concurrency:
       group: bsky-post
       cancel-in-progress: false
+      queue: max
     steps:
       - name: Checkout
         uses: actions/checkout@v4
         with:
           ref: main
 
-      - name: Setup Node 24
-        uses: actions/setup-node@v4
+      - uses: ./.github/actions/setup
         with:
-          node-version: '24'
-          cache: 'npm'
-
-      - name: Install dependencies
-        run: npm ci
-
-      # Same as collect.yml: the hook line may be written by Claude Code.
-      - name: Install Claude Code CLI
-        env:
-          HAS_CLAUDE_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' }}
-        run: |
-          if [ "$HAS_CLAUDE_TOKEN" = "true" ]; then npm install -g @anthropic-ai/claude-code; fi
+          claude: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' }}
 
       - name: Drain the queue
-        id: drain
+        timeout-minutes: 10
         run: npx tsx scripts/bsky-queue-drain.ts
         env:
           # A scheduled run has no inputs: it always posts for real.
@@ -68,21 +58,10 @@ jobs:
           NOTIFY_FROM_EMAIL: ${{ secrets.NOTIFY_FROM_EMAIL }}
           BASE_URL:          https://silentstars.dev
 
-      - name: Commit posted.json / bsky-queue.json
-        if: steps.drain.outputs.changed == 'true'
-        run: |
-          git config user.name  "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/posted.json data/bsky-queue.json
-          git commit -m "chore(bsky-queue): post queued submissions [skip ci]"
-          # A submission accepted meanwhile appends to bsky-queue.json; the
-          # driver merges those arrays by repo (.gitattributes).
-          git config merge.json-entries.driver "npx tsx scripts/merge-json-entries.ts %O %A %B"
-          # Same rebase-retry loop as collect.yml / standby-recheck.yml.
-          for i in 1 2 3 4 5; do
-            git pull --rebase origin main && git push && exit 0
-            git rebase --abort 2>/dev/null || true
-            sleep $((RANDOM % 5 + 1))
-          done
-          echo "Failed to push posted.json after 5 attempts" >&2
-          exit 1
+      # Also after a failure, a cancellation or a timeout: whatever was published has
+      # to be recorded, or it would be posted again.
+      - uses: ./.github/actions/commit-data
+        if: ${{ always() && inputs.dry_run != true }}
+        with:
+          message: "chore(bsky-queue): post queued submissions [skip ci]"
+          paths: data/posted.json data/bsky-queue.json

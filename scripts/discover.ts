@@ -202,7 +202,7 @@ async function main() {
   }
 
   if (keepPrevious({ ok, found: newCandidates.length, previous: previousCount })) {
-    console.warn(`\n⚠  Search failed with ${newCandidates.length} candidates found: keeping the previous ${previousCount}`);
+    console.warn(`\n⚠  Search incomplete, ${newCandidates.length} candidates found: keeping the previous ${previousCount}`);
     return;
   }
 

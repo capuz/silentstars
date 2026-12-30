@@ -15,30 +15,27 @@ permissions:
   contents: write
   pages: write
   id-token: write
-
-concurrency:
-  group: pages
-  cancel-in-progress: false
+  issues: write # collect.yml's post job declares it, even though it doesn't run here
 
 jobs:
   recover:
     name: Scan and recover pages
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     environment: BSKY_IDENTIFIER
+    # On the job and not the workflow: the deploy below is collect.yml, which
+    # waits for this same group.
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+      queue: max
     steps:
       - name: Checkout
         uses: actions/checkout@v4
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Setup Node 24
-        uses: actions/setup-node@v4
-        with:
-          node-version: '24'
-          cache: 'npm'
-
-      - name: Install dependencies
-        run: npm ci
+      - uses: ./.github/actions/setup
 
       - name: Scan Bluesky — update posted.json
         run: npx tsx scripts/recover-posted.ts
@@ -49,63 +46,22 @@ jobs:
           DRY_RUN:           ${{ inputs.dry_run }}
 
       - name: Re-collect posted repos from GitHub
-        if: inputs.dry_run != 'true'
+        if: inputs.dry_run != true
         run: npm run collect
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Commit and push
-        if: inputs.dry_run != 'true'
-        run: |
-          git config user.name  "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/posted.json data/latest.json src/content/projects/
-          git diff --cached --quiet || git commit -m "chore: recover posted pages [skip ci]"
-          git push
+      - uses: ./.github/actions/commit-data
+        if: inputs.dry_run != true
+        with:
+          message: "chore: recover posted pages [skip ci]"
+          paths: data src/content/projects
 
   deploy:
-    name: Build & deploy
-    runs-on: ubuntu-latest
+    name: Deploy
     needs: [recover]
-    if: inputs.dry_run != 'true'
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-        with:
-          ref: main
-
-      - name: Setup Node 24
-        uses: actions/setup-node@v4
-        with:
-          node-version: '24'
-          cache: 'npm'
-
-      - name: Install dependencies
-        run: npm ci
-
-      - name: Install Playwright Chromium
-        run: npx playwright install chromium
-
-      - name: Install CJK fonts
-        uses: ./.github/actions/cjk-fonts
-
-      - name: Build Astro site
-        run: npm run build
-
-      - name: Generate OG screenshots
-        run: npm run og
-
-      - name: Setup Pages
-        uses: actions/configure-pages@v4
-
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: dist/
-
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+    if: inputs.dry_run != true
+    uses: ./.github/workflows/collect.yml
+    with:
+      tasks: deploy
+    secrets: inherit

@@ -5,8 +5,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import {
   enqueue, dequeue, position, communityPostsToday, takeDue, queuedComment, postedComment,
-  readQueue, writeQueue, DAILY_COMMUNITY_CAP, type QueueEntry,
-} from './bsky-queue.ts';
+  readQueue, writeQueue, DAILY_COMMUNITY_CAP, type QueueEntry, postedElsewhere } from './bsky-queue.ts';
 import type { PostedEntry } from './post-shared.ts';
 
 const NOW = new Date('2026-11-12T15:00:00Z');
@@ -138,4 +137,14 @@ test('takeDue: one post per submitter a day, even across different owners', () =
 test("takeDue: an owner whose project got today's daily pick waits until tomorrow", () => {
   const q = [entry('a/9', 1), entry('b/2', 2)];
   assert.deepEqual(takeDue(q, [posted('a/1', '2026-11-12T10:00:00Z')], NOW).map(e => e.repo), ['b/2']);
+});
+
+test('postedElsewhere finds queued entries whose post went out some other way', () => {
+  const entry = (repo: string) => ({ repo, issue: 1, submitter: 'ana', since: '2026-12-29' });
+  const post = (repo: string, platforms: PostedEntry['platforms']): PostedEntry => ({ repo, slug: '', postedAt: '', platforms });
+  const url = 'https://bsky.app/profile/x/post/1';
+  const found = postedElsewhere([entry('a/manual'), entry('b/waiting'), entry('c/only-x')], [
+    post('A/Manual', { bsky: { url, postedAt: '' } }), post('c/only-x', { x: { url: 'https://x.com/1', postedAt: '' } }),
+  ]);
+  assert.deepEqual(found, [{ entry: entry('a/manual'), bskyUrl: url }]);
 });

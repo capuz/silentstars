@@ -6,6 +6,8 @@
  * src/content/projects/*.md (one file per project).
  *
  * Run:  npm run collect
+ *       npm run collect -- --pending   only the accepted submissions still missing from the
+ *                                      site; everything else keeps last night's data
  * Env:  GITHUB_TOKEN — personal access token or Actions token
  */
 
@@ -20,6 +22,8 @@ import {
   buildFirstIssueProject, rankFirstIssueProjects, MERGED_PRS_FETCHED,
   type RawIssue, type RawMergedPR, type FirstIssueProject, type FirstIssuesJson,
 } from './first-issues.ts';
+import { readQueue } from './bsky-queue.ts';
+import { mergeByRepo, pendingSubmissions } from './pending-submissions.ts';
 import { applyRenames, absorbAliasPages } from './posted-renames.ts';
 import { isExcludedRepo, isExcludedOwner } from './discovery-filter.ts';
 import { rewriteRelativeLinks, rewriteRelativeImages } from './readme-links.ts';
@@ -28,6 +32,7 @@ import { postGraphQL } from './github-graphql.ts';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
+const PENDING = process.argv.includes('--pending');
 
 // ──────────────────────────────────────────────────────────────────────────────
 // Types
@@ -534,7 +539,7 @@ async function main() {
   const nowDate = new Date();
   const activePromoted = allPromoted.filter(p => !p.until || new Date(p.until) > nowDate);
   // Write back without expired entries
-  if (activePromoted.length < allPromoted.length) {
+  if (!PENDING && activePromoted.length < allPromoted.length) {
     writeFileSync(promotedPath, JSON.stringify(activePromoted, null, 2));
     console.log(`🗑  Removed ${allPromoted.length - activePromoted.length} expired promoted repo(s)`);
   }
@@ -569,7 +574,16 @@ async function main() {
     .filter(r => !promotedSet.has(r.toLowerCase()));
   const postedReposSet = new Set(postedRepos.map(r => r.toLowerCase()));
 
-  const repos = [
+  const latestPath = resolve(ROOT, 'data/latest.json');
+  const previous: LatestJson | null = existsSync(latestPath)
+    ? JSON.parse(readFileSync(latestPath, 'utf8'))
+    : null;
+
+  const pageOf = (slug: string) => {
+    const path = resolve(ROOT, `src/content/projects/${slug}.md`);
+    return existsSync(path) ? readFileSync(path, 'utf8') : null;
+  };
+  const repos = PENDING ? pendingSubmissions(readQueue().map(e => e.repo), promotedSet, previous?.projects ?? [], pageOf) : [
     ...promotedRepos,
     ...postedRepos,
     ...discoveredCandidates.filter(r =>
@@ -580,12 +594,11 @@ async function main() {
     ),
   ];
 
-  console.log(`📋  ${promotedRepos.length} promoted + ${postedRepos.length} posted + ${discoveredCandidates.length} discovered → ${repos.length} total (after dedup)`);
+  if (PENDING) console.log(`📋  ${repos.length} submission(s) missing from the site${repos.length ? `: ${repos.join(', ')}` : ''}`);
+  else console.log(`📋  ${promotedRepos.length} promoted + ${postedRepos.length} posted + ${discoveredCandidates.length} discovered → ${repos.length} total (after dedup)`);
 
-  const latestPath = resolve(ROOT, 'data/latest.json');
-  const previous: LatestJson | null = existsSync(latestPath)
-    ? JSON.parse(readFileSync(latestPath, 'utf8'))
-    : null;
+  if (PENDING && repos.length === 0) return;
+
   const prevMap = new Map<string, RepoData>(
     previous?.projects.map(p => [p.repo, p]) ?? []
   );
@@ -596,7 +609,8 @@ async function main() {
   // Translations are cached by repo + source text (data/translations.json), so a
   // project only costs a Claude call the first time or when its text changes.
   const translationsPath = resolve(ROOT, 'data/translations.json');
-  const translator = createTranslator({ enabled: claudeEnabled(), cache: loadTranslationCache(translationsPath) });
+  const translationCache = loadTranslationCache(translationsPath);
+  const translator = createTranslator({ enabled: claudeEnabled(), cache: translationCache });
   if (!claudeEnabled()) console.log('ℹ️  Claude CLI not configured: translations are served from cache only');
 
   const results: RepoData[] = [];
@@ -656,7 +670,7 @@ async function main() {
         } else {
           console.warn(`  ⚠  Could not fetch ${owner}/${name} — removing stale content if present`);
           const stalePath = resolve(ROOT, `src/content/projects/${staleSlug}.md`);
-          if (existsSync(stalePath)) {
+          if (!PENDING && existsSync(stalePath)) {
             unlinkSync(stalePath);
             console.warn(`  🗑  Deleted ${stalePath}`);
           }
@@ -793,7 +807,7 @@ async function main() {
       });
       if (!cardDesc) {
         console.log(`    skip (no meaningful description)`);
-        if (!isPosted && existsSync(mdPath)) unlinkSync(mdPath);
+        if (!PENDING && !isPosted && existsSync(mdPath)) unlinkSync(mdPath);
         continue;
       }
       data.description = cardDesc;
@@ -820,6 +834,36 @@ async function main() {
     console.warn(`⚠  Kept previous data for ${transientFailures.length} repo(s) GitHub didn't answer: ${transientFailures.join(', ')}`);
   }
 
+  // Joins the submissions that got a page to the last full collect. collectedAt stays:
+  // the rest of the data is still from that night.
+  const savePending = () => {
+    // Without an answer from GitHub there is nothing new to save: the next run retries it.
+    const unanswered = new Set(transientFailures.map(r => r.toLowerCase()));
+    const added = results.filter(p => writtenSlugs.has(slugify(p.repo)) && !unanswered.has(p.repo.toLowerCase()));
+    for (const p of added) p.hasPage = true;
+    console.log(`\n✅  ${added.length} of ${repos.length} submission(s) now have a page`);
+    if (added.length === 0) return;
+
+    const collectedAt = previous?.collectedAt ?? new Date().toISOString();
+    const latest: LatestJson = { collectedAt, projects: mergeByRepo(previous?.projects ?? [], added) };
+    writeFileSync(latestPath, JSON.stringify(latest, null, 2));
+
+    const firstIssuesPath = resolve(ROOT, 'data/first-issues.json');
+    const known: FirstIssuesJson = existsSync(firstIssuesPath)
+      ? JSON.parse(readFileSync(firstIssuesPath, 'utf8'))
+      : { collectedAt, projects: [] };
+    const redone = new Set(added.map(p => p.repo.toLowerCase()));
+    writeFileSync(firstIssuesPath, JSON.stringify({
+      ...known,
+      projects: rankFirstIssueProjects([
+        ...known.projects.filter(p => !redone.has(p.repo.toLowerCase())),
+        ...firstIssueCandidates.filter(p => writtenSlugs.has(p.slug)),
+      ]),
+    }, null, 2));
+
+    if (translator.stats.calls) saveTranslationCache(translationsPath, { ...translationCache, ...translator.entries() });
+  };
+
   const translations = await translator.translateAll(
     pendingTranslation.map(p => ({ repo: p.repoStr, input: { description: p.data.description, body: clipReadme(p.cleanedReadme) } })),
   );
@@ -835,6 +879,11 @@ async function main() {
     writeProjectPage(p.mdPath, p.data, source);
     writtenSlugs.add(p.slug);
   });
+
+  if (PENDING) {
+    savePending();
+    return;
+  }
 
   // Remove orphan MDs whose repo is no longer in the active set
   const projectsDir = resolve(ROOT, 'src/content/projects');

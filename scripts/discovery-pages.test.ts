@@ -29,3 +29,13 @@ test('a failed search never replaces a longer list with a shorter one', () => {
   assert.equal(keepPrevious({ ok: false, found: 250, previous: 250 }), false);
   assert.equal(keepPrevious({ ok: true, found: 67, previous: 250 }), false);
 });
+
+test('an empty first page is a failed search, not the end of the results', async () => {
+  assert.deepEqual(await run([[]]), { seen: [], ok: false });
+  assert.deepEqual(await run([page(30), []]), { seen: [30], ok: true });
+});
+
+test('an empty list never replaces one with candidates', () => {
+  assert.equal(keepPrevious({ ok: true, found: 0, previous: 250 }), true);
+  assert.equal(keepPrevious({ ok: true, found: 0, previous: 0 }), false);
+});

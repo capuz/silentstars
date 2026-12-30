@@ -1,0 +1,43 @@
+name: Publish to GitHub Pages
+description: Uploads dist/ and deploys it, with one more try if the deploy fails.
+
+inputs:
+  artifact-name:
+    description: >-
+      Unique within the run: deploy-pages refuses two artifacts with the same name
+      ("Multiple artifacts named github-pages", run 29048959396).
+    default: github-pages
+
+outputs:
+  page_url:
+    description: URL of the deployed site.
+    value: ${{ steps.deployment.outputs.page_url || steps.retry.outputs.page_url }}
+
+runs:
+  using: composite
+  steps:
+    - uses: actions/configure-pages@v6
+
+    - uses: actions/upload-pages-artifact@v5
+      with:
+        path: dist/
+        name: ${{ inputs.artifact-name }}
+
+    # deploy-pages can query the artifact API before a just-finalized upload is
+    # visible ("Found 0 artifact(s)", runs 44900114638 and 45411183872), so give it
+    # one more try after a short wait. A second failure fails the job.
+    - id: deployment
+      continue-on-error: true
+      uses: actions/deploy-pages@v5
+      with:
+        artifact_name: ${{ inputs.artifact-name }}
+
+    - if: steps.deployment.outcome == 'failure'
+      shell: bash
+      run: sleep 20
+
+    - id: retry
+      if: steps.deployment.outcome == 'failure'
+      uses: actions/deploy-pages@v5
+      with:
+        artifact_name: ${{ inputs.artifact-name }}
