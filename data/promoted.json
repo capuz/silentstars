@@ -358,5 +358,9 @@
   {
     "repo": "esskslifetech/TECH",
     "until": "2027-01-29"
+  },
+  {
+    "repo": "KirillTushin/target_encoding",
+    "until": "2027-01-29"
   }
 ]

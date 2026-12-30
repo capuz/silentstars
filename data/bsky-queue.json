@@ -187,5 +187,12 @@
     "submitter": "esskslifetech",
     "since": "2026-12-30",
     "ackCommentId": 8218515909
+  },
+  {
+    "repo": "KirillTushin/target_encoding",
+    "issue": 272,
+    "submitter": "KirillTushin",
+    "since": "2026-12-30",
+    "ackCommentId": 8219146797
   }
 ]
