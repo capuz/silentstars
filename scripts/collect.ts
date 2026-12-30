@@ -29,6 +29,7 @@ import { isExcludedRepo, isExcludedOwner } from './discovery-filter.ts';
 import { rewriteRelativeLinks, rewriteRelativeImages } from './readme-links.ts';
 import { cardDescription } from './post-pitch.ts';
 import { postGraphQL } from './github-graphql.ts';
+import { REPO_FILE_FIELDS, readmeText, isLicensed, type RepoFiles } from './repo-files.ts';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
@@ -89,7 +90,7 @@ interface LatestJson {
   projects: RepoData[];
 }
 
-interface GraphQLRepo {
+interface GraphQLRepo extends RepoFiles {
   nameWithOwner: string;
   name: string;
   description: string | null;
@@ -119,8 +120,6 @@ interface GraphQLRepo {
   goodFirstIssues: { totalCount: number };
   contribIssues: { nodes: RawIssue[] };
   recentMergedPRs: { nodes: RawMergedPR[] };
-  readme: { text: string } | null;
-  hasLicense: { id: string } | null;
   repositoryTopics: { nodes: Array<{ topic: { name: string } }> };
   mentionableUsers: { totalCount: number };
   watchers: { totalCount: number };
@@ -189,8 +188,7 @@ query($owner: String!, $name: String!, $since: GitTimestamp!) {
     recentMergedPRs: pullRequests(last: ${MERGED_PRS_FETCHED}, states: MERGED) {
       nodes { mergedAt authorAssociation }
     }
-    readme:           object(expression: "HEAD:README.md") { ... on Blob { text } }
-    hasLicense:       object(expression: "HEAD:LICENSE")   { id }
+    ${REPO_FILE_FIELDS}
     repositoryTopics(first: 10) { nodes { topic { name } } }
     mentionableUsers(first: 5) { totalCount }
     isFork
@@ -380,7 +378,7 @@ function computeStatus(
   // 4. Newborn: < 2 months old, docs present, active in last 2 weeks
   const createdMs = new Date(repo.createdAt).getTime();
   const monthsOld = (now - createdMs) / (30 * DAY_MS);
-  if (monthsOld < 2 && repo.readme != null && repo.hasLicense != null && daysSinceLast < 14) return 'newborn';
+  if (monthsOld < 2 && readmeText(repo) != null && isLicensed(repo) && daysSinceLast < 14) return 'newborn';
 
   // 5. At risk: 2–12 months quiet + open issues or PRs
   const hasOpenWork = repo.openIssues.totalCount > 0 || repo.pullRequests.totalCount > 0;
@@ -420,7 +418,7 @@ function computeTags(
 
   // hidden_gem: < 100 stars + recent activity + docs
   const monthsSinceLast = (now - new Date(lastCommitAt).getTime()) / (30 * DAY_MS);
-  if (repo.stargazerCount < 100 && monthsSinceLast < 3 && repo.readme != null && repo.hasLicense != null) {
+  if (repo.stargazerCount < 100 && monthsSinceLast < 3 && readmeText(repo) != null && isLicensed(repo)) {
     tags.push('hidden_gem');
   }
 
@@ -709,8 +707,9 @@ async function main() {
 
       // README quality is judged on the untranslated text, so the gate doesn't depend on
       // whether the translation call below succeeds.
-      const cleanedReadme = raw.readme?.text
-        ? rewriteRelativeImages(rewriteRelativeLinks(stripReadmeNoise(raw.readme.text), raw.url), raw.url)
+      const readme = readmeText(raw);
+      const cleanedReadme = readme
+        ? rewriteRelativeImages(rewriteRelativeLinks(stripReadmeNoise(readme), raw.url), raw.url)
         : '';
       const readmeQualityOk = cleanedReadme.length >= README_MIN_PROSE_CHARS;
 
