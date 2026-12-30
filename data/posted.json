@@ -4158,5 +4158,41 @@
         "postedAt": "2026-12-29T11:41:11.648Z"
       }
     }
+  },
+  {
+    "repo": "gqy20/TrumanWorld",
+    "slug": "gqy20--trumanworld",
+    "postedAt": "2026-12-30T01:52:33.636Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5u2okhjx32f",
+        "postedAt": "2026-12-30T01:52:33.636Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "Michalogene/transferrin",
+    "slug": "michalogene--transferrin",
+    "postedAt": "2026-12-30T01:52:39.612Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5u2oq6ltk2v",
+        "postedAt": "2026-12-30T01:52:39.612Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "itsjayeshk/ContestX",
+    "slug": "itsjayeshk--contestx",
+    "postedAt": "2026-12-30T01:52:44.799Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5u2ov5nza2m",
+        "postedAt": "2026-12-30T01:52:44.799Z"
+      }
+    },
+    "communityPick": true
   }
 ]
