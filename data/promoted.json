@@ -366,5 +366,9 @@
   {
     "repo": "hlangdev/hbench",
     "until": "2027-01-29"
+  },
+  {
+    "repo": "esskslifetech/TECH",
+    "until": "2027-01-29"
   }
 ]
