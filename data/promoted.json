@@ -362,5 +362,9 @@
   {
     "repo": "KirillTushin/target_encoding",
     "until": "2027-01-29"
+  },
+  {
+    "repo": "zichen0116/commit-coast",
+    "until": "2027-01-29"
   }
 ]
