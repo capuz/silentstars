@@ -184,5 +184,11 @@
     "issue": 267,
     "since": "2026-12-30",
     "until": "2027-03-30"
+  },
+  {
+    "repo": "esskslifetech/jovian-pattern-engine",
+    "issue": 271,
+    "since": "2026-12-30",
+    "until": "2027-03-30"
   }
 ]
