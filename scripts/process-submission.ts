@@ -22,7 +22,7 @@ import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { slugify, resolveGithubPublicEmail } from './post-shared.ts';
 import { addEntry, fetchSignal, findEntry, hasExternalSignal, readStandby, removeEntry, writeStandby } from './standby.ts';
-import { parseIssueBody } from './issue-body.ts';
+import { normalizeRepo, parseIssueBody } from './issue-body.ts';
 import { enqueue, readQueue, writeQueue } from './bsky-queue.ts';
 import { cardDescription } from './post-pitch.ts';
 import { stripReadmeNoise } from './readme-clean.ts';
@@ -371,17 +371,6 @@ async function main() {
   }
 
   const { repo: rawRepo, email: templateEmail, subscribe } = parseIssueBody(issueBody);
-
-  // Normalize: accept full GitHub URLs (https://github.com/owner/repo) or bare owner/repo
-  const normalizeRepo = (raw: string): string | null => {
-    const trimmed = raw.trim().replace(/\/$/, '');
-    // Full URL: https://github.com/owner/repo or github.com/owner/repo
-    const urlMatch = trimmed.match(/(?:https?:\/\/)?github\.com\/([^/\s]+\/[^/\s]+)/i);
-    if (urlMatch) return urlMatch[1];
-    // Bare owner/repo
-    if (/^[\w.-]+\/[\w.-]+$/.test(trimmed)) return trimmed;
-    return null;
-  };
 
   const repo = normalizeRepo(rawRepo ?? '');
   if (!repo) {

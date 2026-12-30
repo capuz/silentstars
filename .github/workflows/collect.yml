@@ -236,11 +236,13 @@ jobs:
       # build so the home page can feature today's pick (FEATURED_SLUG).
       - name: Select today's picks
         id: picks
+        env:
+          SUBMISSION_REPO: ${{ inputs.submission_repo }}
         run: |
           # 'any' excludes projects already posted on any platform, including
           # the historical X posts still recorded in posted.json.
-          if [ -n "${{ inputs.submission_repo }}" ]; then
-            POST_SLUG=$(echo "${{ inputs.submission_repo }}" | tr '[:upper:]' '[:lower:]' | sed 's|/|--|; s|[^a-z0-9-]|-|g')
+          if [ -n "$SUBMISSION_REPO" ]; then
+            POST_SLUG=$(echo "$SUBMISSION_REPO" | tr '[:upper:]' '[:lower:]' | sed 's|/|--|; s|[^a-z0-9-]|-|g')
           else
             POST_SLUG=$(npx tsx scripts/select-post.ts any 2>/dev/null || true)
           fi
