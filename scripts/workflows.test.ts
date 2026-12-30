@@ -75,3 +75,12 @@ test('published posts are recorded even when the job is cancelled or runs out of
     }
   }
 });
+
+test('redeploy runs on a plain flag: GitHub drops job outputs that contain a secret, like the post URL', () => {
+  const [post, redeploy] = ['post', 'redeploy'].map(id =>
+    jobs(workflows.find(w => w.name === 'collect.yml')!.text).find(j => j.id === id)!.body);
+  assert.match(post!, /^      posted: \$\{\{ steps\.pick\.outputs\.posted \}\}$/m);
+  assert.match(redeploy!, /needs\.post\.outputs\.posted == 'true'/);
+  for (const { name, text } of workflows) assert.doesNotMatch(text, /outputs\.bsky_url/, name);
+  assert.match(readFileSync(new URL('./post.ts', import.meta.url), 'utf8'), /GITHUB_OUTPUT, 'posted=true\\n'/);
+});
