@@ -32,7 +32,10 @@ await page.setViewportSize({ width: 1200, height: 630 });
 let done = 0;
 for (const slug of slugs) {
   const file = `file://${distOgCard}/${slug}/index.html`;
-  await page.goto(file, { waitUntil: 'networkidle' });
+  // The cards load only local files (fonts, logo, icons), so 'load' plus the fonts is
+  // everything: 'networkidle' added a fixed 500 ms wait to each of ~400 cards.
+  await page.goto(file, { waitUntil: 'load' });
+  await page.evaluate(() => document.fonts.ready);
   await page.screenshot({
     path: `${distOg}/${slug}.png`,
     clip: { x: 0, y: 0, width: 1200, height: 630 },
