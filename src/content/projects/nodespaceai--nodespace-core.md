@@ -15,14 +15,14 @@ openIssues: 1
 closedIssues: 2279
 watchers: 0
 contributors: 3
-recentReleases: 0
+recentReleases: 10
 createdAt: "2025-08-04T14:46:49Z"
 lastCommitAt: "2026-12-29T14:57:49Z"
-lastReleaseAt: "2026-08-24T12:46:29Z"
+lastReleaseAt: "2026-12-16T10:27:23Z"
 status: "thriving"
-tags: ["hidden_gem"]
+tags: ["hidden_gem", "release_machine"]
 healthScore: 99
-undervaluedScore: 84
+undervaluedScore: 92
 maintainers: ["malibio", "mstomar125"]
 openGraphImageUrl: "https://opengraph.githubassets.com/54f1e5c311a6f9a1f32dc9ed871f3254aeaf089d849c75fc9e4ee1ecf74a1b2c/NodeSpaceAI/nodespace-core"
 postedAt: "2026-10-05T10:53:35.128Z"

@@ -15,14 +15,14 @@ openIssues: 5
 closedIssues: 629
 watchers: 2
 contributors: 4
-recentReleases: 0
+recentReleases: 10
 createdAt: "2025-04-12T08:49:07Z"
 lastCommitAt: "2026-12-19T08:45:47Z"
-lastReleaseAt: "2026-03-31T16:33:14Z"
+lastReleaseAt: "2026-12-19T08:46:16Z"
 status: "thriving"
-tags: ["solo_builder"]
-healthScore: 96
-undervaluedScore: 50
+tags: ["solo_builder", "release_machine"]
+healthScore: 95
+undervaluedScore: 55
 maintainers: ["martian56"]
 openGraphImageUrl: "https://opengraph.githubassets.com/901beb7c53b589c6cd74d62c5b2f513f276ff8da5e541033fee4c12e038f81b4/martian56/raven"
 discussionCount: 2

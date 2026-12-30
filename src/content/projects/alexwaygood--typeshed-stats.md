@@ -15,14 +15,14 @@ openIssues: 3
 closedIssues: 181
 watchers: 3
 contributors: 8
-recentReleases: 0
+recentReleases: 10
 createdAt: "2022-10-09T23:59:17Z"
-lastCommitAt: "2026-12-29T19:49:09Z"
-lastReleaseAt: "2024-06-09T01:15:01Z"
+lastCommitAt: "2026-12-30T05:50:28Z"
+lastReleaseAt: "2026-12-27T04:44:31Z"
 status: "thriving"
-tags: ["hidden_gem"]
+tags: ["hidden_gem", "release_machine"]
 healthScore: 99
-undervaluedScore: 75
+undervaluedScore: 82
 maintainers: ["renovate[bot]", "AlexWaygood", "Khabib73"]
 openGraphImageUrl: "https://opengraph.githubassets.com/301495c3a35d7bf9c6b8dc5e1cf6a3b6d7bec1029ce64491ef33149c1ad78057/AlexWaygood/typeshed-stats"
 postedAt: "2026-07-01T07:12:26.962Z"

@@ -15,14 +15,14 @@ openIssues: 4
 closedIssues: 9
 watchers: 0
 contributors: 5
-recentReleases: 0
+recentReleases: 2
 createdAt: "2026-05-14T11:40:49Z"
 lastCommitAt: "2026-11-24T11:57:56Z"
-lastReleaseAt: "2026-06-08T02:49:57Z"
+lastReleaseAt: "2026-11-24T11:58:14Z"
 status: "quiet"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 63
-undervaluedScore: 16
+healthScore: 62
+undervaluedScore: 19
 maintainers: ["SimZhou", "a5632645", "penguinway"]
 openGraphImageUrl: "https://opengraph.githubassets.com/82757dc00651c6e4cc81117e506921270495fd955057f833ed7bddecd4644b0f/SimZhou/vscode-audiolens"
 postedAt: "2026-11-02T15:25:23.833Z"

@@ -15,14 +15,14 @@ openIssues: 0
 closedIssues: 6
 watchers: 0
 contributors: 2
-recentReleases: 0
+recentReleases: 5
 createdAt: "2026-06-15T21:04:55Z"
 lastCommitAt: "2026-11-08T08:36:46Z"
-lastReleaseAt: "2026-06-20T01:45:32Z"
+lastReleaseAt: "2026-11-08T08:39:55Z"
 status: "quiet"
-tags: ["solo_builder", "hidden_gem"]
+tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 75
-undervaluedScore: 34
+undervaluedScore: 42
 maintainers: ["sricola"]
 openGraphImageUrl: "https://opengraph.githubassets.com/b80dba01dc00f016434d5a8377773ab65262a019a8dca9fc778cde69cafe3569/sricola/drydock"
 postedAt: "2026-06-21T00:00:54.805Z"

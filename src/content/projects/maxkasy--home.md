@@ -19,7 +19,7 @@ lastCommitAt: "2026-12-29T14:06:08Z"
 status: "thriving"
 tags: ["solo_builder", "legacy_hero", "fork_magnet"]
 healthScore: 65
-undervaluedScore: 76
+undervaluedScore: 74
 maintainers: ["maxkasy"]
 openGraphImageUrl: "https://opengraph.githubassets.com/dd7c32f36ab4fbf137594b81259ff559931a1d2d47c0d0e76562ead8f352d81c/maxkasy/home"
 postedAt: "2026-06-27T06:32:04.060Z"

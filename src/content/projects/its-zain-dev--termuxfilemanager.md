@@ -7,7 +7,7 @@ url: "https://github.com/its-zain-dev/TermuxFileManager"
 homepage: "https://its-zain-dev.github.io/TermuxFileManager/"
 language: "Kotlin"
 languages: ["Kotlin"]
-languagePcts: [77]
+languagePcts: [79]
 topics: ["ai-coding-assistant", "android", "android-file-manager", "java", "termux", "termux-tools"]
 stars: 6
 forks: 0
@@ -17,19 +17,18 @@ watchers: 0
 contributors: 4
 recentReleases: 10
 createdAt: "2026-10-26T01:35:39Z"
-lastCommitAt: "2026-12-29T21:01:51Z"
-lastReleaseAt: "2026-12-11T00:30:54Z"
+lastCommitAt: "2026-12-30T01:53:33Z"
+lastReleaseAt: "2026-12-29T21:09:22Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 87
 undervaluedScore: 58
-maintainers: ["its-zain-dev", "new22000111-ux", "uuhh0909"]
+maintainers: ["its-zain-dev", "uuhh0909", "new22000111-ux"]
 openGraphImageUrl: "https://opengraph.githubassets.com/7c89339de2899dd9b21d322bf9e867337ab9df172dca053e433e335fbe464558/its-zain-dev/TermuxFileManager"
 promoted: true
 ---
 
 &nbsp; | &nbsp;
-  &nbsp; | &nbsp;
   &nbsp; | &nbsp;
   &nbsp; | &nbsp;
   &nbsp; | &nbsp;

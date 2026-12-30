@@ -15,14 +15,14 @@ openIssues: 0
 closedIssues: 97
 watchers: 0
 contributors: 23
-recentReleases: 0
+recentReleases: 10
 createdAt: "2025-11-26T13:29:53Z"
-lastCommitAt: "2026-12-29T22:47:47Z"
-lastReleaseAt: "2026-07-26T09:36:26Z"
+lastCommitAt: "2026-12-30T08:20:13Z"
+lastReleaseAt: "2026-12-26T14:38:49Z"
 status: "thriving"
-tags: ["solo_builder", "hidden_gem", "fork_magnet"]
+tags: ["solo_builder", "hidden_gem", "release_machine", "fork_magnet"]
 healthScore: 99
-undervaluedScore: 80
+undervaluedScore: 86
 maintainers: ["ralyodio", "dependabot[bot]", "bitpont"]
 openGraphImageUrl: "https://opengraph.githubassets.com/9ccfd207a8c3dda6e7391535ff59ed7a2eb46d527d43fc7b626bee11949b00b0/profullstack/coinpayportal"
 postedAt: "2026-08-01T06:19:05.392Z"

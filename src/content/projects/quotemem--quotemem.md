@@ -17,8 +17,8 @@ watchers: 1
 contributors: 2
 recentReleases: 10
 createdAt: "2026-11-19T14:36:51Z"
-lastCommitAt: "2026-12-29T14:38:54Z"
-lastReleaseAt: "2026-12-09T02:07:34Z"
+lastCommitAt: "2026-12-30T03:54:00Z"
+lastReleaseAt: "2026-12-29T16:41:31Z"
 status: "newborn"
 tags: ["hidden_gem", "release_machine"]
 healthScore: 97
@@ -43,15 +43,8 @@ launch, **75 days** apart.
 November 28. Claude Code saved the memory on December 13. "Today" still means
 November 28.
 
-## What did Emma and Noah do last time?
+## Why does Lily stop in April?
 
-In **Parallel City**, select Emma and Noah. The golden arc between them
-carries the memories they share. Ask about their last visit. The assistant
-finds two memories from December 6. One is a board game night, the other an
-apple pie.
-
-Then zoom out from Lyon into the Cosmos, and find the two again in Cloud
-Isles, Pixel and Comic.
-
-**Did they eat the pie?** The memory says "The user **baked** an apple pie for
-Emma and Noah." Whether they ate it, this entry doesn't say.
+Every person, pet and project gets a lane. The middle road is your timeline,
+and each plank is a memory. A side lane starts at the first memory you share
+with someone. Their figure stands just past the latest one.

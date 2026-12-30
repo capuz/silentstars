@@ -15,14 +15,14 @@ openIssues: 16
 closedIssues: 6
 watchers: 0
 contributors: 14
-recentReleases: 0
+recentReleases: 10
 createdAt: "2026-05-05T14:30:13Z"
 lastCommitAt: "2026-12-29T05:30:12Z"
-lastReleaseAt: "2026-09-08T16:32:14Z"
+lastReleaseAt: "2026-12-27T19:44:04Z"
 status: "thriving"
-tags: ["solo_builder"]
+tags: ["solo_builder", "release_machine"]
 healthScore: 85
-undervaluedScore: 31
+undervaluedScore: 35
 maintainers: ["kalibetre", "dominykas-aai-labs", "aai-labs-junior"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1229946638/86f3e469-7d92-4805-ae95-b4a638387c64"
 discussionCount: 0

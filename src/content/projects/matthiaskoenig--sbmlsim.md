@@ -15,14 +15,14 @@ openIssues: 1
 closedIssues: 308
 watchers: 1
 contributors: 7
-recentReleases: 0
+recentReleases: 10
 createdAt: "2019-10-02T11:24:50Z"
 lastCommitAt: "2026-12-29T00:00:48Z"
-lastReleaseAt: "2020-11-11T22:00:57Z"
+lastReleaseAt: "2026-12-28T23:40:36Z"
 status: "thriving"
-tags: ["solo_builder", "hidden_gem", "legacy_hero", "fork_magnet"]
+tags: ["solo_builder", "hidden_gem", "legacy_hero", "release_machine", "fork_magnet"]
 healthScore: 99
-undervaluedScore: 79
+undervaluedScore: 86
 maintainers: ["matthiaskoenig", "Sharon-codes"]
 openGraphImageUrl: "https://opengraph.githubassets.com/a37844270dcda856fc926f4d6a337df217cdbfc4aef5c31f903fa89766efd85a/matthiaskoenig/sbmlsim"
 postedAt: "2026-11-16T12:05:24.686Z"

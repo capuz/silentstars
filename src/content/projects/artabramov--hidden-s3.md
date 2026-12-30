@@ -15,12 +15,12 @@ openIssues: 0
 closedIssues: 0
 watchers: 3
 contributors: 4
-recentReleases: 3
+recentReleases: 10
 createdAt: "2026-06-07T05:35:30Z"
 lastCommitAt: "2026-12-29T04:58:23Z"
-lastReleaseAt: "2026-10-31T08:53:52Z"
+lastReleaseAt: "2026-12-27T14:27:34Z"
 status: "thriving"
-tags: ["solo_builder", "hidden_gem"]
+tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 88
 undervaluedScore: 40
 maintainers: ["artabramov", "notdepot"]

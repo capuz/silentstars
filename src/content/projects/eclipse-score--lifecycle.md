@@ -10,18 +10,18 @@ languages: ["C++"]
 languagePcts: [71]
 stars: 10
 forks: 44
-openIssues: 182
-closedIssues: 339
+openIssues: 181
+closedIssues: 340
 watchers: 1
 contributors: 67
-recentReleases: 2
+recentReleases: 7
 createdAt: "2025-09-09T09:52:08Z"
-lastCommitAt: "2026-12-28T07:46:11Z"
-lastReleaseAt: "2026-10-29T14:05:09Z"
+lastCommitAt: "2026-12-30T08:49:57Z"
+lastReleaseAt: "2026-12-09T11:11:36Z"
 status: "thriving"
-tags: ["needs_contributors", "hidden_gem", "fork_magnet"]
-healthScore: 90
-undervaluedScore: 91
+tags: ["needs_contributors", "hidden_gem", "release_machine", "fork_magnet"]
+healthScore: 91
+undervaluedScore: 93
 maintainers: ["arkjedrz", "NicolasFussberger", "eclipse-score-bot"]
 openGraphImageUrl: "https://opengraph.githubassets.com/888c682d4a1bbd6f31e02890ae26d4f7570471539a12b3676f80d2ca3ffa4ffb/eclipse-score/lifecycle"
 postedAt: "2026-08-31T10:05:29.134Z"

@@ -15,10 +15,10 @@ openIssues: 0
 closedIssues: 0
 watchers: 1
 contributors: 2
-recentReleases: 9
+recentReleases: 10
 createdAt: "2025-05-22T01:30:55Z"
 lastCommitAt: "2026-12-29T21:35:58Z"
-lastReleaseAt: "2026-12-05T10:58:13Z"
+lastReleaseAt: "2026-12-08T22:31:58Z"
 status: "thriving"
 tags: ["funded", "release_machine"]
 healthScore: 90

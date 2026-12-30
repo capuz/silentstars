@@ -14,14 +14,14 @@ openIssues: 0
 closedIssues: 2
 watchers: 3
 contributors: 128
-recentReleases: 0
+recentReleases: 10
 createdAt: "2025-05-05T17:13:44Z"
 lastCommitAt: "2026-12-28T13:09:57Z"
-lastReleaseAt: "2025-08-04T13:51:00Z"
+lastReleaseAt: "2026-12-28T13:10:44Z"
 status: "thriving"
-tags: ["fork_magnet"]
+tags: ["release_machine", "fork_magnet"]
 healthScore: 98
-undervaluedScore: 89
+undervaluedScore: 97
 maintainers: ["m00nyONE", "notagarami", "D3afsquad"]
 openGraphImageUrl: "https://opengraph.githubassets.com/3f2bc49e1601fd8e1ccaabb909424f13f467d85d55ad82068d34c4855873cace/m00nyONE/LibCustomIcons"
 postedAt: "2026-09-03T08:19:41.539Z"

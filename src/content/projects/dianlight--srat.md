@@ -15,14 +15,14 @@ openIssues: 12
 closedIssues: 368
 watchers: 1
 contributors: 7
-recentReleases: 0
+recentReleases: 7
 createdAt: "2024-12-09T07:25:50Z"
 lastCommitAt: "2026-12-29T21:01:30Z"
-lastReleaseAt: "2026-05-27T16:50:52Z"
+lastReleaseAt: "2026-12-20T20:51:46Z"
 status: "thriving"
-tags: ["hidden_gem", "funded"]
+tags: ["hidden_gem", "funded", "release_machine"]
 healthScore: 99
-undervaluedScore: 81
+undervaluedScore: 88
 maintainers: ["renovate[bot]", "dianlight", "github-actions[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/d2ad7c223eba0137dadaa089d0b7c92b5825bd76389e963ac0678675eeb92ffd/dianlight/srat"
 fundingLinks: ["GITHUB:https://github.com/dianlight", "BUY_ME_A_COFFEE:https://buymeacoffee.com/ypKZ2I0"]

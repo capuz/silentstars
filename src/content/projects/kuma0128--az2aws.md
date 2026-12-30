@@ -15,14 +15,14 @@ openIssues: 0
 closedIssues: 64
 watchers: 1
 contributors: 44
-recentReleases: 0
+recentReleases: 6
 createdAt: "2025-11-06T15:37:56Z"
 lastCommitAt: "2026-12-28T19:06:14Z"
-lastReleaseAt: "2026-04-02T07:57:49Z"
+lastReleaseAt: "2026-12-28T18:27:25Z"
 status: "thriving"
-tags: ["hidden_gem"]
+tags: ["hidden_gem", "release_machine"]
 healthScore: 95
-undervaluedScore: 77
+undervaluedScore: 84
 maintainers: ["kuma0128", "dependabot[bot]", "az2aws[bot]"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1091126745/0ace01d4-c68f-4c63-ac8f-839cc9638774"
 discussionCount: 2

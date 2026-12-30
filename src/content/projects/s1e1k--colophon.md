@@ -9,7 +9,7 @@ language: "JavaScript"
 languages: ["JavaScript", "Python"]
 languagePcts: [55, 45]
 topics: ["agent-skills", "link-checker", "python", "quality-assurance", "static-site"]
-stars: 1
+stars: 2
 forks: 0
 openIssues: 0
 closedIssues: 0
@@ -20,10 +20,10 @@ createdAt: "2026-12-19T23:21:26Z"
 lastCommitAt: "2026-12-28T18:29:43Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 78
+healthScore: 77
 undervaluedScore: 23
 maintainers: ["S1e1K"]
-openGraphImageUrl: "https://opengraph.githubassets.com/e745c93e3caf617a184a94f81a64e9e8a8b3886d4d896291eca0440a88d1d818/S1e1K/colophon"
+openGraphImageUrl: "https://opengraph.githubassets.com/1c3e604badc41a730f269968e98123b5d6ab9f5f916adb391c74490da6ccac1d/S1e1K/colophon"
 promoted: true
 postedAt: "2026-12-29T03:42:34.723Z"
 ---

@@ -9,14 +9,14 @@ languages: ["Shell"]
 languagePcts: [78]
 stars: 11
 forks: 10
-openIssues: 29
+openIssues: 30
 closedIssues: 76
 watchers: 0
 contributors: 16
-recentReleases: 6
+recentReleases: 10
 createdAt: "2026-07-13T11:55:02Z"
 lastCommitAt: "2026-12-29T14:56:46Z"
-lastReleaseAt: "2026-10-08T16:53:24Z"
+lastReleaseAt: "2026-12-28T09:55:39Z"
 status: "thriving"
 tags: ["hidden_gem", "release_machine", "fork_magnet"]
 healthScore: 93

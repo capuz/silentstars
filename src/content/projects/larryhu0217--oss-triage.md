@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-29T22:26:32Z"
 lastReleaseAt: "2026-12-21T02:39:36Z"
 status: "newborn"
 tags: ["needs_contributors", "hidden_gem", "fork_magnet"]
-healthScore: 96
+healthScore: 95
 undervaluedScore: 86
 maintainers: ["LarryHu0217", "BlackYuriJDU", "ShashankS1011"]
 openGraphImageUrl: "https://opengraph.githubassets.com/bea2a5a51fc7356dc786f4721cd9a47941b7710abea4de18e2d0ab43ead5c8cf/LarryHu0217/oss-triage"

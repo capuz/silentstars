@@ -13,14 +13,14 @@ openIssues: 1
 closedIssues: 58
 watchers: 3
 contributors: 13
-recentReleases: 0
+recentReleases: 1
 createdAt: "2022-02-08T14:15:47Z"
 lastCommitAt: "2026-11-08T05:47:42Z"
-lastReleaseAt: "2022-07-26T21:09:03Z"
+lastReleaseAt: "2026-11-08T05:48:41Z"
 status: "quiet"
 tags: ["hidden_gem", "funded", "fork_magnet"]
 healthScore: 73
-undervaluedScore: 49
+undervaluedScore: 52
 maintainers: ["ddbrown30", "SalieriC", "Arnok136"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/456961923/1c3e0b1c-0a77-4479-b0fd-5e19dd1f0945"
 fundingLinks: ["KO_FI:https://ko-fi.com/SalieriC"]

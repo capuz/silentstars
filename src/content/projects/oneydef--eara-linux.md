@@ -15,13 +15,13 @@ openIssues: 2
 closedIssues: 3
 watchers: 1
 contributors: 5
-recentReleases: 8
+recentReleases: 10
 createdAt: "2026-08-31T11:15:35Z"
 lastCommitAt: "2026-11-25T08:12:24Z"
-lastReleaseAt: "2026-11-10T19:20:07Z"
+lastReleaseAt: "2026-11-24T08:26:17Z"
 status: "quiet"
 tags: ["needs_contributors", "hidden_gem", "funded", "release_machine"]
-healthScore: 74
+healthScore: 73
 undervaluedScore: 42
 maintainers: ["oneydef", "mendumohanpramodh-debug", "alevas"]
 openGraphImageUrl: "https://opengraph.githubassets.com/109ac4da8d935f3ffca9d53a1c9813f21e175a8a462caa5d598905139b239d5f/oneydef/EarA-linux"

@@ -11,20 +11,20 @@ languagePcts: [88]
 topics: ["compatibility-layer", "desktop", "gaming", "gtk4", "linux", "proton", "python", "windows", "windows-applications", "wine"]
 stars: 1
 forks: 18
-openIssues: 14
-closedIssues: 24
+openIssues: 11
+closedIssues: 27
 watchers: 0
 contributors: 20
 recentReleases: 10
 createdAt: "2026-12-21T09:40:32Z"
-lastCommitAt: "2026-12-29T09:36:15Z"
-lastReleaseAt: "2026-12-22T03:01:36Z"
+lastCommitAt: "2026-12-30T04:20:25Z"
+lastReleaseAt: "2026-12-30T04:30:57Z"
 status: "newborn"
 tags: ["needs_contributors", "hidden_gem", "release_machine", "fork_magnet"]
-healthScore: 91
-undervaluedScore: 89
+healthScore: 94
+undervaluedScore: 90
 maintainers: ["AtsukiMC", "lw-liuwang", "zhll6502-glitch"]
-openGraphImageUrl: "https://opengraph.githubassets.com/188fb89bb4dec6b11af86859ce095b15e62cbac8dc3bfb049df74c221b924c0e/AtsukiMC/WinHarbor"
+openGraphImageUrl: "https://opengraph.githubassets.com/db2b22f096c96b6be3683c37080a42ace7b80903a62d3cef61791b37bd212528/AtsukiMC/WinHarbor"
 promoted: true
 ---
 

@@ -1,6 +1,59 @@
 {
-  "collectedAt": "2026-12-29T23:05:40.801Z",
+  "collectedAt": "2026-12-30T11:13:10.377Z",
   "projects": [
+    {
+      "repo": "Xylos-Labs/agent-memory-mini",
+      "slug": "xylos-labs--agent-memory-mini",
+      "lastCommitAt": "2026-12-30T11:06:00Z",
+      "signals": {
+        "outsidePRsMerged": 30,
+        "outsidePRsCapped": true,
+        "approxKloc": 36
+      },
+      "goodFirstIssueCount": 26,
+      "issues": [
+        {
+          "number": 506,
+          "title": "Add --dry-run option to forget command",
+          "url": "https://github.com/Xylos-Labs/agent-memory-mini/issues/506",
+          "kind": "good first issue",
+          "createdAt": "2026-12-30T06:18:40Z",
+          "comments": 0
+        },
+        {
+          "number": 505,
+          "title": "Add --dry-run option to import command",
+          "url": "https://github.com/Xylos-Labs/agent-memory-mini/issues/505",
+          "kind": "good first issue",
+          "createdAt": "2026-12-30T06:18:33Z",
+          "comments": 0
+        },
+        {
+          "number": 504,
+          "title": "Add --tag option to export command",
+          "url": "https://github.com/Xylos-Labs/agent-memory-mini/issues/504",
+          "kind": "good first issue",
+          "createdAt": "2026-12-30T06:18:26Z",
+          "comments": 0
+        },
+        {
+          "number": 503,
+          "title": "Add --session option to export command",
+          "url": "https://github.com/Xylos-Labs/agent-memory-mini/issues/503",
+          "kind": "good first issue",
+          "createdAt": "2026-12-30T06:18:19Z",
+          "comments": 0
+        },
+        {
+          "number": 501,
+          "title": "Add --limit option to similar command",
+          "url": "https://github.com/Xylos-Labs/agent-memory-mini/issues/501",
+          "kind": "good first issue",
+          "createdAt": "2026-12-30T06:18:06Z",
+          "comments": 0
+        }
+      ]
+    },
     {
       "repo": "sTUNTOW/openhalal",
       "slug": "stuntow--openhalal",
@@ -144,26 +197,6 @@
       ]
     },
     {
-      "repo": "agentrail-co/software-factory",
-      "slug": "agentrail-co--software-factory",
-      "lastCommitAt": "2026-12-29T05:50:19Z",
-      "signals": {
-        "outsidePRsMerged": 30,
-        "outsidePRsCapped": true
-      },
-      "goodFirstIssueCount": 3,
-      "issues": [
-        {
-          "number": 103,
-          "title": "Wire Bitbucket and Azure DevOps adapters from `@agentrail/forges` into `factory up`",
-          "url": "https://github.com/agentrail-co/software-factory/issues/103",
-          "kind": "help wanted",
-          "createdAt": "2026-12-14T02:06:46Z",
-          "comments": 7
-        }
-      ]
-    },
-    {
       "repo": "Human-Cognome-Project/human-cognome-project",
       "slug": "human-cognome-project--human-cognome-project",
       "lastCommitAt": "2026-12-23T12:00:13Z",
@@ -192,9 +225,29 @@
       ]
     },
     {
-      "repo": "tangebricks/tangebricks",
-      "slug": "tangebricks--tangebricks",
-      "lastCommitAt": "2026-12-29T22:52:43Z",
+      "repo": "agentrail-co/software-factory",
+      "slug": "agentrail-co--software-factory",
+      "lastCommitAt": "2026-12-30T10:51:56Z",
+      "signals": {
+        "outsidePRsMerged": 30,
+        "outsidePRsCapped": true
+      },
+      "goodFirstIssueCount": 2,
+      "issues": [
+        {
+          "number": 103,
+          "title": "Wire Bitbucket and Azure DevOps adapters from `@agentrail/forges` into `factory up`",
+          "url": "https://github.com/agentrail-co/software-factory/issues/103",
+          "kind": "help wanted",
+          "createdAt": "2026-12-14T02:06:46Z",
+          "comments": 7
+        }
+      ]
+    },
+    {
+      "repo": "ditto-assistant/ditto-app",
+      "slug": "ditto-assistant--ditto-app",
+      "lastCommitAt": "2026-12-30T11:07:48Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true
@@ -202,27 +255,47 @@
       "goodFirstIssueCount": 1,
       "issues": [
         {
-          "number": 220,
-          "title": "Move proof artifacts out of the repository root",
-          "url": "https://github.com/tangebricks/tangebricks/issues/220",
+          "number": 868,
+          "title": "refactor: replace `any` types in MessagePartsRenderer with Zod-validated types",
+          "url": "https://github.com/ditto-assistant/ditto-app/issues/868",
           "kind": "good first issue",
-          "createdAt": "2026-12-10T04:55:18Z",
+          "createdAt": "2026-02-22T01:43:41Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "CelestialSayuki/refract",
+      "slug": "celestialsayuki--refract",
+      "lastCommitAt": "2026-12-30T11:06:26Z",
+      "signals": {
+        "outsidePRsMerged": 30,
+        "outsidePRsCapped": true
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 33,
+          "title": "[j81-macos12] A1566 16GB：分区识别时发送 iBEC 后报“iBEC 里读不到 ECID”并重启",
+          "url": "https://github.com/CelestialSayuki/refract/issues/33",
+          "kind": "help wanted",
+          "createdAt": "2026-12-18T13:13:15Z",
+          "comments": 6
+        },
+        {
+          "number": 80,
+          "title": "[j81-macos12] all 完成后设备停在 Recovery，无法启动 macOS",
+          "url": "https://github.com/CelestialSayuki/refract/issues/80",
+          "kind": "help wanted",
+          "createdAt": "2026-12-22T13:45:28Z",
           "comments": 0
         },
         {
-          "number": 174,
-          "title": "Typed client for built apps and an optional starter UI",
-          "url": "https://github.com/tangebricks/tangebricks/issues/174",
+          "number": 34,
+          "title": "[J81 / macOS 12.6] 双系统运行 refract-kbtoken 改写共享 SEP Passcode Storage，导致切回原机 iPadOS 15.8.8 后正确锁屏密码永久失效（0xe00002ce）",
+          "url": "https://github.com/CelestialSayuki/refract/issues/34",
           "kind": "help wanted",
-          "createdAt": "2026-12-08T09:58:40Z",
-          "comments": 0
-        },
-        {
-          "number": 173,
-          "title": "Billing: recurring subscriptions, customer portal, failed-payment handling and plan gates",
-          "url": "https://github.com/tangebricks/tangebricks/issues/173",
-          "kind": "help wanted",
-          "createdAt": "2026-12-08T09:58:38Z",
+          "createdAt": "2026-12-19T09:18:37Z",
           "comments": 0
         }
       ]
@@ -230,7 +303,7 @@
     {
       "repo": "AryanPatelx/free-model-aggregator",
       "slug": "aryanpatelx--free-model-aggregator",
-      "lastCommitAt": "2026-12-29T05:44:33Z",
+      "lastCommitAt": "2026-12-30T05:33:53Z",
       "signals": {
         "outsidePRsMerged": 30,
         "outsidePRsCapped": true,
@@ -249,9 +322,29 @@
       ]
     },
     {
+      "repo": "hebbianai/dure",
+      "slug": "hebbianai--dure",
+      "lastCommitAt": "2026-12-30T11:00:34Z",
+      "signals": {
+        "outsidePRsMerged": 30,
+        "outsidePRsCapped": true
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 4837,
+          "title": "Phone Work: reply to a specific message in an agent conversation",
+          "url": "https://github.com/hebbianai/dure/issues/4837",
+          "kind": "help wanted",
+          "createdAt": "2026-12-28T02:20:34Z",
+          "comments": 3
+        }
+      ]
+    },
+    {
       "repo": "eclipse-score/lifecycle",
       "slug": "eclipse-score--lifecycle",
-      "lastCommitAt": "2026-12-28T07:46:11Z",
+      "lastCommitAt": "2026-12-30T08:49:57Z",
       "signals": {
         "outsidePRsMerged": 28,
         "outsidePRsCapped": false
@@ -285,14 +378,34 @@
       ]
     },
     {
-      "repo": "AtsukiMC/WinHarbor",
-      "slug": "atsukimc--winharbor",
-      "lastCommitAt": "2026-12-29T09:36:15Z",
+      "repo": "imagine-art/CreativeWorkshop-for-Agents",
+      "slug": "imagine-art--creativeworkshop-for-agents",
+      "lastCommitAt": "2026-12-30T11:08:38Z",
       "signals": {
-        "outsidePRsMerged": 24,
+        "outsidePRsMerged": 27,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 7,
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 276,
+          "title": "Update Pillow in nine tools once a fix for CVE-2026-137940 is released",
+          "url": "https://github.com/imagine-art/CreativeWorkshop-for-Agents/issues/276",
+          "kind": "help wanted",
+          "createdAt": "2026-12-23T11:37:48Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
+      "repo": "AtsukiMC/WinHarbor",
+      "slug": "atsukimc--winharbor",
+      "lastCommitAt": "2026-12-30T04:20:25Z",
+      "signals": {
+        "outsidePRsMerged": 25,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 5,
       "issues": [
         {
           "number": 81,
@@ -337,9 +450,29 @@
       ]
     },
     {
+      "repo": "dasunNimantha/tablio",
+      "slug": "dasunnimantha--tablio",
+      "lastCommitAt": "2026-12-30T11:07:29Z",
+      "signals": {
+        "outsidePRsMerged": 25,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 72,
+          "title": "Epic: structure and data compare / sync between two tables or databases",
+          "url": "https://github.com/dasunNimantha/tablio/issues/72",
+          "kind": "help wanted",
+          "createdAt": "2026-05-01T04:19:00Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
       "repo": "anubhab7105/Assembly",
       "slug": "anubhab7105--assembly",
-      "lastCommitAt": "2026-12-29T07:47:14Z",
+      "lastCommitAt": "2026-12-30T07:44:03Z",
       "signals": {
         "outsidePRsMerged": 24,
         "outsidePRsCapped": false
@@ -365,9 +498,82 @@
       ]
     },
     {
+      "repo": "hivecommons/hotshot",
+      "slug": "hivecommons--hotshot",
+      "lastCommitAt": "2026-12-30T10:56:19Z",
+      "signals": {
+        "outsidePRsMerged": 22,
+        "outsidePRsCapped": false,
+        "approxKloc": 19
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 519,
+          "title": "[quality] Pester coverage floor never fails the build — HotshotCapture.psm1 sits at 89.96% against its 90% floor on green main runs",
+          "url": "https://github.com/hivecommons/hotshot/issues/519",
+          "kind": "help wanted",
+          "createdAt": "2026-12-30T10:56:22Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
+      "repo": "shipkeepdev/shipkeep",
+      "slug": "shipkeepdev--shipkeep",
+      "lastCommitAt": "2026-12-30T10:54:49Z",
+      "signals": {
+        "outsidePRsMerged": 19,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 26,
+      "issues": [
+        {
+          "number": 1091,
+          "title": "Test the command palette's 60-environment limit across projects",
+          "url": "https://github.com/shipkeepdev/shipkeep/issues/1091",
+          "kind": "good first issue",
+          "createdAt": "2026-12-30T10:08:16Z",
+          "comments": 0
+        },
+        {
+          "number": 1090,
+          "title": "Explain empty results in shipkeep backup list with and without filters",
+          "url": "https://github.com/shipkeepdev/shipkeep/issues/1090",
+          "kind": "good first issue",
+          "createdAt": "2026-12-30T10:08:15Z",
+          "comments": 0
+        },
+        {
+          "number": 1089,
+          "title": "Test a one-millisecond health check timeout difference in Go and TypeScript",
+          "url": "https://github.com/shipkeepdev/shipkeep/issues/1089",
+          "kind": "good first issue",
+          "createdAt": "2026-12-30T10:08:00Z",
+          "comments": 0
+        },
+        {
+          "number": 1088,
+          "title": "Test that status --app skips detail requests for other applications",
+          "url": "https://github.com/shipkeepdev/shipkeep/issues/1088",
+          "kind": "good first issue",
+          "createdAt": "2026-12-30T10:08:00Z",
+          "comments": 0
+        },
+        {
+          "number": 1087,
+          "title": "Explain why a server name cannot end with a hyphen",
+          "url": "https://github.com/shipkeepdev/shipkeep/issues/1087",
+          "kind": "good first issue",
+          "createdAt": "2026-12-30T10:04:56Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
       "repo": "tachyonmcp/tachyon",
       "slug": "tachyonmcp--tachyon",
-      "lastCommitAt": "2026-12-21T15:59:05Z",
+      "lastCommitAt": "2026-12-30T08:05:21Z",
       "signals": {
         "outsidePRsMerged": 19,
         "outsidePRsCapped": false
@@ -388,6 +594,58 @@
           "url": "https://github.com/tachyonmcp/tachyon/issues/450",
           "kind": "good first issue",
           "createdAt": "2026-10-07T13:59:43Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "afterlight-engineering/open-maker",
+      "slug": "afterlight-engineering--open-maker",
+      "lastCommitAt": "2026-12-30T09:06:23Z",
+      "signals": {
+        "outsidePRsMerged": 16,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 5,
+      "issues": [
+        {
+          "number": 105,
+          "title": "Keep the model picker anchored when a chat status message appears",
+          "url": "https://github.com/afterlight-engineering/open-maker/issues/105",
+          "kind": "good first issue",
+          "createdAt": "2026-12-29T18:36:00Z",
+          "comments": 0
+        },
+        {
+          "number": 98,
+          "title": "Add categories to the Plugins page",
+          "url": "https://github.com/afterlight-engineering/open-maker/issues/98",
+          "kind": "good first issue",
+          "createdAt": "2026-12-29T10:58:38Z",
+          "comments": 0
+        },
+        {
+          "number": 97,
+          "title": "Keep Thinking options within the model picker",
+          "url": "https://github.com/afterlight-engineering/open-maker/issues/97",
+          "kind": "good first issue",
+          "createdAt": "2026-12-29T10:54:07Z",
+          "comments": 0
+        },
+        {
+          "number": 94,
+          "title": "Make the Parts panel resizable and its scrolling obvious",
+          "url": "https://github.com/afterlight-engineering/open-maker/issues/94",
+          "kind": "good first issue",
+          "createdAt": "2026-12-29T08:40:13Z",
+          "comments": 0
+        },
+        {
+          "number": 89,
+          "title": "Support designs with more than 12 parts",
+          "url": "https://github.com/afterlight-engineering/open-maker/issues/89",
+          "kind": "good first issue",
+          "createdAt": "2026-12-29T08:39:06Z",
           "comments": 0
         }
       ]
@@ -446,58 +704,6 @@
       ]
     },
     {
-      "repo": "shipkeepdev/shipkeep",
-      "slug": "shipkeepdev--shipkeep",
-      "lastCommitAt": "2026-12-29T19:28:04Z",
-      "signals": {
-        "outsidePRsMerged": 13,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 25,
-      "issues": [
-        {
-          "number": 1059,
-          "title": "Test that only the sized Docker inventory requests writable layer sizes",
-          "url": "https://github.com/shipkeepdev/shipkeep/issues/1059",
-          "kind": "good first issue",
-          "createdAt": "2026-12-29T17:19:18Z",
-          "comments": 0
-        },
-        {
-          "number": 1037,
-          "title": "Keep Dockerfile stage variables and volumes isolated across sibling stages",
-          "url": "https://github.com/shipkeepdev/shipkeep/issues/1037",
-          "kind": "good first issue",
-          "createdAt": "2026-12-28T20:47:46Z",
-          "comments": 0
-        },
-        {
-          "number": 1036,
-          "title": "Test a replica returning before the observation refresh interval",
-          "url": "https://github.com/shipkeepdev/shipkeep/issues/1036",
-          "kind": "good first issue",
-          "createdAt": "2026-12-28T20:47:08Z",
-          "comments": 0
-        },
-        {
-          "number": 1068,
-          "title": "Report a port as unknown when a Dockerfile variable could not be resolved",
-          "url": "https://github.com/shipkeepdev/shipkeep/issues/1068",
-          "kind": "help wanted",
-          "createdAt": "2026-12-29T18:27:14Z",
-          "comments": 0
-        },
-        {
-          "number": 1061,
-          "title": "Exercise Docker log EOF with unfinished lines on both output streams",
-          "url": "https://github.com/shipkeepdev/shipkeep/issues/1061",
-          "kind": "help wanted",
-          "createdAt": "2026-12-29T17:20:19Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "itsjayeshk/ContestX",
       "slug": "itsjayeshk--contestx",
       "lastCommitAt": "2026-12-28T17:36:11Z",
@@ -517,6 +723,22 @@
           "comments": 2
         },
         {
+          "number": 53,
+          "title": "Pause reminders for a date range without losing preferences",
+          "url": "https://github.com/itsjayeshk/ContestX/issues/53",
+          "kind": "help wanted",
+          "createdAt": "2026-12-28T18:41:43Z",
+          "comments": 6
+        },
+        {
+          "number": 52,
+          "title": "Explain why a contest has no scheduled reminder",
+          "url": "https://github.com/itsjayeshk/ContestX/issues/52",
+          "kind": "help wanted",
+          "createdAt": "2026-12-28T18:41:40Z",
+          "comments": 6
+        },
+        {
           "number": 43,
           "title": "Advanced UI/UX: add site-wide Light, Dark and System themes",
           "url": "https://github.com/itsjayeshk/ContestX/issues/43",
@@ -531,22 +753,26 @@
           "kind": "help wanted",
           "createdAt": "2026-12-28T08:19:22Z",
           "comments": 2
-        },
+        }
+      ]
+    },
+    {
+      "repo": "luqman-v1/9router-go",
+      "slug": "luqman-v1--9router-go",
+      "lastCommitAt": "2026-12-30T04:32:29Z",
+      "signals": {
+        "outsidePRsMerged": 13,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
         {
-          "number": 36,
-          "title": "Advanced: save and sync named contest filter presets",
-          "url": "https://github.com/itsjayeshk/ContestX/issues/36",
+          "number": 1039,
+          "title": "feat: what do you think of rewriting 9Router-go into MD3-Expressive design style?",
+          "url": "https://github.com/luqman-v1/9router-go/issues/1039",
           "kind": "help wanted",
-          "createdAt": "2026-12-28T08:19:20Z",
-          "comments": 2
-        },
-        {
-          "number": 53,
-          "title": "Pause reminders for a date range without losing preferences",
-          "url": "https://github.com/itsjayeshk/ContestX/issues/53",
-          "kind": "help wanted",
-          "createdAt": "2026-12-28T18:41:43Z",
-          "comments": 3
+          "createdAt": "2026-11-09T18:43:55Z",
+          "comments": 7
         }
       ]
     },
@@ -569,14 +795,6 @@
           "comments": 2
         },
         {
-          "number": 88,
-          "title": "Export several sizes at once",
-          "url": "https://github.com/baipix/baipix/issues/88",
-          "kind": "good first issue",
-          "createdAt": "2026-09-27T19:14:59Z",
-          "comments": 0
-        },
-        {
           "number": 742,
           "title": "Website: get found by search engines and AI tools (SEO, GEO)",
           "url": "https://github.com/baipix/baipix/issues/742",
@@ -590,6 +808,35 @@
           "url": "https://github.com/baipix/baipix/issues/90",
           "kind": "help wanted",
           "createdAt": "2026-09-27T19:15:03Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "repo": "octer-ai/skydive_worker",
+      "slug": "octer-ai--skydive-worker",
+      "lastCommitAt": "2026-12-30T06:54:30Z",
+      "signals": {
+        "outsidePRsMerged": 10,
+        "outsidePRsCapped": false,
+        "approxKloc": 9
+      },
+      "goodFirstIssueCount": 2,
+      "issues": [
+        {
+          "number": 24,
+          "title": "Test the cutoff minute for a monthly reminder on a short February",
+          "url": "https://github.com/octer-ai/skydive_worker/issues/24",
+          "kind": "good first issue",
+          "createdAt": "2026-12-30T10:51:31Z",
+          "comments": 0
+        },
+        {
+          "number": 9,
+          "title": "Explain what happens to a monthly reminder on the 31st in February",
+          "url": "https://github.com/octer-ai/skydive_worker/issues/9",
+          "kind": "good first issue",
+          "createdAt": "2026-12-24T18:05:44Z",
           "comments": 0
         }
       ]
@@ -616,42 +863,13 @@
       ]
     },
     {
-      "repo": "octer-ai/skydive_worker",
-      "slug": "octer-ai--skydive-worker",
-      "lastCommitAt": "2026-12-29T22:50:37Z",
-      "signals": {
-        "outsidePRsMerged": 9,
-        "outsidePRsCapped": false,
-        "approxKloc": 9
-      },
-      "goodFirstIssueCount": 2,
-      "issues": [
-        {
-          "number": 22,
-          "title": "Test that a repeated message ID stays closed but identical text with a new ID stays pending",
-          "url": "https://github.com/octer-ai/skydive_worker/issues/22",
-          "kind": "good first issue",
-          "createdAt": "2026-12-29T22:51:47Z",
-          "comments": 0
-        },
-        {
-          "number": 9,
-          "title": "Explain what happens to a monthly reminder on the 31st in February",
-          "url": "https://github.com/octer-ai/skydive_worker/issues/9",
-          "kind": "good first issue",
-          "createdAt": "2026-12-24T18:05:44Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "DamienDrash/iphone-mcp",
       "slug": "damiendrash--iphone-mcp",
-      "lastCommitAt": "2026-12-29T20:51:09Z",
+      "lastCommitAt": "2026-12-30T08:38:17Z",
       "signals": {
         "outsidePRsMerged": 9,
         "outsidePRsCapped": false,
-        "approxKloc": 14
+        "approxKloc": 17
       },
       "goodFirstIssueCount": 0,
       "issues": [
@@ -676,7 +894,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-29T22:44:19Z",
+      "lastCommitAt": "2026-12-30T11:04:16Z",
       "signals": {
         "outsidePRsMerged": 8,
         "outsidePRsCapped": false
@@ -696,7 +914,7 @@
     {
       "repo": "Aquaticats/Monochromatic",
       "slug": "aquaticats--monochromatic",
-      "lastCommitAt": "2026-12-29T22:44:19Z",
+      "lastCommitAt": "2026-12-30T11:04:16Z",
       "signals": {
         "outsidePRsMerged": 8,
         "outsidePRsCapped": false
@@ -714,22 +932,54 @@
       ]
     },
     {
-      "repo": "luqman-v1/9router-go",
-      "slug": "luqman-v1--9router-go",
-      "lastCommitAt": "2026-12-29T16:11:44Z",
+      "repo": "g1mn/pqproof",
+      "slug": "g1mn--pqproof",
+      "lastCommitAt": "2026-12-30T11:05:15Z",
       "signals": {
-        "outsidePRsMerged": 7,
+        "outsidePRsMerged": 6,
         "outsidePRsCapped": false
       },
-      "goodFirstIssueCount": 0,
+      "goodFirstIssueCount": 5,
       "issues": [
         {
-          "number": 1039,
-          "title": "feat: what do you think of rewriting 9Router-go into MD3-Expressive design style?",
-          "url": "https://github.com/luqman-v1/9router-go/issues/1039",
-          "kind": "help wanted",
-          "createdAt": "2026-11-09T18:43:55Z",
-          "comments": 7
+          "number": 88,
+          "title": "More ML-KEM and ML-DSA name forms in the rule tests",
+          "url": "https://github.com/g1mn/pqproof/issues/88",
+          "kind": "good first issue",
+          "createdAt": "2026-12-28T13:28:13Z",
+          "comments": 1
+        },
+        {
+          "number": 17,
+          "title": "Mapping for the Government of Canada PQC migration roadmap (ITSM.40.001)",
+          "url": "https://github.com/g1mn/pqproof/issues/17",
+          "kind": "good first issue",
+          "createdAt": "2026-11-22T00:59:55Z",
+          "comments": 1
+        },
+        {
+          "number": 16,
+          "title": "Review the EU coordinated PQC roadmap mapping",
+          "url": "https://github.com/g1mn/pqproof/issues/16",
+          "kind": "good first issue",
+          "createdAt": "2026-11-22T00:59:54Z",
+          "comments": 1
+        },
+        {
+          "number": 15,
+          "title": "Review the UK NCSC migration timelines mapping",
+          "url": "https://github.com/g1mn/pqproof/issues/15",
+          "kind": "good first issue",
+          "createdAt": "2026-11-22T00:59:53Z",
+          "comments": 1
+        },
+        {
+          "number": 5,
+          "title": "CI example for Azure Pipelines",
+          "url": "https://github.com/g1mn/pqproof/issues/5",
+          "kind": "good first issue",
+          "createdAt": "2026-11-21T07:56:00Z",
+          "comments": 1
         }
       ]
     },
@@ -886,6 +1136,46 @@
       ]
     },
     {
+      "repo": "docs-plus/docs.plus",
+      "slug": "docs-plus--docs-plus",
+      "lastCommitAt": "2026-12-30T10:54:41Z",
+      "signals": {
+        "outsidePRsMerged": 4,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 149,
+          "title": "Run the local setup from a clean clone and report every point of friction",
+          "url": "https://github.com/docs-plus/docs.plus/issues/149",
+          "kind": "good first issue",
+          "createdAt": "2026-08-17T08:19:24Z",
+          "comments": 2
+        }
+      ]
+    },
+    {
+      "repo": "OlexiyOdarchuk/go-monobank-sdk",
+      "slug": "olexiyodarchuk--go-monobank-sdk",
+      "lastCommitAt": "2026-12-30T10:59:32Z",
+      "signals": {
+        "outsidePRsMerged": 3,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 2,
+      "issues": [
+        {
+          "number": 372,
+          "title": "Live checks: please run the read-only integration tests with your own tokens and report",
+          "url": "https://github.com/OlexiyOdarchuk/go-monobank-sdk/issues/372",
+          "kind": "good first issue",
+          "createdAt": "2026-12-23T22:30:29Z",
+          "comments": 1
+        }
+      ]
+    },
+    {
       "repo": "nattokin/go-backlog",
       "slug": "nattokin--go-backlog",
       "lastCommitAt": "2026-12-28T17:05:59Z",
@@ -940,11 +1230,11 @@
     {
       "repo": "masondelan/selvedge",
       "slug": "masondelan--selvedge",
-      "lastCommitAt": "2026-12-29T21:00:13Z",
+      "lastCommitAt": "2026-12-30T02:57:42Z",
       "signals": {
         "outsidePRsMerged": 2,
         "outsidePRsCapped": false,
-        "approxKloc": 49
+        "approxKloc": 50
       },
       "goodFirstIssueCount": 1,
       "issues": [
@@ -1148,34 +1438,6 @@
       ]
     },
     {
-      "repo": "jenssenc/skylark-saas",
-      "slug": "jenssenc--skylark-saas",
-      "lastCommitAt": "2026-12-28T09:11:03Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 2,
-      "issues": [
-        {
-          "number": 6,
-          "title": "[good first issue] Add an English guide for the Tickets admin example / 补充工单后台英文说明",
-          "url": "https://github.com/jenssenc/skylark-saas/issues/6",
-          "kind": "good first issue",
-          "createdAt": "2026-11-26T05:50:16Z",
-          "comments": 1
-        },
-        {
-          "number": 5,
-          "title": "[good first issue] Clarify zero-Core MySQL setup / 补齐零 Core MySQL 配置说明",
-          "url": "https://github.com/jenssenc/skylark-saas/issues/5",
-          "kind": "good first issue",
-          "createdAt": "2026-11-26T05:49:29Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
       "repo": "aakashH242/xflog",
       "slug": "aakashh242--xflog",
       "lastCommitAt": "2026-11-13T17:09:21Z",
@@ -1197,9 +1459,29 @@
       ]
     },
     {
+      "repo": "choism4/gouri",
+      "slug": "choism4--gouri",
+      "lastCommitAt": "2026-12-30T10:09:05Z",
+      "signals": {
+        "outsidePRsMerged": 0,
+        "outsidePRsCapped": false
+      },
+      "goodFirstIssueCount": 1,
+      "issues": [
+        {
+          "number": 3,
+          "title": "feat(plugins): Expand built-in Tauri v2 plugin bindings (clipboard, shell, notification, global-shortcut)",
+          "url": "https://github.com/choism4/gouri/issues/3",
+          "kind": "good first issue",
+          "createdAt": "2026-12-07T04:04:05Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
       "repo": "grelinfo/grelmicro",
       "slug": "grelinfo--grelmicro",
-      "lastCommitAt": "2026-12-29T21:03:03Z",
+      "lastCommitAt": "2026-12-30T09:27:34Z",
       "signals": {
         "outsidePRsMerged": 0,
         "outsidePRsCapped": false
@@ -1233,78 +1515,6 @@
           "kind": "good first issue",
           "createdAt": "2026-12-05T08:57:40Z",
           "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "HuggingMath/theorem-os-harness",
-      "slug": "huggingmath--theorem-os-harness",
-      "lastCommitAt": "2026-12-29T15:27:44Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 1,
-      "issues": [
-        {
-          "number": 107,
-          "title": "docs: add macOS & Windows Quick Start notes (Docker / Linux VM / preflight checks)",
-          "url": "https://github.com/HuggingMath/theorem-os-harness/issues/107",
-          "kind": "good first issue",
-          "createdAt": "2026-12-05T08:57:40Z",
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "repo": "ambicuity/New-Grad-Jobs",
-      "slug": "ambicuity--new-grad-jobs",
-      "lastCommitAt": "2026-12-29T23:04:04Z",
-      "signals": {
-        "outsidePRsMerged": 0,
-        "outsidePRsCapped": false
-      },
-      "goodFirstIssueCount": 0,
-      "issues": [
-        {
-          "number": 476,
-          "title": "[Feature]: Complete the guides library — non-tech roles and thin sections",
-          "url": "https://github.com/ambicuity/New-Grad-Jobs/issues/476",
-          "kind": "help wanted",
-          "createdAt": "2026-11-24T18:24:33Z",
-          "comments": 1
-        },
-        {
-          "number": 113,
-          "title": "[Beginner]: feat(frontend): replace <select> dropdowns with chip buttons for Country/State filters to match Category/Tier UX",
-          "url": "https://github.com/ambicuity/New-Grad-Jobs/issues/113",
-          "kind": "help wanted",
-          "createdAt": "2026-03-06T17:00:46Z",
-          "comments": 1
-        },
-        {
-          "number": 246,
-          "title": "[Feature]: add backend/frontend location taxonomy contract checks to prevent filter drift",
-          "url": "https://github.com/ambicuity/New-Grad-Jobs/issues/246",
-          "kind": "help wanted",
-          "createdAt": "2026-04-08T15:03:55Z",
-          "comments": 1
-        },
-        {
-          "number": 188,
-          "title": "[Advanced]: make fetch orchestration adapt to live source health instead of static worker counts",
-          "url": "https://github.com/ambicuity/New-Grad-Jobs/issues/188",
-          "kind": "help wanted",
-          "createdAt": "2026-03-14T15:36:33Z",
-          "comments": 2
-        },
-        {
-          "number": 185,
-          "title": "[Intermediate]: summarize HTTP failure classes by source in generated health output",
-          "url": "https://github.com/ambicuity/New-Grad-Jobs/issues/185",
-          "kind": "help wanted",
-          "createdAt": "2026-03-14T15:36:30Z",
-          "comments": 1
         }
       ]
     },

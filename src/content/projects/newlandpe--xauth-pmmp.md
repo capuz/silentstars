@@ -17,7 +17,7 @@ watchers: 0
 contributors: 7
 recentReleases: 5
 createdAt: "2025-07-30T16:46:08Z"
-lastCommitAt: "2026-12-29T18:29:24Z"
+lastCommitAt: "2026-12-29T23:31:54Z"
 lastReleaseAt: "2026-12-28T21:41:31Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
@@ -28,7 +28,7 @@ openGraphImageUrl: "https://opengraph.githubassets.com/8ad772c41132118f40fb14a26
 postedAt: "2026-12-14T20:04:36.504Z"
 ---
 
-# XAuth (`xauth-pmmp`)
+# <img src="https://raw.githubusercontent.com/newlandpe/xauth-pmmp/HEAD/.github/logo.png" align="right" width="128" alt="XAuth logo">XAuth (`xauth-pmmp`) [](https://github.com/newlandpe/xauth-pmmp/actions/workflows/build.yml)
 
 > **Caution**
 >

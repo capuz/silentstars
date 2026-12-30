@@ -15,17 +15,17 @@ openIssues: 35
 closedIssues: 802
 watchers: 0
 contributors: 3
-recentReleases: 0
+recentReleases: 10
 createdAt: "2026-05-02T20:06:21Z"
-lastCommitAt: "2026-12-29T21:32:35Z"
-lastReleaseAt: "2026-05-04T21:44:30Z"
+lastCommitAt: "2026-12-30T05:27:03Z"
+lastReleaseAt: "2026-12-30T02:06:13Z"
 status: "thriving"
-tags: ["hidden_gem", "community_hub"]
+tags: ["hidden_gem", "release_machine", "community_hub"]
 healthScore: 99
-undervaluedScore: 56
+undervaluedScore: 63
 maintainers: ["thomas-stegemann", "github-actions[bot]", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/74fbe5dae17e1310900b5380b69c78bac1200af61daf4e1a9d877f207bd9354b/Kuestenlogik/Bowire"
-discussionCount: 26
+discussionCount: 27
 postedAt: "2026-07-17T06:06:24.975Z"
 ---
 

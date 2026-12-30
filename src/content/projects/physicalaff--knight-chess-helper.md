@@ -15,14 +15,14 @@ openIssues: 0
 closedIssues: 5
 watchers: 3
 contributors: 4
-recentReleases: 0
+recentReleases: 3
 createdAt: "2026-03-12T13:40:55Z"
 lastCommitAt: "2026-12-26T13:12:57Z"
-lastReleaseAt: "2026-07-06T22:37:18Z"
+lastReleaseAt: "2026-12-18T16:05:22Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "fork_magnet"]
 healthScore: 60
-undervaluedScore: 51
+undervaluedScore: 59
 maintainers: ["physicalaff", "Slayerp1", "codex"]
 openGraphImageUrl: "https://opengraph.githubassets.com/69da7d47a14bd7be881840a4b1600f58a598e773d396b2f2483f1285d1d2da1e/physicalaff/Knight-Chess-Helper"
 discussionCount: 6

@@ -15,14 +15,14 @@ openIssues: 0
 closedIssues: 5
 watchers: 1
 contributors: 3
-recentReleases: 0
+recentReleases: 6
 createdAt: "2025-05-04T10:01:09Z"
 lastCommitAt: "2026-12-13T18:12:10Z"
-lastReleaseAt: "2025-05-29T21:11:35Z"
+lastReleaseAt: "2026-12-13T18:13:26Z"
 status: "quiet"
-tags: ["solo_builder", "funded"]
-healthScore: 92
-undervaluedScore: 80
+tags: ["solo_builder", "funded", "release_machine"]
+healthScore: 91
+undervaluedScore: 88
 maintainers: ["jakob-bagterp", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/c35cbb94b993dbf8f5b53ef6a70155b23ac28bc5c11c5afb8f42418f4cef0888/jakob-bagterp/index-now-for-python"
 fundingLinks: ["GITHUB:https://github.com/jakob-bagterp"]

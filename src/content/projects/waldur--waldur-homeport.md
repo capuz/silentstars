@@ -14,10 +14,10 @@ openIssues: 3
 closedIssues: 35
 watchers: 4
 contributors: 32
-recentReleases: 8
+recentReleases: 10
 createdAt: "2017-05-15T11:56:04Z"
-lastCommitAt: "2026-12-29T22:33:55Z"
-lastReleaseAt: "2026-10-22T15:04:26Z"
+lastCommitAt: "2026-12-30T10:49:09Z"
+lastReleaseAt: "2026-12-29T09:38:31Z"
 status: "thriving"
 tags: ["legacy_hero", "release_machine", "fork_magnet"]
 healthScore: 98

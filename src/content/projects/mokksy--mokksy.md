@@ -5,24 +5,24 @@ description: "Mock server for LLM and agent APIs with real SSE/NDJSON streaming.
 readmeQualityOk: true
 url: "https://github.com/mokksy/mokksy"
 homepage: "https://mokksy.dev"
-language: "Kotlin"
-languages: ["Kotlin", "Rust"]
-languagePcts: [28, 27]
+language: "Rust"
+languages: ["Rust", "Kotlin"]
+languagePcts: [27, 27]
 topics: ["kotlin", "ktor", "ktor-server", "langchain4j", "llm", "mock", "mock-server", "openai-api", "a2a-protocol", "agent-to-agent"]
-stars: 56
+stars: 57
 forks: 4
 openIssues: 8
 closedIssues: 6
 watchers: 0
 contributors: 2
-recentReleases: 0
+recentReleases: 2
 createdAt: "2025-01-30T09:34:08Z"
-lastCommitAt: "2026-12-29T22:43:38Z"
-lastReleaseAt: "2025-03-12T00:46:28Z"
+lastCommitAt: "2026-12-30T08:08:18Z"
+lastReleaseAt: "2026-12-25T22:46:46Z"
 status: "thriving"
 tags: ["hidden_gem", "funded", "community_hub"]
 healthScore: 88
-undervaluedScore: 49
+undervaluedScore: 53
 maintainers: ["kpavlov", "renovate[bot]", "github-actions[bot]"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/924583734/c313a8a3-f972-4f12-885d-b974189e3b7d"
 fundingLinks: ["GITHUB:https://github.com/kpavlov", "BUY_ME_A_COFFEE:https://buymeacoffee.com/mailsk"]

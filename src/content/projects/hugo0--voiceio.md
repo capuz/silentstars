@@ -15,14 +15,14 @@ openIssues: 0
 closedIssues: 11
 watchers: 0
 contributors: 5
-recentReleases: 0
+recentReleases: 10
 createdAt: "2026-03-08T18:29:10Z"
 lastCommitAt: "2026-12-26T09:33:09Z"
-lastReleaseAt: "2026-04-08T20:44:43Z"
+lastReleaseAt: "2026-12-26T09:51:57Z"
 status: "thriving"
-tags: ["solo_builder", "hidden_gem"]
+tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 97
-undervaluedScore: 53
+undervaluedScore: 59
 maintainers: ["Hugo0"]
 openGraphImageUrl: "https://opengraph.githubassets.com/bb625dc691b8afd0d035c7a8813f00e80994db4007f284418de18aa47d14c015/Hugo0/voiceio"
 discussionCount: 1

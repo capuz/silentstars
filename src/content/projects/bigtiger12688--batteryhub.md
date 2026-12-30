@@ -9,21 +9,21 @@ language: "Rust"
 languages: ["Rust"]
 languagePcts: [69]
 topics: ["airpods", "battery-history", "battery-level", "battery-monitor", "bluetooth", "bluetooth-battery", "bluetooth-le", "gamepad", "keychron", "low-battery-alert"]
-stars: 113
+stars: 120
 forks: 6
-openIssues: 11
-closedIssues: 8
+openIssues: 6
+closedIssues: 14
 watchers: 3
 contributors: 4
 recentReleases: 10
 createdAt: "2026-12-20T14:59:26Z"
-lastCommitAt: "2026-12-29T18:57:50Z"
-lastReleaseAt: "2026-12-24T10:56:57Z"
+lastCommitAt: "2026-12-30T09:56:55Z"
+lastReleaseAt: "2026-12-30T04:34:43Z"
 status: "newborn"
 tags: ["solo_builder", "funded", "release_machine"]
-healthScore: 88
-undervaluedScore: 33
-maintainers: ["BigTiger12688", "OpenDeernet"]
+healthScore: 94
+undervaluedScore: 35
+maintainers: ["BigTiger12688"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1504490935/d5e8ba2d-078b-48a6-90b3-6a2d3d66298f"
 fundingLinks: ["CUSTOM:https://bigtiger12688.github.io/BatteryHub/sponsor/", "OPEN_COLLECTIVE:https://opencollective.com/batteryhub"]
 discussionCount: 14
@@ -31,9 +31,11 @@ promoted: true
 postedAt: "2026-12-22T12:58:34.172Z"
 ---
 
+This is an independently maintained Rust port of <a href="https://github.com/krisgfx9/Wireless-Device-Battery-Monitor">BatteryHub</a>, originally created by <a href="https://github.com/krisgfx9">krisgfx9</a> and developed with <a href="https://github.com/krisgfx9/Wireless-Device-Battery-Monitor#credits">community contributors</a>.
+
 Monitor Bluetooth devices, 2.4 GHz receivers and your PC battery together on Windows.<br>
 Missing a model? Import a community profile or build one and share it with other owners.
 
-https://github.com/user-attachments/assets/208effe7-3f70-43ad-a39c-bbf205f6f6c8
+> **🎮 Desktop battery overlay disappears when you choose Fullscreen?** BatteryHub Game Bar Widget supports live readings and low-battery warnings in exclusive fullscreen games that allow Xbox Game Bar overlays. [Fullscreen or borderless?](#-keep-low-battery-warnings-at-the-edge-of-the-game) · [Get the widget](https://apps.microsoft.com/detail/9PH2K2WKGSBD)
 
-[📘 Wiki](https://github.com/BigTiger12688/BatteryHub/wiki) · [📋 Device requests & fixes](https://github.com/users/BigTiger12688/projects/3) · [🔎 Find a device](https://github.com/BigTiger12688/BatteryHub/blob/HEAD/docs/devices.en.md) · [💡 FAQ](https://github.com/BigTiger12688/BatteryHub/blob/HEAD/docs/faq.en.md)
+https://github.com/user-attachments/assets/208effe7-3f70-43ad-a39c-bbf205f6f6c8

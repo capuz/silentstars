@@ -25,6 +25,7 @@ undervaluedScore: 14
 maintainers: ["Michalogene"]
 openGraphImageUrl: "https://opengraph.githubassets.com/b5546a6396acd65bcc2114daf92870125b3e52836244b5394d1cde29ca4799d1/Michalogene/transferrin"
 promoted: true
+postedAt: "2026-12-30T01:52:39.612Z"
 ---
 
 # transferrin

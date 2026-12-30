@@ -7,7 +7,7 @@ url: "https://github.com/DamienDrash/iphone-mcp"
 homepage: "https://damiendrash.github.io/iphone-mcp/"
 language: "Python"
 languages: ["Python"]
-languagePcts: [87]
+languagePcts: [79]
 topics: ["ai-agents", "automation", "claude-code", "codex", "ios", "iphone", "mcp", "mcp-server", "model-context-protocol", "webdriveragent"]
 stars: 8
 forks: 2
@@ -17,8 +17,8 @@ watchers: 0
 contributors: 4
 recentReleases: 10
 createdAt: "2026-11-19T00:22:09Z"
-lastCommitAt: "2026-12-29T20:51:09Z"
-lastReleaseAt: "2026-12-01T01:22:09Z"
+lastCommitAt: "2026-12-30T08:38:17Z"
+lastReleaseAt: "2026-12-29T20:50:45Z"
 status: "newborn"
 tags: ["needs_contributors", "hidden_gem", "funded", "release_machine"]
 healthScore: 90

@@ -14,14 +14,14 @@ openIssues: 68
 closedIssues: 318
 watchers: 4
 contributors: 2
-recentReleases: 0
+recentReleases: 9
 createdAt: "2024-01-18T22:02:49Z"
 lastCommitAt: "2026-12-29T20:42:03Z"
-lastReleaseAt: "2025-07-19T05:13:41Z"
+lastReleaseAt: "2026-12-29T20:19:51Z"
 status: "thriving"
-tags: ["hidden_gem", "under_pressure", "fork_magnet"]
+tags: ["hidden_gem", "release_machine", "under_pressure", "fork_magnet"]
 healthScore: 96
-undervaluedScore: 86
+undervaluedScore: 93
 maintainers: ["github-actions[bot]", "smanders"]
 openGraphImageUrl: "https://opengraph.githubassets.com/019f1b07c83bfae90c737009691a62ff48c40bf757d69edeaa20077229dcc4cd/externpro/externpro"
 postedAt: "2026-12-03T03:06:46.744Z"

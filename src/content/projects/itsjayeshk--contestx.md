@@ -25,6 +25,7 @@ undervaluedScore: 72
 maintainers: ["itsjayeshk", "kushagraks-io", "sapeya-dev"]
 openGraphImageUrl: "https://opengraph.githubassets.com/b65704a6ae2db68d43818f1347bfceffb3e9d0f7db10bccaf315d6594d061484/itsjayeshk/ContestX"
 promoted: true
+postedAt: "2026-12-30T01:52:44.799Z"
 ---
 
 # ContestX

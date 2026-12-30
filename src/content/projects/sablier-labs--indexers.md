@@ -15,14 +15,14 @@ openIssues: 9
 closedIssues: 185
 watchers: 1
 contributors: 11
-recentReleases: 0
+recentReleases: 4
 createdAt: "2022-12-24T11:40:44Z"
-lastCommitAt: "2026-12-29T05:06:33Z"
-lastReleaseAt: "2026-07-30T13:10:13Z"
+lastCommitAt: "2026-12-30T03:56:03Z"
+lastReleaseAt: "2026-12-21T08:05:58Z"
 status: "thriving"
 tags: ["community_hub"]
-healthScore: 98
-undervaluedScore: 75
+healthScore: 99
+undervaluedScore: 82
 maintainers: ["github-actions[bot]", "PaulRBerg"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/581801142/00017717-05a6-4534-9660-06e5d3422c1b"
 discussionCount: 28

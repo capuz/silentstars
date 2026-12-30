@@ -15,14 +15,14 @@ openIssues: 12
 closedIssues: 464
 watchers: 0
 contributors: 5
-recentReleases: 0
+recentReleases: 10
 createdAt: "2020-03-24T13:03:28Z"
 lastCommitAt: "2026-12-28T17:05:59Z"
-lastReleaseAt: "2026-04-17T15:51:01Z"
+lastReleaseAt: "2026-12-29T04:00:34Z"
 status: "thriving"
-tags: ["solo_builder", "needs_contributors", "hidden_gem", "legacy_hero"]
+tags: ["solo_builder", "needs_contributors", "hidden_gem", "legacy_hero", "release_machine"]
 healthScore: 99
-undervaluedScore: 91
+undervaluedScore: 100
 maintainers: ["nattokin", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/73df5846f348b312c5b91719da5720c962761bea7d6a3c5c09184c5508170734/nattokin/go-backlog"
 postedAt: "2026-10-25T08:46:46.552Z"

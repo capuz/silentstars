@@ -7,7 +7,7 @@ url: "https://github.com/hlangdev/h-lang"
 homepage: "https://h-lang.dev"
 language: "Ruby"
 languages: ["Ruby", "C"]
-languagePcts: [61, 34]
+languagePcts: [62, 34]
 topics: ["compiler", "linux", "llvm", "programming-language", "self-hosted", "systems-programming", "windows", "freebsd", "macos", "github"]
 stars: 38
 forks: 1
@@ -17,8 +17,8 @@ watchers: 0
 contributors: 1
 recentReleases: 10
 createdAt: "2026-12-01T02:56:35Z"
-lastCommitAt: "2026-12-29T10:28:10Z"
-lastReleaseAt: "2026-12-20T21:18:07Z"
+lastCommitAt: "2026-12-30T10:46:25Z"
+lastReleaseAt: "2026-12-30T10:29:34Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 100

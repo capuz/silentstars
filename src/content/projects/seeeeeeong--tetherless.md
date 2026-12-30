@@ -8,7 +8,7 @@ language: "Kotlin"
 languages: ["Kotlin", "PowerShell", "Shell"]
 languagePcts: [38, 25, 21]
 topics: ["android", "kotlin", "macos", "proxy", "sing-box", "socks5", "tethering", "cli", "hotspot", "mobile-data"]
-stars: 6
+stars: 8
 forks: 0
 openIssues: 1
 closedIssues: 0
@@ -21,7 +21,7 @@ lastReleaseAt: "2026-12-28T16:28:20Z"
 status: "newborn"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine"]
 healthScore: 78
-undervaluedScore: 35
+undervaluedScore: 33
 maintainers: ["seeeeeeong"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1484299205/60d28fb5-bf25-461a-bf13-453d82580e76"
 promoted: true

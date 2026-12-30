@@ -15,12 +15,12 @@ openIssues: 0
 closedIssues: 1
 watchers: 3
 contributors: 4
-recentReleases: 4
+recentReleases: 8
 createdAt: "2026-03-29T20:26:23Z"
 lastCommitAt: "2026-12-28T11:24:22Z"
-lastReleaseAt: "2026-11-15T13:26:06Z"
+lastReleaseAt: "2026-12-11T21:57:25Z"
 status: "thriving"
-tags: ["solo_builder"]
+tags: ["solo_builder", "release_machine"]
 healthScore: 98
 undervaluedScore: 68
 maintainers: ["ComicalSoftwares", "Samiyyan", "ianilychh-b"]

@@ -14,14 +14,14 @@ openIssues: 0
 closedIssues: 2
 watchers: 0
 contributors: 2
-recentReleases: 0
+recentReleases: 8
 createdAt: "2026-07-24T14:05:36Z"
 lastCommitAt: "2026-12-24T15:22:54Z"
-lastReleaseAt: "2026-09-15T09:31:09Z"
+lastReleaseAt: "2026-12-24T15:35:26Z"
 status: "thriving"
-tags: ["solo_builder", "hidden_gem"]
+tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 97
-undervaluedScore: 51
+undervaluedScore: 59
 maintainers: ["fabledruns", "Copilot"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1311100791/9a6332dd-17f9-48db-8b8c-95ae61f53036"
 postedAt: "2026-11-15T08:26:35.957Z"

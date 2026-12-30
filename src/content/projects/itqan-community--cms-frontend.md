@@ -13,14 +13,14 @@ openIssues: 2
 closedIssues: 80
 watchers: 0
 contributors: 20
-recentReleases: 0
+recentReleases: 10
 createdAt: "2025-08-26T17:37:40Z"
 lastCommitAt: "2026-12-29T15:12:24Z"
-lastReleaseAt: "2026-06-22T13:06:06Z"
+lastReleaseAt: "2026-12-29T17:53:02Z"
 status: "thriving"
-tags: ["solo_builder", "hidden_gem", "fork_magnet"]
+tags: ["solo_builder", "hidden_gem", "release_machine", "fork_magnet"]
 healthScore: 99
-undervaluedScore: 79
+undervaluedScore: 86
 maintainers: ["hassaanalansary"]
 openGraphImageUrl: "https://opengraph.githubassets.com/18f0bfe4e252bf01413f25f55045c2c1c8aff1d8d6174c7eaa0e4e4c3c451a0a/Itqan-community/cms-frontend"
 postedAt: "2026-07-05T21:04:50.552Z"

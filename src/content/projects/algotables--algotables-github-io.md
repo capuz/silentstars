@@ -17,7 +17,7 @@ watchers: 1
 contributors: 3
 recentReleases: 0
 createdAt: "2022-05-20T22:00:21Z"
-lastCommitAt: "2026-12-29T14:03:52Z"
+lastCommitAt: "2026-12-30T04:57:08Z"
 status: "thriving"
 tags: ["solo_builder"]
 healthScore: 90
@@ -38,6 +38,5 @@ No accounts, no ads, no tracking beyond basic analytics. On-chain numbers are co
 - **Quantum**: Falcon-signed transactions and accounts, over several time windows.
 - **Validation**: what Algorand pays the validators who secure it, block by block.
 - **Stake**: every account that proposed a block, with its blocks against what its stake predicts, plus staking pools and liquid staking.
-- **Tokens** and **Apps**: activity per asset and per project, with daily charts and window tables.
+- **Tokens** and **Apps**: activity per asset and per project, with daily charts and window tables. Apps also shows each window's share of app calls (7 days to all time; daily columns up to 180 days, monthly beyond) for its own four busiest projects against all others; tapping a name in its legend hides or shows that band.
 - **Accounts**: look up any address for balances, tokens, block proposals, Folks Finance loans, Haystack staking, Tardly lottery entries and the liquidity pools they are in, read live in your browser.
-- **Flows**: where ALGO and USDC moved, by window.

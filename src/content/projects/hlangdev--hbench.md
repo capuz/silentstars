@@ -13,14 +13,14 @@ openIssues: 0
 closedIssues: 0
 watchers: 0
 contributors: 1
-recentReleases: 6
+recentReleases: 7
 createdAt: "2026-12-06T08:57:10Z"
-lastCommitAt: "2026-12-30T04:01:24Z"
-lastReleaseAt: "2026-12-30T03:57:02Z"
+lastCommitAt: "2026-12-30T09:25:33Z"
+lastReleaseAt: "2026-12-30T08:12:22Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 69
-undervaluedScore: 61
+undervaluedScore: 62
 maintainers: ["buntatoes"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1485570645/7f5560ad-7844-43d6-b14f-46c249b92fe7"
 promoted: true

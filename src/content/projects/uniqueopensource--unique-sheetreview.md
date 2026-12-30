@@ -17,12 +17,12 @@ watchers: 0
 contributors: 2
 recentReleases: 1
 createdAt: "2026-11-26T06:51:05Z"
-lastCommitAt: "2026-12-17T07:30:00Z"
+lastCommitAt: "2026-12-30T09:42:33Z"
 lastReleaseAt: "2026-11-26T07:15:29Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 73
-undervaluedScore: 51
+healthScore: 80
+undervaluedScore: 52
 maintainers: ["KPhanindraReddy", "durgeshmatam"]
 openGraphImageUrl: "https://opengraph.githubassets.com/e254a465cd4f2d2726ff4ee5595709d9bda198fbfe8be8741cdf849fc238c752/uniqueopensource/unique-sheetreview"
 promoted: true

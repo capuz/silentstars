@@ -15,14 +15,14 @@ openIssues: 23
 closedIssues: 1082
 watchers: 0
 contributors: 4
-recentReleases: 0
+recentReleases: 10
 createdAt: "2025-02-14T21:56:07Z"
 lastCommitAt: "2026-12-29T16:13:22Z"
-lastReleaseAt: "2025-07-04T06:43:15Z"
+lastReleaseAt: "2026-12-29T17:29:51Z"
 status: "thriving"
-tags: ["solo_builder"]
+tags: ["solo_builder", "release_machine"]
 healthScore: 99
-undervaluedScore: 81
+undervaluedScore: 89
 maintainers: ["SebastianSchuetze", "dependabot[bot]", "github-actions[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/ecde98f4b686273a5b7d5c24af698a391714147fa2f77d6e2b2a55d2d2f3f0dd/findmydoc-platform/website"
 discussionCount: 17

@@ -8,7 +8,7 @@ homepage: "https://benchup.io/"
 language: "Rust"
 languages: ["Rust"]
 languagePcts: [89]
-stars: 80
+stars: 81
 forks: 12
 openIssues: 7
 closedIssues: 32
@@ -21,7 +21,7 @@ lastReleaseAt: "2026-12-28T21:16:53Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 94
-undervaluedScore: 41
+undervaluedScore: 40
 maintainers: ["thalin6502"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1466563576/02dcf59e-1828-4dcf-a51f-0b4ebef64e50"
 promoted: true

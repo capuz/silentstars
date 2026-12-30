@@ -13,18 +13,18 @@ stars: 229
 forks: 68
 openIssues: 14
 closedIssues: 186
-watchers: 24
+watchers: 23
 contributors: 26
-recentReleases: 0
+recentReleases: 10
 createdAt: "2026-05-02T06:07:29Z"
 lastCommitAt: "2026-12-29T22:48:22Z"
-lastReleaseAt: "2026-06-24T19:23:03Z"
+lastReleaseAt: "2026-11-18T01:37:00Z"
 status: "thriving"
-tags: ["needs_contributors"]
+tags: ["needs_contributors", "release_machine"]
 healthScore: 98
-undervaluedScore: 34
+undervaluedScore: 39
 maintainers: ["rajudandigam", "github-actions[bot]", "dependabot[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/c7bc4912df23b8638d81a8d83438e70474ceffe87d9169e2023e136896deb0f8/rajudandigam/agent-inspect"
+openGraphImageUrl: "https://opengraph.githubassets.com/594a33e1b0d3a8f98d87305ca593460bf8ddbbb3a65e6a2b1bf8533e56bb414e/rajudandigam/agent-inspect"
 discussionCount: 6
 promoted: true
 postedAt: "2026-12-16T02:22:02.125Z"

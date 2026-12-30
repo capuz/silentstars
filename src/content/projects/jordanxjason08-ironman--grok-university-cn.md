@@ -20,7 +20,7 @@ contributors: 1
 recentReleases: 0
 createdAt: "2026-12-14T13:44:05Z"
 lastCommitAt: "2026-12-16T07:18:39Z"
-status: "newborn"
+status: "quiet"
 tags: ["hidden_gem"]
 healthScore: 74
 undervaluedScore: 17

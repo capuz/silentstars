@@ -8,7 +8,7 @@ homepage: "https://jinpen-g.github.io/Zelo-website/"
 language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [82]
-stars: 45
+stars: 48
 forks: 11
 openIssues: 3
 closedIssues: 0
@@ -20,10 +20,10 @@ lastCommitAt: "2026-12-28T09:11:03Z"
 lastReleaseAt: "2026-11-27T16:22:22Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine"]
-healthScore: 75
+healthScore: 74
 undervaluedScore: 37
 maintainers: []
-openGraphImageUrl: "https://opengraph.githubassets.com/aa63ea80657efd7e70eca6affe3a00ebbd1f49c4c04fc8702d19423a1eef5e66/jenssenc/skylark-saas"
+openGraphImageUrl: "https://opengraph.githubassets.com/a6e9338f6ef9e25c474cf6c5020da8bfd914726282b5aaa5395de139c3cd67d0/jenssenc/skylark-saas"
 discussionCount: 3
 postedAt: "2026-11-30T12:50:21.420Z"
 ---

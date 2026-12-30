@@ -17,12 +17,12 @@ watchers: 0
 contributors: 1
 recentReleases: 3
 createdAt: "2026-12-02T07:46:36Z"
-lastCommitAt: "2026-12-11T05:28:12Z"
+lastCommitAt: "2026-12-30T09:42:48Z"
 lastReleaseAt: "2026-12-03T07:50:38Z"
-status: "quiet"
+status: "newborn"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 62
-undervaluedScore: 38
+healthScore: 70
+undervaluedScore: 39
 maintainers: ["KPhanindraReddy"]
 openGraphImageUrl: "https://opengraph.githubassets.com/f9866d003de122bece56146b4df316c89b608f507423d19102a36c8521e7060f/uniqueopensource/permissionproof"
 discussionCount: 0

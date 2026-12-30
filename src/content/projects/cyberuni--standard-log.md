@@ -15,14 +15,14 @@ openIssues: 6
 closedIssues: 35
 watchers: 1
 contributors: 4
-recentReleases: 0
+recentReleases: 8
 createdAt: "2019-02-13T08:25:51Z"
 lastCommitAt: "2026-12-28T05:13:52Z"
-lastReleaseAt: "2019-08-09T09:07:02Z"
+lastReleaseAt: "2026-10-31T04:17:50Z"
 status: "thriving"
-tags: ["hidden_gem", "legacy_hero"]
+tags: ["hidden_gem", "legacy_hero", "release_machine"]
 healthScore: 94
-undervaluedScore: 80
+undervaluedScore: 88
 maintainers: ["renovate[bot]", "unional", "github-actions[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/b52c4004b5892cf3fb42d76e48755a6eefff5fabd36800409d882b5f69b4b3fa/cyberuni/standard-log"
 postedAt: "2026-09-28T10:15:44.297Z"

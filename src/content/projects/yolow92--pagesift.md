@@ -10,7 +10,7 @@ languages: ["Rust"]
 languagePcts: [86]
 topics: ["ai-agents", "browser-automation", "data-extraction", "firecrawl", "html-to-markdown", "markdown", "mcp", "pdf-extraction", "rag", "rust"]
 stars: 327
-forks: 41
+forks: 42
 openIssues: 1
 closedIssues: 2
 watchers: 1
@@ -18,7 +18,7 @@ contributors: 2
 recentReleases: 10
 createdAt: "2026-10-20T17:30:59Z"
 lastCommitAt: "2026-12-06T09:02:15Z"
-lastReleaseAt: "2026-10-26T08:07:54Z"
+lastReleaseAt: "2026-12-06T09:54:35Z"
 status: "quiet"
 tags: ["solo_builder", "release_machine"]
 healthScore: 83

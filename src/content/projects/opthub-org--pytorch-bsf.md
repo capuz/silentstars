@@ -15,14 +15,14 @@ openIssues: 2
 closedIssues: 216
 watchers: 1
 contributors: 6
-recentReleases: 0
+recentReleases: 9
 createdAt: "2021-06-28T12:03:04Z"
 lastCommitAt: "2026-12-16T01:33:08Z"
-lastReleaseAt: "2024-09-21T19:40:04Z"
-status: "thriving"
-tags: ["solo_builder", "hidden_gem", "legacy_hero"]
+lastReleaseAt: "2026-12-01T03:47:13Z"
+status: "quiet"
+tags: ["solo_builder", "hidden_gem", "legacy_hero", "release_machine"]
 healthScore: 93
-undervaluedScore: 79
+undervaluedScore: 87
 maintainers: ["NaokiHamada", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/59e9ff9f3810cfa47b4169813ecaff4b64f9241cca760fe80c0233451ae9082f/opthub-org/pytorch-bsf"
 postedAt: "2026-12-05T12:38:28.085Z"

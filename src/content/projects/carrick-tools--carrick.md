@@ -15,14 +15,14 @@ openIssues: 1814
 closedIssues: 1011
 watchers: 1
 contributors: 3
-recentReleases: 0
+recentReleases: 10
 createdAt: "2025-04-03T10:08:36Z"
 lastCommitAt: "2026-12-23T16:44:20Z"
-lastReleaseAt: "2025-06-12T12:56:41Z"
+lastReleaseAt: "2026-12-22T10:19:13Z"
 status: "thriving"
-tags: ["solo_builder"]
+tags: ["solo_builder", "release_machine"]
 healthScore: 84
-undervaluedScore: 76
+undervaluedScore: 84
 maintainers: ["daveymoores"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/959763391/dac13534-76f2-4ea8-a118-9b822f967248"
 postedAt: "2026-11-08T10:50:02.108Z"

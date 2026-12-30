@@ -15,14 +15,14 @@ openIssues: 8
 closedIssues: 26
 watchers: 1
 contributors: 4
-recentReleases: 0
+recentReleases: 7
 createdAt: "2025-03-24T20:46:33Z"
 lastCommitAt: "2026-12-28T16:06:01Z"
-lastReleaseAt: "2026-01-18T04:55:37Z"
+lastReleaseAt: "2026-12-27T05:08:44Z"
 status: "thriving"
-tags: ["solo_builder", "hidden_gem", "funded"]
+tags: ["solo_builder", "hidden_gem", "funded", "release_machine"]
 healthScore: 94
-undervaluedScore: 74
+undervaluedScore: 81
 maintainers: ["DecimalTurn"]
 openGraphImageUrl: "https://opengraph.githubassets.com/57901e3a3d79e0de1e78eeb1672ac726ac3c6af58e36bea2e309e3eca3f36eef/DecimalTurn/toml-patch"
 fundingLinks: ["GITHUB:https://github.com/DecimalTurn"]

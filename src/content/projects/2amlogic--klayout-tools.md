@@ -11,19 +11,19 @@ languagePcts: [81]
 topics: ["asap7", "eda", "gf180mcu", "ic-design", "klayout", "open-silicon", "sg13g2", "sky130"]
 stars: 7
 forks: 2
-openIssues: 112
-closedIssues: 5966
+openIssues: 73
+closedIssues: 6054
 watchers: 0
 contributors: 4
-recentReleases: 7
+recentReleases: 10
 createdAt: "2026-07-28T20:56:04Z"
-lastCommitAt: "2026-12-29T22:13:24Z"
-lastReleaseAt: "2026-12-05T04:30:12Z"
+lastCommitAt: "2026-12-30T10:24:02Z"
+lastReleaseAt: "2026-12-29T17:20:57Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 99
+healthScore: 100
 undervaluedScore: 69
-maintainers: ["loom-fleet-dispatch[bot]", "rjwalters"]
+maintainers: ["loom-fleet-dispatch[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/57a8c76a27cf281944b62be07f6541969aa3b329265f28eac170836c1b3e2ee7/2AMLogic/klayout-tools"
 postedAt: "2026-10-16T08:33:31.631Z"
 ---

@@ -9,7 +9,7 @@ language: "Python"
 languages: ["Python"]
 languagePcts: [98]
 topics: ["agent-skills", "anomalyco", "blood", "blood-lang", "cli", "code-migration", "porting", "python", "adapter", "ai-agents"]
-stars: 16
+stars: 18
 forks: 1
 openIssues: 0
 closedIssues: 2
@@ -17,12 +17,12 @@ watchers: 0
 contributors: 3
 recentReleases: 10
 createdAt: "2026-12-28T16:26:06Z"
-lastCommitAt: "2026-12-29T18:52:41Z"
-lastReleaseAt: "2026-12-28T19:04:41Z"
+lastCommitAt: "2026-12-30T10:31:26Z"
+lastReleaseAt: "2026-12-30T10:06:43Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 100
-undervaluedScore: 57
+undervaluedScore: 56
 maintainers: ["lw-xiong", "imgbot[bot]"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1515393719/48c83326-d9dc-4b67-9b3b-cfe90fe1b78d"
 discussionCount: 0

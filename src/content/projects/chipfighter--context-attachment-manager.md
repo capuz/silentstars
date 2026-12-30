@@ -10,17 +10,17 @@ languagePcts: [95]
 topics: ["codex", "codex-plugin", "context-management", "mcp", "claude-code", "claude-code-plugin", "ai-agents", "multimodal", "codex-cli", "context-engineering"]
 stars: 1045
 forks: 97
-openIssues: 1
-closedIssues: 21
+openIssues: 2
+closedIssues: 22
 watchers: 1
 contributors: 11
-recentReleases: 8
+recentReleases: 10
 createdAt: "2026-09-24T05:00:09Z"
 lastCommitAt: "2026-12-29T13:51:22Z"
-lastReleaseAt: "2026-10-21T13:07:33Z"
+lastReleaseAt: "2026-12-29T14:31:20Z"
 status: "thriving"
 tags: ["solo_builder", "release_machine"]
-healthScore: 99
+healthScore: 96
 undervaluedScore: 25
 maintainers: ["chipfighter", "Mqhong", "PeachSu-34"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1384702527/6eb1460c-2d64-4c28-a917-848d562824d6"

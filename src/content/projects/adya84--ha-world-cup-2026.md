@@ -17,7 +17,7 @@ contributors: 2
 recentReleases: 0
 createdAt: "2026-06-02T23:13:35Z"
 lastCommitAt: "2026-07-20T13:39:06Z"
-lastReleaseAt: "2026-06-07T14:28:06Z"
+lastReleaseAt: "2026-07-03T00:09:13Z"
 status: "quiet"
 tags: ["solo_builder", "funded"]
 healthScore: 65

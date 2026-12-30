@@ -10,18 +10,18 @@ languages: ["Rust", "Python"]
 languagePcts: [72, 21]
 stars: 5
 forks: 1
-openIssues: 97
+openIssues: 98
 closedIssues: 368
 watchers: 0
 contributors: 15
-recentReleases: 0
+recentReleases: 5
 createdAt: "2025-12-06T03:59:42Z"
-lastCommitAt: "2026-12-29T22:57:27Z"
-lastReleaseAt: "2026-02-07T19:16:08Z"
+lastCommitAt: "2026-12-30T01:58:28Z"
+lastReleaseAt: "2026-12-27T09:43:20Z"
 status: "thriving"
-tags: ["solo_builder", "hidden_gem"]
-healthScore: 96
-undervaluedScore: 84
+tags: ["solo_builder", "hidden_gem", "release_machine"]
+healthScore: 95
+undervaluedScore: 93
 maintainers: ["wallstop", "dependabot[bot]", "bot-auto-commit[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/7f39e58a6daafe052574b410234f5f8fa9e089794562d5ee9c43895922f3234c/Ambiguous-Interactive/fortress-rollback"
 postedAt: "2026-12-20T09:50:58.466Z"

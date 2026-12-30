@@ -20,7 +20,7 @@ createdAt: "2026-09-12T21:14:54Z"
 lastCommitAt: "2026-12-21T15:22:44Z"
 status: "thriving"
 tags: ["hidden_gem"]
-healthScore: 65
+healthScore: 64
 undervaluedScore: 45
 maintainers: ["GowthamKudupudi", "Necktwi"]
 openGraphImageUrl: "https://opengraph.githubassets.com/10ac4054912d13b4161b3f9aeeff0b97fceba8174f22fabe4d7909c8a32a713e/GowthamKudupudi/Texject"

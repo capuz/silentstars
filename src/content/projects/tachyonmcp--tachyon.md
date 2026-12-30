@@ -10,19 +10,19 @@ languages: ["Java"]
 languagePcts: [88]
 topics: ["java", "java-25", "mcp", "netty", "server", "java-21", "ai", "ai-agent-tools", "ai-agents", "ai-agents-mcp"]
 stars: 42
-forks: 13
+forks: 12
 openIssues: 10
 closedIssues: 32
 watchers: 0
 contributors: 9
-recentReleases: 0
+recentReleases: 3
 createdAt: "2026-06-15T16:59:19Z"
-lastCommitAt: "2026-12-21T15:59:05Z"
-lastReleaseAt: "2026-07-08T14:20:16Z"
+lastCommitAt: "2026-12-30T08:05:21Z"
+lastReleaseAt: "2026-12-20T00:32:43Z"
 status: "thriving"
 tags: ["needs_contributors", "hidden_gem"]
-healthScore: 91
-undervaluedScore: 43
+healthScore: 94
+undervaluedScore: 49
 maintainers: ["renovate[bot]", "kpavlov", "seregamorph"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1270386613/08d29278-7e81-4a1e-9362-17197246830f"
 discussionCount: 6

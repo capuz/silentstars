@@ -16,7 +16,7 @@ contributors: 5
 recentReleases: 10
 createdAt: "2026-10-10T13:26:39Z"
 lastCommitAt: "2026-12-28T19:30:39Z"
-lastReleaseAt: "2026-10-11T17:00:59Z"
+lastReleaseAt: "2026-12-28T21:37:22Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 99

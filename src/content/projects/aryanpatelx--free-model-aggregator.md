@@ -10,14 +10,14 @@ languages: ["JavaScript", "TypeScript"]
 languagePcts: [76, 24]
 topics: ["nodejs", "ollama", "openrouter", "ai-tools", "anthropic-proxy", "claude-code", "cline", "cursor", "failover", "free-llm"]
 stars: 34
-forks: 36
+forks: 37
 openIssues: 1
 closedIssues: 58
 watchers: 2
 contributors: 34
 recentReleases: 5
 createdAt: "2026-11-14T08:21:55Z"
-lastCommitAt: "2026-12-29T05:44:33Z"
+lastCommitAt: "2026-12-30T05:33:53Z"
 lastReleaseAt: "2026-12-27T11:56:39Z"
 status: "newborn"
 tags: ["needs_contributors", "hidden_gem", "release_machine", "fork_magnet"]

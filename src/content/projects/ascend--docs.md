@@ -10,14 +10,14 @@ languages: ["Python", "Shell"]
 languagePcts: [61, 36]
 topics: ["ascend", "docs", "npu", "pytorch"]
 stars: 18
-forks: 28
+forks: 27
 openIssues: 3
 closedIssues: 18
 watchers: 4
 contributors: 29
 recentReleases: 0
 createdAt: "2024-05-24T11:19:03Z"
-lastCommitAt: "2026-12-29T07:32:37Z"
+lastCommitAt: "2026-12-30T02:07:22Z"
 status: "thriving"
 tags: ["fork_magnet"]
 healthScore: 96

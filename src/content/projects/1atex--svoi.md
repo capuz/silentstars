@@ -11,7 +11,7 @@ language: "Dart"
 languages: ["Dart", "Go"]
 languagePcts: [54, 37]
 topics: ["android", "flutter", "golang", "hysteria2", "ios", "linux", "macos", "mihomo", "proxy-client", "sing-box"]
-stars: 5
+stars: 6
 forks: 1
 openIssues: 0
 closedIssues: 0
@@ -20,13 +20,13 @@ contributors: 2
 recentReleases: 10
 createdAt: "2026-10-23T14:10:32Z"
 lastCommitAt: "2026-12-29T17:23:33Z"
-lastReleaseAt: "2026-10-24T13:37:38Z"
+lastReleaseAt: "2026-12-29T15:26:52Z"
 status: "thriving"
 tags: ["hidden_gem", "release_machine"]
 healthScore: 86
-undervaluedScore: 63
+undervaluedScore: 61
 maintainers: ["noon05", "1atex"]
-openGraphImageUrl: "https://opengraph.githubassets.com/b051dc6df0478fb25baf519abd1c3acf00059fede8b28dadca44d596edf1afe0/1atex/svoi"
+openGraphImageUrl: "https://opengraph.githubassets.com/83a210ebe14dd912694f5a56ed4fa907a5c42ae37b06a685b13f1036574b3a9f/1atex/svoi"
 promoted: true
 postedAt: "2026-12-26T20:48:43.251Z"
 ---

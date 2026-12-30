@@ -18,7 +18,7 @@ contributors: 2
 recentReleases: 10
 createdAt: "2026-10-06T12:10:36Z"
 lastCommitAt: "2026-11-30T01:55:52Z"
-lastReleaseAt: "2026-10-10T06:28:19Z"
+lastReleaseAt: "2026-10-31T22:01:59Z"
 status: "quiet"
 tags: ["solo_builder", "hidden_gem", "release_machine", "under_pressure"]
 healthScore: 66

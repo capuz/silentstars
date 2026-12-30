@@ -15,14 +15,14 @@ openIssues: 83
 closedIssues: 207
 watchers: 9
 contributors: 20
-recentReleases: 0
+recentReleases: 2
 createdAt: "2021-11-15T14:54:54Z"
 lastCommitAt: "2026-12-25T21:14:10Z"
-lastReleaseAt: "2025-09-14T16:14:41Z"
+lastReleaseAt: "2026-11-14T21:30:45Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "legacy_hero"]
 healthScore: 90
-undervaluedScore: 38
+undervaluedScore: 40
 maintainers: ["Southclaws", "renovate[bot]", "renatomotorline"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/428306249/990802ee-0de3-4610-8281-37705d4245e4"
 discussionCount: 8

@@ -15,14 +15,14 @@ openIssues: 0
 closedIssues: 32
 watchers: 0
 contributors: 3
-recentReleases: 0
+recentReleases: 10
 createdAt: "2026-05-21T09:00:22Z"
 lastCommitAt: "2026-12-24T10:21:56Z"
-lastReleaseAt: "2026-09-16T09:18:55Z"
+lastReleaseAt: "2026-12-22T09:33:16Z"
 status: "thriving"
-tags: ["solo_builder", "hidden_gem", "fork_magnet"]
-healthScore: 98
-undervaluedScore: 70
+tags: ["solo_builder", "hidden_gem", "release_machine", "fork_magnet"]
+healthScore: 97
+undervaluedScore: 78
 maintainers: ["kaferi"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1245479016/951cc047-39ac-4e79-891e-3843dcf07e27"
 postedAt: "2026-11-18T12:17:25.281Z"

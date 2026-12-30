@@ -15,15 +15,15 @@ openIssues: 1
 closedIssues: 8
 watchers: 0
 contributors: 12
-recentReleases: 0
+recentReleases: 8
 createdAt: "2026-07-10T11:34:59Z"
-lastCommitAt: "2026-12-29T12:18:48Z"
-lastReleaseAt: "2026-08-25T16:05:59Z"
+lastCommitAt: "2026-12-30T06:57:10Z"
+lastReleaseAt: "2026-12-15T07:10:36Z"
 status: "thriving"
-tags: []
+tags: ["release_machine"]
 healthScore: 97
-undervaluedScore: 35
-maintainers: ["arpit-advant", "parth-advant019", "hironate"]
+undervaluedScore: 40
+maintainers: ["arpit-advant", "parth-advant019", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/76054c1ccf187df3e9eba1baa46c5c87277abf6a63cb4391478fedb6364f8f77/Peon-sh/Peon"
 postedAt: "2026-09-29T08:20:14.976Z"
 ---

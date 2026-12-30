@@ -14,14 +14,14 @@ openIssues: 10
 closedIssues: 32
 watchers: 1
 contributors: 6
-recentReleases: 0
+recentReleases: 1
 createdAt: "2021-07-20T16:35:07Z"
 lastCommitAt: "2026-12-29T20:03:11Z"
-lastReleaseAt: "2022-01-05T03:21:41Z"
+lastReleaseAt: "2026-11-19T21:00:23Z"
 status: "thriving"
 tags: ["solo_builder", "legacy_hero"]
-healthScore: 95
-undervaluedScore: 88
+healthScore: 94
+undervaluedScore: 91
 maintainers: ["actions-user"]
 openGraphImageUrl: "https://opengraph.githubassets.com/4f57f09cda15cffcf611c9ef6dd6f24563f0bfc6d83f54e0307f7bfcfd2b02ce/waldronlab/BugSigDBExports"
 postedAt: "2026-09-04T08:22:03.127Z"

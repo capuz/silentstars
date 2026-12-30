@@ -15,7 +15,7 @@ watchers: 9
 contributors: 16
 recentReleases: 0
 createdAt: "2023-09-21T18:31:55Z"
-lastCommitAt: "2026-12-29T19:26:28Z"
+lastCommitAt: "2026-12-30T11:06:50Z"
 status: "thriving"
 tags: ["fork_magnet"]
 healthScore: 95
@@ -45,15 +45,15 @@ postedAt: "2026-12-11T20:08:28.512Z"
 
    [http://localhost:9990](http://localhost:9990)
 
-## Nova Console Integration
+## Glance Image Uploads
 
-Sunrise runs the noVNC client in the browser and connects directly to
-`nova-novncproxy`. The browser therefore sends the Sunrise dashboard hostname
-as the WebSocket origin. Add every public Sunrise hostname to Nova's
-[`[console] allowed_origins`](https://docs.openstack.org/nova/latest/configuration/config.html#console.allowed_origins)
-list in each region:
+Sunrise uploads directly from the browser to the active region's public Glance
+endpoint from the Keystone service catalog. Advertise a browser-reachable
+HTTPS endpoint in each region. There is no upload proxy fallback. Image
+downloads and other catalog operations are unaffected.
 
-```ini
-[console]
-allowed_origins = sunrise.example.com
-```
+In `glance-api.conf`, list the exact browser-facing Sunrise origin in
+`[cors] allowed_origin`; retain Horizon's origin if used. Verify that the
+public ingress passes a `PUT` preflight with `Content-Type` and `X-Auth-Token`
+and supports the intended file size and upload duration. The browser sends the
+original file to `/v2/images/{id}/file`; Sunrise does not relay the bytes.

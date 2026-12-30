@@ -22,8 +22,8 @@ createdAt: "2025-12-29T20:53:37Z"
 lastCommitAt: "2026-12-28T12:56:58Z"
 status: "thriving"
 tags: ["hidden_gem", "funded"]
-healthScore: 99
-undervaluedScore: 70
+healthScore: 98
+undervaluedScore: 71
 maintainers: ["WER-CORE", "kotykua", "dependabot[bot]"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1124913990/7ae635fd-c9db-4c73-95c6-4554cf888731"
 fundingLinks: ["KO_FI:https://ko-fi.com/wercore", "CUSTOM:https://www.privat24.ua/send/cg081", "CUSTOM:https://send.monobank.ua/jar/APZdKjTvuT"]

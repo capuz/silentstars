@@ -14,13 +14,13 @@ openIssues: 1
 closedIssues: 0
 watchers: 1
 contributors: 2
-recentReleases: 3
+recentReleases: 5
 createdAt: "2023-12-05T02:10:55Z"
 lastCommitAt: "2026-12-23T05:11:44Z"
-lastReleaseAt: "2026-12-06T11:30:37Z"
+lastReleaseAt: "2026-12-23T05:12:24Z"
 status: "thriving"
-tags: ["solo_builder", "fork_magnet"]
-healthScore: 71
+tags: ["solo_builder", "release_machine", "fork_magnet"]
+healthScore: 70
 undervaluedScore: 73
 maintainers: ["roncodes"]
 openGraphImageUrl: "https://opengraph.githubassets.com/affa3652fc42b98bcd585c91b29a74d5ad5b33906358d784e49035c248f312c8/fleetbase/solid"

@@ -10,18 +10,18 @@ languages: ["C++"]
 languagePcts: [81]
 stars: 5
 forks: 0
-openIssues: 264
-closedIssues: 1097
+openIssues: 257
+closedIssues: 1104
 watchers: 1
 contributors: 2
-recentReleases: 0
+recentReleases: 10
 createdAt: "2025-03-03T13:50:36Z"
-lastCommitAt: "2026-12-29T21:33:30Z"
-lastReleaseAt: "2026-08-12T17:17:57Z"
+lastCommitAt: "2026-12-30T10:58:23Z"
+lastReleaseAt: "2026-12-21T16:46:51Z"
 status: "thriving"
-tags: ["solo_builder", "hidden_gem", "under_pressure"]
+tags: ["solo_builder", "hidden_gem", "release_machine", "under_pressure"]
 healthScore: 96
-undervaluedScore: 80
+undervaluedScore: 88
 maintainers: ["AvatarSD"]
 openGraphImageUrl: "https://opengraph.githubassets.com/bab5e88e6e089821986f49fa4e02223741f3deca5796f4f0f8f2192790f623de/avatarsd-llc/libtracer"
 discussionCount: 0
