@@ -30328,6 +30328,59 @@
       "discussionCount": 0,
       "goodFirstIssues": 0,
       "helpWantedIssues": 0
+    },
+    {
+      "repo": "KirillTushin/target_encoding",
+      "name": "target_encoding",
+      "description": "Cross-fitted target encoding for Python and scikit-learn. Encode categories, numeric bins and feature interactions in one pipeline.",
+      "readmeQualityOk": true,
+      "hasPage": true,
+      "url": "https://github.com/KirillTushin/target_encoding",
+      "homepage": "https://kirilltushin.github.io/target_encoding/",
+      "language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "languagePcts": [
+        98
+      ],
+      "topics": [
+        "categorical-encoding",
+        "categorical-features",
+        "cross-fitting",
+        "feature-engineering",
+        "feature-interactions",
+        "machine-learning",
+        "mean-encoding",
+        "python",
+        "scikit-learn",
+        "tabular-data"
+      ],
+      "stars": 15,
+      "forks": 4,
+      "openIssues": 0,
+      "closedIssues": 0,
+      "watchers": 2,
+      "contributors": 1,
+      "recentReleases": 2,
+      "createdAt": "2019-04-01T14:28:57Z",
+      "lastCommitAt": "2026-12-30T04:45:41Z",
+      "lastReleaseAt": "2026-12-22T07:00:54Z",
+      "status": "thriving",
+      "tags": [
+        "solo_builder",
+        "legacy_hero"
+      ],
+      "healthScore": 79,
+      "undervaluedScore": 58,
+      "maintainers": [
+        "KirillTushin"
+      ],
+      "isFork": false,
+      "promoted": true,
+      "openGraphImageUrl": "https://repository-images.githubusercontent.com/178881203/345af278-2bac-4938-b357-3a7552a86df6",
+      "goodFirstIssues": 0,
+      "helpWantedIssues": 0
     }
   ]
 }
