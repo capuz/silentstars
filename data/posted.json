@@ -4194,5 +4194,16 @@
       }
     },
     "communityPick": true
+  },
+  {
+    "repo": "jcmerg/urfd-ng",
+    "slug": "jcmerg--urfd-ng",
+    "postedAt": "2026-12-30T11:15:56.743Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5v25xnxbk26",
+        "postedAt": "2026-12-30T11:15:56.743Z"
+      }
+    }
   }
 ]
