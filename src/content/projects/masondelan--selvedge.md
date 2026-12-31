@@ -9,22 +9,22 @@ language: "Python"
 languages: ["Python"]
 languagePcts: [99]
 topics: ["agent-memory", "agent-trace", "ai-agent-reasoning", "ai-agents", "ai-code-provenance", "ai-codebase-memory", "ai-coding", "codebase-change-tracking", "decision-memory", "developer-tools"]
-stars: 33
+stars: 34
 forks: 3
 openIssues: 3
 closedIssues: 13
 watchers: 0
 contributors: 5
-recentReleases: 7
+recentReleases: 6
 createdAt: "2026-04-22T03:34:11Z"
-lastCommitAt: "2026-12-30T02:57:42Z"
+lastCommitAt: "2026-12-31T00:10:29Z"
 lastReleaseAt: "2026-12-27T03:24:43Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine"]
 healthScore: 92
 undervaluedScore: 54
 maintainers: ["masondelan", "dependabot[bot]", "Daronely"]
-openGraphImageUrl: "https://opengraph.githubassets.com/5043a5be81da3a4e194af7d84d3d1d73d6daca685dfe355588aa4d69a0313a5f/masondelan/selvedge"
+openGraphImageUrl: "https://opengraph.githubassets.com/44a0299b28c0c0c019187a3c18e22d490d9258b37426d050658ed562ea1098e0/masondelan/selvedge"
 discussionCount: 10
 postedAt: "2026-11-14T22:12:08.760Z"
 ---
@@ -44,12 +44,6 @@ over stdio, or use the CLI from an agent with shell access. Decisions stay in
 the same SQLite store in `.selvedge/` when you switch tools.
 No hosted account is required; core storage and retrieval make no LLM calls.
 
-**See what survives a restart.** In the synthetic `selvedge demo --mcp` run,
-Selvedge saves a decision rejecting plaintext API-key storage in `users.api_key`,
-then retrieves the same reason from a fresh local MCP server process. Excerpt:
-
-```text
-One decision. Two local MCP server processes.
-[…]
-PASS · rejected · confidence: exact
-```
+The [official MCP Registry identifier](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.masondelan%2Fselvedge/versions/latest) is `io.github.masondelan/selvedge`, and the PyPI package is `selvedge`.
+With uv installed, the unpinned local stdio launcher is `uvx --from selvedge selvedge-server`.
+See the [FAQ](https://selvedge.sh/project/faq/) for package identity and connection details.

@@ -8,7 +8,7 @@ readmeQualityOk: true
 url: "https://github.com/mzd-hseokkim/greenlight"
 language: "JavaScript"
 languages: ["JavaScript", "Python"]
-languagePcts: [52, 41]
+languagePcts: [51, 43]
 topics: ["agile", "atlassian", "automation", "claude-code", "developer-workflow", "jira", "mcp"]
 stars: 10
 forks: 2
@@ -18,12 +18,12 @@ watchers: 0
 contributors: 8
 recentReleases: 3
 createdAt: "2026-02-15T01:50:07Z"
-lastCommitAt: "2026-12-29T11:30:52Z"
+lastCommitAt: "2026-12-31T10:25:56Z"
 lastReleaseAt: "2026-11-01T05:43:24Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 98
-undervaluedScore: 75
+undervaluedScore: 76
 maintainers: ["mzd-hseokkim"]
 openGraphImageUrl: "https://opengraph.githubassets.com/d92caebdd2fa046db2da63a4535a18a6d6ecc6f67b15973ee2e6cb7665382ad5/mzd-hseokkim/greenlight"
 postedAt: "2026-12-29T11:41:11.648Z"

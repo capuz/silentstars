@@ -20,7 +20,7 @@ createdAt: "2024-08-08T07:42:29Z"
 lastCommitAt: "2026-12-29T15:26:09Z"
 lastReleaseAt: "2026-12-04T07:23:15Z"
 status: "thriving"
-tags: ["solo_builder"]
+tags: ["solo_builder", "hidden_gem"]
 healthScore: 97
 undervaluedScore: 78
 maintainers: ["konradmichalik", "renovate[bot]"]

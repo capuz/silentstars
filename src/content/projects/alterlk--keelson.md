@@ -23,7 +23,7 @@ lastCommitAt: "2026-12-29T03:09:31Z"
 lastReleaseAt: "2026-11-18T04:30:55Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 74
+healthScore: 73
 undervaluedScore: 60
 maintainers: ["ALTERLK"]
 openGraphImageUrl: "https://opengraph.githubassets.com/d7d570f8e9cbf56cbf1a16525d1857a3822166044c19a54d9f49ff1b12dc6d77/ALTERLK/keelson"

@@ -9,7 +9,7 @@ languages: ["JavaScript"]
 languagePcts: [91]
 stars: 9
 forks: 59
-openIssues: 70
+openIssues: 71
 closedIssues: 141
 watchers: 9
 contributors: 294

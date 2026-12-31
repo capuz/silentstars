@@ -8,23 +8,23 @@ homepage: "https://uniqueoss.com/docs/project-ready"
 language: "JavaScript"
 languages: ["JavaScript", "Python"]
 languagePcts: [58, 40]
-topics: ["cli", "dependency-management", "developer-onboarding", "developer-tools", "nodejs", "npm"]
+topics: ["cli", "dependency-management", "developer-onboarding", "developer-tools", "nodejs", "npm", "command-line-tool", "dependencies", "diagnostics", "docker"]
 stars: 1
 forks: 0
 openIssues: 0
 closedIssues: 0
 watchers: 0
-contributors: 1
+contributors: 3
 recentReleases: 1
 createdAt: "2026-11-25T11:33:22Z"
-lastCommitAt: "2026-12-30T09:42:52Z"
+lastCommitAt: "2026-12-31T08:30:18Z"
 lastReleaseAt: "2026-11-25T11:39:58Z"
 status: "newborn"
-tags: ["solo_builder", "hidden_gem"]
-healthScore: 85
-undervaluedScore: 31
-maintainers: ["KPhanindraReddy"]
-openGraphImageUrl: "https://opengraph.githubassets.com/e254a465cd4f2d2726ff4ee5595709d9bda198fbfe8be8741cdf849fc238c752/uniqueopensource/project-ready"
+tags: ["hidden_gem"]
+healthScore: 86
+undervaluedScore: 51
+maintainers: ["KPhanindraReddy", "claude", "durgeshmatam"]
+openGraphImageUrl: "https://opengraph.githubassets.com/2289114a8fd7094608643fc8daedc88ee3e3767f7e0d642120b240baea96be6c/uniqueopensource/project-ready"
 discussionCount: 0
 promoted: true
 postedAt: "2026-12-14T10:15:36.710Z"
@@ -49,11 +49,15 @@ npx @unique50101/project-ready@beta
 No Node.js or Python needed. From the repository you want to inspect:
 
 ```sh
-docker run --rm -v "${PWD}:/work" $(docker build -q https://github.com/uniqueopensource/project-ready.git)
+docker run --rm -v "${PWD}:/work" uniqueoss/project-ready
 ```
 
-The first run builds the image from this repository, so it takes a little longer. The command is the same in Bash, zsh and PowerShell.
+The command is the same in Bash, zsh and PowerShell.
 
 ## See a setup problem get fixed
 
 Tried it on your own repository? [Report a missed check or false alarm](https://github.com/uniqueopensource/project-ready/issues/new?template=scan-feedback.yml).
+
+## Example scan
+
+In this scan, the functions folder declares Firebase packages that the scanner could not find locally. Its environment template also lists keys that are missing from the checked environment. The last column suggests a next step for each row.

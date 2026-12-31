@@ -15,13 +15,13 @@ openIssues: 1
 closedIssues: 0
 watchers: 2
 contributors: 1
-recentReleases: 4
+recentReleases: 6
 createdAt: "2026-11-20T04:17:47Z"
-lastCommitAt: "2026-12-29T09:11:53Z"
-lastReleaseAt: "2026-12-29T07:42:07Z"
+lastCommitAt: "2026-12-31T11:04:02Z"
+lastReleaseAt: "2026-12-31T10:34:59Z"
 status: "newborn"
-tags: ["solo_builder", "hidden_gem"]
-healthScore: 66
+tags: ["solo_builder", "hidden_gem", "release_machine"]
+healthScore: 67
 undervaluedScore: 39
 maintainers: ["NexusFox88"]
 openGraphImageUrl: "https://opengraph.githubassets.com/b88ffdd037a88dc5cb23eeb7873b4521108b079494276ea75e1f2b3ef34fd5fe/NexusFox88/Hexagon"

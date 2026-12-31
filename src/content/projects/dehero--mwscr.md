@@ -19,7 +19,7 @@ createdAt: "2024-04-05T06:35:39Z"
 lastCommitAt: "2026-12-29T02:40:46Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 99
+healthScore: 98
 undervaluedScore: 77
 maintainers: ["mwscr-bot"]
 openGraphImageUrl: "https://opengraph.githubassets.com/83cf96752a7199e074cfbc9240a2b8b555db2e647899b31dfc6209723ada13ae/dehero/mwscr"

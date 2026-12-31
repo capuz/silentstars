@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-25T21:14:10Z"
 lastReleaseAt: "2026-11-14T21:30:45Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "legacy_hero"]
-healthScore: 90
+healthScore: 89
 undervaluedScore: 40
 maintainers: ["Southclaws", "renovate[bot]", "renatomotorline"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/428306249/990802ee-0de3-4610-8281-37705d4245e4"

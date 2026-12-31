@@ -20,7 +20,7 @@ createdAt: "2025-05-04T10:01:09Z"
 lastCommitAt: "2026-12-13T18:12:10Z"
 lastReleaseAt: "2026-12-13T18:13:26Z"
 status: "quiet"
-tags: ["solo_builder", "funded", "release_machine"]
+tags: ["solo_builder", "hidden_gem", "funded", "release_machine"]
 healthScore: 91
 undervaluedScore: 88
 maintainers: ["jakob-bagterp", "dependabot[bot]"]

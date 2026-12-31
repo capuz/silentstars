@@ -15,13 +15,13 @@ watchers: 0
 contributors: 5
 recentReleases: 10
 createdAt: "2026-02-03T16:15:37Z"
-lastCommitAt: "2026-12-30T10:55:32Z"
-lastReleaseAt: "2026-12-30T10:55:41Z"
+lastCommitAt: "2026-12-31T11:11:45Z"
+lastReleaseAt: "2026-12-31T11:11:57Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 100
 undervaluedScore: 88
-maintainers: ["github-actions[bot]", "mikipalet"]
+maintainers: ["github-actions[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/6897dd44a463397a2a456768770391d66920e2e83945edded3d93a98abf47246/zernio-dev/zernio-php"
 postedAt: "2026-12-09T17:23:28.094Z"
 ---

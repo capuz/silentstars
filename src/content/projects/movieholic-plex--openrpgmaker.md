@@ -11,7 +11,7 @@ languagePcts: [61, 28]
 topics: ["ai", "ai-assistant", "electron", "game-development", "game-engine", "gamedev", "jrpg", "level-editor", "phaser", "pixel-art"]
 stars: 12
 forks: 3
-openIssues: 53
+openIssues: 54
 closedIssues: 9
 watchers: 0
 contributors: 7
@@ -20,7 +20,7 @@ createdAt: "2026-06-22T19:14:44Z"
 lastCommitAt: "2026-12-21T12:13:45Z"
 lastReleaseAt: "2026-12-21T12:27:27Z"
 status: "thriving"
-tags: ["solo_builder", "release_machine"]
+tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 79
 undervaluedScore: 52
 maintainers: ["MovieHolic-Plex", "github-actions[bot]"]

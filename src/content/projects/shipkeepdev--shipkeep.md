@@ -9,28 +9,29 @@ language: "TypeScript"
 languages: ["TypeScript", "Go"]
 languagePcts: [73, 20]
 topics: ["angular", "deployment", "devops", "docker", "golang", "nestjs", "paas", "self-hosted", "wireguard", "caddy"]
-stars: 12
-forks: 23
-openIssues: 98
-closedIssues: 200
+stars: 14
+forks: 26
+openIssues: 84
+closedIssues: 223
 watchers: 2
-contributors: 15
+contributors: 21
 recentReleases: 10
 createdAt: "2026-11-03T09:53:09Z"
-lastCommitAt: "2026-12-30T10:54:49Z"
+lastCommitAt: "2026-12-31T10:14:33Z"
 lastReleaseAt: "2026-12-28T15:36:19Z"
 status: "newborn"
 tags: ["needs_contributors", "hidden_gem", "funded", "release_machine", "fork_magnet"]
-healthScore: 93
-undervaluedScore: 68
-maintainers: ["samuelmbabhazi", "j-w-i", "Memedunth"]
-openGraphImageUrl: "https://repository-images.githubusercontent.com/1444096955/bf907be9-fa44-4dec-b1a8-d4889add6435"
+healthScore: 94
+undervaluedScore: 67
+maintainers: ["samuelmbabhazi", "Memedunth", "j-w-i"]
+openGraphImageUrl: "https://repository-images.githubusercontent.com/1444096955/c88fa01f-d3ee-4b20-a1a7-cd047ef50a9c"
 fundingLinks: ["GITHUB:https://github.com/samuelmbabhazi"]
 discussionCount: 2
 promoted: true
 ---
 
 &nbsp;&nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;&nbsp;
 
   &nbsp;&nbsp;&nbsp;&nbsp;
   &nbsp;&nbsp;&nbsp;&nbsp;

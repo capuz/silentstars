@@ -19,8 +19,8 @@ recentReleases: 0
 createdAt: "2022-05-20T22:00:21Z"
 lastCommitAt: "2026-12-30T04:57:08Z"
 status: "thriving"
-tags: ["solo_builder"]
-healthScore: 90
+tags: ["solo_builder", "hidden_gem"]
+healthScore: 89
 undervaluedScore: 72
 maintainers: ["claude"]
 openGraphImageUrl: "https://opengraph.githubassets.com/fda4d2da41b012876ea62211e79acd25ae71db68eaae96eca3a0b4a637cd6fc1/algotables/algotables.github.io"

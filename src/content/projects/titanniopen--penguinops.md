@@ -24,6 +24,7 @@ undervaluedScore: 16
 maintainers: ["anderbytes"]
 openGraphImageUrl: "https://opengraph.githubassets.com/aa20663d0c35e4420291a6415ed2f6a729b600173888118f56c705d3ec56766a/TitanniOpen/PenguinOps"
 promoted: true
+postedAt: "2026-12-31T01:43:16.149Z"
 ---
 
 PenguinOps brings Linux server diagnostics, backups and access management into one Bash menu. Open it locally or over SSH, search for a task and review the command before running it. Individual scripts are available for automation.

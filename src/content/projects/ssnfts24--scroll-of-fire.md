@@ -17,10 +17,10 @@ watchers: 1
 contributors: 2
 recentReleases: 10
 createdAt: "2025-05-22T01:30:55Z"
-lastCommitAt: "2026-12-29T21:35:58Z"
+lastCommitAt: "2026-12-30T22:23:53Z"
 lastReleaseAt: "2026-12-08T22:31:58Z"
 status: "thriving"
-tags: ["funded", "release_machine"]
+tags: ["hidden_gem", "funded", "release_machine"]
 healthScore: 90
 undervaluedScore: 80
 maintainers: ["ssnfts24"]

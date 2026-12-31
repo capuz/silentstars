@@ -2,14 +2,14 @@
 repo: "MasihMoafi/Elpis"
 name: "Elpis"
 description: "An open-source coding agent workspace for Linux, built on OpenAI Codex. Choose context file by file, give each agent its own Git worktree, and trace a change from the workflow board to the chat that produced it. Desktop and terminal share one history."
-readmeQualityOk: false
+readmeQualityOk: true
 url: "https://github.com/MasihMoafi/Elpis"
 homepage: "https://elpis.masihmoafi.com/"
 language: "Rust"
 languages: ["Rust", "TypeScript"]
 languagePcts: [79, 20]
 topics: ["ai-agents", "mcp", "rag", "rust", "tui", "agentic-coding", "cli", "codex", "token-optimization", "coding-assistant"]
-stars: 55
+stars: 56
 forks: 3
 openIssues: 4
 closedIssues: 9
@@ -20,12 +20,29 @@ createdAt: "2025-08-04T09:50:32Z"
 lastCommitAt: "2026-12-29T18:53:16Z"
 lastReleaseAt: "2026-12-28T07:49:42Z"
 status: "thriving"
-tags: ["solo_builder", "needs_contributors", "release_machine"]
+tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine"]
 healthScore: 91
 undervaluedScore: 57
 maintainers: ["MasihMoafi", "github-actions[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/59e485e1c817d37fde85db72230200255e5a101f4a28e88b0575f66167a798a7/MasihMoafi/Elpis"
+openGraphImageUrl: "https://opengraph.githubassets.com/92fd8dfd0a5cbb2e30ad88daed2c97ae13e3b06261c94860e427b56fa820b3d0/MasihMoafi/Elpis"
 promoted: true
 ---
 
-An open-source coding agent workspace for Linux, built on OpenAI Codex. Choose context file by file, give each agent its own Git worktree, and trace a change from the workflow board to the chat that produced it. Desktop and terminal share one history.
+# Elpis
+
+**Run coding agents in parallel. Read their messages in [Map](#map).**
+
+[**Download for Linux**](https://github.com/MasihMoafi/Elpis/releases/tag/v0.5.5) · [**Quick start**](#quick-start)
+
+**Ada** · Did both examples pass?<br>
+**Lin** · The first passed. The second needs `sample.csv`.
+
+[Project overview](https://elpis.masihmoafi.com) · [Context Ledger](https://elpis.masihmoafi.com/#context) · [Core features](#core-features) · [Compare with Codex](#elpis-vs-codex)
+
+Elpis is an open-source fork of [OpenAI Codex](https://github.com/openai/codex). Its desktop and terminal share one Rust engine and a local chat history. Choose what goes into the next request, give each writer its own worktree and retry just the step that failed.
+
+## Demo
+
+**In the terminal**, follow a search from the first tool call to the final answer. Watch how much context remains after Elpis shortens a long result.
+
+**On the desktop**, the coordinator, Mother, turns a request into a team. Edit the plan, switch between the flat and isometric views, then watch each agent’s work go through review.

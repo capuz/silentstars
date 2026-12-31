@@ -7,7 +7,7 @@ url: "https://github.com/ComicalSoftwares/Antimatter"
 homepage: "https://comicalsoftwares.github.io/Antimatter/"
 language: "Python"
 languages: ["Python"]
-languagePcts: [85]
+languagePcts: [86]
 topics: ["editor", "ide", "lightweight", "lightweight-app", "optimized", "python", "code-edit", "code-editing", "code-editor", "code-editors"]
 stars: 15
 forks: 4
@@ -17,11 +17,11 @@ watchers: 3
 contributors: 4
 recentReleases: 8
 createdAt: "2026-03-29T20:26:23Z"
-lastCommitAt: "2026-12-28T11:24:22Z"
+lastCommitAt: "2026-12-30T22:58:56Z"
 lastReleaseAt: "2026-12-11T21:57:25Z"
 status: "thriving"
-tags: ["solo_builder", "release_machine"]
-healthScore: 98
+tags: ["solo_builder", "hidden_gem", "release_machine"]
+healthScore: 99
 undervaluedScore: 68
 maintainers: ["ComicalSoftwares", "Samiyyan", "ianilychh-b"]
 openGraphImageUrl: "https://opengraph.githubassets.com/29d4c8e9523fe31c7489052465a677abe7d51b9d0506c2c74f9785dcfe41be2e/ComicalSoftwares/Antimatter"

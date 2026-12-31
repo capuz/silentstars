@@ -6,26 +6,25 @@ readmeQualityOk: true
 url: "https://github.com/KaykCaputo/Whats3DS"
 language: "C"
 languages: ["C", "Go"]
-languagePcts: [60, 37]
+languagePcts: [58, 38]
 topics: ["3ds", "3ds-homebrew", "arm", "c", "devkitarm", "devkitpro", "embedded", "embedded-software", "embedded-systems", "golang"]
 stars: 39
 forks: 4
-openIssues: 3
-closedIssues: 15
+openIssues: 2
+closedIssues: 16
 watchers: 0
 contributors: 2
-recentReleases: 8
+recentReleases: 9
 createdAt: "2026-11-29T01:59:22Z"
-lastCommitAt: "2026-12-29T15:35:34Z"
-lastReleaseAt: "2026-12-23T14:46:53Z"
+lastCommitAt: "2026-12-30T20:28:06Z"
+lastReleaseAt: "2026-12-30T15:01:19Z"
 status: "newborn"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine"]
-healthScore: 96
+healthScore: 97
 undervaluedScore: 44
 maintainers: ["KaykCaputo", "Yoshitin"]
-openGraphImageUrl: "https://opengraph.githubassets.com/b851ab69872634be8ef9a4ea4b1750d82a2f844cc7ec1e676ebdbef29498d0bc/KaykCaputo/Whats3DS"
+openGraphImageUrl: "https://opengraph.githubassets.com/dbc289dc3b294c97198ac9549e761a17287c4c45691d9de34f9c4826caf1cd9a/KaykCaputo/Whats3DS"
 discussionCount: 1
-promoted: true
 postedAt: "2026-12-01T12:10:02.674Z"
 ---
 
@@ -37,22 +36,15 @@ Thanks to [devkitPro](https://github.com/devkitPro) and [Whatsmeow](https://gith
 
 > Contact names and profile photos have been blurred and pixelated for privacy.
 
+## What changed in 0.3.0
+
+- Press **Right** to reply to a message. Choose a larger font in Settings.
+- Press **Y** on a video to download and verify the MP4. Use the touch screen to seek, adjust the volume or save a copy. Demanding videos may play as a sequence of keyframes or as audio only.
+- Browse saved chats while Whats3DS reconnects. After you link the same account again, Whats3DS looks for up to 30 days of local history.
+- Choose when to request HOME Menu notifications and a green LED flash. Lid-closed delivery keeps the console awake. Delivery pauses when the system suspends Whats3DS.
+
 ## Install
 
 ### Universal-Updater
 
 Whats3DS is now available on [Universal-DB](https://db.universal-team.net/3ds/whats3ds), so you can install it directly from Universal-Updater.
-
-1. Open Universal-Updater on your 3DS.
-2. Search for `Whats3DS`.
-3. Pick the CIA or 3DSX version and install it.
-
-You can get future updates through Universal-Updater too.
-
-### FBI / 3DSL
-
-To install or update from the HOME Menu on a console with custom firmware and FBI, open **FBI → Remote Install → Scan QR Code** and scan the code below.
-
-This QR code always installs the latest stable release.
-
-[Download the latest CIA](https://github.com/KaykCaputo/Whats3DS/releases/latest/download/whats3ds.cia)

@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-05T11:02:23Z"
 lastReleaseAt: "2026-11-01T19:30:21Z"
 status: "quiet"
 tags: ["hidden_gem"]
-healthScore: 79
+healthScore: 78
 undervaluedScore: 83
 maintainers: ["Daio-io", "renovate[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/98fd4902cff72a31d348d6aa8bf938593109c6247ec874e50bba514a17dea601/Daio-io/wild"

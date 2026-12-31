@@ -20,7 +20,7 @@ createdAt: "2023-01-20T07:38:09Z"
 lastCommitAt: "2026-12-27T00:23:21Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "funded"]
-healthScore: 99
+healthScore: 98
 undervaluedScore: 77
 maintainers: ["upptime-bot", "teolemon"]
 openGraphImageUrl: "https://opengraph.githubassets.com/204db8f528e4102b8eb18954ac32f265b2f3048f88c84a1814dc35b3c585b076/openfoodfacts/openfoodfacts-upptime"

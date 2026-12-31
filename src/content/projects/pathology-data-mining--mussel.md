@@ -20,7 +20,7 @@ createdAt: "2024-02-08T14:53:11Z"
 lastCommitAt: "2026-11-02T20:13:08Z"
 lastReleaseAt: "2026-11-02T20:30:25Z"
 status: "quiet"
-tags: ["solo_builder"]
+tags: ["solo_builder", "hidden_gem"]
 healthScore: 72
 undervaluedScore: 75
 maintainers: ["raylim"]

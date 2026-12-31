@@ -20,7 +20,7 @@ lastCommitAt: "2026-12-29T22:04:12Z"
 lastReleaseAt: "2026-12-29T14:57:36Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 90
+healthScore: 89
 undervaluedScore: 44
 maintainers: ["Cirnouo", "github-actions[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/194626b2b896dd789180bdaea86a534121528b42a13fa2618f4da120ff2eede4/Cirnouo/skindex-avatar-drawer"

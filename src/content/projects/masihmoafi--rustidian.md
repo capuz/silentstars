@@ -7,25 +7,25 @@ url: "https://github.com/MasihMoafi/rustidian"
 homepage: "https://masihmoafi.com/projects/rustidian"
 language: "Rust"
 languages: ["Rust", "Python"]
-languagePcts: [70, 29]
+languagePcts: [70, 28]
 topics: ["egui", "markdown", "note-taking", "rust", "knowledge-base", "markdown-editor", "personal-knowledge-management", "desktop-app", "linux", "local-first"]
-stars: 72
+stars: 76
 forks: 10
-openIssues: 2
-closedIssues: 29
+openIssues: 1
+closedIssues: 32
 watchers: 1
 contributors: 6
 recentReleases: 10
 createdAt: "2026-10-20T22:15:36Z"
-lastCommitAt: "2026-12-29T10:37:12Z"
+lastCommitAt: "2026-12-31T11:09:18Z"
 lastReleaseAt: "2026-12-29T10:48:30Z"
 status: "thriving"
-tags: ["hidden_gem", "release_machine"]
-healthScore: 98
+tags: ["solo_builder", "hidden_gem", "release_machine"]
+healthScore: 99
 undervaluedScore: 42
-maintainers: ["MasihMoafi", "bborbe", "prabinpanta0"]
-openGraphImageUrl: "https://opengraph.githubassets.com/b682d2a8bce0fe2dda8f544a1746d6841b8f48b2bbe86225f9134f2a86dd66a2/MasihMoafi/rustidian"
-discussionCount: 3
+maintainers: ["MasihMoafi"]
+openGraphImageUrl: "https://opengraph.githubassets.com/bc6d793ddbd29d35fb7c1c9997b1355d793342f2498dbf5a49cdf93cc8d5dda0/MasihMoafi/rustidian"
+discussionCount: 4
 promoted: true
 ---
 

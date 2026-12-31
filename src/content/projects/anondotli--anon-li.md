@@ -9,7 +9,7 @@ language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [95]
 topics: ["aes-256", "agpl-3-0", "alias", "email", "email-alias", "encryption", "end-to-end-encryption", "file-sharing", "file-upload", "nextjs"]
-stars: 9
+stars: 10
 forks: 1
 openIssues: 0
 closedIssues: 0
@@ -21,9 +21,9 @@ lastCommitAt: "2026-12-30T00:08:00Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 78
-undervaluedScore: 69
+undervaluedScore: 68
 maintainers: ["anondotli"]
-openGraphImageUrl: "https://opengraph.githubassets.com/6e76f933dc206b97c1408b1e888f72f623b252e411ed042645434ef8f9d062de/anondotli/anon.li"
+openGraphImageUrl: "https://opengraph.githubassets.com/97b30f89a0b2ae080c1f263286d75f3e7bfbced445bebdc72dacd604ae1cdad7/anondotli/anon.li"
 postedAt: "2026-11-07T09:38:25.611Z"
 ---
 

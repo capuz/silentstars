@@ -11,14 +11,14 @@ languagePcts: [75]
 topics: ["home-automation", "iot", "iot-device", "iot-platform", "managed", "management", "management-system", "self-hosted", "self-service", "shelly"]
 stars: 8
 forks: 4
-openIssues: 13
-closedIssues: 404
+openIssues: 20
+closedIssues: 423
 watchers: 0
 contributors: 3
-recentReleases: 7
+recentReleases: 8
 createdAt: "2025-08-07T16:38:11Z"
-lastCommitAt: "2026-12-30T10:48:35Z"
-lastReleaseAt: "2026-12-30T01:55:51Z"
+lastCommitAt: "2026-12-31T11:27:41Z"
+lastReleaseAt: "2026-12-30T13:42:15Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 99
@@ -41,7 +41,7 @@ See [ARCHITECTURE.md](https://github.com/ginsys/shelly-manager/blob/HEAD/ARCHITE
 
 - **Dual-binary design**: API server (containerized) + provisioning agent (host-based)
 - **Multi-provider database**: SQLite, PostgreSQL, MySQL
-- **Plugin-based export/import**: SMA, JSON, YAML, GitOps, OPNsense, backup
+- **Plugin-based export**: JSON, YAML, OPNsense, backup
 - **Template engine**: Sprig v3 with security controls and inheritance
 
 ## Features

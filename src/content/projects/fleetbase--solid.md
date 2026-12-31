@@ -19,7 +19,7 @@ createdAt: "2023-12-05T02:10:55Z"
 lastCommitAt: "2026-12-23T05:11:44Z"
 lastReleaseAt: "2026-12-23T05:12:24Z"
 status: "thriving"
-tags: ["solo_builder", "release_machine", "fork_magnet"]
+tags: ["solo_builder", "hidden_gem", "release_machine", "fork_magnet"]
 healthScore: 70
 undervaluedScore: 73
 maintainers: ["roncodes"]

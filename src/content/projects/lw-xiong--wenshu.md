@@ -7,7 +7,7 @@ url: "https://github.com/lw-xiong/wenshu"
 language: "Kotlin"
 languages: ["Kotlin"]
 languagePcts: [96]
-stars: 3
+stars: 4
 forks: 0
 openIssues: 0
 closedIssues: 0
@@ -20,9 +20,9 @@ lastReleaseAt: "2026-11-18T16:04:51Z"
 status: "quiet"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 64
-undervaluedScore: 38
+undervaluedScore: 37
 maintainers: ["lw-xiong"]
-openGraphImageUrl: "https://opengraph.githubassets.com/8bb33f18e2d0dc689eb8a6f16df19a7b551a0344eb13a910e63d89689ce11b30/lw-xiong/wenshu"
+openGraphImageUrl: "https://opengraph.githubassets.com/527395953d55982123c41797d0b367e9a148aa4fa428d251e181e1e45faa1b86/lw-xiong/wenshu"
 promoted: true
 ---
 

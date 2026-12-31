@@ -15,14 +15,14 @@ openIssues: 3
 closedIssues: 18
 watchers: 2
 contributors: 8
-recentReleases: 4
+recentReleases: 3
 createdAt: "2024-12-19T12:16:33Z"
 lastCommitAt: "2026-11-04T22:13:51Z"
 lastReleaseAt: "2026-11-12T15:46:07Z"
 status: "quiet"
 tags: ["solo_builder", "hidden_gem", "fork_magnet"]
 healthScore: 69
-undervaluedScore: 59
+undervaluedScore: 58
 maintainers: ["crohr", "afreyermuth98", "garysassano"]
 openGraphImageUrl: "https://opengraph.githubassets.com/dbf1c7cf5e806f4509f1682478a7ad6bf848cab20bdc6ccc21ecc36e9599f19e/runs-on/action"
 postedAt: "2026-10-11T10:21:15.448Z"

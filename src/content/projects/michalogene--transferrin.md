@@ -18,9 +18,9 @@ recentReleases: 1
 createdAt: "2026-12-27T09:41:43Z"
 lastCommitAt: "2026-12-27T09:40:05Z"
 lastReleaseAt: "2026-12-27T09:41:54Z"
-status: "thriving"
-tags: []
-healthScore: 79
+status: "newborn"
+tags: ["hidden_gem"]
+healthScore: 78
 undervaluedScore: 14
 maintainers: ["Michalogene"]
 openGraphImageUrl: "https://opengraph.githubassets.com/b5546a6396acd65bcc2114daf92870125b3e52836244b5394d1cde29ca4799d1/Michalogene/transferrin"

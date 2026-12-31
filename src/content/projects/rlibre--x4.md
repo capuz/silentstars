@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-16T11:07:22Z"
 lastReleaseAt: "2026-12-14T15:26:23Z"
 status: "quiet"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 78
+healthScore: 77
 undervaluedScore: 79
 maintainers: ["eco-incare", "ecochard"]
 openGraphImageUrl: "https://opengraph.githubassets.com/59e81de59522e383996d33bb3654dbbfae754e4e406d8580bf099dfba87249c9/rlibre/x4"

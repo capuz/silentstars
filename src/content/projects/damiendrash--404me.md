@@ -19,9 +19,9 @@ recentReleases: 5
 createdAt: "2026-11-30T11:17:07Z"
 lastCommitAt: "2026-12-27T10:29:00Z"
 lastReleaseAt: "2026-12-27T09:52:35Z"
-status: "thriving"
-tags: ["needs_contributors", "funded", "release_machine"]
-healthScore: 90
+status: "newborn"
+tags: ["needs_contributors", "hidden_gem", "funded", "release_machine"]
+healthScore: 89
 undervaluedScore: 60
 maintainers: ["DamienDrash", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/f0c0fe137ef3665b2f2c0f69339a7958ef1e887a3a0497049b457030115dd2d6/DamienDrash/404me"

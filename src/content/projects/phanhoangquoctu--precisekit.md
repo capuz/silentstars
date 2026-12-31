@@ -1,15 +1,15 @@
 ---
 repo: "PhanHoangQuocTu/precisekit"
 name: "precisekit"
-description: "PreciseKit — Zero-dependency TypeScript utilities for exact math, money, safe data, dates, locale parsing and async workflows."
+description: "Zero-dependency TypeScript utilities for exact decimal math, money, time zones, CSV, JWT, security and async workflows. Tree-shakeable, for Node.js, Bun, Deno, browsers and edge runtimes."
 readmeQualityOk: true
 url: "https://github.com/PhanHoangQuocTu/precisekit"
 homepage: "https://phanhoangquoctu.github.io/precisekit/"
 language: "TypeScript"
 languages: ["TypeScript", "JavaScript"]
 languagePcts: [77, 23]
-topics: ["bigint", "bun", "timezone", "tree-shakeable", "typescript", "zero-dependency", "business-days", "circuit-breaker", "cloudflare-workers", "csv-injection"]
-stars: 18
+topics: ["bigint", "bun", "timezone", "typescript", "zero-dependency", "circuit-breaker", "cloudflare-workers", "decimal", "edge-runtime", "exact-arithmetic"]
+stars: 19
 forks: 1
 openIssues: 0
 closedIssues: 0
@@ -17,14 +17,14 @@ watchers: 0
 contributors: 2
 recentReleases: 10
 createdAt: "2025-08-29T04:07:59Z"
-lastCommitAt: "2026-12-30T07:45:43Z"
-lastReleaseAt: "2026-12-30T06:04:23Z"
+lastCommitAt: "2026-12-30T15:04:57Z"
+lastReleaseAt: "2026-12-30T15:13:27Z"
 status: "thriving"
 tags: ["hidden_gem", "release_machine"]
-healthScore: 87
-undervaluedScore: 70
+healthScore: 86
+undervaluedScore: 69
 maintainers: ["PhanHoangQuocTu", "dependabot[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/bd17f6c3c1f32e84101867673592e93eba7160ac64838e0400150cb79b53df01/PhanHoangQuocTu/precisekit"
+openGraphImageUrl: "https://opengraph.githubassets.com/e5c7faf3bb046227553dd07ef2a96ceabac4725011a421fe9b80234364452663/PhanHoangQuocTu/precisekit"
 discussionCount: 1
 postedAt: "2026-12-22T10:49:28.014Z"
 ---

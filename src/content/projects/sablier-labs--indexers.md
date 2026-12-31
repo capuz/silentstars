@@ -10,19 +10,19 @@ languages: ["TypeScript"]
 languagePcts: [97]
 topics: ["ethereum", "graphql", "blockchain", "money-streaming", "subgraph", "the-graph", "token-streaming", "decentralized-finance", "defi", "real-time-finance"]
 stars: 16
-forks: 7
+forks: 6
 openIssues: 9
 closedIssues: 185
 watchers: 1
 contributors: 11
 recentReleases: 4
 createdAt: "2022-12-24T11:40:44Z"
-lastCommitAt: "2026-12-30T03:56:03Z"
+lastCommitAt: "2026-12-31T04:02:48Z"
 lastReleaseAt: "2026-12-21T08:05:58Z"
 status: "thriving"
-tags: ["community_hub"]
+tags: ["hidden_gem", "community_hub"]
 healthScore: 99
-undervaluedScore: 82
+undervaluedScore: 81
 maintainers: ["github-actions[bot]", "PaulRBerg"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/581801142/00017717-05a6-4534-9660-06e5d3422c1b"
 discussionCount: 28

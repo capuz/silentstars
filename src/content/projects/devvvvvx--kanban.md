@@ -21,7 +21,7 @@ lastCommitAt: "2026-10-31T19:53:35Z"
 lastReleaseAt: "2026-10-31T19:54:17Z"
 status: "quiet"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 57
+healthScore: 56
 undervaluedScore: 34
 maintainers: ["devvvvvX"]
 openGraphImageUrl: "https://opengraph.githubassets.com/9b1b21faf0e25ae8b529ac100023d00b0eea094fe83b66cc64082a19f8ed211f/devvvvvX/kanban"

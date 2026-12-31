@@ -19,7 +19,7 @@ createdAt: "2025-05-05T17:13:44Z"
 lastCommitAt: "2026-12-28T13:09:57Z"
 lastReleaseAt: "2026-12-28T13:10:44Z"
 status: "thriving"
-tags: ["release_machine", "fork_magnet"]
+tags: ["hidden_gem", "release_machine", "fork_magnet"]
 healthScore: 98
 undervaluedScore: 97
 maintainers: ["m00nyONE", "notagarami", "D3afsquad"]

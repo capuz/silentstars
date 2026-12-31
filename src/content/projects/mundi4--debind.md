@@ -14,15 +14,15 @@ forks: 3
 openIssues: 0
 closedIssues: 9
 watchers: 0
-contributors: 4
-recentReleases: 1
+contributors: 5
+recentReleases: 2
 createdAt: "2024-02-03T15:23:41Z"
-lastCommitAt: "2026-10-12T10:40:44Z"
-lastReleaseAt: "2026-10-11T03:34:36Z"
-status: "at_risk"
+lastCommitAt: "2026-12-31T05:45:54Z"
+lastReleaseAt: "2026-12-31T05:48:57Z"
+status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 63
-undervaluedScore: 91
+healthScore: 100
+undervaluedScore: 94
 maintainers: ["mundi4"]
 openGraphImageUrl: "https://opengraph.githubassets.com/c3fbb4b9dfd0b0d57c36fbd211ecee84f42b9f7b797a4ea7f105e3c0e504d63f/mundi4/debind"
 postedAt: "2026-10-08T10:57:51.451Z"

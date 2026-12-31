@@ -20,7 +20,7 @@ lastCommitAt: "2026-12-29T20:42:03Z"
 lastReleaseAt: "2026-12-29T20:19:51Z"
 status: "thriving"
 tags: ["hidden_gem", "release_machine", "under_pressure", "fork_magnet"]
-healthScore: 96
+healthScore: 95
 undervaluedScore: 93
 maintainers: ["github-actions[bot]", "smanders"]
 openGraphImageUrl: "https://opengraph.githubassets.com/019f1b07c83bfae90c737009691a62ff48c40bf757d69edeaa20077229dcc4cd/externpro/externpro"

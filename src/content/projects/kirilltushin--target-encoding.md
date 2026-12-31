@@ -20,8 +20,8 @@ createdAt: "2019-04-01T14:28:57Z"
 lastCommitAt: "2026-12-30T04:45:41Z"
 lastReleaseAt: "2026-12-22T07:00:54Z"
 status: "thriving"
-tags: ["solo_builder", "legacy_hero"]
-healthScore: 79
+tags: ["solo_builder", "hidden_gem", "legacy_hero"]
+healthScore: 78
 undervaluedScore: 58
 maintainers: ["KirillTushin"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/178881203/345af278-2bac-4938-b357-3a7552a86df6"

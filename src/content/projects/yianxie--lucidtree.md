@@ -17,7 +17,7 @@ watchers: 1
 contributors: 5
 recentReleases: 0
 createdAt: "2025-12-15T11:04:12Z"
-lastCommitAt: "2026-12-30T04:20:24Z"
+lastCommitAt: "2026-12-30T13:42:18Z"
 lastReleaseAt: "2026-04-18T06:14:11Z"
 status: "thriving"
 tags: ["hidden_gem"]
@@ -37,7 +37,7 @@ There is no hosted version: LucidTree runs on your own machine. To use it throug
 
 ```bash
 git clone https://github.com/YianXie/LucidTree && cd LucidTree
-make setup       # install dependencies (uv), download the v1/v2/v3 checkpoints
+make setup       # install dependencies (uv), download the v1/v2/v3/v3-9x9 checkpoints
 make runserver   # API at http://localhost:9000/api/
 ```
 

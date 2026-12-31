@@ -7,7 +7,7 @@ url: "https://github.com/thinksmart-systems/alan"
 homepage: "https://alanworks.app"
 language: "Rust"
 languages: ["Rust"]
-languagePcts: [95]
+languagePcts: [93]
 topics: ["ai-agent", "personal-computing", "plan9", "rust", "terminal", "unix"]
 stars: 16
 forks: 0
@@ -17,13 +17,13 @@ watchers: 0
 contributors: 3
 recentReleases: 10
 createdAt: "2025-10-23T11:28:28Z"
-lastCommitAt: "2026-12-30T10:37:29Z"
+lastCommitAt: "2026-12-31T10:54:03Z"
 lastReleaseAt: "2026-11-23T10:22:48Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 100
 undervaluedScore: 78
-maintainers: ["realmorrisliu", "dependabot[bot]"]
+maintainers: ["realmorrisliu"]
 openGraphImageUrl: "https://opengraph.githubassets.com/366c3319cba3bc358e7e8d5e319cb48f3c85ec5cf33b87786adfbb3b0b21f8df/thinksmart-systems/alan"
 postedAt: "2026-12-23T10:57:23.847Z"
 ---

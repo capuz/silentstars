@@ -20,7 +20,7 @@ createdAt: "2026-12-12T16:48:11Z"
 lastCommitAt: "2026-12-29T15:04:28Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 75
+healthScore: 74
 undervaluedScore: 20
 maintainers: ["lw-xiong"]
 openGraphImageUrl: "https://opengraph.githubassets.com/a735f383d48dec59a604615d00685dd937e093ab228f1c780e31bda15a5abd75/lw-xiong/ashvale-smp"

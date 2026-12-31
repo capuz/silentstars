@@ -11,16 +11,16 @@ languagePcts: [58]
 topics: ["cortex-m", "cyclonedds", "dds", "embedded", "esp32", "freertos", "micro-ros", "microcontroller", "middleware", "no-std"]
 stars: 22
 forks: 3
-openIssues: 646
-closedIssues: 788
+openIssues: 651
+closedIssues: 792
 watchers: 1
 contributors: 3
 recentReleases: 10
 createdAt: "2026-01-17T09:32:50Z"
-lastCommitAt: "2026-12-30T09:09:40Z"
-lastReleaseAt: "2026-12-30T05:35:34Z"
+lastCommitAt: "2026-12-31T10:21:40Z"
+lastReleaseAt: "2026-12-30T18:08:04Z"
 status: "thriving"
-tags: ["solo_builder", "release_machine"]
+tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 91
 undervaluedScore: 64
 maintainers: ["jerry73204"]

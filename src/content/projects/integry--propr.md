@@ -11,13 +11,13 @@ languagePcts: [91]
 topics: ["ai-agents", "antigravity", "claude", "code-review", "codex", "coding-agent", "devtools", "github-automation", "github-bot", "mistral"]
 stars: 64
 forks: 23
-openIssues: 22
-closedIssues: 1902
+openIssues: 26
+closedIssues: 1906
 watchers: 1
 contributors: 14
 recentReleases: 10
 createdAt: "2025-05-23T13:09:47Z"
-lastCommitAt: "2026-12-29T22:41:10Z"
+lastCommitAt: "2026-12-31T09:16:58Z"
 lastReleaseAt: "2026-12-02T18:23:20Z"
 status: "thriving"
 tags: ["hidden_gem", "release_machine"]

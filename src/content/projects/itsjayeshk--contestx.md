@@ -20,7 +20,7 @@ createdAt: "2026-10-25T10:53:03Z"
 lastCommitAt: "2026-12-28T17:36:11Z"
 status: "thriving"
 tags: ["needs_contributors", "hidden_gem", "fork_magnet"]
-healthScore: 76
+healthScore: 74
 undervaluedScore: 72
 maintainers: ["itsjayeshk", "kushagraks-io", "sapeya-dev"]
 openGraphImageUrl: "https://opengraph.githubassets.com/b65704a6ae2db68d43818f1347bfceffb3e9d0f7db10bccaf315d6594d061484/itsjayeshk/ContestX"

@@ -15,10 +15,10 @@ watchers: 1
 contributors: 6
 recentReleases: 6
 createdAt: "2024-08-31T20:29:49Z"
-lastCommitAt: "2026-12-30T08:14:06Z"
+lastCommitAt: "2026-12-31T08:11:23Z"
 lastReleaseAt: "2026-12-28T10:36:54Z"
 status: "thriving"
-tags: ["release_machine"]
+tags: ["hidden_gem", "release_machine"]
 healthScore: 98
 undervaluedScore: 86
 maintainers: ["aussedatlo-bot", "aussedatlo", "renovate-bot"]

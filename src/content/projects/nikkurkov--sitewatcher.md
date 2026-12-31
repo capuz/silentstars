@@ -17,12 +17,12 @@ watchers: 1
 contributors: 5
 recentReleases: 0
 createdAt: "2025-08-26T06:47:08Z"
-lastCommitAt: "2026-12-07T23:22:34Z"
-status: "quiet"
+lastCommitAt: "2026-12-31T05:44:03Z"
+status: "thriving"
 tags: ["solo_builder", "hidden_gem", "fork_magnet"]
-healthScore: 80
+healthScore: 88
 undervaluedScore: 83
-maintainers: ["NikKurkov", "0xJoba", "rpuls"]
+maintainers: ["NikKurkov", "rpuls", "0xJoba"]
 openGraphImageUrl: "https://opengraph.githubassets.com/50da4af3ed02fee4246bc70ceddf0798e90a0e3cc7c3caba9dad140d55234bcc/NikKurkov/sitewatcher"
 postedAt: "2026-11-26T23:45:57.074Z"
 ---

@@ -6,23 +6,23 @@ readmeQualityOk: true
 url: "https://github.com/chipfighter/context-attachment-manager"
 language: "TypeScript"
 languages: ["TypeScript"]
-languagePcts: [95]
+languagePcts: [91]
 topics: ["codex", "codex-plugin", "context-management", "mcp", "claude-code", "claude-code-plugin", "ai-agents", "multimodal", "codex-cli", "context-engineering"]
 stars: 1045
-forks: 97
-openIssues: 2
-closedIssues: 22
+forks: 98
+openIssues: 1
+closedIssues: 23
 watchers: 1
 contributors: 11
 recentReleases: 10
 createdAt: "2026-09-24T05:00:09Z"
-lastCommitAt: "2026-12-29T13:51:22Z"
-lastReleaseAt: "2026-12-29T14:31:20Z"
+lastCommitAt: "2026-12-31T08:01:43Z"
+lastReleaseAt: "2026-12-30T14:44:11Z"
 status: "thriving"
 tags: ["solo_builder", "release_machine"]
-healthScore: 96
+healthScore: 98
 undervaluedScore: 25
-maintainers: ["chipfighter", "Mqhong", "PeachSu-34"]
+maintainers: ["chipfighter", "Mqhong", "mdabydeen"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1384702527/6eb1460c-2d64-4c28-a917-848d562824d6"
 discussionCount: 2
 postedAt: "2026-10-24T08:14:50.030Z"

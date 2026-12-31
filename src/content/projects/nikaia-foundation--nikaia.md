@@ -10,13 +10,13 @@ languages: ["Rust"]
 languagePcts: [88]
 stars: 5
 forks: 1
-openIssues: 1697
-closedIssues: 4391
+openIssues: 1714
+closedIssues: 4399
 watchers: 0
 contributors: 3
 recentReleases: 0
 createdAt: "2026-01-09T19:07:09Z"
-lastCommitAt: "2026-12-30T02:20:37Z"
+lastCommitAt: "2026-12-31T01:54:51Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 94

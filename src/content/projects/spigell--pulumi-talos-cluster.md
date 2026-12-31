@@ -19,7 +19,7 @@ lastCommitAt: "2026-12-24T15:16:36Z"
 lastReleaseAt: "2026-10-17T13:04:25Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 92
+healthScore: 91
 undervaluedScore: 76
 maintainers: ["spigell-renovate[bot]", "ik-gemini-bot", "spigell-codex-bot2"]
 openGraphImageUrl: "https://opengraph.githubassets.com/83428fc6f3c7d3dda8c501ff3a19100d73a84db6af619074e5b72c4f75f68234/spigell/pulumi-talos-cluster"

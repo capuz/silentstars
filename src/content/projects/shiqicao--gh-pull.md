@@ -20,7 +20,7 @@ lastCommitAt: "2026-12-23T20:18:57Z"
 lastReleaseAt: "2026-12-23T21:59:32Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 96
+healthScore: 95
 undervaluedScore: 62
 maintainers: ["shiqicao"]
 openGraphImageUrl: "https://opengraph.githubassets.com/e0100fbdd31b346d542655f91d2fe0d0ef6cc1b2d82136bdfa5b594d0c6bed34/shiqicao/gh-pull"

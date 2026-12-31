@@ -9,22 +9,22 @@ language: "Go"
 languages: ["Go"]
 languagePcts: [85]
 topics: ["9router", "api-gateway", "claude", "llm", "openai", "proxy", "sqlite", "sse", "deepseek", "gpt"]
-stars: 358
-forks: 184
-openIssues: 12
-closedIssues: 1123
+stars: 359
+forks: 188
+openIssues: 7
+closedIssues: 1130
 watchers: 1
-contributors: 57
+contributors: 58
 recentReleases: 10
 createdAt: "2026-07-18T08:30:15Z"
-lastCommitAt: "2026-12-30T04:32:29Z"
-lastReleaseAt: "2026-12-29T16:22:57Z"
+lastCommitAt: "2026-12-31T10:32:34Z"
+lastReleaseAt: "2026-12-31T07:27:06Z"
 status: "thriving"
 tags: ["needs_contributors", "release_machine", "fork_magnet"]
-healthScore: 99
+healthScore: 100
 undervaluedScore: 35
-maintainers: ["lw-xiong", "luqman-v1", "yxxrn"]
-openGraphImageUrl: "https://opengraph.githubassets.com/fe4b59d0a8badc636e41b1ce6036cb62aa7c83691ed281851dea0be9a01bab81/luqman-v1/9router-go"
+maintainers: ["lw-xiong", "luqman-v1", "dependabot[bot]"]
+openGraphImageUrl: "https://opengraph.githubassets.com/352e3c15c33695bdc59d4d82a5c232558cabd0f96914ac77eac32cf5b8d7f178/luqman-v1/9router-go"
 promoted: true
 ---
 

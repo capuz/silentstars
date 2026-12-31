@@ -7,7 +7,7 @@ url: "https://github.com/parttimenerd/hprof-analyzer"
 homepage: "https://parttimenerd.github.io/hprof-analyzer/"
 language: "Rust"
 languages: ["Rust"]
-languagePcts: [79]
+languagePcts: [81]
 topics: ["heap-dump-analysis", "java"]
 stars: 12
 forks: 2
@@ -15,13 +15,13 @@ openIssues: 0
 closedIssues: 1
 watchers: 0
 contributors: 4
-recentReleases: 6
+recentReleases: 7
 createdAt: "2026-07-14T09:55:32Z"
-lastCommitAt: "2026-12-24T11:47:12Z"
-lastReleaseAt: "2026-12-24T12:18:28Z"
+lastCommitAt: "2026-12-30T23:44:40Z"
+lastReleaseAt: "2026-12-31T01:11:37Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 97
+healthScore: 99
 undervaluedScore: 62
 maintainers: ["parttimenerd"]
 openGraphImageUrl: "https://opengraph.githubassets.com/e696ed5bc0daa449256ed8fc1b20c8e9430217167b265be3a38167fdff35ef7b/parttimenerd/hprof-analyzer"

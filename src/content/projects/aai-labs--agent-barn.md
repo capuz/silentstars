@@ -21,12 +21,11 @@ lastCommitAt: "2026-12-29T05:30:12Z"
 lastReleaseAt: "2026-12-27T19:44:04Z"
 status: "thriving"
 tags: ["solo_builder", "release_machine"]
-healthScore: 85
+healthScore: 84
 undervaluedScore: 35
 maintainers: ["kalibetre", "dominykas-aai-labs", "aai-labs-junior"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1229946638/86f3e469-7d92-4805-ae95-b4a638387c64"
 discussionCount: 0
-promoted: true
 postedAt: "2026-12-01T09:18:10.933Z"
 ---
 

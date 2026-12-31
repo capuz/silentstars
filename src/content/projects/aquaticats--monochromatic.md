@@ -10,19 +10,19 @@ languagePcts: [36, 30, 25]
 topics: ["ai-agents", "claude-code", "developer-tools", "linter", "mcp", "mise", "monorepo", "oxlint", "pnpm", "wayland"]
 stars: 8
 forks: 6
-openIssues: 678
-closedIssues: 6645
+openIssues: 665
+closedIssues: 6667
 watchers: 1
 contributors: 5
 recentReleases: 10
 createdAt: "2023-10-26T09:53:10Z"
-lastCommitAt: "2026-12-30T11:04:16Z"
-lastReleaseAt: "2026-12-30T09:22:06Z"
+lastCommitAt: "2026-12-31T11:26:42Z"
+lastReleaseAt: "2026-12-31T08:20:01Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine", "fork_magnet"]
-healthScore: 97
+healthScore: 98
 undervaluedScore: 92
-maintainers: ["Aquaticat", "github-actions[bot]"]
+maintainers: ["Aquaticat", "claude"]
 openGraphImageUrl: "https://opengraph.githubassets.com/d3177089a21305806e50022ce4b6d101b7965af28c4323585b08b3eb72df8c58/Aquaticats/Monochromatic"
 discussionCount: 0
 postedAt: "2026-11-05T11:34:14.162Z"
@@ -30,29 +30,25 @@ postedAt: "2026-11-05T11:34:14.162Z"
 
 # Monochromatic
 
-A TypeScript and Rust monorepo (148 workspace packages plus 18 standalone Rust crates) for developer tooling,
-coding-agent infrastructure,
-custom linters,
-desktop applications,
-web applications,
-and infrastructure automation.
+Apps,
+command-line tools,
+linters and coding-agent plugins,
+kept in one repository and written mostly in Rust and TypeScript.
 
-## Highlights
+[Apps](#apps) · [Command-line tools](#command-line-tools)
+· [Libraries, linters and agent plugins](#libraries-linters-and-agent-plugins) · [Set up a checkout](#initial-setup)
+· [All releases](https://github.com/Aquaticats/Monochromatic/releases)
 
-### Minimal MCP server
+## Apps
 
-[`mcp-stdio`](https://github.com/Aquaticats/Monochromatic/blob/HEAD/package/mcp/stdio/) implements Model Context Protocol revision 2026-07-28 over stdio,
-with three runtime dependencies:
-one workspace module,
-`valibot`,
-and `@valibot/to-json-schema`.
-The official `@modelcontextprotocol/sdk` pulled 5.8 MB and 17 dependencies at audit time (Express,
-Hono,
-jose,
-OAuth,
-rate limiting,
-SSE);
-this package implements only JSON-RPC 2.0,
-`server/discover`,
-`tools/list`,
-and `tools/call`.
+### Music Player
+
+Open your music folder and start listening.
+[Music Player](https://github.com/Aquaticats/Monochromatic/blob/HEAD/package/music-player/) uses your folder names and filenames as the library,
+so it needs no tags,
+server or import step.
+It runs on Windows,
+macOS,
+Linux and Android.
+
+[Install it](https://github.com/Aquaticats/Monochromatic/blob/HEAD/package/music-player/README.md#install) · [See more screenshots](https://github.com/Aquaticats/Monochromatic/blob/HEAD/package/music-player/README.md#gallery)

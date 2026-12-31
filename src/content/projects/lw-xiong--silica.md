@@ -9,7 +9,7 @@ language: "Rust"
 languages: ["Rust"]
 languagePcts: [86]
 topics: ["canvas", "desktop-app", "flashcards", "gpui", "knowledge-base", "knowledge-management", "linux", "local-first", "macos", "markdown"]
-stars: 35
+stars: 36
 forks: 2
 openIssues: 0
 closedIssues: 14
@@ -19,9 +19,9 @@ recentReleases: 7
 createdAt: "2026-10-31T11:55:02Z"
 lastCommitAt: "2026-12-29T15:04:54Z"
 lastReleaseAt: "2026-12-29T05:39:37Z"
-status: "newborn"
+status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 99
+healthScore: 98
 undervaluedScore: 49
 maintainers: ["lw-xiong", "krishnadi-pangawira", "codspeed[bot]"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1440810080/246db880-c7df-4df8-bb58-16cdc5a46773"

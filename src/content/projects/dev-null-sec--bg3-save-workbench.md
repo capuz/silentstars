@@ -9,9 +9,9 @@ url: "https://github.com/dev-null-sec/bg3-save-workbench"
 homepage: "https://dev-null-sec.github.io/bg3-save-workbench/"
 language: "JavaScript"
 languages: ["JavaScript", "HTML"]
-languagePcts: [53, 29]
+languagePcts: [53, 30]
 topics: ["baldurs-gate-3", "bg3", "game-companion", "honour-mode", "larian", "save-analyzer", "save-inspector", "vue3"]
-stars: 60
+stars: 61
 forks: 3
 openIssues: 1
 closedIssues: 15
@@ -19,14 +19,14 @@ watchers: 0
 contributors: 3
 recentReleases: 10
 createdAt: "2026-11-27T09:53:00Z"
-lastCommitAt: "2026-12-30T06:44:01Z"
-lastReleaseAt: "2026-12-30T06:44:41Z"
+lastCommitAt: "2026-12-31T01:59:57Z"
+lastReleaseAt: "2026-12-31T02:00:35Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 98
 undervaluedScore: 43
 maintainers: ["dev-null-sec", "luo-5", "attack-delete"]
-openGraphImageUrl: "https://opengraph.githubassets.com/d72b2657bc6486d1151d3b84e67d7167f6fb5d8330419779520b81a1c2710596/dev-null-sec/bg3-save-workbench"
+openGraphImageUrl: "https://opengraph.githubassets.com/cdbda66faa0b719d007b8c75150e7006ca4e25d4df60b48923473d874cf5c251/dev-null-sec/bg3-save-workbench"
 promoted: true
 postedAt: "2026-12-05T19:49:39.033Z"
 ---

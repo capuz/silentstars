@@ -14,14 +14,14 @@ openIssues: 0
 closedIssues: 1
 watchers: 2
 contributors: 3
-recentReleases: 7
+recentReleases: 8
 createdAt: "2025-08-28T20:32:37Z"
-lastCommitAt: "2026-12-21T09:31:17Z"
-lastReleaseAt: "2026-12-14T08:40:57Z"
+lastCommitAt: "2026-12-30T18:35:57Z"
+lastReleaseAt: "2026-12-30T18:36:14Z"
 status: "thriving"
-tags: ["solo_builder", "release_machine"]
-healthScore: 95
-undervaluedScore: 87
+tags: ["release_machine"]
+healthScore: 98
+undervaluedScore: 88
 maintainers: ["dependabot[bot]", "matzegebbe"]
 openGraphImageUrl: "https://opengraph.githubassets.com/d0e64a611cc07ee33b273cd31e38580a27937bd8687805df0b9efaa503928d5c/matzegebbe/k8s-copycat"
 postedAt: "2026-09-08T08:21:00.449Z"

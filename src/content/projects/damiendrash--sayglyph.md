@@ -19,8 +19,8 @@ recentReleases: 7
 createdAt: "2026-12-02T14:06:16Z"
 lastCommitAt: "2026-12-29T13:56:49Z"
 lastReleaseAt: "2026-12-28T20:47:28Z"
-status: "thriving"
-tags: ["solo_builder", "release_machine"]
+status: "newborn"
+tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 85
 undervaluedScore: 53
 maintainers: ["DamienDrash"]

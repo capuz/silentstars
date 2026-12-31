@@ -14,14 +14,14 @@ openIssues: 0
 closedIssues: 3
 watchers: 1
 contributors: 1
-recentReleases: 4
+recentReleases: 1
 createdAt: "2024-12-20T12:30:03Z"
 lastCommitAt: "2026-10-19T08:12:06Z"
 lastReleaseAt: "2026-10-02T16:59:45Z"
 status: "at_risk"
 tags: ["hidden_gem"]
 healthScore: 69
-undervaluedScore: 84
+undervaluedScore: 78
 maintainers: ["MARCO-K", "google-labs-jules[bot]", "Copilot"]
 openGraphImageUrl: "https://opengraph.githubassets.com/c158cad9c29d23fb2f33f089e9277a307784d0ddf55ac04bb78e89494a4cbc8c/MARCO-K/GraphTools"
 postedAt: "2026-10-02T10:06:49.533Z"

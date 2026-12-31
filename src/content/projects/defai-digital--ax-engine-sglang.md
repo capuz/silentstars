@@ -20,7 +20,7 @@ lastCommitAt: "2026-12-28T07:16:15Z"
 lastReleaseAt: "2026-12-28T07:22:13Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 99
+healthScore: 98
 undervaluedScore: 72
 maintainers: ["automatosx"]
 openGraphImageUrl: "https://opengraph.githubassets.com/23c77d7a9e0c7560ff3d70198843927f5f9010bfb663d4bed7f1c0d1e4b595ad/defai-digital/ax-engine-sglang"

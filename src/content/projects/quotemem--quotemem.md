@@ -10,15 +10,15 @@ languages: ["Python", "JavaScript"]
 languagePcts: [63, 36]
 topics: ["agent-memory", "ai-agents", "auditability", "deepseek-harness", "dsh-plugin", "forgetting", "llm", "llm-memory", "long-term-memory", "provenance"]
 stars: 90
-forks: 9
+forks: 8
 openIssues: 1
 closedIssues: 9
 watchers: 1
 contributors: 2
 recentReleases: 10
 createdAt: "2026-11-19T14:36:51Z"
-lastCommitAt: "2026-12-30T03:54:00Z"
-lastReleaseAt: "2026-12-29T16:41:31Z"
+lastCommitAt: "2026-12-31T02:46:14Z"
+lastReleaseAt: "2026-12-31T04:13:58Z"
 status: "newborn"
 tags: ["hidden_gem", "release_machine"]
 healthScore: 97
@@ -26,6 +26,7 @@ undervaluedScore: 40
 maintainers: ["edsml-jz2321", "Codercxz"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1464264141/a5d51087-3a65-4f75-8cc3-a82532b89430"
 promoted: true
+postedAt: "2026-12-31T01:43:25.860Z"
 ---
 
 ## Did I really say that?
@@ -33,7 +34,7 @@ promoted: true
 With QuoteMem, Claude Code, Codex and Cursor share one memory on your
 computer. Each new entry quotes the words it came from.
 
-[Quick start](#quick-start) · [Desktop app](#desktop-app) · [Website](https://quotemem.github.io/QuoteMem/) · [简体中文](https://quotemem.github.io/QuoteMem/zh/)
+[Quick start](#quick-start) · [Desktop app](#desktop-app) · [Website](https://quotemem.github.io/QuoteMem/) · [中](https://quotemem.github.io/QuoteMem/zh/ "简体中文")
 
 Open the Harbor launch and read the original message. Then ask how long the
 project took. The assistant cites the September 14 kickoff and the November 28

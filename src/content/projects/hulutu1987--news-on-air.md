@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-28T14:02:47Z"
 lastReleaseAt: "2026-12-28T14:04:19Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 79
+healthScore: 78
 undervaluedScore: 42
 maintainers: ["hulutu1987"]
 openGraphImageUrl: "https://opengraph.githubassets.com/ed1df40286dd5ed098d768e8987a4349d2383ee46c2929e2c5a90fff92e01516/hulutu1987/News-on-Air"

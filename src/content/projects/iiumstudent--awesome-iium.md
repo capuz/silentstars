@@ -17,9 +17,9 @@ watchers: 0
 contributors: 3
 recentReleases: 0
 createdAt: "2022-12-18T09:37:43Z"
-lastCommitAt: "2026-12-28T03:12:20Z"
+lastCommitAt: "2026-12-30T17:22:49Z"
 status: "thriving"
-tags: []
+tags: ["hidden_gem"]
 healthScore: 92
 undervaluedScore: 76
 maintainers: ["github-actions[bot]", "claude", "2217441"]

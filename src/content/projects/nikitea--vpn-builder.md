@@ -19,8 +19,8 @@ watchers: 0
 contributors: 1
 recentReleases: 10
 createdAt: "2026-12-14T21:11:52Z"
-lastCommitAt: "2026-12-30T09:12:16Z"
-lastReleaseAt: "2026-12-29T19:46:55Z"
+lastCommitAt: "2026-12-31T09:05:47Z"
+lastReleaseAt: "2026-12-31T08:52:25Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 70
@@ -34,12 +34,12 @@ postedAt: "2026-12-22T12:58:32.676Z"
 
 # VPN Builder
 
-**Create your own VPN in 4 simple steps with a free, open-source app.** No programming, no VPS rental, and no paid subscription to a commercial VPN. Follow the instructions on Windows, macOS, or Linux, then connect a compatible client on your phone by QR code.
+**Create your own VPN in 4 simple steps with a free, open-source app.** No programming, VPS rental, or paid subscription to a commercial VPN. Follow the instructions on Windows, macOS, or Linux, then connect a compatible client on your phone by QR code.
 
 **Before setup:** you need your own Cloudflare and Gcore accounts.
-[Download release 1.4.7](https://github.com/NikiTea/vpn-builder/releases/tag/v1.4.7) · [Official site](https://nikitea.github.io/vpn-builder/) · [Verify SHA-256](https://nikitea.github.io/vpn-builder/verify/) · [English](https://github.com/NikiTea/vpn-builder/blob/HEAD/README.en.md)
+[Download release 1.5.2](https://github.com/NikiTea/vpn-builder/releases/tag/v1.5.2) · [Official site](https://nikitea.github.io/vpn-builder/) · [Verify SHA-256](https://nikitea.github.io/vpn-builder/verify/) · [English](https://github.com/NikiTea/vpn-builder/blob/HEAD/README.en.md)
 
-VPN Builder (MIT) uses sing-box. The wizard helps you set up your own Cloudflare Pages (BPB) and Gcore CDN. By default, the system proxy covers applications that use it. The optional TUN mode requires privileges and depends on routes, exclusions, and OS support. The app does not provide a ready-made VPN service or free unlimited traffic.
+VPN Builder (MIT) uses sing-box. The wizard helps you set up your own Cloudflare Pages (BPB) and Gcore CDN. By default, the system proxy covers apps that use it. The optional TUN mode requires privileges and depends on routes, exclusions, and OS support. The app does not provide a ready-made VPN service or free unlimited traffic.
 
 ---
 

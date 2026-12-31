@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-28T15:37:43Z"
 lastReleaseAt: "2026-12-19T21:40:25Z"
 status: "newborn"
 tags: ["needs_contributors", "hidden_gem", "release_machine", "fork_magnet"]
-healthScore: 93
+healthScore: 92
 undervaluedScore: 78
 maintainers: ["ajaycodesitbetter", "sTUNTOW", "Anushri488"]
 openGraphImageUrl: "https://opengraph.githubassets.com/4a69525989c2830cabc0765cfd682f1f2b6699395d95d97b8fef3b0b3893f869/sTUNTOW/openhalal"

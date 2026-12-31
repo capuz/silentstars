@@ -10,18 +10,18 @@ languages: ["MDX"]
 languagePcts: [100]
 stars: 6
 forks: 20
-openIssues: 178
-closedIssues: 541
+openIssues: 176
+closedIssues: 543
 watchers: 7
 contributors: 58
 recentReleases: 0
 createdAt: "2024-10-21T02:01:43Z"
-lastCommitAt: "2026-12-30T10:23:49Z"
+lastCommitAt: "2026-12-31T03:43:23Z"
 status: "thriving"
 tags: ["needs_contributors", "fork_magnet"]
 healthScore: 92
-undervaluedScore: 84
-maintainers: ["rw-jarvis-bot[bot]", "wjf3121", "xuhui-lu"]
+undervaluedScore: 85
+maintainers: ["rw-jarvis-bot[bot]", "xuhui-lu", "wjf3121"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/875864923/75401980-9a68-47bb-b0d8-4c7874e52b4c"
 postedAt: "2026-10-21T08:55:48.443Z"
 ---

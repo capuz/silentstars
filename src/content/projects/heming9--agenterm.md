@@ -20,7 +20,7 @@ lastCommitAt: "2026-12-29T16:51:10Z"
 lastReleaseAt: "2026-12-29T16:55:38Z"
 status: "thriving"
 tags: ["solo_builder", "release_machine"]
-healthScore: 98
+healthScore: 97
 undervaluedScore: 36
 maintainers: ["Heming9"]
 openGraphImageUrl: "https://opengraph.githubassets.com/4a59bf7d1305d1146476b80aa1f13961233c19e5cc3132d3c7cfe2abfb0b1a59/Heming9/agenterm"

@@ -16,10 +16,10 @@ watchers: 4
 contributors: 39
 recentReleases: 0
 createdAt: "2017-02-10T16:11:36Z"
-lastCommitAt: "2026-12-20T12:35:45Z"
+lastCommitAt: "2026-12-30T11:16:43Z"
 status: "thriving"
 tags: ["hidden_gem", "legacy_hero", "fork_magnet"]
-healthScore: 95
+healthScore: 98
 undervaluedScore: 76
 maintainers: ["yunohost-bot", "Thovi98", "ericgaspar"]
 openGraphImageUrl: "https://opengraph.githubassets.com/9e35d644c9fdfa38e9604b0d91ddc374777017bb63619c73fa775fb45f479303/YunoHost-Apps/wekan_ynh"

@@ -7,23 +7,24 @@ url: "https://github.com/jcmerg/urfd-ng"
 language: "C++"
 languages: ["C++"]
 languagePcts: [69]
-stars: 6
+stars: 7
 forks: 6
 openIssues: 0
 closedIssues: 5
-watchers: 1
+watchers: 0
 contributors: 1
 recentReleases: 10
 createdAt: "2026-10-25T16:52:34Z"
-lastCommitAt: "2026-12-30T11:09:24Z"
-lastReleaseAt: "2026-12-30T11:09:33Z"
+lastCommitAt: "2026-12-31T11:26:10Z"
+lastReleaseAt: "2026-12-31T11:26:15Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine", "fork_magnet"]
 healthScore: 100
-undervaluedScore: 77
+undervaluedScore: 75
 maintainers: ["jcmerg"]
-openGraphImageUrl: "https://opengraph.githubassets.com/ca8c90d8e54eb09729bd1c29f34c6506c7e405f59f0d2e57d80e9901ff613681/jcmerg/urfd-ng"
+openGraphImageUrl: "https://opengraph.githubassets.com/2ed42d420db082a8d28d498b4848e87e6e0f142d0cbf8ae21f5d89f123614997/jcmerg/urfd-ng"
 discussionCount: 1
+postedAt: "2026-12-30T11:15:56.743Z"
 ---
 
 # urfd-ng - Universal Digital Voice Reflector and Transcoder
@@ -32,7 +33,7 @@ discussionCount: 1
 
 Based on [urfd](https://github.com/n7tae/urfd) by Thomas Early N7TAE, with extended features, the hybrid transcoder [tcd](https://github.com/jcmerg/urfd-ng/blob/HEAD/tcd/) and a setup script that installs both.
 
-**Version 4.50.13** (urfd, tcd and dashboard)
+**Version 4.50.17** (urfd, tcd and dashboard)
 
 **New to this? Install with the setup script, see [docs/INSTALL.md](https://github.com/jcmerg/urfd-ng/blob/HEAD/docs/INSTALL.md):**
 

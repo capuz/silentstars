@@ -7,9 +7,9 @@ url: "https://github.com/naheel0/dev-skills"
 homepage: "https://dev-skills.naheel.me"
 language: "Python"
 languages: ["Python"]
-languagePcts: [100]
+languagePcts: [98]
 topics: ["agent-skills", "ai-agents", "claude-code", "content-creation", "developer-tools", "devto", "opencode", "writing", "copilot", "ai-writing"]
-stars: 143
+stars: 145
 forks: 1
 openIssues: 0
 closedIssues: 0
@@ -17,12 +17,12 @@ watchers: 5
 contributors: 1
 recentReleases: 4
 createdAt: "2026-11-18T16:38:12Z"
-lastCommitAt: "2026-12-26T18:19:26Z"
+lastCommitAt: "2026-12-30T18:39:51Z"
 lastReleaseAt: "2026-12-03T06:43:25Z"
 status: "newborn"
 tags: ["solo_builder"]
-healthScore: 77
-undervaluedScore: 26
+healthScore: 78
+undervaluedScore: 27
 maintainers: ["naheel0"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1463064070/c31f3912-a02a-455d-b231-ece31362a2b2"
 discussionCount: 1
@@ -48,8 +48,9 @@ The CLI prompts for your agent and scope. To take only some skills, pass `--skil
 npx skills add naheel0/dev-skills --skill dev-post --skill dev-learn
 ```
 
-The `dev-learn` helper script ships inside that skill, so it works from the folder the CLI installs. Manual install for OpenCode, Claude Code, and Windows PowerShell is [below](#manual-install).
+The `dev-learn` helper script ships inside that skill, so it works from the folder the CLI installs. You can call it through the optional Node wrapper (`npx naheel0/dev-skills`, fetched from GitHub) instead of typing the Python path:
 
-## What's inside
-
-Per-skill docs - every file each skill reads and writes, its rules and its config - live at [dev-skills.naheel.me/skills](https://dev-skills.naheel.me/skills/). This README is the index.
+```bash
+npx naheel0/dev-skills init     # create ~/.claude/devto: devto.db, log.md, weights.json
+npx naheel0/dev-skills doctor   # check Python, API key, schema and sibling skills
+```

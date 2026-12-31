@@ -20,7 +20,7 @@ createdAt: "2023-10-20T12:24:17Z"
 lastCommitAt: "2026-10-13T12:28:46Z"
 lastReleaseAt: "2026-11-16T14:00:59Z"
 status: "quiet"
-tags: ["solo_builder"]
+tags: ["solo_builder", "hidden_gem"]
 healthScore: 69
 undervaluedScore: 78
 maintainers: ["pfmephisto"]

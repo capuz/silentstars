@@ -6,8 +6,8 @@ readmeQualityOk: true
 url: "https://github.com/zhexusun10/pi-n"
 language: "Rust"
 languages: ["Rust", "TypeScript", "JavaScript"]
-languagePcts: [46, 28, 21]
-topics: ["agent-harness", "ai-coding", "coding-agent", "desktop-app", "developer-tools", "local-first", "multi-agent", "pi-agent", "pi-coding-agent", "acp"]
+languagePcts: [46, 28, 22]
+topics: ["agent-harness", "ai-coding", "coding-agent", "developer-tools", "local-first", "multi-agent", "pi-agent", "pi-coding-agent", "agent-orchestration", "pi"]
 stars: 19
 forks: 1
 openIssues: 0
@@ -16,14 +16,14 @@ watchers: 2
 contributors: 1
 recentReleases: 10
 createdAt: "2026-11-26T03:54:20Z"
-lastCommitAt: "2026-12-30T08:18:51Z"
-lastReleaseAt: "2026-12-29T18:04:31Z"
+lastCommitAt: "2026-12-31T08:31:26Z"
+lastReleaseAt: "2026-12-31T09:49:21Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 90
 undervaluedScore: 44
 maintainers: ["zhexusun10"]
-openGraphImageUrl: "https://opengraph.githubassets.com/da2873da8e641aef0166cefae3ae63196aa6c62f0a15f624e403b64764a7b905/zhexusun10/pi-n"
+openGraphImageUrl: "https://opengraph.githubassets.com/efc98da9c411708c1b6e2d5c36a8730b84bce1907181c9fe163afd73210914e5/zhexusun10/pi-n"
 promoted: true
 postedAt: "2026-12-18T00:35:23.272Z"
 ---
