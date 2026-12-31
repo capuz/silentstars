@@ -33,6 +33,16 @@ at the latest the nightly one.
 **Accepted risk.** If a post goes out and then every attempt to push `posted.json` fails, the
 next run posts it again. The job fails visibly when that happens.
 
+## Submissions follow the discovery exclusions (2026-12-30)
+
+**Context.** The submission bot didn't check for forks or for the excluded owners and repos. A
+fork could be accepted and queued with no card, because the collector skips forks, and a company
+repo could get a Bluesky post while missing from every listing.
+
+**Decision.** `scripts/submission-rules.ts` rejects both when the issue is processed, with the
+reason in the comment. It reads the same lists as discovery (`data/discovery.config.json`).
+Submissions accepted earlier are left as they are.
+
 ## OG images: no cache (2026-12-30)
 
 Cards load only local files, so the screenshots wait for `load` and the fonts instead of

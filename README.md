@@ -46,7 +46,8 @@ Configure discovery in `data/discovery.config.json`:
   "pushedWithinDays": 90,
   "maxCandidatesPerNight": 250,
   "vitalityThreshold": 40,
-  "excludeRepos": ["capuz/silentstars"]
+  "excludeRepos": ["capuz/silentstars"],
+  "excludeOwners": ["docker", "microsoft", "shopify"]
 }
 ```
 
@@ -56,7 +57,8 @@ Configure discovery in `data/discovery.config.json`:
 | `pushedWithinDays` | Only considers repos pushed to recently |
 | `maxCandidatesPerNight` | Hard cap — prevents exhausting the 30 req/min rate limit |
 | `vitalityThreshold` | Discovered repos with `healthScore` below this won't appear in the directory |
-| `excludeRepos` | Repos never picked up by discovery (e.g. this one) |
+| `excludeRepos` | Repos never listed, discovered or submitted (e.g. this one) |
+| `excludeOwners` | Company accounts whose repos are never listed (shortened above) |
 
 ### 2. Manual curation — `data/promoted.json`
 
@@ -80,17 +82,18 @@ has no relationship to the `watched` status.
 ### 3. Community submissions (GitHub Issues)
 
 Open an issue using the **Submit a project** template. `process-submission.yml` validates
-the repo against the GitHub API (public, not archived, 500 stars or fewer, at least
-one commit in the last 90 days), adds it to `data/promoted.json` with a 30-day window, and
+the repo against the GitHub API (public, not archived, not a fork, not in `excludeOwners` or
+`excludeRepos`, 500 stars or fewer, at least one commit in the last 90 days, and a description
+or README that says what it does), adds it to `data/promoted.json` with a 30-day window, and
 runs the full collect → build → deploy → Bluesky post pipeline. The submitter gets an
 acceptance email (see [Email notifications](#email-notifications)), and Claude posts a
 short take on the project as an issue comment (see below).
 
-Brand-new repos with no outside signal yet (0 stars and 0 forks) aren't rejected — they're
+Repos that nobody but their owner has starred yet aren't rejected — they're
 parked on a **90-day standby** in `data/standby.json`, the submitter is told why, and the issue
-is closed. `standby-recheck.yml` checks them daily: once a repo gets a star or fork from
+is closed. `standby-recheck.yml` checks them daily: once a repo gets a star from
 someone other than its owner, the submission is reprocessed and published; entries still
-silent after 90 days are dropped.
+silent after 90 days are dropped. Forks don't count as signal.
 
 Accepted submissions go live on the site right away, but their Bluesky posts go through a
 **queue** in `data/bsky-queue.json` (`scripts/bsky-queue.ts`): at most 3 community picks

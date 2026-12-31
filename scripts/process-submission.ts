@@ -26,6 +26,7 @@ import { normalizeRepo, parseIssueBody } from './issue-body.ts';
 import { enqueue, readQueue, writeQueue } from './bsky-queue.ts';
 import { cardDescription } from './post-pitch.ts';
 import { stripReadmeNoise } from './readme-clean.ts';
+import { listingRejection } from './submission-rules.ts';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
@@ -56,6 +57,7 @@ interface GitHubRepo {
   description: string | null;
   private: boolean;
   archived: boolean;
+  fork: boolean;
   stargazers_count: number;
   forks_count: number;
   pushed_at: string;
@@ -249,7 +251,7 @@ async function handleRejected(repo: string, slug: string, projectName: string, r
   setOutput('submitter_email', '');
 
   await commentIssue(
-    `Hey @${ISSUE_AUTHOR}! 👋\n\nThanks for the submission. Unfortunately, **${projectName}** doesn't meet the current criteria:\n\n> ${reason}\n\nFor reference, SilentStars accepts projects that:\n- Are public and not archived\n- Have **${MAX_STARS} stars or fewer** — we focus on projects that haven't been found yet\n- Have had at least one commit in the **last 90 days**\n- Say what they do, in the repo description or at the top of the README\n\nFeel free to resubmit if the situation changes!`,
+    `Hey @${ISSUE_AUTHOR}! 👋\n\nThanks for the submission. Unfortunately, **${projectName}** doesn't meet the current criteria:\n\n> ${reason}\n\nFor reference, SilentStars accepts projects that:\n- Are public, not archived and not a fork\n- Have **${MAX_STARS} stars or fewer** — we focus on projects that haven't been found yet\n- Have had at least one commit in the **last 90 days**\n- Say what they do, in the repo description or at the top of the README\n\nFeel free to resubmit if the situation changes!`,
   );
   if (repo) dropFromStandby(repo);
   await labelIssue(['rejected']);
@@ -414,6 +416,9 @@ async function main() {
       'The repository is archived. SilentStars tracks actively maintained projects.',
     );
   }
+
+  const unlistable = listingRejection(ghRepo);
+  if (unlistable) return handleRejected(repo, slug, ghRepo.name, unlistable);
 
   if (ghRepo.stargazers_count > MAX_STARS) {
     return handleRejected(repo, slug, ghRepo.name,
