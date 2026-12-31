@@ -30434,6 +30434,60 @@
       "openGraphImageUrl": "https://opengraph.githubassets.com/2f4b4d3ba4dd2ebbeb2fadc29503187f28b8d9cf867331c0c7f5ce6ec0e383b9/zichen0116/commit-coast",
       "goodFirstIssues": 0,
       "helpWantedIssues": 0
+    },
+    {
+      "repo": "PQBlocks/cbom-scanner",
+      "name": "cbom-scanner",
+      "description": "Cryptography inventory scanner: finds classical and post-quantum algorithms in source code or a TLS endpoint and writes a CycloneDX 1.6 CBOM, a SARIF 2.1.0 report and a readiness grade.",
+      "readmeQualityOk": true,
+      "hasPage": true,
+      "url": "https://github.com/PQBlocks/cbom-scanner",
+      "homepage": "https://docs.pqblocks.org/packages/scan/",
+      "language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "languagePcts": [
+        100
+      ],
+      "topics": [
+        "cbom",
+        "cnsa-2-0",
+        "crypto-inventory",
+        "cyclonedx",
+        "post-quantum",
+        "pqblocks",
+        "pqc",
+        "python",
+        "sarif",
+        "scanner"
+      ],
+      "stars": 1,
+      "forks": 0,
+      "openIssues": 1,
+      "closedIssues": 0,
+      "watchers": 0,
+      "contributors": 1,
+      "recentReleases": 1,
+      "createdAt": "2026-10-25T19:04:09Z",
+      "lastCommitAt": "2026-12-27T15:43:06Z",
+      "lastReleaseAt": "2026-12-09T14:33:35Z",
+      "status": "thriving",
+      "tags": [
+        "solo_builder",
+        "hidden_gem"
+      ],
+      "healthScore": 58,
+      "undervaluedScore": 21,
+      "maintainers": [
+        "MrGovindDubey"
+      ],
+      "isFork": false,
+      "promoted": true,
+      "openGraphImageUrl": "https://opengraph.githubassets.com/c479e70a46f4f206bc98c4ecf66fbc2bfed991dd7557ab52c2acc2d5d20f0103/PQBlocks/cbom-scanner",
+      "discussionCount": 1,
+      "goodFirstIssues": 0,
+      "helpWantedIssues": 0
     }
   ]
 }
