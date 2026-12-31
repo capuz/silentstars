@@ -30797,6 +30797,59 @@
       "openGraphImageUrl": "https://opengraph.githubassets.com/45cc339c197b1915693581710482585697d27f2c4651b6fca8df7a16210796e6/ThamaraiselvanS2005/prism",
       "goodFirstIssues": 5,
       "helpWantedIssues": 8
+    },
+    {
+      "repo": "Daronely/GUOI",
+      "name": "GUOI",
+      "description": "A playful Windows workspace for local projects, coding and Git, with pixel companions, optional local AI and Persian speech.",
+      "readmeQualityOk": true,
+      "hasPage": true,
+      "url": "https://github.com/Daronely/GUOI",
+      "homepage": "https://jx3.ir",
+      "language": "TypeScript",
+      "languages": [
+        "TypeScript"
+      ],
+      "languagePcts": [
+        56
+      ],
+      "topics": [
+        "codex",
+        "editor",
+        "git",
+        "local-ai",
+        "persian",
+        "persian-tts",
+        "pixel-art",
+        "plugins",
+        "react",
+        "rust"
+      ],
+      "stars": 2,
+      "forks": 0,
+      "openIssues": 0,
+      "closedIssues": 0,
+      "watchers": 0,
+      "contributors": 1,
+      "recentReleases": 10,
+      "createdAt": "2026-12-30T19:08:27Z",
+      "lastCommitAt": "2026-12-31T14:44:00Z",
+      "lastReleaseAt": "2026-12-31T11:36:37Z",
+      "status": "newborn",
+      "tags": [
+        "hidden_gem",
+        "release_machine"
+      ],
+      "healthScore": 80,
+      "undervaluedScore": 56,
+      "maintainers": [
+        "Daronely"
+      ],
+      "isFork": false,
+      "promoted": true,
+      "openGraphImageUrl": "https://opengraph.githubassets.com/39f1d6f042a60e32dcb673388780bafc3f95f207d8002e82a879b6c452e532c0/Daronely/GUOI",
+      "goodFirstIssues": 0,
+      "helpWantedIssues": 0
     }
   ]
 }
