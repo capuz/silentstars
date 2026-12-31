@@ -184,5 +184,11 @@
     "issue": 271,
     "since": "2026-12-30",
     "until": "2027-03-30"
+  },
+  {
+    "repo": "kinglongxxx/feedlatch",
+    "issue": 277,
+    "since": "2026-12-31",
+    "until": "2027-03-31"
   }
 ]
