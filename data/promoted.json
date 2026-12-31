@@ -358,5 +358,9 @@
   {
     "repo": "PQBlocks/cbom-scanner",
     "until": "2027-01-30"
+  },
+  {
+    "repo": "ThamaraiselvanS2005/prism",
+    "until": "2027-01-30"
   }
 ]
