@@ -184,11 +184,5 @@
     "issue": 271,
     "since": "2026-12-30",
     "until": "2027-03-30"
-  },
-  {
-    "repo": "parasxos/rattle-arm64",
-    "issue": 273,
-    "since": "2026-12-30",
-    "until": "2027-03-30"
   }
 ]
