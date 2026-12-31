@@ -4205,5 +4205,41 @@
         "postedAt": "2026-12-30T11:15:56.743Z"
       }
     }
+  },
+  {
+    "repo": "TitanniOpen/PenguinOps",
+    "slug": "titanniopen--penguinops",
+    "postedAt": "2026-12-31T01:43:16.149Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5wkmu6opx2a",
+        "postedAt": "2026-12-31T01:43:16.149Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "Daronely/jx-connect",
+    "slug": "daronely--jx-connect",
+    "postedAt": "2026-12-31T01:43:21.151Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5wkmyry7p2i",
+        "postedAt": "2026-12-31T01:43:21.151Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "QuoteMem/QuoteMem",
+    "slug": "quotemem--quotemem",
+    "postedAt": "2026-12-31T01:43:25.860Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5wkn5jw732h",
+        "postedAt": "2026-12-31T01:43:25.860Z"
+      }
+    },
+    "communityPick": true
   }
 ]
