@@ -366,5 +366,9 @@
   {
     "repo": "zichen0116/commit-coast",
     "until": "2027-01-29"
+  },
+  {
+    "repo": "PQBlocks/cbom-scanner",
+    "until": "2027-01-30"
   }
 ]

@@ -180,5 +180,12 @@
     "submitter": "zichen0116",
     "since": "2026-12-30",
     "ackCommentId": 8221597207
+  },
+  {
+    "repo": "PQBlocks/cbom-scanner",
+    "issue": 276,
+    "submitter": "PostQuantumBlocks",
+    "since": "2026-12-31",
+    "ackCommentId": 8252283746
   }
 ]
