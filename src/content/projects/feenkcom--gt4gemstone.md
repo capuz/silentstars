@@ -6,19 +6,19 @@ readmeQualityOk: true
 url: "https://github.com/feenkcom/gt4gemstone"
 language: "JavaScript"
 languages: ["JavaScript", "Smalltalk"]
-languagePcts: [78, 21]
+languagePcts: [80, 20]
 stars: 8
 forks: 8
 openIssues: 7
 closedIssues: 6
 watchers: 9
-contributors: 12
+contributors: 13
 recentReleases: 0
 createdAt: "2021-07-07T08:15:38Z"
-lastCommitAt: "2026-11-18T15:28:35Z"
+lastCommitAt: "2026-12-22T17:38:40Z"
 status: "thriving"
 tags: ["hidden_gem", "legacy_hero", "fork_magnet"]
-healthScore: 87
+healthScore: 82
 undervaluedScore: 73
 maintainers: ["chisandrei", "akgrant43", "JurajKubelka"]
 openGraphImageUrl: "https://opengraph.githubassets.com/817361b4addada52a3a5d088227aabde70dcfca08bd399564d9bb1ba30a1598d/feenkcom/gt4gemstone"

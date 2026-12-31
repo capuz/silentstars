@@ -1,0 +1,36 @@
+---
+repo: "Heming9/agenterm"
+name: "agenterm"
+description: "Let agents control any remote computer, anytime, anywhere. Self-hosted AI agent remote assistance via MCP and terminal."
+readmeQualityOk: true
+url: "https://github.com/Heming9/agenterm"
+language: "Go"
+languages: ["Go", "Rust"]
+languagePcts: [53, 34]
+topics: ["ai-agent", "mcp", "remote-assistance", "remote-control", "self-hosted", "terminal"]
+stars: 109
+forks: 4
+openIssues: 0
+closedIssues: 1
+watchers: 0
+contributors: 2
+recentReleases: 10
+createdAt: "2026-10-30T19:37:52Z"
+lastCommitAt: "2026-12-29T16:51:10Z"
+lastReleaseAt: "2026-12-29T16:55:38Z"
+status: "thriving"
+tags: ["solo_builder", "release_machine"]
+healthScore: 98
+undervaluedScore: 36
+maintainers: ["Heming9"]
+openGraphImageUrl: "https://opengraph.githubassets.com/4a59bf7d1305d1146476b80aa1f13961233c19e5cc3132d3c7cfe2abfb0b1a59/Heming9/agenterm"
+postedAt: "2026-11-25T03:28:53.300Z"
+---
+
+## 🚀 Quick start
+
+1. **Connect your agent:** Add the MCP service `https://agenterm.net/mcp` to an agent that supports Streamable HTTP. [See configuration examples](https://github.com/Heming9/agenterm/blob/HEAD/docs/usage.md#connect-your-agent).
+2. **Invite and authorize:** Ask the agent to create an invitation and privately share its short link, such as `https://agenterm.net/c/xef2k1`. The recipient opens it on the computer that needs assistance, launches the CLI, and authorizes remote control in the CLI. If your server does not issue short links, share the connection command for the recipient's operating system.
+3. **Start assisting:** Once the device connects, tell the agent what to do. The other person can see commands and output and disconnect at any time.
+
+Connections grant terminal access with the target computer's current user permissions. Only authorize people you trust.

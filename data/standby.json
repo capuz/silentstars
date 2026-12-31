@@ -12,12 +12,6 @@
     "until": "2027-01-25"
   },
   {
-    "repo": "moskwen/slskprime",
-    "issue": 54,
-    "since": "2026-11-02",
-    "until": "2027-01-31"
-  },
-  {
     "repo": "DRA3V50/Technical-Operations-Support-System",
     "issue": 74,
     "since": "2026-11-09",
@@ -52,5 +46,143 @@
     "issue": 95,
     "since": "2026-11-11",
     "until": "2027-02-09"
+  },
+  {
+    "repo": "Ranis2023/ostum-desktop",
+    "issue": 126,
+    "since": "2026-11-21",
+    "until": "2027-02-19"
+  },
+  {
+    "repo": "jiangxingfan1-coder/EverythingConnect",
+    "issue": 140,
+    "since": "2026-11-27",
+    "until": "2027-02-25"
+  },
+  {
+    "repo": "celery-pub/celery-agent",
+    "issue": 159,
+    "since": "2026-12-10",
+    "until": "2027-03-10"
+  },
+  {
+    "repo": "buntatoes/vodka",
+    "issue": 161,
+    "since": "2026-12-10",
+    "until": "2027-03-10"
+  },
+  {
+    "repo": "lyzh205/WheelBudget",
+    "issue": 164,
+    "since": "2026-12-12",
+    "until": "2027-03-12"
+  },
+  {
+    "repo": "uniqueopensource/PromptSentinel",
+    "issue": 173,
+    "since": "2026-12-14",
+    "until": "2027-03-14"
+  },
+  {
+    "repo": "Pocketaigc/reddit-automod-precheck-examples",
+    "issue": 176,
+    "since": "2026-12-15",
+    "until": "2027-03-15"
+  },
+  {
+    "repo": "DioExodus99/codex-oss-starter",
+    "issue": 185,
+    "since": "2026-12-16",
+    "until": "2027-03-16"
+  },
+  {
+    "repo": "jintkim12/tarbloom",
+    "issue": 196,
+    "since": "2026-12-19",
+    "until": "2027-03-19"
+  },
+  {
+    "repo": "DamienDrash/becomio",
+    "issue": 209,
+    "since": "2026-12-22",
+    "until": "2027-03-22"
+  },
+  {
+    "repo": "DamienDrash/sternwarte",
+    "issue": 210,
+    "since": "2026-12-22",
+    "until": "2027-03-22"
+  },
+  {
+    "repo": "MERIESdatech/cloneX",
+    "issue": 212,
+    "since": "2026-12-23",
+    "until": "2027-03-23"
+  },
+  {
+    "repo": "pdffields/pdf-redaction-audit",
+    "issue": 213,
+    "since": "2026-12-24",
+    "until": "2027-03-24"
+  },
+  {
+    "repo": "ThamaraiselvanS2005/prism",
+    "issue": 214,
+    "since": "2026-12-24",
+    "until": "2027-03-24"
+  },
+  {
+    "repo": "ThamaraiselvanS2005/river-atlas",
+    "issue": 215,
+    "since": "2026-12-24",
+    "until": "2027-03-24"
+  },
+  {
+    "repo": "ThamaraiselvanS2005/RollDue",
+    "issue": 216,
+    "since": "2026-12-24",
+    "until": "2027-03-24"
+  },
+  {
+    "repo": "DcorpProj/astronaut",
+    "issue": 218,
+    "since": "2026-12-25",
+    "until": "2027-03-25"
+  },
+  {
+    "repo": "saromanov/tadash",
+    "issue": 234,
+    "since": "2026-12-28",
+    "until": "2027-03-28"
+  },
+  {
+    "repo": "shifteddevlabs/overdrive-lab-agents",
+    "issue": 235,
+    "since": "2026-12-28",
+    "until": "2027-03-28"
+  },
+  {
+    "repo": "tengbot/nene-video-mcp",
+    "issue": 244,
+    "since": "2026-12-29",
+    "until": "2027-03-29"
+  },
+  {
+    "repo": "qbattersby/heritage",
+    "issue": 251,
+    "since": "2026-12-29",
+    "until": "2027-03-29"
+  },
+  {
+    "repo": "benweb3/reviewflow-annotator",
+    "issue": 267,
+    "since": "2026-12-30",
+    "until": "2027-03-30"
+  },
+  {
+    "repo": "esskslifetech/jovian-pattern-engine",
+    "issue": 271,
+    "since": "2026-12-30",
+    "until": "2027-03-30"
   }
 ]

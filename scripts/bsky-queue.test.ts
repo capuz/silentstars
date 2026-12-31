@@ -5,14 +5,13 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import {
   enqueue, dequeue, position, communityPostsToday, takeDue, queuedComment, postedComment,
-  readQueue, writeQueue, DAILY_COMMUNITY_CAP, type QueueEntry,
-} from './bsky-queue.ts';
+  readQueue, writeQueue, DAILY_COMMUNITY_CAP, type QueueEntry, postedElsewhere } from './bsky-queue.ts';
 import type { PostedEntry } from './post-shared.ts';
 
 const NOW = new Date('2026-11-12T15:00:00Z');
 
-const entry = (repo: string, issue: number, since = '2026-11-12'): QueueEntry =>
-  ({ repo, issue, submitter: 'fan', since });
+const entry = (repo: string, issue: number, since = '2026-11-12', submitter = repo.split('/')[0]): QueueEntry =>
+  ({ repo, issue, submitter, since });
 
 function posted(repo: string, at: string, communityPick?: true): PostedEntry {
   return {
@@ -55,8 +54,8 @@ test('communityPostsToday counts only community picks posted on the current UTC 
 
 test('takeDue returns the oldest entries that fit under the daily cap', () => {
   assert.equal(DAILY_COMMUNITY_CAP, 3);
-  const q = [entry('a/1', 1), entry('a/2', 2), entry('a/3', 3), entry('a/4', 4), entry('a/5', 5)];
-  assert.deepEqual(takeDue(q, [], NOW).map(e => e.repo), ['a/1', 'a/2', 'a/3']);
+  const q = [entry('a/1', 1), entry('b/2', 2), entry('c/3', 3), entry('d/4', 4), entry('e/5', 5)];
+  assert.deepEqual(takeDue(q, [], NOW).map(e => e.repo), ['a/1', 'b/2', 'c/3']);
   const twoToday = [posted('x/1', '2026-11-12T01:00:00Z', true), posted('x/2', '2026-11-12T02:00:00Z', true)];
   assert.deepEqual(takeDue(q, twoToday, NOW).map(e => e.repo), ['a/1']);
   const full = [...twoToday, posted('x/3', '2026-11-12T03:00:00Z', true)];
@@ -87,6 +86,15 @@ test('queuedComment explains the queue, with the count ahead and no manual promi
   assert.match(queuedComment({ author: 'a', name: 'P', cardUrl: 'u', ahead: 0 }), /it's next in line/);
 });
 
+test('queuedComment only claims the card is live when it is', () => {
+  const parts = { author: 'a', name: 'P', cardUrl: 'u', ahead: 0 };
+  assert.match(queuedComment({ ...parts, live: true }), /your card is now live/);
+  const pending = queuedComment({ ...parts, live: false });
+  assert.doesNotMatch(pending, /now live/);
+  assert.match(pending, /goes live with the next site update/);
+  assert.match(pending, /queued/);
+});
+
 test('postedComment links the card and the Bluesky post', () => {
   const body = postedComment({ author: 'alice', name: 'Proj', cardUrl: 'https://c/', bskyUrl: 'https://b/' });
   assert.match(body, /\[View your card\]\(https:\/\/c\/\)/);
@@ -110,4 +118,33 @@ test('recordPost marks community picks so the daily cap can count them', async (
   const out = recordPost('a/one', 'bsky', 'https://b/1', [], { communityPick: true });
   assert.equal(out[0].communityPick, true);
   assert.equal(recordPost('a/two', 'bsky', 'https://b/2', [])[0].communityPick, undefined);
+});
+
+test('takeDue: one post per owner a day, the rest keep their place for later days', () => {
+  const q = [entry('a/1', 1), entry('A/2', 2), entry('a/3', 3), entry('b/4', 4)];
+  assert.deepEqual(takeDue(q, [], NOW).map(e => e.repo), ['a/1', 'b/4']);
+  const aPostedToday = [posted('a/1', '2026-11-12T01:00:00Z', true)];
+  assert.deepEqual(takeDue(q.slice(1), aPostedToday, NOW).map(e => e.repo), ['b/4']);
+  const aPostedYesterday = [posted('a/1', '2026-11-11T23:00:00Z', true)];
+  assert.deepEqual(takeDue(q.slice(1), aPostedYesterday, NOW).map(e => e.repo), ['A/2', 'b/4']);
+});
+
+test('takeDue: one post per submitter a day, even across different owners', () => {
+  const q = [entry('a/1', 1, '2026-11-12', 'fan'), entry('b/2', 2, '2026-11-12', 'FAN'), entry('c/3', 3)];
+  assert.deepEqual(takeDue(q, [], NOW).map(e => e.repo), ['a/1', 'c/3']);
+});
+
+test("takeDue: an owner whose project got today's daily pick waits until tomorrow", () => {
+  const q = [entry('a/9', 1), entry('b/2', 2)];
+  assert.deepEqual(takeDue(q, [posted('a/1', '2026-11-12T10:00:00Z')], NOW).map(e => e.repo), ['b/2']);
+});
+
+test('postedElsewhere finds queued entries whose post went out some other way', () => {
+  const entry = (repo: string) => ({ repo, issue: 1, submitter: 'ana', since: '2026-12-29' });
+  const post = (repo: string, platforms: PostedEntry['platforms']): PostedEntry => ({ repo, slug: '', postedAt: '', platforms });
+  const url = 'https://bsky.app/profile/x/post/1';
+  const found = postedElsewhere([entry('a/manual'), entry('b/waiting'), entry('c/only-x')], [
+    post('A/Manual', { bsky: { url, postedAt: '' } }), post('c/only-x', { x: { url: 'https://x.com/1', postedAt: '' } }),
+  ]);
+  assert.deepEqual(found, [{ entry: entry('a/manual'), bskyUrl: url }]);
 });

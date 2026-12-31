@@ -5,25 +5,25 @@ description: "This repository manages the infrastructure for my personal servers
 readmeQualityOk: true
 url: "https://github.com/amedee/ansible-servers"
 homepage: "https://amedee.be"
-language: "Jinja"
-languages: ["Jinja", "Python"]
-languagePcts: [55, 30]
+language: "Python"
+languages: ["Python", "Jinja"]
+languagePcts: [62, 30]
 topics: ["ansible", "mailinabox", "nginx", "postfix", "ubuntu", "wordpress", "email", "github-actions", "mail-in-a-box"]
 stars: 6
 forks: 1
-openIssues: 14
-closedIssues: 244
+openIssues: 4
+closedIssues: 297
 watchers: 1
 contributors: 2
 recentReleases: 0
 createdAt: "2024-06-04T23:55:48Z"
-lastCommitAt: "2026-11-18T14:49:10Z"
+lastCommitAt: "2026-12-24T02:29:58Z"
 status: "thriving"
-tags: ["solo_builder", "hidden_gem", "under_pressure"]
-healthScore: 97
-undervaluedScore: 83
-maintainers: ["amedee", "github-actions[bot]", "pre-commit-ci[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/6fa4ea42e254f02f6791215f142c9a159e908023fb66ce539037958514cab237/amedee/ansible-servers"
+tags: ["solo_builder", "hidden_gem"]
+healthScore: 96
+undervaluedScore: 84
+maintainers: ["amedee", "github-actions[bot]", "dependabot[bot]"]
+openGraphImageUrl: "https://opengraph.githubassets.com/487d94e3a3216ac531f259458720c586f43570fb4d6c700a32f2ff1c6f3ed611/amedee/ansible-servers"
 postedAt: "2026-10-07T10:37:46.775Z"
 ---
 

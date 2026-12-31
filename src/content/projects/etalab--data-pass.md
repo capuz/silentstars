@@ -1,27 +1,27 @@
 ---
 repo: "etalab/data_pass"
 name: "data_pass"
-description: "DataPass "
+description: "DataPass"
 readmeQualityOk: true
 url: "https://github.com/etalab/data_pass"
 homepage: "https://datapass.api.gouv.fr"
 language: "Ruby"
 languages: ["Ruby"]
-languagePcts: [71]
+languagePcts: [72]
 stars: 5
-forks: 8
+forks: 9
 openIssues: 0
 closedIssues: 1
 watchers: 4
-contributors: 24
+contributors: 25
 recentReleases: 0
 createdAt: "2023-11-30T11:30:20Z"
-lastCommitAt: "2026-11-19T10:45:10Z"
+lastCommitAt: "2026-12-30T10:46:32Z"
 status: "thriving"
-tags: ["fork_magnet"]
-healthScore: 100
+tags: ["solo_builder", "fork_magnet"]
+healthScore: 99
 undervaluedScore: 94
-maintainers: ["Samuelfaure", "evaspae", "jbfeldis"]
+maintainers: ["Samuelfaure", "jbfeldis", "skelz0r"]
 openGraphImageUrl: "https://opengraph.githubassets.com/f10777a9f3a57ae68aa5a24ba1c4559d0ae16f92a6f9b7922b5b29c1af44b163/etalab/data_pass"
 postedAt: "2026-09-21T09:22:04.623Z"
 ---

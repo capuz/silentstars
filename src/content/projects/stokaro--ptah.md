@@ -9,22 +9,22 @@ language: "Go"
 languages: ["Go"]
 languagePcts: [99]
 topics: ["database", "database-migrations", "database-schema", "database-tools", "mariadb", "migration-tool", "mysql", "sqlite", "clickhouse", "schema-migration"]
-stars: 21
-forks: 3
-openIssues: 14
-closedIssues: 1531
+stars: 23
+forks: 8
+openIssues: 704
+closedIssues: 3359
 watchers: 0
-contributors: 4
-recentReleases: 7
+contributors: 6
+recentReleases: 10
 createdAt: "2025-06-01T23:22:06Z"
-lastCommitAt: "2026-11-19T11:49:45Z"
-lastReleaseAt: "2026-09-22T21:57:50Z"
+lastCommitAt: "2026-12-30T10:55:25Z"
+lastReleaseAt: "2026-12-27T01:08:57Z"
 status: "thriving"
 tags: ["hidden_gem", "release_machine"]
-healthScore: 100
-undervaluedScore: 76
-maintainers: ["denisvmedia", "renovate[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/5ca65b233609a6597a366fda287b97868b1be917e625b50b0f9816696e09dc24/stokaro/ptah"
+healthScore: 96
+undervaluedScore: 75
+maintainers: ["renovate[bot]", "denisvmedia", "ptah-automation[bot]"]
+openGraphImageUrl: "https://opengraph.githubassets.com/82042526e87543b512ee53f543d5bda747cd98b22f6316161f25f08d7ec3d82d/stokaro/ptah"
 discussionCount: 2
 postedAt: "2026-11-17T12:29:50.936Z"
 ---
@@ -45,7 +45,7 @@ schemas, it compares a desired schema with a live database and either writes
 versioned migrations or applies an approved plan directly. For inference state,
 it builds a candidate generation beside the active one, calls an external
 embedding endpoint, verifies the result, and switches consumers with a rollback
-path.
+path. Ptah is pronounced **puh-TAH** (/pəˈtɑː/).
 
 The command-line interface runs without a Go toolchain, and the same planning
 components are available as Go packages.

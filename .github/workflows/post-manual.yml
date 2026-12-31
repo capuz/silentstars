@@ -23,6 +23,7 @@ jobs:
   post:
     name: Post manual
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     environment: BSKY_IDENTIFIER
     steps:
       - name: Checkout
@@ -87,9 +88,15 @@ jobs:
           git push
 
       - name: Summary
+        env:
+          REPO:    ${{ inputs.project_repo || '(daily pick)' }}
+          BLUESKY: ${{ inputs.post_to_bluesky }}
+          DRY_RUN: ${{ inputs.dry_run }}
         run: |
-          echo "### Manual post summary" >> $GITHUB_STEP_SUMMARY
-          echo "" >> $GITHUB_STEP_SUMMARY
-          echo "- **Repo**: ${{ inputs.project_repo || '(daily pick)' }}" >> $GITHUB_STEP_SUMMARY
-          echo "- **Bluesky**: ${{ inputs.post_to_bluesky }}" >> $GITHUB_STEP_SUMMARY
-          echo "- **Dry run**: ${{ inputs.dry_run }}" >> $GITHUB_STEP_SUMMARY
+          {
+            echo "### Manual post summary"
+            echo ""
+            echo "- **Repo**: $REPO"
+            echo "- **Bluesky**: $BLUESKY"
+            echo "- **Dry run**: $DRY_RUN"
+          } >> "$GITHUB_STEP_SUMMARY"

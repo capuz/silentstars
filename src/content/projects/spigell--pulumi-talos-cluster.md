@@ -13,14 +13,14 @@ openIssues: 1
 closedIssues: 3
 watchers: 1
 contributors: 4
-recentReleases: 0
+recentReleases: 3
 createdAt: "2024-11-11T01:51:17Z"
-lastCommitAt: "2026-11-18T19:57:23Z"
-lastReleaseAt: "2026-07-14T11:12:58Z"
+lastCommitAt: "2026-12-24T15:16:36Z"
+lastReleaseAt: "2026-10-17T13:04:25Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 93
-undervaluedScore: 68
+healthScore: 92
+undervaluedScore: 76
 maintainers: ["spigell-renovate[bot]", "ik-gemini-bot", "spigell-codex-bot2"]
 openGraphImageUrl: "https://opengraph.githubassets.com/83428fc6f3c7d3dda8c501ff3a19100d73a84db6af619074e5b72c4f75f68234/spigell/pulumi-talos-cluster"
 postedAt: "2026-10-10T10:11:01.128Z"

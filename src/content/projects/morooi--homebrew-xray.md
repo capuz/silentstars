@@ -6,7 +6,7 @@ readmeQualityOk: true
 url: "https://github.com/morooi/homebrew-xray"
 language: "Shell"
 languages: ["Shell", "Ruby"]
-languagePcts: [63, 37]
+languagePcts: [64, 36]
 topics: ["xray", "xray-core", "homebrew", "homebrew-tap", "v2ray", "v2ray-core"]
 stars: 5
 forks: 1
@@ -16,7 +16,7 @@ watchers: 0
 contributors: 2
 recentReleases: 0
 createdAt: "2021-01-25T13:21:46Z"
-lastCommitAt: "2026-11-19T01:24:16Z"
+lastCommitAt: "2026-12-30T08:32:20Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "legacy_hero"]
 healthScore: 80

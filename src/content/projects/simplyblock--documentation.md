@@ -7,22 +7,22 @@ url: "https://github.com/simplyblock/documentation"
 homepage: "https://docs.simplyblock.io"
 language: "Python"
 languages: ["Python"]
-languagePcts: [67]
-stars: 10
+languagePcts: [66]
+stars: 11
 forks: 2
 openIssues: 3
 closedIssues: 27
 watchers: 1
-contributors: 12
+contributors: 13
 recentReleases: 0
 createdAt: "2025-03-04T08:42:06Z"
-lastCommitAt: "2026-11-19T09:35:34Z"
+lastCommitAt: "2026-12-24T08:54:53Z"
 status: "thriving"
-tags: []
-healthScore: 97
-undervaluedScore: 77
-maintainers: ["boddumanohar", "wmousa", "michixs"]
-openGraphImageUrl: "https://opengraph.githubassets.com/baef69178e184033e4203cd839669b2a2dee91b70552de05fbd23b2386a082f4/simplyblock/documentation"
+tags: ["hidden_gem"]
+healthScore: 95
+undervaluedScore: 76
+maintainers: ["noctarius", "michixs", "schmidt-scaled"]
+openGraphImageUrl: "https://opengraph.githubassets.com/794e74f4718bd5fc41a1321b83817545428dc92efab188ac69e8be4fe6111654/simplyblock/documentation"
 postedAt: "2026-10-26T09:24:36.515Z"
 ---
 

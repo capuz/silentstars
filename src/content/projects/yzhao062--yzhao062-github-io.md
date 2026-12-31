@@ -6,22 +6,22 @@ readmeQualityOk: true
 url: "https://github.com/yzhao062/yzhao062.github.io"
 homepage: "https://yzhao062.github.io/"
 language: "HTML"
-languages: ["HTML"]
-languagePcts: [68]
+languages: ["HTML", "Python"]
+languagePcts: [64, 20]
 stars: 10
-forks: 27
+forks: 28
 openIssues: 0
 closedIssues: 0
 watchers: 1
-contributors: 21
+contributors: 22
 recentReleases: 0
 createdAt: "2023-05-18T02:24:55Z"
-lastCommitAt: "2026-11-17T22:46:07Z"
+lastCommitAt: "2026-12-29T17:50:22Z"
 status: "thriving"
 tags: ["funded", "fork_magnet"]
 healthScore: 89
 undervaluedScore: 83
-maintainers: ["yzhao062", "github-actions[bot]"]
+maintainers: ["yzhao062", "github-actions[bot]", "langzippkk"]
 openGraphImageUrl: "https://opengraph.githubassets.com/dff542fdade6297b87c5814bf58e182607fcae1bc78a52e1ef59f2c2f44d3fe4/yzhao062/yzhao062.github.io"
 fundingLinks: ["GITHUB:https://github.com/yzhao062"]
 postedAt: "2026-10-22T08:59:44.936Z"

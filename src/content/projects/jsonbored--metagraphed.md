@@ -10,31 +10,33 @@ languages: ["TypeScript"]
 languagePcts: [96]
 topics: ["bittensor", "bittensor-subnets", "endpoint-monitoring", "metagraph", "openapi", "public-infrastructure", "registry", "schema-registry", "status-page", "subtensor"]
 stars: 11
-forks: 89
-openIssues: 150
-closedIssues: 4609
+forks: 91
+openIssues: 10
+closedIssues: 5270
 watchers: 0
-contributors: 82
-recentReleases: 0
+contributors: 84
+recentReleases: 8
 createdAt: "2026-06-06T00:29:04Z"
-lastCommitAt: "2026-11-19T09:24:25Z"
-lastReleaseAt: "2026-06-16T01:40:07Z"
+lastCommitAt: "2026-12-30T11:07:55Z"
+lastReleaseAt: "2026-12-26T09:09:10Z"
 status: "thriving"
-tags: ["solo_builder", "hidden_gem", "funded", "fork_magnet"]
-healthScore: 99
-undervaluedScore: 68
-maintainers: ["JSONbored", "dependabot[bot]", "github-actions[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/21ecebfeaa8491d164c442aedfb37ca4496ff47383f51adacd3573509728d120/JSONbored/metagraphed"
+tags: ["solo_builder", "hidden_gem", "funded", "release_machine", "fork_magnet"]
+healthScore: 100
+undervaluedScore: 78
+maintainers: ["JSONbored", "github-actions[bot]"]
+openGraphImageUrl: "https://opengraph.githubassets.com/0e0c046c0cde213ff08a04fb8b1af06711b28ea435b3304aaed82ba7ff101207/JSONbored/metagraphed"
 fundingLinks: ["GITHUB:https://github.com/JSONbored", "KO_FI:https://ko-fi.com/jsonbored", "BUY_ME_A_COFFEE:https://buymeacoffee.com/jsonbored"]
 postedAt: "2026-06-30T06:57:31.003Z"
 ---
 
 ### Every subnet, metagraphed.
 
-**The open registry and block explorer for Bittensor.** All 128 subnets, the APIs and schemas each one publishes, whether those endpoints answered our last probe, and how to call them — as REST, MCP tools and CSV.
-
-Bittensor didn't ship with a map, so we drew one. Every health figure here is probe-derived on a 15-minute cycle; none of it is self-reported.
+**An open Bittensor explorer and registry of public subnet interfaces.** Browse chain activity, subnet and validator history, and account positions. Find the APIs a subnet publishes, see when they were last checked, and use the same data from REST, MCP, or the typed SDKs.
 
 **[Website](https://metagraph.sh)** &nbsp;·&nbsp; [API](https://api.metagraph.sh) &nbsp;·&nbsp; [OpenAPI](https://api.metagraph.sh/metagraph/openapi.json) &nbsp;·&nbsp; [MCP](https://api.metagraph.sh/mcp) &nbsp;·&nbsp; [Agent docs](https://api.metagraph.sh/llms.txt) &nbsp;·&nbsp; [Agent workflows](https://api.metagraph.sh/agent-workflows.md) &nbsp;·&nbsp; [Feeds](https://api.metagraph.sh/api/v1/feeds/registry) &nbsp;·&nbsp; [npm](https://www.npmjs.com/package/@jsonbored/metagraphed) &nbsp;·&nbsp; [PyPI](https://pypi.org/project/metagraphed/)
 
 ---
+
+## What it is
+
+Metagraphed combines finalized chain records with a curated registry of subnet websites, source repositories, APIs, and schemas. Health comes from endpoint probes. History and economics responses expose the source, observed window, and coverage where those fields are supported.

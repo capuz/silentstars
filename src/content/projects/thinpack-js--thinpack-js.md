@@ -1,0 +1,36 @@
+---
+repo: "thinpack-js/thinpack.js"
+name: "thinpack.js"
+description: "Pack Node.js CLIs into tiny single executables: Hello 2.21 MiB, tsc 4.99 MiB vs Bun 109.6 MiB & Node SEA 149.7 MiB."
+readmeQualityOk: true
+url: "https://github.com/thinpack-js/thinpack.js"
+homepage: "https://thinpack.dev"
+language: "Rust"
+languages: ["Rust", "JavaScript"]
+languagePcts: [51, 48]
+topics: ["bundler", "executable", "nodejs", "quickjs", "rust", "single-file", "cli", "vercel-pkg-alternative", "build-tool", "cross-compile"]
+stars: 48
+forks: 5
+openIssues: 0
+closedIssues: 292
+watchers: 1
+contributors: 3
+recentReleases: 10
+createdAt: "2026-11-17T07:28:20Z"
+lastCommitAt: "2026-12-30T07:04:19Z"
+lastReleaseAt: "2026-12-29T08:36:36Z"
+status: "newborn"
+tags: ["solo_builder", "hidden_gem", "release_machine"]
+healthScore: 100
+undervaluedScore: 46
+maintainers: ["0x5457", "dependabot[bot]"]
+openGraphImageUrl: "https://repository-images.githubusercontent.com/1461063439/c3f0a714-4e4d-4fab-92f7-5e8370e93a4c"
+discussionCount: 0
+postedAt: "2026-11-27T16:38:49.629Z"
+---
+
+## Real-world npm CLIs packed with Thinpack
+
+Instead of shipping a full 104–158 MiB runtime with every CLI, Thinpack statically traces your JavaScript dependency graph (`oxc`) and **links only the Node.js built-in modules your app actually uses** into a compact QuickJS-NG executable.
+
+Measured on Linux x86_64 from the pinned fixtures in [`tests/apps/`](https://github.com/thinpack-js/thinpack.js/blob/HEAD/tests/apps/) using `thinpack pack --compression max` (solid Brotli, pack-time `--precompile` off; `Thinpack v0.8.17` Debian 12 Size CI baseline `6c570e46`, recorded in [`tests/apps/baseline.toml`](https://github.com/thinpack-js/thinpack.js/blob/HEAD/tests/apps/baseline.toml)). Smaller is better.

@@ -10,19 +10,19 @@ languages: ["Python"]
 languagePcts: [100]
 topics: ["fastapi", "faststream", "leader-election", "python", "asyncio", "circuit-breaker", "resilience", "cache", "cron", "distributed-lock"]
 stars: 5
-forks: 0
-openIssues: 57
-closedIssues: 364
+forks: 4
+openIssues: 79
+closedIssues: 447
 watchers: 1
-contributors: 2
-recentReleases: 0
+contributors: 3
+recentReleases: 10
 createdAt: "2024-10-21T04:31:31Z"
-lastCommitAt: "2026-11-16T19:58:48Z"
-lastReleaseAt: "2026-03-17T16:38:57Z"
+lastCommitAt: "2026-12-30T09:27:34Z"
+lastReleaseAt: "2026-12-27T21:15:05Z"
 status: "thriving"
-tags: ["solo_builder", "needs_contributors", "hidden_gem", "under_pressure"]
+tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine"]
 healthScore: 96
-undervaluedScore: 81
+undervaluedScore: 100
 maintainers: ["grelinfo", "dependabot[bot]", "pre-commit-ci[bot]"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/875906397/87797c57-2642-4e72-ac92-9d749dcf3d01"
 discussionCount: 0

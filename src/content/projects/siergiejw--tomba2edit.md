@@ -9,20 +9,20 @@ language: "Python"
 languages: ["Python"]
 languagePcts: [100]
 topics: ["3d-engine-editor", "3d-models", "3d-viewer", "animation", "animations", "binary", "collision", "iso-builder", "level-editor", "modding"]
-stars: 16
+stars: 17
 forks: 1
 openIssues: 0
 closedIssues: 0
 watchers: 1
 contributors: 1
-recentReleases: 1
+recentReleases: 5
 createdAt: "2025-01-27T15:56:30Z"
-lastCommitAt: "2026-11-15T22:09:46Z"
-lastReleaseAt: "2026-08-21T12:28:11Z"
+lastCommitAt: "2026-12-30T10:54:23Z"
+lastReleaseAt: "2026-12-28T14:19:12Z"
 status: "thriving"
-tags: ["solo_builder"]
-healthScore: 86
-undervaluedScore: 66
+tags: ["solo_builder", "hidden_gem", "release_machine"]
+healthScore: 89
+undervaluedScore: 70
 maintainers: ["SiergiejW"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/923078276/6b9b9202-9a46-4423-b9bd-d29b90de0b8d"
 discussionCount: 1
@@ -31,29 +31,18 @@ postedAt: "2026-09-11T08:19:17.827Z"
 
 # Tomba2Edit
 
-**A modding, translation and asset-extraction toolkit for _Tomba! 2: The Evil Swine Return_ (PlayStation).**
+**An editor for _Tomba! 2: The Evil Swine Return_ (PlayStation). It opens a disc image of the game, edits its contents, and builds a new disc image that you can play. It supports translating the game into other languages and testing levels directly in the DuckStation emulator.**
 
-Tomba2Edit opens a disc image of the game and shows:
-levels, collision, 3D models, animations, sprites, textures, dialogue,
-music, sound effects and movies - each in a viewer that understands the
-format, and most of them editable. Changes are staged, repacked and
-written back out as a playable disc.
+You can add new levels, move objects, edit dialogue and event scripts, translate the game into another language, replace
+music, play as another character, edit collision, and export levels and models to Blender and back.
+**Test run** starts the open level in DuckStation with your current edits, and **Build ROM** creates the
+new disc image.
 
-The project is built on reverse-engineering work by the
-**[Tomba Club](https://tomba.club/wiki/Tomba!_2:_The_Evil_Swine_Return/Technical_information)**
-community.
+None of this requires knowledge of the file formats. The known formats are documented in the code and
+in `docs/`.
 
-> **Goal:** make Tomba! 2's internal game data accessible to modders,
-> translators, researchers and preservationists.
-
-## Trailer:
+The project is based on years of research by the
+**[Tomba Club](https://tomba.club/wiki/Tomba!_2:_The_Evil_Swine_Return/Technical_information)**. See
+[Credits](#credits).
 
 ---
-
-## What it looks like
-
-### Level editor - a whole area, as the game builds it
-
-The level editor runs the area's own code on a MIPS interpreter, so what
-you see is what the game would place: the level, its background, every
-object, every animation.

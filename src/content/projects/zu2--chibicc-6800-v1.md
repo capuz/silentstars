@@ -7,24 +7,24 @@ url: "https://github.com/zu2/chibicc-6800-v1"
 homepage: "https://www.zukeran.org/shin/d/"
 language: "C"
 languages: ["C"]
-languagePcts: [90]
+languagePcts: [91]
 topics: ["6800", "8bit", "mc6800", "motorola", "c", "compiler", "basicmaster", "jr100", "jr200"]
-stars: 14
+stars: 13
 forks: 3
-openIssues: 1
-closedIssues: 63
+openIssues: 0
+closedIssues: 64
 watchers: 2
 contributors: 2
 recentReleases: 0
 createdAt: "2024-12-31T19:32:54Z"
-lastCommitAt: "2026-09-28T11:09:01Z"
-lastReleaseAt: "2025-06-06T02:32:11Z"
-status: "quiet"
-tags: ["solo_builder", "needs_contributors", "hidden_gem"]
-healthScore: 79
-undervaluedScore: 73
+lastCommitAt: "2026-12-30T09:06:51Z"
+lastReleaseAt: "2026-09-13T21:32:42Z"
+status: "thriving"
+tags: ["solo_builder", "hidden_gem"]
+healthScore: 100
+undervaluedScore: 75
 maintainers: ["zu2"]
-openGraphImageUrl: "https://opengraph.githubassets.com/e081d1d65370c6866c639222b3d832629176f424142f429d47c1a8e81f9f7641/zu2/chibicc-6800-v1"
+openGraphImageUrl: "https://opengraph.githubassets.com/7c47ccc3bb4a928caae75ed89e694b0cd9df4085333e770a4f86fe9312b2f443/zu2/chibicc-6800-v1"
 postedAt: "2026-06-26T06:54:23.801Z"
 ---
 

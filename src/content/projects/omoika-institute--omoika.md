@@ -7,7 +7,7 @@ url: "https://github.com/omoika-institute/omoika"
 homepage: "https://omoika.institute/"
 topics: ["data-mining", "data-visualization", "information-gathering", "node-graph", "osint", "osint-python", "plugin-system", "python3", "reconnaissance", "network-graph"]
 stars: 11
-forks: 2
+forks: 3
 openIssues: 7
 closedIssues: 1
 watchers: 0
@@ -17,11 +17,11 @@ createdAt: "2026-06-18T18:21:12Z"
 lastCommitAt: "2026-07-04T23:05:48Z"
 lastReleaseAt: "2026-07-03T14:53:34Z"
 status: "at_risk"
-tags: ["solo_builder", "needs_contributors"]
-healthScore: 35
-undervaluedScore: 8
+tags: ["needs_contributors"]
+healthScore: 38
+undervaluedScore: 11
 maintainers: ["jerlendds"]
-openGraphImageUrl: "https://opengraph.githubassets.com/010b445d58bcb089edb3a8d75efe57addc6733d3291318230e99837deca16155/omoika-institute/omoika"
+openGraphImageUrl: "https://opengraph.githubassets.com/0a603ac6151044f8d9db93ec39555fe9858cdf06d5abe7833c8ddac1a14cdbd8/omoika-institute/omoika"
 postedAt: "2026-08-30T00:57:49.523Z"
 ---
 

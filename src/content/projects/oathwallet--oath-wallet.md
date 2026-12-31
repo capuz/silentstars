@@ -7,37 +7,37 @@ url: "https://github.com/OathWallet/oath-wallet"
 homepage: "https://oathwallet.org"
 language: "Swift"
 languages: ["Swift", "HTML"]
-languagePcts: [69, 21]
+languagePcts: [65, 26]
 topics: ["bitcoin", "crypto-wallet", "ios", "self-custody", "swift", "walletconnect"]
-stars: 1
-forks: 0
+stars: 2
+forks: 1
 openIssues: 0
 closedIssues: 0
 watchers: 0
 contributors: 1
 recentReleases: 10
 createdAt: "2026-10-30T17:08:49Z"
-lastCommitAt: "2026-11-16T18:58:38Z"
-lastReleaseAt: "2026-11-06T06:23:42Z"
-status: "newborn"
+lastCommitAt: "2026-12-29T10:12:38Z"
+lastReleaseAt: "2026-12-29T10:20:05Z"
+status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 89
-undervaluedScore: 67
+healthScore: 88
+undervaluedScore: 74
 maintainers: ["OathWallet"]
-openGraphImageUrl: "https://opengraph.githubassets.com/86925ecf1b3e1cc0630155e851d541f2b50d5a7129ded649b857d735124a5f99/OathWallet/oath-wallet"
+openGraphImageUrl: "https://opengraph.githubassets.com/1e873316b7ee4bcb43b313f5360f99239b35d806960c7a0eb293a01d877876a5/OathWallet/oath-wallet"
 postedAt: "2026-11-01T23:05:53.666Z"
 ---
 
-# Oath Wallet
+# Oath Wallet 5.1.7
 
 A native multichain wallet for iPhone and iPad.
 
-**Available on the App Store:** [Oath 5.0.2 (104)](https://apps.apple.com/app/id6780187283) for iPhone and iPad, iOS/iPadOS 17 or later. [Distribution evidence](https://github.com/OathWallet/oath-wallet/blob/HEAD/releases/5.0.2-distribution.json).
+**Version 5.1.7 · Build 117** — [source release](https://github.com/OathWallet/oath-wallet/releases/tag/v5.1.7-build117) for iPhone and iPad, iOS/iPadOS 17 or later. [Get Oath on the App Store](https://apps.apple.com/app/id6780187283).
 
-[Is Oath right for me?](https://oathwallet.org/about#wallet-fit) · [Dated wallet compatibility results](https://oathwallet.org/compatibility/2026-11-09)
+[Is Oath right for me?](https://oathwallet.org/about#wallet-fit) · [Dated wallet compatibility results](https://oathwallet.org/compatibility)
 
-[Published security review and remaining scope](https://github.com/OathWallet/oath-wallet-security-review) · [Current release metadata](https://oathwallet.org/release-status.json)
+[Published security review](https://github.com/OathWallet/oath-wallet-security-review) · [Current release metadata](https://oathwallet.org/release-status.json)
 
-[Release notes and verification](https://github.com/OathWallet/oath-wallet/blob/HEAD/releases/5.0.2.md) · [Website](https://oathwallet.org) ·
+[Release notes and verification](https://github.com/OathWallet/oath-wallet/blob/HEAD/releases/5.1.7.md) · [Website](https://oathwallet.org) ·
 [Security model](https://github.com/OathWallet/oath-wallet/blob/HEAD/Documentation/SecurityModel.md) · [Reporting policy](https://github.com/OathWallet/oath-wallet/blob/HEAD/SECURITY.md) · [Build configuration](https://github.com/OathWallet/oath-wallet/blob/HEAD/Documentation/PublicBuild.md) ·
 [MIT license](https://github.com/OathWallet/oath-wallet/blob/HEAD/LICENSE)

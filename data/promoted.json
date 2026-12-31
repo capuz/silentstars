@@ -1,238 +1,370 @@
 [
   {
-    "repo": "linqingzi/btc-dashboard-open-source",
-    "until": "2026-11-20"
+    "repo": "aai-labs/agent-barn",
+    "until": "2026-12-31"
   },
   {
-    "repo": "linqingzi/candle-audit-kit",
-    "until": "2026-11-20"
+    "repo": "KaykCaputo/Whats3DS",
+    "until": "2026-12-31"
   },
   {
-    "repo": "Orkas-AI/Orkas",
-    "until": "2026-11-20"
+    "repo": "moskwen/slskprime",
+    "until": "2026-12-31"
   },
   {
-    "repo": "kromate/joinallworld",
-    "until": "2026-11-20"
+    "repo": "ankit-kumar-khandelwal/tracernest-logger",
+    "until": "2027-01-01"
   },
   {
-    "repo": "molimao/iota",
-    "until": "2026-11-22"
+    "repo": "ComicalSoftwares/Antimatter",
+    "until": "2027-01-03"
   },
   {
-    "repo": "DMS-Menula/developer-starter-pack-2026",
-    "until": "2026-11-22"
+    "repo": "Daronely/JarBrowser",
+    "until": "2027-01-03"
   },
   {
-    "repo": "richie-rich90454/fast-balance",
-    "until": "2026-11-23"
+    "repo": "dev-null-sec/bg3-save-workbench",
+    "until": "2027-01-04"
   },
   {
-    "repo": "chipfighter/context-attachment-manager",
-    "until": "2026-11-23"
+    "repo": "NexusFox88/iso-topology",
+    "until": "2027-01-06"
   },
   {
-    "repo": "AniChikage/open-resume",
-    "until": "2026-11-24"
+    "repo": "duncan-m/auto-story-map",
+    "until": "2027-01-06"
   },
   {
-    "repo": "macalbert/envilder",
-    "until": "2026-11-24"
+    "repo": "madebyzan/knovum",
+    "until": "2027-01-06"
   },
   {
-    "repo": "rootasjey/tronche",
-    "until": "2026-11-24"
+    "repo": "jeetarc/SimpleDownloader",
+    "until": "2027-01-07"
   },
   {
-    "repo": "shiqicao/gh-pull",
-    "until": "2026-11-25"
+    "repo": "LJMStark/Colab-Tools",
+    "until": "2027-01-07"
   },
   {
-    "repo": "baipix/baipix",
-    "until": "2026-11-25"
+    "repo": "buntatoes/h-lang",
+    "until": "2027-01-08"
   },
   {
-    "repo": "haoming-luo/agentfem",
-    "until": "2026-11-25"
+    "repo": "sTUNTOW/openhalal",
+    "until": "2027-01-11"
   },
   {
-    "repo": "cpys/codex-quota-overlay",
-    "until": "2026-11-26"
+    "repo": "oscova/oscova-agents",
+    "until": "2027-01-11"
   },
   {
-    "repo": "artabramov/hidden",
-    "until": "2026-11-28"
+    "repo": "rlibre/x4",
+    "until": "2027-01-12"
   },
   {
-    "repo": "MeshLive/meshlive-android",
-    "until": "2026-11-28"
+    "repo": "uniqueopensource/unique-sheetreview",
+    "until": "2027-01-13"
   },
   {
-    "repo": "oneydef/EarA-linux",
-    "until": "2026-11-28"
+    "repo": "uniqueopensource/permissionproof",
+    "until": "2027-01-13"
   },
   {
-    "repo": "MaxJafar/monolith",
-    "until": "2026-11-28"
+    "repo": "uniqueopensource/project-ready",
+    "until": "2027-01-13"
   },
   {
-    "repo": "aichance/business-ai-recipes",
-    "until": "2026-11-28"
+    "repo": "agentrail-co/software-factory",
+    "until": "2027-01-14"
   },
   {
-    "repo": "seifip/kilobat-cli",
-    "until": "2026-11-29"
+    "repo": "agentrail-co/agentrail",
+    "until": "2027-01-14"
   },
   {
-    "repo": "YOLOW92/pagesift",
-    "until": "2026-11-30"
+    "repo": "jordanxjason08-ironman/Grok-University-CN",
+    "until": "2027-01-14"
   },
   {
-    "repo": "suirindo/agent-role-contracts",
-    "until": "2026-11-30"
+    "repo": "yushui2022/Moltskin-Browser",
+    "until": "2027-01-14"
   },
   {
-    "repo": "farena-ai/sara",
-    "until": "2026-11-30"
+    "repo": "cixxwastaken/larp-rtx",
+    "until": "2027-01-15"
   },
   {
-    "repo": "devvvvvX/kanban",
-    "until": "2026-11-30"
+    "repo": "rajudandigam/agent-inspect",
+    "until": "2027-01-15"
   },
   {
-    "repo": "devdasx/oath-wallet",
-    "until": "2026-12-01"
+    "repo": "naheel0/dev-skills",
+    "until": "2027-01-15"
   },
   {
-    "repo": "sheepk95/The-Cartographer",
-    "until": "2026-12-02"
+    "repo": "bigtcze/tendo",
+    "until": "2027-01-15"
   },
   {
-    "repo": "SimZhou/vscode-audiolens",
-    "until": "2026-12-02"
+    "repo": "Daronely/FJRoom",
+    "until": "2027-01-15"
   },
   {
-    "repo": "SankarGaneshb/rover-slim",
-    "until": "2026-12-02"
+    "repo": "healthvietnam/healthvietnam.com",
+    "until": "2027-01-16"
   },
   {
-    "repo": "PantomathX/Novalie",
-    "until": "2026-12-03"
+    "repo": "zhexusun10/Pi-n",
+    "until": "2027-01-16"
   },
   {
-    "repo": "wangxy051-ai/bazi-time-audit-kit",
-    "until": "2026-12-03"
+    "repo": "nks-hub/textida",
+    "until": "2027-01-16"
   },
   {
-    "repo": "saitamasahil/2048plus",
-    "until": "2026-12-03"
+    "repo": "ZEVIN17/Insight-skill",
+    "until": "2027-01-17"
   },
   {
-    "repo": "TRON-ABS/Novera",
-    "until": "2026-12-04"
+    "repo": "physicalaff/Knight-Chess-Helper",
+    "until": "2027-01-17"
   },
   {
-    "repo": "DRMSITE/parishmap",
-    "until": "2026-12-04"
+    "repo": "jackpas23/pitstop",
+    "until": "2027-01-17"
   },
   {
-    "repo": "DRMSITE/MealMuster",
-    "until": "2026-12-04"
+    "repo": "Octosift/OctoSift",
+    "until": "2027-01-18"
   },
   {
-    "repo": "akii-technologies-ltd/akii-seo-ai-search-optimizer",
-    "until": "2026-12-05"
+    "repo": "bosbase/bosbase",
+    "until": "2027-01-19"
   },
   {
-    "repo": "helena-bioinformatics/folklore-mcp",
-    "until": "2026-12-05"
+    "repo": "TheGaf/GafBrain",
+    "until": "2027-01-20"
   },
   {
-    "repo": "JhuoW/OpenMathpix",
-    "until": "2026-12-05"
+    "repo": "xcxlang-org/xcx",
+    "until": "2027-01-20"
   },
   {
-    "repo": "Deftr0y/PeerBrush",
-    "until": "2026-12-06"
+    "repo": "mikrotik-mcp/mikrotik-mcp",
+    "until": "2027-01-21"
   },
   {
-    "repo": "aatbit/xflog",
-    "until": "2026-12-06"
+    "repo": "NikiTea/vpn-builder",
+    "until": "2027-01-21"
   },
   {
-    "repo": "anondotli/anon.li",
-    "until": "2026-12-07"
+    "repo": "BigTiger12688/BatteryHub",
+    "until": "2027-01-21"
   },
   {
-    "repo": "epikodelabs/streamix",
-    "until": "2026-12-07"
+    "repo": "DamienDrash/ferris-idea",
+    "until": "2027-01-21"
   },
   {
-    "repo": "artabramov/awesome-s3",
-    "until": "2026-12-07"
+    "repo": "DamienDrash/sayglyph",
+    "until": "2027-01-21"
   },
   {
-    "repo": "RishabhPande/memory-poison-lab",
-    "until": "2026-12-07"
+    "repo": "DamienDrash/iphone-mcp",
+    "until": "2027-01-21"
   },
   {
-    "repo": "TitanniOpen/SDrive",
-    "until": "2026-12-08"
+    "repo": "DamienDrash/404me",
+    "until": "2027-01-21"
   },
   {
-    "repo": "PenguinBoi12/dachshund",
-    "until": "2026-12-09"
+    "repo": "DamienDrash/berlin-syndikat",
+    "until": "2027-01-21"
   },
   {
-    "repo": "DRA3V50/BioDefense-Intelligence-Division",
-    "until": "2026-12-09"
+    "repo": "AryanPatelx/free-model-aggregator",
+    "until": "2027-01-23"
   },
   {
-    "repo": "itbelikethatbruh/MKCinema",
-    "until": "2026-12-09"
+    "repo": "hlangdev/hv-lang",
+    "until": "2027-01-24"
   },
   {
-    "repo": "SiftingIO/sdk-python",
-    "until": "2026-12-10"
+    "repo": "1atex/svoi",
+    "until": "2027-01-25"
   },
   {
-    "repo": "b23r0/rust-raknet",
-    "until": "2026-12-12"
+    "repo": "mokksy/mokksy",
+    "until": "2027-01-25"
   },
   {
-    "repo": "BYPASS-IDC/triagekit",
-    "until": "2026-12-13"
+    "repo": "tachyonmcp/tachyon",
+    "until": "2027-01-25"
   },
   {
-    "repo": "unorouter/unorouter",
-    "until": "2026-12-13"
+    "repo": "kpavlov/spec17",
+    "until": "2027-01-25"
   },
   {
-    "repo": "masondelan/selvedge",
-    "until": "2026-12-14"
+    "repo": "tavlei/tavlei-fx",
+    "until": "2027-01-26"
   },
   {
-    "repo": "fabledruns/forcefield",
-    "until": "2026-12-15"
+    "repo": "zerobuck3d/benchup",
+    "until": "2027-01-26"
   },
   {
-    "repo": "Hugo0/voiceio",
-    "until": "2026-12-15"
+    "repo": "LarryHu0217/oss-triage",
+    "until": "2027-01-26"
   },
   {
-    "repo": "GSX-Eis/jq-factor-lab",
-    "until": "2026-12-16"
+    "repo": "ALTERLK/keelson",
+    "until": "2027-01-26"
   },
   {
-    "repo": "Md-nexus/Hoard",
-    "until": "2026-12-17"
+    "repo": "Berserk-hub150/CircuitCraft",
+    "until": "2027-01-26"
   },
   {
-    "repo": "Daronely/metora-tempmail",
-    "until": "2026-12-17"
+    "repo": "octer-ai/skydive_worker",
+    "until": "2027-01-26"
   },
   {
-    "repo": "soobujmiah/ternux",
-    "until": "2026-12-19"
+    "repo": "S1e1K/colophon",
+    "until": "2027-01-27"
+  },
+  {
+    "repo": "fallintodusk/alis",
+    "until": "2027-01-27"
+  },
+  {
+    "repo": "gqy20/TrumanWorld",
+    "until": "2027-01-27"
+  },
+  {
+    "repo": "Michalogene/transferrin",
+    "until": "2027-01-27"
+  },
+  {
+    "repo": "itsjayeshk/ContestX",
+    "until": "2027-01-27"
+  },
+  {
+    "repo": "TitanniOpen/PenguinOps",
+    "until": "2027-01-27"
+  },
+  {
+    "repo": "Daronely/jx-connect",
+    "until": "2027-01-27"
+  },
+  {
+    "repo": "QuoteMem/QuoteMem",
+    "until": "2027-01-27"
+  },
+  {
+    "repo": "kuma0128/az2aws",
+    "until": "2027-01-28"
+  },
+  {
+    "repo": "gowthamkudupudi/texject",
+    "until": "2027-01-28"
+  },
+  {
+    "repo": "TheGoldiestGoldy/Rusty",
+    "until": "2027-01-28"
+  },
+  {
+    "repo": "shipkeepdev/shipkeep",
+    "until": "2027-01-28"
+  },
+  {
+    "repo": "defai-digital/ax-engine-sglang",
+    "until": "2027-01-28"
+  },
+  {
+    "repo": "AtsukiMC/WinHarbor",
+    "until": "2027-01-28"
+  },
+  {
+    "repo": "hulutu1987/News-on-Air",
+    "until": "2027-01-28"
+  },
+  {
+    "repo": "seeeeeeong/tetherless",
+    "until": "2027-01-28"
+  },
+  {
+    "repo": "alerthw/SandyPascal",
+    "until": "2027-01-28"
+  },
+  {
+    "repo": "MasihMoafi/Elpis",
+    "until": "2027-01-28"
+  },
+  {
+    "repo": "lw-xiong/blood-anything",
+    "until": "2027-01-28"
+  },
+  {
+    "repo": "lw-xiong/Silica",
+    "until": "2027-01-28"
+  },
+  {
+    "repo": "lw-xiong/silica-android",
+    "until": "2027-01-28"
+  },
+  {
+    "repo": "lw-xiong/raphael-agent",
+    "until": "2027-01-28"
+  },
+  {
+    "repo": "lw-xiong/TingDongLe",
+    "until": "2027-01-28"
+  },
+  {
+    "repo": "lw-xiong/pycalc-pro",
+    "until": "2027-01-28"
+  },
+  {
+    "repo": "lw-xiong/ashvale-smp",
+    "until": "2027-01-28"
+  },
+  {
+    "repo": "luqman-v1/9router-go",
+    "until": "2027-01-28"
+  },
+  {
+    "repo": "lw-xiong/wenshu",
+    "until": "2027-01-28"
+  },
+  {
+    "repo": "MasihMoafi/rustidian",
+    "until": "2027-01-28"
+  },
+  {
+    "repo": "its-zain-dev/TermuxFileManager",
+    "until": "2027-01-28"
+  },
+  {
+    "repo": "Cirnouo/skindex-avatar-drawer",
+    "until": "2027-01-28"
+  },
+  {
+    "repo": "hlangdev/hbench",
+    "until": "2027-01-29"
+  },
+  {
+    "repo": "esskslifetech/TECH",
+    "until": "2027-01-29"
+  },
+  {
+    "repo": "KirillTushin/target_encoding",
+    "until": "2027-01-29"
+  },
+  {
+    "repo": "zichen0116/commit-coast",
+    "until": "2027-01-29"
   }
 ]

@@ -1926,15 +1926,18 @@
     }
   },
   {
-    "repo": "DMS-Menula/developer-starter-pack-2026",
-    "slug": "dms-menula--developer-starter-pack-2026",
+    "repo": "DMS-Menula/developer-starter-pack-2027",
+    "slug": "dms-menula--developer-starter-pack-2027",
     "postedAt": "2026-10-23T12:35:25.143Z",
     "platforms": {
       "bsky": {
         "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3myk6vhmnt22i",
         "postedAt": "2026-10-23T12:35:25.143Z"
       }
-    }
+    },
+    "previousSlugs": [
+      "dms-menula--developer-starter-pack-2026"
+    ]
   },
   {
     "repo": "richie-rich90454/fast-balance",
@@ -2182,15 +2185,18 @@
     }
   },
   {
-    "repo": "seifip/kilobat-cli",
-    "slug": "seifip--kilobat-cli",
+    "repo": "72-Hands/kilobat-cli",
+    "slug": "72-hands--kilobat-cli",
     "postedAt": "2026-10-30T11:11:14.626Z",
     "platforms": {
       "bsky": {
         "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3mz3nhfixlp2z",
         "postedAt": "2026-10-30T11:11:14.626Z"
       }
-    }
+    },
+    "previousSlugs": [
+      "seifip--kilobat-cli"
+    ]
   },
   {
     "repo": "YOLOW92/pagesift",
@@ -2226,15 +2232,18 @@
     }
   },
   {
-    "repo": "farena-ai/sara",
-    "slug": "farena-ai--sara",
+    "repo": "farena-ai/noetrel",
+    "slug": "farena-ai--noetrel",
     "postedAt": "2026-10-31T16:06:55.950Z",
     "platforms": {
       "bsky": {
         "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3mz6oh2exd62n",
         "postedAt": "2026-10-31T16:06:55.950Z"
       }
-    }
+    },
+    "previousSlugs": [
+      "farena-ai--sara"
+    ]
   },
   {
     "repo": "devvvvvX/kanban",
@@ -2483,15 +2492,18 @@
     }
   },
   {
-    "repo": "aatbit/xflog",
-    "slug": "aatbit--xflog",
+    "repo": "aakashH242/xflog",
+    "slug": "aakashh242--xflog",
     "postedAt": "2026-11-06T13:31:27.351Z",
     "platforms": {
       "bsky": {
         "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3mznikkf67t23",
         "postedAt": "2026-11-06T13:31:27.351Z"
       }
-    }
+    },
+    "previousSlugs": [
+      "aatbit--xflog"
+    ]
   },
   {
     "repo": "anondotli/anon.li",
@@ -2753,8 +2765,8 @@
     }
   },
   {
-    "repo": "GSX-Eis/jq-factor-lab",
-    "slug": "gsx-eis--jq-factor-lab",
+    "repo": "GSX-Eis/alphakiln",
+    "slug": "gsx-eis--alphakiln",
     "postedAt": "2026-11-16T04:39:55.630Z",
     "platforms": {
       "bsky": {
@@ -2762,7 +2774,10 @@
         "postedAt": "2026-11-16T04:39:55.630Z"
       }
     },
-    "communityPick": true
+    "communityPick": true,
+    "previousSlugs": [
+      "gsx-eis--jq-factor-lab"
+    ]
   },
   {
     "repo": "matthiaskoenig/sbmlsim",
@@ -2841,6 +2856,1353 @@
       "bsky": {
         "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n2o225typr2b",
         "postedAt": "2026-11-19T12:09:36.224Z"
+      }
+    }
+  },
+  {
+    "repo": "ginsys/shelly-manager",
+    "slug": "ginsys--shelly-manager",
+    "postedAt": "2026-11-20T12:12:55.935Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n2qkozt3wh2v",
+        "postedAt": "2026-11-20T12:12:55.935Z"
+      }
+    }
+  },
+  {
+    "repo": "jiangxingfan1-coder/Open-Agent-API",
+    "slug": "jiangxingfan1-coder--open-agent-api",
+    "postedAt": "2026-11-20T12:33:44.346Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n2qlualtif2g",
+        "postedAt": "2026-11-20T12:33:44.346Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "benelabs/crucible",
+    "slug": "benelabs--crucible",
+    "postedAt": "2026-11-21T11:46:31.167Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n2szopwiqe2o",
+        "postedAt": "2026-11-21T11:46:31.167Z"
+      }
+    }
+  },
+  {
+    "repo": "NexusFox88/Hexagon",
+    "slug": "nexusfox88--hexagon",
+    "postedAt": "2026-11-22T02:21:53.340Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n2uklz3wh62t",
+        "postedAt": "2026-11-22T02:21:53.340Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "BYPASS-IDC/TWIN-AI",
+    "slug": "bypass-idc--twin-ai",
+    "postedAt": "2026-11-22T02:21:58.516Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n2ukm5wlon2f",
+        "postedAt": "2026-11-22T02:21:58.516Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "javierarce/javier.computer",
+    "slug": "javierarce--javier-computer",
+    "postedAt": "2026-11-22T12:01:23.931Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n2vkyb372x2w",
+        "postedAt": "2026-11-22T12:01:23.931Z"
+      }
+    }
+  },
+  {
+    "repo": "Nwokike/proot-distro",
+    "slug": "nwokike--proot-distro",
+    "postedAt": "2026-11-23T10:30:24.972Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n2xwehyvuy2f",
+        "postedAt": "2026-11-23T10:30:24.972Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "Nwokike/Colab",
+    "slug": "nwokike--colab",
+    "postedAt": "2026-11-23T10:38:32.395Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n2xwsylw4x2e",
+        "postedAt": "2026-11-23T10:38:32.395Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "waynehamadi/datacircle",
+    "slug": "waynehamadi--datacircle",
+    "postedAt": "2026-11-23T12:33:01.896Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n2y57q3ue22t",
+        "postedAt": "2026-11-23T12:33:01.896Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "Maaaaaarrk/HiimFilter-PD2-Filter",
+    "slug": "maaaaaarrk--hiimfilter-pd2-filter",
+    "postedAt": "2026-11-23T13:41:07.202Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n2yazi47672z",
+        "postedAt": "2026-11-23T13:41:07.202Z"
+      }
+    }
+  },
+  {
+    "repo": "Heming9/agenterm",
+    "slug": "heming9--agenterm",
+    "postedAt": "2026-11-25T03:28:53.300Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n347ql5d622o",
+        "postedAt": "2026-11-25T03:28:53.300Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "treseko/treseko-platform",
+    "slug": "treseko--treseko-platform",
+    "postedAt": "2026-11-25T03:28:58.981Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n347qqljfc2t",
+        "postedAt": "2026-11-25T03:28:58.981Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "Human-Cognome-Project/human-cognome-project",
+    "slug": "human-cognome-project--human-cognome-project",
+    "postedAt": "2026-11-25T13:31:37.739Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n35bgdtdat2j",
+        "postedAt": "2026-11-25T13:31:37.739Z"
+      }
+    }
+  },
+  {
+    "repo": "nano-ros-project/nano-ros",
+    "slug": "nano-ros-project--nano-ros",
+    "postedAt": "2026-11-26T13:11:12.893Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n37qqrpyha24",
+        "postedAt": "2026-11-26T13:11:12.893Z"
+      }
+    },
+    "previousSlugs": [
+      "newslabntu--nano-ros"
+    ]
+  },
+  {
+    "repo": "ankurmans/vertov-screen-recorder",
+    "slug": "ankurmans--vertov-screen-recorder",
+    "postedAt": "2026-11-26T23:45:52.021Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n3au7mt5uq2w",
+        "postedAt": "2026-11-26T23:45:52.021Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "NikKurkov/sitewatcher",
+    "slug": "nikkurkov--sitewatcher",
+    "postedAt": "2026-11-26T23:45:57.074Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n3au7rn5ky2d",
+        "postedAt": "2026-11-26T23:45:57.074Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "anubhab7105/Assembly",
+    "slug": "anubhab7105--assembly",
+    "postedAt": "2026-11-27T13:08:11.077Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n3cb2bswfv2z",
+        "postedAt": "2026-11-27T13:08:11.077Z"
+      }
+    }
+  },
+  {
+    "repo": "thinpack-js/thinpack.js",
+    "slug": "thinpack-js--thinpack-js",
+    "postedAt": "2026-11-27T16:38:49.629Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n3cmswrb4b26",
+        "postedAt": "2026-11-27T16:38:49.629Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "MI-Lost-Favor-Team/MI-Lost-Favor",
+    "slug": "mi-lost-favor-team--mi-lost-favor",
+    "postedAt": "2026-11-28T12:22:33.458Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n3eoxmeuy22o",
+        "postedAt": "2026-11-28T12:22:33.458Z"
+      }
+    }
+  },
+  {
+    "repo": "carkod/binbot",
+    "slug": "carkod--binbot",
+    "postedAt": "2026-11-29T12:38:46.736Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n3hadk43gm2j",
+        "postedAt": "2026-11-29T12:38:46.736Z"
+      }
+    }
+  },
+  {
+    "repo": "jenssenc/skylark-saas",
+    "slug": "jenssenc--skylark-saas",
+    "postedAt": "2026-11-30T12:50:21.420Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n3jrh62yoq2e",
+        "postedAt": "2026-11-30T12:50:21.420Z"
+      }
+    },
+    "communityPick": true,
+    "previousSlugs": [
+      "jinpen-g--zelo",
+      "jenssenc--zelo"
+    ]
+  },
+  {
+    "repo": "jwvanderstam/LocalChat",
+    "slug": "jwvanderstam--localchat",
+    "postedAt": "2026-11-30T14:26:13.044Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n3jwsl6ztc2z",
+        "postedAt": "2026-11-30T14:26:13.044Z"
+      }
+    }
+  },
+  {
+    "repo": "HuggingMath/theorem-os-harness",
+    "slug": "huggingmath--theorem-os-harness",
+    "postedAt": "2026-11-30T15:29:55.221Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n3k2ei7fxy2c",
+        "postedAt": "2026-11-30T15:29:55.221Z"
+      }
+    },
+    "communityPick": true,
+    "previousSlugs": [
+      "huggingmath--theorem-os"
+    ]
+  },
+  {
+    "repo": "lissy93/who-dat",
+    "slug": "lissy93--who-dat",
+    "postedAt": "2026-11-30T19:41:08.315Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n3kifoxj7z2z",
+        "postedAt": "2026-11-30T19:41:08.315Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "aai-labs/agent-barn",
+    "slug": "aai-labs--agent-barn",
+    "postedAt": "2026-12-01T09:18:10.933Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n3lw2oq32z2b",
+        "postedAt": "2026-12-01T09:18:10.933Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "KaykCaputo/Whats3DS",
+    "slug": "kaykcaputo--whats3ds",
+    "postedAt": "2026-12-01T12:10:02.674Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n3m7nysazb2i",
+        "postedAt": "2026-12-01T12:10:02.674Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "hackclub/prometheus",
+    "slug": "hackclub--prometheus",
+    "postedAt": "2026-12-01T21:59:32.585Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n3nam45oag2r",
+        "postedAt": "2026-12-01T21:59:32.585Z"
+      }
+    }
+  },
+  {
+    "repo": "moskwen/slskprime",
+    "slug": "moskwen--slskprime",
+    "postedAt": "2026-12-02T00:07:31.437Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n3nhqx3ey62a",
+        "postedAt": "2026-12-02T00:07:31.437Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "ankit-kumar-khandelwal/tracernest-logger",
+    "slug": "ankit-kumar-khandelwal--tracernest-logger",
+    "postedAt": "2026-12-02T09:38:36.429Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n3oho4ypkq2y",
+        "postedAt": "2026-12-02T09:38:36.429Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "externpro/externpro",
+    "slug": "externpro--externpro",
+    "postedAt": "2026-12-03T03:06:46.744Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n3qcafq2n225",
+        "postedAt": "2026-12-03T03:06:46.744Z"
+      }
+    }
+  },
+  {
+    "repo": "fleetbase/solid",
+    "slug": "fleetbase--solid",
+    "postedAt": "2026-12-04T04:51:51.142Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n3syl7fngw2y",
+        "postedAt": "2026-12-04T04:51:51.142Z"
+      }
+    }
+  },
+  {
+    "repo": "ComicalSoftwares/Antimatter",
+    "slug": "comicalsoftwares--antimatter",
+    "postedAt": "2026-12-04T20:06:58.240Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n3ulpl4qx22b",
+        "postedAt": "2026-12-04T20:06:58.240Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "Daronely/JarBrowser",
+    "slug": "daronely--jarbrowser",
+    "postedAt": "2026-12-04T20:39:30.479Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n3unjqugmx2z",
+        "postedAt": "2026-12-04T20:39:30.479Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "opthub-org/pytorch-bsf",
+    "slug": "opthub-org--pytorch-bsf",
+    "postedAt": "2026-12-05T12:38:28.085Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n3wd4j32eh2z",
+        "postedAt": "2026-12-05T12:38:28.085Z"
+      }
+    }
+  },
+  {
+    "repo": "dev-null-sec/bg3-save-workbench",
+    "slug": "dev-null-sec--bg3-save-workbench",
+    "postedAt": "2026-12-05T19:49:39.033Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n3x37jh5hw24",
+        "postedAt": "2026-12-05T19:49:39.033Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "cd000242-sudo/naver",
+    "slug": "cd000242-sudo--naver",
+    "postedAt": "2026-12-06T12:36:55.514Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n3ytio7zsj2y",
+        "postedAt": "2026-12-06T12:36:55.514Z"
+      }
+    }
+  },
+  {
+    "repo": "NexusFox88/iso-topology",
+    "slug": "nexusfox88--iso-topology",
+    "postedAt": "2026-12-07T10:46:05.858Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n435rg33wq2a",
+        "postedAt": "2026-12-07T10:46:05.858Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "duncan-m/auto-story-map",
+    "slug": "duncan-m--auto-story-map",
+    "postedAt": "2026-12-07T12:44:21.713Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n43eeuuca42b",
+        "postedAt": "2026-12-07T12:44:21.713Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "ausginer/material-x",
+    "slug": "ausginer--material-x",
+    "postedAt": "2026-12-07T14:13:59.888Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n43jf64c6j23",
+        "postedAt": "2026-12-07T14:13:59.888Z"
+      }
+    }
+  },
+  {
+    "repo": "madebyzan/knovum",
+    "slug": "madebyzan--knovum",
+    "postedAt": "2026-12-08T13:56:01.458Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n45ytx7hzt2z",
+        "postedAt": "2026-12-08T13:56:01.458Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "jeetarc/SimpleDownloader",
+    "slug": "jeetarc--simpledownloader",
+    "postedAt": "2026-12-08T13:56:08.127Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n45yu5mohf2r",
+        "postedAt": "2026-12-08T13:56:08.127Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "LJMStark/Colab-Tools",
+    "slug": "ljmstark--colab-tools",
+    "postedAt": "2026-12-08T18:12:18.259Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n46h67nslh2z",
+        "postedAt": "2026-12-08T18:12:18.259Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "zernio-dev/zernio-php",
+    "slug": "zernio-dev--zernio-php",
+    "postedAt": "2026-12-09T17:23:28.094Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4auvsnrnp25",
+        "postedAt": "2026-12-09T17:23:28.094Z"
+      }
+    }
+  },
+  {
+    "repo": "downthecrop/2009scape-mirror",
+    "slug": "downthecrop--2009scape-mirror",
+    "postedAt": "2026-12-10T18:56:50.078Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4dkloit7m2x",
+        "postedAt": "2026-12-10T18:56:50.078Z"
+      }
+    }
+  },
+  {
+    "repo": "hlangdev/h-lang",
+    "slug": "hlangdev--h-lang",
+    "postedAt": "2026-12-11T02:38:24.581Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4eef23fxi24",
+        "postedAt": "2026-12-11T02:38:24.581Z"
+      }
+    },
+    "communityPick": true,
+    "previousSlugs": [
+      "buntatoes--h-lang"
+    ]
+  },
+  {
+    "repo": "vexxhost/sunrise",
+    "slug": "vexxhost--sunrise",
+    "postedAt": "2026-12-11T20:08:28.512Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4g72pd3us23",
+        "postedAt": "2026-12-11T20:08:28.512Z"
+      }
+    }
+  },
+  {
+    "repo": "WER-CORE/CL-OpenSource",
+    "slug": "wer-core--cl-opensource",
+    "postedAt": "2026-12-12T18:57:41.848Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4ill2y5cp24",
+        "postedAt": "2026-12-12T18:57:41.848Z"
+      }
+    }
+  },
+  {
+    "repo": "sTUNTOW/openhalal",
+    "slug": "stuntow--openhalal",
+    "postedAt": "2026-12-12T19:07:19.383Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4im4bq6o225",
+        "postedAt": "2026-12-12T19:07:19.383Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "oscova/oscova-agents",
+    "slug": "oscova--oscova-agents",
+    "postedAt": "2026-12-12T21:37:43.808Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4iuja6feo2z",
+        "postedAt": "2026-12-12T21:37:43.808Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "s0914712/taiwan-grayzone-monitor",
+    "slug": "s0914712--taiwan-grayzone-monitor",
+    "postedAt": "2026-12-13T18:26:48.919Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4l2crdyvv2b",
+        "postedAt": "2026-12-13T18:26:48.919Z"
+      }
+    }
+  },
+  {
+    "repo": "rlibre/x4",
+    "slug": "rlibre--x4",
+    "postedAt": "2026-12-13T19:41:36.587Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4l6ij4nzs2i",
+        "postedAt": "2026-12-13T19:41:36.587Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "uniqueopensource/unique-sheetreview",
+    "slug": "uniqueopensource--unique-sheetreview",
+    "postedAt": "2026-12-14T09:54:54.239Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4mo6cyoex2i",
+        "postedAt": "2026-12-14T09:54:54.239Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "uniqueopensource/permissionproof",
+    "slug": "uniqueopensource--permissionproof",
+    "postedAt": "2026-12-14T10:04:48.326Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4mopzjnnr2i",
+        "postedAt": "2026-12-14T10:04:48.326Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "uniqueopensource/project-ready",
+    "slug": "uniqueopensource--project-ready",
+    "postedAt": "2026-12-14T10:15:36.710Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4mpdduuxi2b",
+        "postedAt": "2026-12-14T10:15:36.710Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "newlandpe/xauth-pmmp",
+    "slug": "newlandpe--xauth-pmmp",
+    "postedAt": "2026-12-14T20:04:36.504Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4nqakhvls2h",
+        "postedAt": "2026-12-14T20:04:36.504Z"
+      }
+    },
+    "previousSlugs": [
+      "xauth-ecosystem--xauth-pmmp"
+    ]
+  },
+  {
+    "repo": "agentrail-co/software-factory",
+    "slug": "agentrail-co--software-factory",
+    "postedAt": "2026-12-15T10:07:14.115Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4p7dc2y772l",
+        "postedAt": "2026-12-15T10:07:14.115Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "agentrail-co/agentrail",
+    "slug": "agentrail-co--agentrail",
+    "postedAt": "2026-12-15T10:17:40.353Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4p7vxa3fb2f",
+        "postedAt": "2026-12-15T10:17:40.353Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "jordanxjason08-ironman/Grok-University-CN",
+    "slug": "jordanxjason08-ironman--grok-university-cn",
+    "postedAt": "2026-12-15T17:13:17.542Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4px555wm22y",
+        "postedAt": "2026-12-15T17:13:17.542Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "YianXie/LucidTree",
+    "slug": "yianxie--lucidtree",
+    "postedAt": "2026-12-15T23:52:37.643Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4qnh7extf26",
+        "postedAt": "2026-12-15T23:52:37.643Z"
+      }
+    }
+  },
+  {
+    "repo": "yushui2022/Moltskin-Browser",
+    "slug": "yushui2022--moltskin-browser",
+    "postedAt": "2026-12-16T01:15:19.618Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4qs337x2l2i",
+        "postedAt": "2026-12-16T01:15:19.618Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "cixxwastaken/larp-rtx",
+    "slug": "cixxwastaken--larp-rtx",
+    "postedAt": "2026-12-16T01:15:25.487Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4qs3arz642a",
+        "postedAt": "2026-12-16T01:15:25.487Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "rajudandigam/agent-inspect",
+    "slug": "rajudandigam--agent-inspect",
+    "postedAt": "2026-12-16T02:22:02.125Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4qvsdzt4f2l",
+        "postedAt": "2026-12-16T02:22:02.125Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "ada-h00k/Corvus",
+    "slug": "ada-h00k--corvus",
+    "postedAt": "2026-12-16T14:56:31.410Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4s7xikhbf2a",
+        "postedAt": "2026-12-16T14:56:31.410Z"
+      }
+    }
+  },
+  {
+    "repo": "naheel0/dev-skills",
+    "slug": "naheel0--dev-skills",
+    "postedAt": "2026-12-17T01:47:25.846Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4tedftyzj26",
+        "postedAt": "2026-12-17T01:47:25.846Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "bigtcze/tendo",
+    "slug": "bigtcze--tendo",
+    "postedAt": "2026-12-17T01:47:31.537Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4tedl72gz2y",
+        "postedAt": "2026-12-17T01:47:31.537Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "Daronely/FJRoom",
+    "slug": "daronely--fjroom",
+    "postedAt": "2026-12-17T01:47:36.926Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4tedqifjz2s",
+        "postedAt": "2026-12-17T01:47:36.926Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "chaichuk/UA-power-outages-monitor",
+    "slug": "chaichuk--ua-power-outages-monitor",
+    "postedAt": "2026-12-17T10:34:12.082Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4ubre4qht2a",
+        "postedAt": "2026-12-17T10:34:12.082Z"
+      }
+    }
+  },
+  {
+    "repo": "healthvietnam/healthvietnam.com",
+    "slug": "healthvietnam--healthvietnam-com",
+    "postedAt": "2026-12-18T00:35:17.679Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4vqrdr2ya26",
+        "postedAt": "2026-12-18T00:35:17.679Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "zhexusun10/pi-n",
+    "slug": "zhexusun10--pi-n",
+    "postedAt": "2026-12-18T00:35:23.272Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4vqriy2oo26",
+        "postedAt": "2026-12-18T00:35:23.272Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "nks-hub/textida",
+    "slug": "nks-hub--textida",
+    "postedAt": "2026-12-18T00:35:28.732Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4vqrob5p62m",
+        "postedAt": "2026-12-18T00:35:28.732Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "matskkolstad/MMM-Sonos",
+    "slug": "matskkolstad--mmm-sonos",
+    "postedAt": "2026-12-18T10:09:46.077Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4wqulf33c2i",
+        "postedAt": "2026-12-18T10:09:46.077Z"
+      }
+    }
+  },
+  {
+    "repo": "ZEVIN17/Insight-skill",
+    "slug": "zevin17--insight-skill",
+    "postedAt": "2026-12-19T00:29:43.488Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4yawcibix2i",
+        "postedAt": "2026-12-19T00:29:43.488Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "physicalaff/Knight-Chess-Helper",
+    "slug": "physicalaff--knight-chess-helper",
+    "postedAt": "2026-12-19T00:29:49.271Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4yawhyxkw2h",
+        "postedAt": "2026-12-19T00:29:49.271Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "jackpas23/pitstop",
+    "slug": "jackpas23--pitstop",
+    "postedAt": "2026-12-19T00:29:55.090Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4yawnl5pm2v",
+        "postedAt": "2026-12-19T00:29:55.090Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "Nikaia-Foundation/Nikaia",
+    "slug": "nikaia-foundation--nikaia",
+    "postedAt": "2026-12-19T09:45:10.458Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n4z7xjlewe2v",
+        "postedAt": "2026-12-19T09:45:10.458Z"
+      }
+    }
+  },
+  {
+    "repo": "Ambiguous-Interactive/fortress-rollback",
+    "slug": "ambiguous-interactive--fortress-rollback",
+    "postedAt": "2026-12-20T09:50:58.466Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n53qqsytpz2y",
+        "postedAt": "2026-12-20T09:50:58.466Z"
+      }
+    }
+  },
+  {
+    "repo": "Octosift/OctoSift",
+    "slug": "octosift--octosift",
+    "postedAt": "2026-12-20T15:06:48.413Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n54cfkwl4j2f",
+        "postedAt": "2026-12-20T15:06:48.413Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "bosbase/bosbase",
+    "slug": "bosbase--bosbase",
+    "postedAt": "2026-12-20T15:06:53.704Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n54cfpwpyu2g",
+        "postedAt": "2026-12-20T15:06:53.704Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "onap/cps",
+    "slug": "onap--cps",
+    "postedAt": "2026-12-21T11:14:51.259Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n56fvq3cvy26",
+        "postedAt": "2026-12-21T11:14:51.259Z"
+      }
+    }
+  },
+  {
+    "repo": "TheGaf/GafBrain",
+    "slug": "thegaf--gafbrain",
+    "postedAt": "2026-12-21T14:53:43.319Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n56s53ouge2f",
+        "postedAt": "2026-12-21T14:53:43.319Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "xcxlang-org/xcx",
+    "slug": "xcxlang-org--xcx",
+    "postedAt": "2026-12-21T20:00:09.201Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n57dazurck2d",
+        "postedAt": "2026-12-21T20:00:09.201Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "mikrotik-mcp/mikrotik-mcp",
+    "slug": "mikrotik-mcp--mikrotik-mcp",
+    "postedAt": "2026-12-22T09:07:33.235Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5apazcn5g2h",
+        "postedAt": "2026-12-22T09:07:33.235Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "PhanHoangQuocTu/precisekit",
+    "slug": "phanhoangquoctu--precisekit",
+    "postedAt": "2026-12-22T10:49:28.014Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5auxauhru2v",
+        "postedAt": "2026-12-22T10:49:28.014Z"
+      }
+    }
+  },
+  {
+    "repo": "NikiTea/vpn-builder",
+    "slug": "nikitea--vpn-builder",
+    "postedAt": "2026-12-22T12:58:32.676Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5b462hmjk2a",
+        "postedAt": "2026-12-22T12:58:32.676Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "BigTiger12688/BatteryHub",
+    "slug": "bigtiger12688--batteryhub",
+    "postedAt": "2026-12-22T12:58:34.172Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5b46446x22v",
+        "postedAt": "2026-12-22T12:58:34.172Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "DamienDrash/ferris-idea",
+    "slug": "damiendrash--ferris-idea",
+    "postedAt": "2026-12-23T01:24:16.424Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5cftjopjv2d",
+        "postedAt": "2026-12-23T01:24:16.424Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "DamienDrash/sayglyph",
+    "slug": "damiendrash--sayglyph",
+    "postedAt": "2026-12-23T01:24:24.016Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5cftqvodd26",
+        "postedAt": "2026-12-23T01:24:24.016Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "DamienDrash/iphone-mcp",
+    "slug": "damiendrash--iphone-mcp",
+    "postedAt": "2026-12-23T01:24:29.855Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5cftwf3im2f",
+        "postedAt": "2026-12-23T01:24:29.855Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "thinksmart-systems/alan",
+    "slug": "thinksmart-systems--alan",
+    "postedAt": "2026-12-23T10:57:23.847Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5dfue4orh2l",
+        "postedAt": "2026-12-23T10:57:23.847Z"
+      }
+    }
+  },
+  {
+    "repo": "DamienDrash/404me",
+    "slug": "damiendrash--404me",
+    "postedAt": "2026-12-24T01:29:02.091Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5ewkxln7e2i",
+        "postedAt": "2026-12-24T01:29:02.091Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "DamienDrash/berlin-syndikat",
+    "slug": "damiendrash--berlin-syndikat",
+    "postedAt": "2026-12-24T01:29:07.494Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5ewl4oo3g26",
+        "postedAt": "2026-12-24T01:29:07.494Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "abucnasty/clock-generator",
+    "slug": "abucnasty--clock-generator",
+    "postedAt": "2026-12-24T11:00:26.910Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5fwipzwcf2v",
+        "postedAt": "2026-12-24T11:00:26.910Z"
+      }
+    }
+  },
+  {
+    "repo": "AryanPatelx/free-model-aggregator",
+    "slug": "aryanpatelx--free-model-aggregator",
+    "postedAt": "2026-12-24T12:45:15.280Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5g4e52btw2h",
+        "postedAt": "2026-12-24T12:45:15.280Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "hlangdev/hv-lang",
+    "slug": "hlangdev--hv-lang",
+    "postedAt": "2026-12-25T04:07:27.453Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5hpv5zbwb26",
+        "postedAt": "2026-12-25T04:07:27.453Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "uncoverthestack/databricks-bundle-inspector",
+    "slug": "uncoverthestack--databricks-bundle-inspector",
+    "postedAt": "2026-12-25T11:09:37.963Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5ihi2zu5n2a",
+        "postedAt": "2026-12-25T11:09:37.963Z"
+      }
+    }
+  },
+  {
+    "repo": "adamdecaf/hardest-blocks",
+    "slug": "adamdecaf--hardest-blocks",
+    "postedAt": "2026-12-26T10:41:35.383Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5kwetxehc2g",
+        "postedAt": "2026-12-26T10:41:35.383Z"
+      }
+    }
+  },
+  {
+    "repo": "1atex/svoi",
+    "slug": "1atex--svoi",
+    "postedAt": "2026-12-26T20:48:43.251Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5lyciab6i2i",
+        "postedAt": "2026-12-26T20:48:43.251Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "mokksy/mokksy",
+    "slug": "mokksy--mokksy",
+    "postedAt": "2026-12-26T20:48:48.429Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5lycn4iad2v",
+        "postedAt": "2026-12-26T20:48:48.429Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "tachyonmcp/tachyon",
+    "slug": "tachyonmcp--tachyon",
+    "postedAt": "2026-12-26T20:57:35.778Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5lyse3klu2m",
+        "postedAt": "2026-12-26T20:57:35.778Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "kpavlov/spec17",
+    "slug": "kpavlov--spec17",
+    "postedAt": "2026-12-27T00:48:52.501Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5mfpvyb5p2f",
+        "postedAt": "2026-12-27T00:48:52.501Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "tavlei/tavlei-fx",
+    "slug": "tavlei--tavlei-fx",
+    "postedAt": "2026-12-27T07:58:15.883Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5n5ppmiww2f",
+        "postedAt": "2026-12-27T07:58:15.883Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "zerobuck3d/benchup",
+    "slug": "zerobuck3d--benchup",
+    "postedAt": "2026-12-27T12:56:36.080Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5nof6t34j2a",
+        "postedAt": "2026-12-27T12:56:36.080Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "LarryHu0217/oss-triage",
+    "slug": "larryhu0217--oss-triage",
+    "postedAt": "2026-12-28T01:05:39.044Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5ox4tedmo2a",
+        "postedAt": "2026-12-28T01:05:39.044Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "ALTERLK/keelson",
+    "slug": "alterlk--keelson",
+    "postedAt": "2026-12-28T01:05:44.705Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5ox4ymso32f",
+        "postedAt": "2026-12-28T01:05:44.705Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "Berserk-hub150/CircuitCraft",
+    "slug": "berserk-hub150--circuitcraft",
+    "postedAt": "2026-12-28T01:05:50.144Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5ox55tkd32o",
+        "postedAt": "2026-12-28T01:05:50.144Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "Aethdv/Soul",
+    "slug": "aethdv--soul",
+    "postedAt": "2026-12-28T12:27:54.276Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5q5ascqmn2h",
+        "postedAt": "2026-12-28T12:27:54.276Z"
+      }
+    }
+  },
+  {
+    "repo": "octer-ai/skydive_worker",
+    "slug": "octer-ai--skydive-worker",
+    "postedAt": "2026-12-29T03:42:29.899Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5rqe7nmiq2g",
+        "postedAt": "2026-12-29T03:42:29.899Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "S1e1K/colophon",
+    "slug": "s1e1k--colophon",
+    "postedAt": "2026-12-29T03:42:34.723Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5rqee4nmu2a",
+        "postedAt": "2026-12-29T03:42:34.723Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "fallintodusk/alis",
+    "slug": "fallintodusk--alis",
+    "postedAt": "2026-12-29T03:42:39.446Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5rqeisbzg2f",
+        "postedAt": "2026-12-29T03:42:39.446Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "mzd-hseokkim/greenlight",
+    "slug": "mzd-hseokkim--greenlight",
+    "postedAt": "2026-12-29T11:41:11.648Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5sl46dwqa2g",
+        "postedAt": "2026-12-29T11:41:11.648Z"
+      }
+    }
+  },
+  {
+    "repo": "gqy20/TrumanWorld",
+    "slug": "gqy20--trumanworld",
+    "postedAt": "2026-12-30T01:52:33.636Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5u2okhjx32f",
+        "postedAt": "2026-12-30T01:52:33.636Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "Michalogene/transferrin",
+    "slug": "michalogene--transferrin",
+    "postedAt": "2026-12-30T01:52:39.612Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5u2oq6ltk2v",
+        "postedAt": "2026-12-30T01:52:39.612Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "itsjayeshk/ContestX",
+    "slug": "itsjayeshk--contestx",
+    "postedAt": "2026-12-30T01:52:44.799Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5u2ov5nza2m",
+        "postedAt": "2026-12-30T01:52:44.799Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "jcmerg/urfd-ng",
+    "slug": "jcmerg--urfd-ng",
+    "postedAt": "2026-12-30T11:15:56.743Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5v25xnxbk26",
+        "postedAt": "2026-12-30T11:15:56.743Z"
       }
     }
   }

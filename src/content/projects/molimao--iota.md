@@ -9,24 +9,23 @@ url: "https://github.com/molimao/iota"
 homepage: "https://iotahome.site"
 language: "TypeScript"
 languages: ["TypeScript"]
-languagePcts: [89]
+languagePcts: [86]
 topics: ["bittensor", "dashboard", "miner-monitoring", "react", "typescript", "iota-train-at-home", "sn9", "mining-dashboard", "multilingual", "open-source"]
 stars: 1
 forks: 0
 openIssues: 0
 closedIssues: 0
 watchers: 0
-contributors: 1
+contributors: 3
 recentReleases: 0
 createdAt: "2026-09-12T02:21:10Z"
-lastCommitAt: "2026-11-17T15:42:36Z"
+lastCommitAt: "2026-12-27T11:04:36Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 79
+healthScore: 78
 undervaluedScore: 58
 maintainers: ["molimao", "lovable-dev[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/785bf16fe47a69962263bcd26e8644b228759b072ebdc780f8c35475b3aa954d/molimao/iota"
-promoted: true
 postedAt: "2026-10-23T09:39:25.066Z"
 ---
 

@@ -6,6 +6,8 @@
  * src/content/projects/*.md (one file per project).
  *
  * Run:  npm run collect
+ *       npm run collect -- --pending   only the accepted submissions still missing from the
+ *                                      site; everything else keeps last night's data
  * Env:  GITHUB_TOKEN — personal access token or Actions token
  */
 
@@ -20,12 +22,18 @@ import {
   buildFirstIssueProject, rankFirstIssueProjects, MERGED_PRS_FETCHED,
   type RawIssue, type RawMergedPR, type FirstIssueProject, type FirstIssuesJson,
 } from './first-issues.ts';
+import { readQueue } from './bsky-queue.ts';
+import { mergeByRepo, pendingSubmissions } from './pending-submissions.ts';
 import { applyRenames, absorbAliasPages } from './posted-renames.ts';
 import { isExcludedRepo, isExcludedOwner } from './discovery-filter.ts';
 import { rewriteRelativeLinks, rewriteRelativeImages } from './readme-links.ts';
+import { cardDescription } from './post-pitch.ts';
+import { postGraphQL } from './github-graphql.ts';
+import { REPO_FILE_FIELDS, readmeText, isLicensed, type RepoFiles } from './repo-files.ts';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
+const PENDING = process.argv.includes('--pending');
 
 // ──────────────────────────────────────────────────────────────────────────────
 // Types
@@ -82,7 +90,7 @@ interface LatestJson {
   projects: RepoData[];
 }
 
-interface GraphQLRepo {
+interface GraphQLRepo extends RepoFiles {
   nameWithOwner: string;
   name: string;
   description: string | null;
@@ -112,8 +120,6 @@ interface GraphQLRepo {
   goodFirstIssues: { totalCount: number };
   contribIssues: { nodes: RawIssue[] };
   recentMergedPRs: { nodes: RawMergedPR[] };
-  readme: { text: string } | null;
-  hasLicense: { id: string } | null;
   repositoryTopics: { nodes: Array<{ topic: { name: string } }> };
   mentionableUsers: { totalCount: number };
   watchers: { totalCount: number };
@@ -159,7 +165,7 @@ query($owner: String!, $name: String!, $since: GitTimestamp!) {
         }
       }
     }
-    releases(last: 10, orderBy: { field: CREATED_AT, direction: DESC }) {
+    releases(first: 10, orderBy: { field: CREATED_AT, direction: DESC }) {
       nodes { publishedAt }
     }
     issues(states: OPEN)   { totalCount }
@@ -182,8 +188,7 @@ query($owner: String!, $name: String!, $since: GitTimestamp!) {
     recentMergedPRs: pullRequests(last: ${MERGED_PRS_FETCHED}, states: MERGED) {
       nodes { mergedAt authorAssociation }
     }
-    readme:           object(expression: "HEAD:README.md") { ... on Blob { text } }
-    hasLicense:       object(expression: "HEAD:LICENSE")   { id }
+    ${REPO_FILE_FIELDS}
     repositoryTopics(first: 10) { nodes { topic { name } } }
     mentionableUsers(first: 5) { totalCount }
     isFork
@@ -194,45 +199,26 @@ query($owner: String!, $name: String!, $since: GitTimestamp!) {
   }
 }`;
 
+// A transient failure (5xx, rate limit, HTML instead of JSON) after every retry: the
+// repo is kept as it was last night instead of being dropped or aborting the run.
+const TRANSIENT = Symbol('transient');
+
 async function queryGitHub(
   token: string,
   owner: string,
   name: string,
   since: string,
-  retries = 3
-): Promise<GraphQLRepo | null> {
-  for (let attempt = 0; attempt <= retries; attempt++) {
-    try {
-      const res = await fetch('https://api.github.com/graphql', {
-        method: 'POST',
-        headers: {
-          Authorization: `bearer ${token}`,
-          'Content-Type': 'application/json',
-          'User-Agent': 'silentstars-collector',
-        },
-        body: JSON.stringify({ query: REPO_QUERY, variables: { owner, name, since } }),
-      });
-
-      if (res.status === 429 || res.status === 503 || res.status === 403) {
-        const retryAfter = Number(res.headers.get('retry-after'));
-        const wait = retryAfter > 0 ? retryAfter * 1000 : Math.pow(2, attempt) * 2000;
-        console.warn(`  Rate limited (${res.status}), waiting ${wait / 1000}s…`);
-        await new Promise(r => setTimeout(r, wait));
-        continue;
-      }
-
-      const json = (await res.json()) as { data?: { repository: GraphQLRepo }; errors?: unknown[] };
-      if (json.errors) {
-        console.error(`  GraphQL errors for ${owner}/${name}:`, json.errors);
-        return null;
-      }
-      return json.data?.repository ?? null;
-    } catch (err) {
-      if (attempt === retries) throw err;
-      await new Promise(r => setTimeout(r, 1000 * (attempt + 1)));
-    }
+): Promise<GraphQLRepo | null | typeof TRANSIENT> {
+  const r = await postGraphQL<{ repository: GraphQLRepo | null }>({
+    token, query: REPO_QUERY, variables: { owner, name, since },
+  });
+  if (r.kind === 'ok') return r.data?.repository ?? null;
+  if (r.kind === 'error') {
+    console.error(`  GraphQL errors for ${owner}/${name}:`, r.errors);
+    return null;
   }
-  return null;
+  console.warn(`  ⚠  GitHub ${r.status || 'network'} for ${owner}/${name} after retries: ${r.detail}`);
+  return TRANSIENT;
 }
 
 // ──────────────────────────────────────────────────────────────────────────────
@@ -392,7 +378,7 @@ function computeStatus(
   // 4. Newborn: < 2 months old, docs present, active in last 2 weeks
   const createdMs = new Date(repo.createdAt).getTime();
   const monthsOld = (now - createdMs) / (30 * DAY_MS);
-  if (monthsOld < 2 && repo.readme != null && repo.hasLicense != null && daysSinceLast < 14) return 'newborn';
+  if (monthsOld < 2 && readmeText(repo) != null && isLicensed(repo) && daysSinceLast < 14) return 'newborn';
 
   // 5. At risk: 2–12 months quiet + open issues or PRs
   const hasOpenWork = repo.openIssues.totalCount > 0 || repo.pullRequests.totalCount > 0;
@@ -432,7 +418,7 @@ function computeTags(
 
   // hidden_gem: < 100 stars + recent activity + docs
   const monthsSinceLast = (now - new Date(lastCommitAt).getTime()) / (30 * DAY_MS);
-  if (repo.stargazerCount < 100 && monthsSinceLast < 3 && repo.readme != null && repo.hasLicense != null) {
+  if (repo.stargazerCount < 100 && monthsSinceLast < 3 && readmeText(repo) != null && isLicensed(repo)) {
     tags.push('hidden_gem');
   }
 
@@ -551,7 +537,7 @@ async function main() {
   const nowDate = new Date();
   const activePromoted = allPromoted.filter(p => !p.until || new Date(p.until) > nowDate);
   // Write back without expired entries
-  if (activePromoted.length < allPromoted.length) {
+  if (!PENDING && activePromoted.length < allPromoted.length) {
     writeFileSync(promotedPath, JSON.stringify(activePromoted, null, 2));
     console.log(`🗑  Removed ${allPromoted.length - activePromoted.length} expired promoted repo(s)`);
   }
@@ -586,7 +572,16 @@ async function main() {
     .filter(r => !promotedSet.has(r.toLowerCase()));
   const postedReposSet = new Set(postedRepos.map(r => r.toLowerCase()));
 
-  const repos = [
+  const latestPath = resolve(ROOT, 'data/latest.json');
+  const previous: LatestJson | null = existsSync(latestPath)
+    ? JSON.parse(readFileSync(latestPath, 'utf8'))
+    : null;
+
+  const pageOf = (slug: string) => {
+    const path = resolve(ROOT, `src/content/projects/${slug}.md`);
+    return existsSync(path) ? readFileSync(path, 'utf8') : null;
+  };
+  const repos = PENDING ? pendingSubmissions(readQueue().map(e => e.repo), promotedSet, previous?.projects ?? [], pageOf) : [
     ...promotedRepos,
     ...postedRepos,
     ...discoveredCandidates.filter(r =>
@@ -597,12 +592,11 @@ async function main() {
     ),
   ];
 
-  console.log(`📋  ${promotedRepos.length} promoted + ${postedRepos.length} posted + ${discoveredCandidates.length} discovered → ${repos.length} total (after dedup)`);
+  if (PENDING) console.log(`📋  ${repos.length} submission(s) missing from the site${repos.length ? `: ${repos.join(', ')}` : ''}`);
+  else console.log(`📋  ${promotedRepos.length} promoted + ${postedRepos.length} posted + ${discoveredCandidates.length} discovered → ${repos.length} total (after dedup)`);
 
-  const latestPath = resolve(ROOT, 'data/latest.json');
-  const previous: LatestJson | null = existsSync(latestPath)
-    ? JSON.parse(readFileSync(latestPath, 'utf8'))
-    : null;
+  if (PENDING && repos.length === 0) return;
+
   const prevMap = new Map<string, RepoData>(
     previous?.projects.map(p => [p.repo, p]) ?? []
   );
@@ -613,7 +607,8 @@ async function main() {
   // Translations are cached by repo + source text (data/translations.json), so a
   // project only costs a Claude call the first time or when its text changes.
   const translationsPath = resolve(ROOT, 'data/translations.json');
-  const translator = createTranslator({ enabled: claudeEnabled(), cache: loadTranslationCache(translationsPath) });
+  const translationCache = loadTranslationCache(translationsPath);
+  const translator = createTranslator({ enabled: claudeEnabled(), cache: translationCache });
   if (!claudeEnabled()) console.log('ℹ️  Claude CLI not configured: translations are served from cache only');
 
   const results: RepoData[] = [];
@@ -621,6 +616,10 @@ async function main() {
   // Non-English pages wait here and are translated together after the loop.
   const pendingTranslation: Array<{ repoStr: string; data: RepoData; slug: string; mdPath: string; cleanedReadme: string }> = [];
   const BATCH_SIZE = 10;
+  // Repos GitHub failed to answer after every retry. A few are kept from last night;
+  // past MAX_TRANSIENT_FAILURES it's an outage, and the run aborts before writing.
+  const transientFailures: string[] = [];
+  const MAX_TRANSIENT_FAILURES = 20;
   const firstIssueCandidates: FirstIssueProject[] = [];
 
   for (let i = 0; i < repos.length; i += BATCH_SIZE) {
@@ -645,7 +644,18 @@ async function main() {
       }
 
       console.log(`  → ${owner}/${name}`);
-      const raw = raws[j] ?? null;
+      const fetched = raws[j] ?? null;
+      if (fetched === TRANSIENT) {
+        // GitHub was down for this repo, not the repo gone: keep last night's page and data.
+        transientFailures.push(repoStr);
+        const slug = slugify(repoStr);
+        if (existsSync(resolve(ROOT, `src/content/projects/${slug}.md`))) writtenSlugs.add(slug);
+        const prev = prevMap.get(repoStr);
+        if (prev) results.push(prev);
+        console.warn(`    kept previous data for ${repoStr}`);
+        continue;
+      }
+      const raw = fetched;
       if (raw?.isFork) {
         console.log(`    skip (fork)`);
         continue;
@@ -658,7 +668,7 @@ async function main() {
         } else {
           console.warn(`  ⚠  Could not fetch ${owner}/${name} — removing stale content if present`);
           const stalePath = resolve(ROOT, `src/content/projects/${staleSlug}.md`);
-          if (existsSync(stalePath)) {
+          if (!PENDING && existsSync(stalePath)) {
             unlinkSync(stalePath);
             console.warn(`  🗑  Deleted ${stalePath}`);
           }
@@ -697,8 +707,9 @@ async function main() {
 
       // README quality is judged on the untranslated text, so the gate doesn't depend on
       // whether the translation call below succeeds.
-      const cleanedReadme = raw.readme?.text
-        ? rewriteRelativeImages(rewriteRelativeLinks(stripReadmeNoise(raw.readme.text), raw.url), raw.url)
+      const readme = readmeText(raw);
+      const cleanedReadme = readme
+        ? rewriteRelativeImages(rewriteRelativeLinks(stripReadmeNoise(readme), raw.url), raw.url)
         : '';
       const readmeQualityOk = cleanedReadme.length >= README_MIN_PROSE_CHARS;
 
@@ -790,19 +801,22 @@ async function main() {
 
       const slug = slugify(raw.nameWithOwner);
       const mdPath = resolve(ROOT, `src/content/projects/${slug}.md`);
-      const desc = data.description.trim();
-      if (!desc || desc.toLowerCase() === data.name.toLowerCase()) {
+      const cardDesc = cardDescription({
+        description: data.description, name: data.name, readme: cleanedReadme, promoted: isPromoted,
+      });
+      if (!cardDesc) {
         console.log(`    skip (no meaningful description)`);
-        if (!isPosted && existsSync(mdPath)) unlinkSync(mdPath);
+        if (!PENDING && !isPosted && existsSync(mdPath)) unlinkSync(mdPath);
         continue;
       }
+      data.description = cardDesc;
       const postedEntry = postedByRepo.get(repoStr.toLowerCase());
       if (postedEntry) data.postedAt = postedEntry.postedAt;
 
       // Only pages that pass the checks above get translated: candidates discarded for
       // low health used to be translated too, ~25 calls a night for nothing. The rest
       // are translated together after the loop, a few calls at a time.
-      if (looksNonEnglish(description) || looksNonEnglish(cleanedReadme)) {
+      if (looksNonEnglish(data.description) || looksNonEnglish(cleanedReadme)) {
         pendingTranslation.push({ repoStr, data, slug, mdPath, cleanedReadme });
         continue;
       }
@@ -811,6 +825,43 @@ async function main() {
       writtenSlugs.add(slug);
     }
   }
+
+  if (transientFailures.length > MAX_TRANSIENT_FAILURES) {
+    throw new Error(`GitHub failed for ${transientFailures.length} repos (max ${MAX_TRANSIENT_FAILURES}): looks like an outage, not writing data`);
+  }
+  if (transientFailures.length) {
+    console.warn(`⚠  Kept previous data for ${transientFailures.length} repo(s) GitHub didn't answer: ${transientFailures.join(', ')}`);
+  }
+
+  // Joins the submissions that got a page to the last full collect. collectedAt stays:
+  // the rest of the data is still from that night.
+  const savePending = () => {
+    // Without an answer from GitHub there is nothing new to save: the next run retries it.
+    const unanswered = new Set(transientFailures.map(r => r.toLowerCase()));
+    const added = results.filter(p => writtenSlugs.has(slugify(p.repo)) && !unanswered.has(p.repo.toLowerCase()));
+    for (const p of added) p.hasPage = true;
+    console.log(`\n✅  ${added.length} of ${repos.length} submission(s) now have a page`);
+    if (added.length === 0) return;
+
+    const collectedAt = previous?.collectedAt ?? new Date().toISOString();
+    const latest: LatestJson = { collectedAt, projects: mergeByRepo(previous?.projects ?? [], added) };
+    writeFileSync(latestPath, JSON.stringify(latest, null, 2));
+
+    const firstIssuesPath = resolve(ROOT, 'data/first-issues.json');
+    const known: FirstIssuesJson = existsSync(firstIssuesPath)
+      ? JSON.parse(readFileSync(firstIssuesPath, 'utf8'))
+      : { collectedAt, projects: [] };
+    const redone = new Set(added.map(p => p.repo.toLowerCase()));
+    writeFileSync(firstIssuesPath, JSON.stringify({
+      ...known,
+      projects: rankFirstIssueProjects([
+        ...known.projects.filter(p => !redone.has(p.repo.toLowerCase())),
+        ...firstIssueCandidates.filter(p => writtenSlugs.has(p.slug)),
+      ]),
+    }, null, 2));
+
+    if (translator.stats.calls) saveTranslationCache(translationsPath, { ...translationCache, ...translator.entries() });
+  };
 
   const translations = await translator.translateAll(
     pendingTranslation.map(p => ({ repo: p.repoStr, input: { description: p.data.description, body: clipReadme(p.cleanedReadme) } })),
@@ -827,6 +878,11 @@ async function main() {
     writeProjectPage(p.mdPath, p.data, source);
     writtenSlugs.add(p.slug);
   });
+
+  if (PENDING) {
+    savePending();
+    return;
+  }
 
   // Remove orphan MDs whose repo is no longer in the active set
   const projectsDir = resolve(ROOT, 'src/content/projects');

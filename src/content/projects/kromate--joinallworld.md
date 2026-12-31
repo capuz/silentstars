@@ -4,26 +4,26 @@ name: "joinallworld"
 description: "Lightweight city-based community life game"
 readmeQualityOk: true
 url: "https://github.com/kromate/joinallworld"
+homepage: "https://3d.joinallworld.com"
 language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [96]
-stars: 5
-forks: 4
+stars: 9
+forks: 5
 openIssues: 2
 closedIssues: 0
 watchers: 0
 contributors: 4
 recentReleases: 1
 createdAt: "2026-10-04T01:22:30Z"
-lastCommitAt: "2026-11-10T09:13:09Z"
+lastCommitAt: "2026-12-21T20:28:48Z"
 lastReleaseAt: "2026-10-14T00:58:43Z"
-status: "newborn"
-tags: ["solo_builder", "hidden_gem"]
-healthScore: 75
-undervaluedScore: 55
+status: "thriving"
+tags: ["solo_builder", "hidden_gem", "fork_magnet"]
+healthScore: 73
+undervaluedScore: 50
 maintainers: ["kromate"]
-openGraphImageUrl: "https://opengraph.githubassets.com/1ec90d0a3c5582a0fae2f61603c84d7553df87cf5dfabad3f7e40ad9f30a5f35/kromate/joinallworld"
-promoted: true
+openGraphImageUrl: "https://opengraph.githubassets.com/7e55ae677d2573754b6196f84ff2619d292ed79611c71db7447a659578312f13/kromate/joinallworld"
 postedAt: "2026-10-21T23:41:38.422Z"
 ---
 

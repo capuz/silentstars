@@ -1,7 +1,7 @@
 ---
 repo: "DRA3V50/BioDefense-Intelligence-Division"
 name: "BioDefense-Intelligence-Division"
-description: "Cyber-biosecurity intelligence and investigative forensics platform focused on laboratory, biomedical, and pharmaceutical security incidents, digital evidence, operational analysis, cyber-enabled biothreats, bioterror threat assessment, and critical infrastructure investigations."
+description: "Cyber-biosecurity intelligence and investigative forensics platform focused on laboratory, biomedical, and pharmaceutical security incidents, digital evidence, operational analysis, cyber-enabled biothreats, bioterror threat assessment, & critical infrastructure investigations."
 readmeQualityOk: true
 url: "https://github.com/DRA3V50/BioDefense-Intelligence-Division"
 language: "Python"
@@ -13,17 +13,16 @@ openIssues: 0
 closedIssues: 0
 watchers: 1
 contributors: 1
-recentReleases: 1
+recentReleases: 0
 createdAt: "2026-06-05T01:26:54Z"
-lastCommitAt: "2026-11-19T02:37:55Z"
+lastCommitAt: "2026-12-30T01:57:19Z"
 lastReleaseAt: "2026-08-25T23:07:54Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 80
 undervaluedScore: 50
 maintainers: ["github-actions[bot]", "DRA3V50"]
-openGraphImageUrl: "https://opengraph.githubassets.com/6d5997d9752f1efe358c0dc1c4626b9dbc5a31a966087bba223888a8f2524583/DRA3V50/BioDefense-Intelligence-Division"
-promoted: true
+openGraphImageUrl: "https://opengraph.githubassets.com/8ba9750768ef3c47dd9fa883053c2653d27a39ab5aaa01a8e21fbefe926fd599/DRA3V50/BioDefense-Intelligence-Division"
 postedAt: "2026-11-09T03:37:22.051Z"
 ---
 
@@ -37,11 +36,11 @@ postedAt: "2026-11-09T03:37:22.051Z"
 ◆ <a href="reports/bioterror_threat_score_csharp.json">C# Canonical Threat Score (JSON)</a><br>
 ◆ <a href="reports/bioterror_threat_score_csharp.xml">C# Canonical Threat Score (XML)</a><br>
 ◆ <a href="reports/investigative_leads.md">Investigative Leads</a></td>
-◆ <a href="evidence/BID-2026-2356/evidence_manifest.json">Evidence Manifest</a><br>
-◆ <a href="evidence/BID-2026-2356/evidence_correlations.json">Evidence Correlations</a><br>
-◆ <a href="evidence/BID-2026-2356/chain_of_custody.md">Chain of Custody</a><br>
-◆ <a href="evidence/BID-2026-2356/forensic_summary.md">Forensic Summary</a><br>
-◆ <a href="evidence/BID-2026-2356/acquisition_summary.md">Acquisition Summary</a></td>
+◆ <a href="evidence/BID-2026-3792/evidence_manifest.json">Evidence Manifest</a><br>
+◆ <a href="evidence/BID-2026-3792/evidence_correlations.json">Evidence Correlations</a><br>
+◆ <a href="evidence/BID-2026-3792/chain_of_custody.md">Chain of Custody</a><br>
+◆ <a href="evidence/BID-2026-3792/forensic_summary.md">Forensic Summary</a><br>
+◆ <a href="evidence/BID-2026-3792/acquisition_summary.md">Acquisition Summary</a></td>
 ◆ <a href="operations/investigation_timeline.md">Investigation Timeline</a><br>
 ◆ <a href="workbooks/Exposure-Tracking-Matrix.csv">Exposure Matrix (CSV Preview)</a><br>
 ◆ <a href="workbooks/Exposure-Tracking-Matrix.xlsx">Exposure Matrix (Excel)</a></td>

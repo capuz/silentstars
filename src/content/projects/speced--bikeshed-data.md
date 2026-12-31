@@ -13,14 +13,15 @@ openIssues: 0
 closedIssues: 9
 watchers: 1
 contributors: 6
-recentReleases: 0
+recentReleases: 10
 createdAt: "2017-08-24T21:26:04Z"
-lastCommitAt: "2026-11-19T10:48:31Z"
+lastCommitAt: "2026-12-30T03:55:26Z"
+lastReleaseAt: "2026-12-30T04:00:31Z"
 status: "thriving"
-tags: ["solo_builder", "hidden_gem", "legacy_hero", "fork_magnet"]
-healthScore: 95
-undervaluedScore: 80
-maintainers: ["tabatkins", "dvk2mvtjmw-code"]
+tags: ["solo_builder", "hidden_gem", "legacy_hero", "release_machine", "fork_magnet"]
+healthScore: 100
+undervaluedScore: 88
+maintainers: ["tabatkins"]
 openGraphImageUrl: "https://opengraph.githubassets.com/d8b2bc35062fae04b952c659d21262993179ff51abb6f7263af93b1b8bf84085/speced/bikeshed-data"
 postedAt: "2026-08-18T04:13:16.671Z"
 ---
@@ -44,3 +45,5 @@ However, if this project stops updating for some reason
 feel free to file an issue,
 as the updater process may have fallen over
 and be in need of manual restarting.
+
+If you need to clone this repository, use a shallow checkout (e.g. `git clone --depth=1 https://github.com/speced/bikeshed-data.git`) to avoid pulling in years of frequent automated updates.

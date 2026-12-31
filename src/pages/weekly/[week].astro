@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import WeeklyEdition from '../../components/WeeklyEdition.astro';
+import { breadcrumbs } from '../../lib/structured-data.ts';
 import { listEditions, formatWeekRange } from '../../../scripts/weekly.ts';
 import type { History, NumberedEdition } from '../../../scripts/weekly.ts';
 import historyJson from '../../../data/history.json';
@@ -27,6 +28,7 @@ const total = edition.rising.length + edition.newcomers.length + edition.revived
   title={`Edition #${edition.issue}`}
   ogImage={new URL(`${base}og/weekly/${edition.week}.png`, Astro.site).href}
   description={`What moved under the radar, ${range}: ${edition.rising.length} rising, ${edition.newcomers.length} new, ${edition.revived.length} back, ${edition.cooling.length} cooling off.`}
+  jsonLd={[breadcrumbs(Astro.site!.href, [['This week', 'weekly/'], [`Edition #${edition.issue}`, `weekly/${edition.week}/`]])]}
 >
   <div class="container section">
     <header class="page-header">

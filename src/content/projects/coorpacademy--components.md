@@ -7,22 +7,22 @@ url: "https://github.com/CoorpAcademy/components"
 homepage: "https://coorpacademy.github.io/components/components"
 language: "JavaScript"
 languages: ["JavaScript", "TypeScript"]
-languagePcts: [62, 24]
+languagePcts: [59, 29]
 stars: 6
 forks: 6
 openIssues: 7
 closedIssues: 158
 watchers: 13
-contributors: 55
+contributors: 54
 recentReleases: 0
 createdAt: "2015-11-27T14:48:12Z"
-lastCommitAt: "2026-11-19T09:51:54Z"
-lastReleaseAt: "2016-08-25T14:59:08Z"
+lastCommitAt: "2026-12-11T08:10:43Z"
+lastReleaseAt: "2017-10-17T09:30:04Z"
 status: "watched"
-tags: ["legacy_hero", "community_watch", "fork_magnet"]
-healthScore: 98
+tags: ["solo_builder", "legacy_hero", "community_watch", "fork_magnet"]
+healthScore: 91
 undervaluedScore: 81
-maintainers: ["transifex-integration[bot]", "esa-coorp", "silouone"]
+maintainers: ["esa-coorp", "silouone"]
 openGraphImageUrl: "https://opengraph.githubassets.com/f87159e77b02fc80a333f059a300c4b09419d8e18c7500c30590afd119adcc1c/CoorpAcademy/components"
 postedAt: "2026-10-28T10:06:27.573Z"
 ---

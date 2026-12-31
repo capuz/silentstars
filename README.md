@@ -46,7 +46,8 @@ Configure discovery in `data/discovery.config.json`:
   "pushedWithinDays": 90,
   "maxCandidatesPerNight": 250,
   "vitalityThreshold": 40,
-  "excludeRepos": ["capuz/silentstars"]
+  "excludeRepos": ["capuz/silentstars"],
+  "excludeOwners": ["docker", "microsoft", "shopify"]
 }
 ```
 
@@ -56,7 +57,8 @@ Configure discovery in `data/discovery.config.json`:
 | `pushedWithinDays` | Only considers repos pushed to recently |
 | `maxCandidatesPerNight` | Hard cap — prevents exhausting the 30 req/min rate limit |
 | `vitalityThreshold` | Discovered repos with `healthScore` below this won't appear in the directory |
-| `excludeRepos` | Repos never picked up by discovery (e.g. this one) |
+| `excludeRepos` | Repos never listed, discovered or submitted (e.g. this one) |
+| `excludeOwners` | Company accounts whose repos are never listed (shortened above) |
 
 ### 2. Manual curation — `data/promoted.json`
 
@@ -80,17 +82,18 @@ has no relationship to the `watched` status.
 ### 3. Community submissions (GitHub Issues)
 
 Open an issue using the **Submit a project** template. `process-submission.yml` validates
-the repo against the GitHub API (public, not archived, 500 stars or fewer, at least
-one commit in the last 90 days), adds it to `data/promoted.json` with a 30-day window, and
+the repo against the GitHub API (public, not archived, not a fork, not in `excludeOwners` or
+`excludeRepos`, 500 stars or fewer, at least one commit in the last 90 days, and a description
+or README that says what it does), adds it to `data/promoted.json` with a 30-day window, and
 runs the full collect → build → deploy → Bluesky post pipeline. The submitter gets an
 acceptance email (see [Email notifications](#email-notifications)), and Claude posts a
 short take on the project as an issue comment (see below).
 
-Brand-new repos with no outside signal yet (0 stars and 0 forks) aren't rejected — they're
+Repos that nobody but their owner has starred yet aren't rejected — they're
 parked on a **90-day standby** in `data/standby.json`, the submitter is told why, and the issue
-is closed. `standby-recheck.yml` checks them daily: once a repo gets a star or fork from
+is closed. `standby-recheck.yml` checks them daily: once a repo gets a star from
 someone other than its owner, the submission is reprocessed and published; entries still
-silent after 90 days are dropped.
+silent after 90 days are dropped. Forks don't count as signal.
 
 Accepted submissions go live on the site right away, but their Bluesky posts go through a
 **queue** in `data/bsky-queue.json` (`scripts/bsky-queue.ts`): at most 3 community picks
@@ -110,7 +113,7 @@ edits the issue comment with the link, emails the submitter and closes the issue
    ```
 3. Run the pipeline:
    ```bash
-   npm run pipeline      # discover + collect in sequence
+   npm run pipeline discover,collect   # several tasks in order (see Automation)
    # or step by step:
    npm run discover      # writes data/discovered.json
    npm run collect       # merges sources → data/latest.json + src/content/projects/
@@ -214,10 +217,12 @@ inclusion, not `status`).
 
 | Workflow | Trigger | What it does |
 |---|---|---|
-| `collect.yml` | Nightly cron + push to `main` | Core pipeline: collect → deploy → post → redeploy → notify-owner (see [Deployment](#deployment)) |
-| `process-submission.yml` | Issue opened | Validates a community submission, adds it to `data/promoted.json`, runs the full pipeline, notifies the submitter |
+| `collect.yml` | Nightly cron, push to `main`, accepted submissions, manual | The pipeline: runs the tasks its trigger needs (see [Pipeline](#pipeline)) |
+| `ci.yml` | Pull requests | `npm test` and `astro check`, read-only |
+| `process-submission.yml` | Issue opened | Validates a community submission, adds it to `data/promoted.json` and the Bluesky queue, publishes its card, notifies the submitter |
 | `post-manual.yml` | Manual (`workflow_dispatch`) | Re-post a specific project or the daily pick to Bluesky, with a dry-run option |
-| `retry-nightly.yml` | On completion of `collect.yml` | Reruns the nightly job if GitHub never assigned it a hosted runner |
+| `bsky-queue.yml` | 3 times a day | Posts queued submissions up to the daily cap, closes their issue and emails the submitter |
+| `retry-nightly.yml` | On completion of `collect.yml` or `process-submission.yml` | Reruns it if GitHub never assigned a hosted runner |
 | `post-weekly.yml` | Mondays 13:17 UTC | Posts the latest closed `/weekly/` edition to Bluesky as a thread |
 | `standby-recheck.yml` | Daily | Drops expired standby submissions and reprocesses those that gained outside signal |
 
@@ -225,20 +230,34 @@ A handful of other `workflow_dispatch`-only workflows (OG previews, test emails,
 
 ---
 
+## Pipeline
+
+`collect.yml` runs a list of tasks. `scripts/pipeline.ts` holds the tasks, what each one
+depends on, and which ones each trigger needs:
+
+| Mode | Used by | Tasks |
+|---|---|---|
+| `schedule` | Nightly cron | `discover`, `collect`, `history`, `graduates`, `notes`, `deploy`, `post`, `redeploy` |
+| `issue` | Accepted submissions | `submissions`, `deploy`, `queue` |
+| `push` | Push to `main` | `deploy` |
+
+A manual run takes a mode or your own list, like `collect,history,deploy`. It fails if a task
+is missing one it depends on (`redeploy` needs `post`), and `dry_run`, on by default, only
+stops the Bluesky posts: data is still committed and the site deployed.
+
+The `issue` mode adds every accepted submission that isn't on the site yet and leaves the rest
+of last night's data as it was. When several arrive together, the first runs publish them all
+and the others finish without deploying.
+
+To add a mode, add a line to `MODES`. To add a data task, add it to `TASKS` with its command.
+
+---
+
 ## Deployment
 
-`collect.yml` ("Nightly collect + deploy") runs on a nightly cron and on push to `main`,
-with five jobs in sequence:
-
-1. **`collect`** — discover + collect, computes scores, commits `data/latest.json` +
-   content files + pruned `promoted.json` + `data/translations.json`.
-2. **`deploy`** — `astro build`, screenshots OG cards via Playwright
-   (`scripts/og-screenshot.ts`), deploys to GitHub Pages.
-3. **`post`** — posts the day's highlight to Bluesky.
-4. **`redeploy`** — rebuilds and redeploys so the project's page can show the Bluesky post
-   URL from step 3.
-5. **`notify-owner`** — emails the featured project's owner, for organically-discovered
-   picks only (submitters are already notified separately).
+The `deploy` task runs `astro build`, takes the OG card screenshots with Playwright
+(`scripts/og-screenshot.ts`) and publishes to GitHub Pages. After the daily post, `redeploy`
+rebuilds the site so the project's page shows its Bluesky link.
 
 Use `post-manual.yml` to trigger a manual (re)post outside the nightly schedule.
 

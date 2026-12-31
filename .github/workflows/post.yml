@@ -19,6 +19,7 @@ jobs:
   post:
     name: Post daily highlight
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     environment: BSKY_IDENTIFIER
     steps:
       - uses: actions/checkout@v4

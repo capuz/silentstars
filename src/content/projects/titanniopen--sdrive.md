@@ -14,17 +14,16 @@ openIssues: 0
 closedIssues: 0
 watchers: 0
 contributors: 1
-recentReleases: 7
+recentReleases: 10
 createdAt: "2026-10-27T23:20:09Z"
-lastCommitAt: "2026-11-10T00:12:47Z"
-lastReleaseAt: "2026-11-10T00:16:04Z"
-status: "newborn"
+lastCommitAt: "2026-12-23T02:41:07Z"
+lastReleaseAt: "2026-12-23T02:50:20Z"
+status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 76
-undervaluedScore: 49
+healthScore: 85
+undervaluedScore: 51
 maintainers: ["anderbytes"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1436381970/7a05b60d-de1e-427b-be5c-c8c2e64ba752"
-promoted: true
 postedAt: "2026-11-08T14:21:41.277Z"
 ---
 

@@ -5,42 +5,38 @@ description: "ALGO Tables Repository"
 readmeQualityOk: true
 url: "https://github.com/algotables/algotables.github.io"
 homepage: "https://algotables.github.io"
-language: "HTML"
-languages: ["HTML", "CSS", "JavaScript"]
-languagePcts: [47, 33, 21]
+language: "JavaScript"
+languages: ["JavaScript"]
+languagePcts: [95]
 topics: ["algorand", "blockchain", "defi"]
 stars: 8
 forks: 1
-openIssues: 2
-closedIssues: 1
+openIssues: 0
+closedIssues: 0
 watchers: 1
-contributors: 2
+contributors: 3
 recentReleases: 0
 createdAt: "2022-05-20T22:00:21Z"
-lastCommitAt: "2026-11-19T12:01:53Z"
+lastCommitAt: "2026-12-30T04:57:08Z"
 status: "thriving"
 tags: ["solo_builder"]
-healthScore: 87
-undervaluedScore: 70
-maintainers: ["algotables"]
-openGraphImageUrl: "https://opengraph.githubassets.com/4caffffde3cabcf21b344939eb63e749adeaabb1c0e3eb03e4bb0b772a760773/algotables/algotables.github.io"
+healthScore: 90
+undervaluedScore: 72
+maintainers: ["claude"]
+openGraphImageUrl: "https://opengraph.githubassets.com/fda4d2da41b012876ea62211e79acd25ae71db68eaae96eca3a0b4a637cd6fc1/algotables/algotables.github.io"
 postedAt: "2026-09-02T08:09:50.581Z"
 ---
 
-# algotables.github.io
+# ALGO Tables
 
-ALGO Tables Repository
+Independent, open tables about Algorand, live at https://algotables.github.io.
 
-Website: https://algotables.github.io
+No accounts, no ads, no tracking beyond basic analytics. On-chain numbers are computed from chain data; prices and some figures (Haystack, Alpha Arcade, Lofty, Zillow) come from those services. The site's Method page says how each is made.
 
-Ecosystem: https://ecosystem.algorand.com/project/algo-tables
+## What's on the site
 
-Twitter: https://twitter.com/algotables
-
-Categories: Analytics, Education, News Sharing
-
-An open-source suite of tools, developed as a proof of concept, to make building projects and dApps on Algorand ($ALGO) more accessible.
-
-Overview of how Algorand is being used :
-
-All available data points from the Algorand ecosystem will be catalogued and inserted into tables and charts if at all possible.
+- **Quantum**: Falcon-signed transactions and accounts, over several time windows.
+- **Validation**: what Algorand pays the validators who secure it, block by block.
+- **Stake**: every account that proposed a block, with its blocks against what its stake predicts, plus staking pools and liquid staking.
+- **Tokens** and **Apps**: activity per asset and per project, with daily charts and window tables. Apps also shows each window's share of app calls (7 days to all time; daily columns up to 180 days, monthly beyond) for its own four busiest projects against all others; tapping a name in its legend hides or shows that band.
+- **Accounts**: look up any address for balances, tokens, block proposals, Folks Finance loans, Haystack staking, Tardly lottery entries and the liquidity pools they are in, read live in your browser.

@@ -10,25 +10,25 @@ languages: ["TypeScript", "Astro"]
 languagePcts: [45, 34]
 topics: ["awesome-list", "iium", "awesome", "education", "malaysia", "resources", "university"]
 stars: 8
-forks: 1
-openIssues: 2
-closedIssues: 1
+forks: 0
+openIssues: 1
+closedIssues: 4
 watchers: 0
 contributors: 3
 recentReleases: 0
 createdAt: "2022-12-18T09:37:43Z"
-lastCommitAt: "2026-11-14T01:59:55Z"
+lastCommitAt: "2026-12-28T03:12:20Z"
 status: "thriving"
 tags: []
-healthScore: 80
-undervaluedScore: 71
+healthScore: 92
+undervaluedScore: 76
 maintainers: ["github-actions[bot]", "claude", "2217441"]
 openGraphImageUrl: "https://opengraph.githubassets.com/66d35c47f6c338545ba4d59c9a597004bcd23198650d508dfedc006e0bf11792/IIUMstudent/Awesome-IIUM"
 discussionCount: 2
 postedAt: "2026-08-19T04:12:56.778Z"
 ---
 
-# Awesome IIUM [](https://awesome.re) [](https://github.com/iiumstudent/Awesome-IIUM/actions/workflows/deploy.yml) [](LICENSE.md) [](http://makeapullrequest.com)
+# Awesome IIUM [](https://awesome.re) [](https://github.com/iiumstudent/Awesome-IIUM/actions/workflows/deploy.yml) [](https://github.com/IIUMstudent/Awesome-IIUM/blob/HEAD/LICENSE.md) [](http://makeapullrequest.com)
 
 > A curated list of resources, tools, and guides for the **International Islamic
 > University Malaysia (IIUM)** community, also known in Malay as Universiti

@@ -7,24 +7,24 @@ url: "https://github.com/intersoftdatalabs-in/percussioncms"
 homepage: "https://intsof.com/services/percussion-cms/"
 language: "Java"
 languages: ["Java"]
-languagePcts: [57]
+languagePcts: [55]
 topics: ["cm1", "cmsystem", "content-creation", "content-generation", "content-management", "content-management-system", "content-marketing", "content-platform", "percussion", "percussioncms"]
-stars: 10
-forks: 1
-openIssues: 62
-closedIssues: 2841
+stars: 11
+forks: 2
+openIssues: 58
+closedIssues: 4266
 watchers: 0
 contributors: 16
-recentReleases: 0
+recentReleases: 1
 createdAt: "2023-09-27T14:06:28Z"
-lastCommitAt: "2026-11-19T11:01:58Z"
-lastReleaseAt: "2026-06-27T03:53:03Z"
+lastCommitAt: "2026-12-30T11:09:35Z"
+lastReleaseAt: "2026-11-30T19:43:52Z"
 status: "thriving"
-tags: ["solo_builder"]
-healthScore: 99
-undervaluedScore: 78
-maintainers: ["natechadwick-intsof"]
-openGraphImageUrl: "https://opengraph.githubassets.com/37d8caca8bffbfc2adcf81b4bba5f2d1e16c692e2335f8c426197cd0e4faecb4/intersoftdatalabs-in/percussioncms"
+tags: ["solo_builder", "needs_contributors"]
+healthScore: 100
+undervaluedScore: 81
+maintainers: ["natechadwick-intsof", "mayank-intsof"]
+openGraphImageUrl: "https://opengraph.githubassets.com/5523a17836139095d812d13b54ea5f05c1f923a35e36c47d8fa53b2d37cb4eab/intersoftdatalabs-in/percussioncms"
 discussionCount: 2
 postedAt: "2026-08-15T04:08:55.111Z"
 ---
@@ -45,6 +45,6 @@ It was designed from the beginning for multi-channel delivery — websites, stat
 
 **Smart architecture. Smart APIs. Smart UI.**
 
-Intersoft Data Labs assumed full responsibility for support, maintenance, and ongoing development of the Percussion CMS product line in July 2023 after Percussion Software ended commercial support. This repository is the official open-source home of the **Java 21 / 8.2** product line under the Apache 2.0 license.
+Intersoft Data Labs assumed full responsibility for support, maintenance, and ongoing development of the Percussion CMS product line in July 2023 after Percussion Software ended commercial support. This repository is the official open-source home of the **Java 25 / 8.2** product line under the Apache 2.0 license.
 
 ---

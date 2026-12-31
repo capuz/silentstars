@@ -1,7 +1,7 @@
 ---
 repo: "Southclaws/storyden"
 name: "storyden"
-description: " With a fresh new take on traditional bulletin board forum software, Storyden is a modern, secure and extensible platform for building communities."
+description: "With a fresh new take on traditional bulletin board forum software, Storyden is a modern, secure and extensible platform for building communities."
 readmeQualityOk: true
 url: "https://github.com/Southclaws/storyden"
 homepage: "https://www.storyden.org/"
@@ -9,21 +9,21 @@ language: "Go"
 languages: ["Go", "TypeScript"]
 languagePcts: [50, 48]
 topics: ["discussion-board", "discussion-forum", "forum", "forum-software", "forums", "forum-application", "forum-site", "agentic-ai", "cms"]
-stars: 351
-forks: 42
-openIssues: 74
-closedIssues: 199
+stars: 360
+forks: 44
+openIssues: 83
+closedIssues: 207
 watchers: 9
-contributors: 18
-recentReleases: 0
+contributors: 20
+recentReleases: 2
 createdAt: "2021-11-15T14:54:54Z"
-lastCommitAt: "2026-11-14T19:51:09Z"
-lastReleaseAt: "2025-09-14T16:14:41Z"
+lastCommitAt: "2026-12-25T21:14:10Z"
+lastReleaseAt: "2026-11-14T21:30:45Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "legacy_hero"]
-healthScore: 91
-undervaluedScore: 38
-maintainers: ["Southclaws", "LEnc95", "renovate[bot]"]
+healthScore: 90
+undervaluedScore: 40
+maintainers: ["Southclaws", "renovate[bot]", "renatomotorline"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/428306249/990802ee-0de3-4610-8281-37705d4245e4"
 discussionCount: 8
 postedAt: "2026-08-30T01:05:03.111Z"

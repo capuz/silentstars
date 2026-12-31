@@ -1,27 +1,27 @@
 ---
 repo: "6529-Collections/6529seize-backend"
 name: "6529seize-backend"
-description: "Seize Platform - Backend"
+description: "The API and background services that index Ethereum transactions and deliver Wave messages and notifications to web and mobile clients. The backend is evolving into a 6529chain gateway, one transaction type at a time."
 readmeQualityOk: true
 url: "https://github.com/6529-Collections/6529seize-backend"
 language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [98]
 stars: 7
-forks: 7
-openIssues: 3
-closedIssues: 114
+forks: 9
+openIssues: 15
+closedIssues: 118
 watchers: 0
-contributors: 11
+contributors: 13
 recentReleases: 0
 createdAt: "2022-12-16T12:19:28Z"
-lastCommitAt: "2026-11-18T10:59:25Z"
+lastCommitAt: "2026-12-30T08:04:14Z"
 status: "thriving"
 tags: ["hidden_gem", "fork_magnet"]
-healthScore: 98
-undervaluedScore: 93
-maintainers: ["punk6529", "GelatoGenesis", "prxt6529"]
-openGraphImageUrl: "https://opengraph.githubassets.com/7785f66cdf2b1340098f49717862ab45f79b24016f17be6ca17551852fe9d7f7/6529-Collections/6529seize-backend"
+healthScore: 96
+undervaluedScore: 92
+maintainers: ["punk6529", "prxt6529", "GelatoGenesis"]
+openGraphImageUrl: "https://opengraph.githubassets.com/5069c6890668101e3283e7e40b034259cc58dbcef35d3b117628f0e3198dad27/6529-Collections/6529seize-backend"
 postedAt: "2026-07-23T06:23:21.217Z"
 ---
 

@@ -16,12 +16,12 @@ watchers: 2
 contributors: 133
 recentReleases: 0
 createdAt: "2021-09-08T13:47:07Z"
-lastCommitAt: "2026-10-09T13:41:27Z"
-status: "quiet"
+lastCommitAt: "2026-12-19T11:55:23Z"
+status: "thriving"
 tags: ["legacy_hero", "fork_magnet"]
-healthScore: 80
+healthScore: 86
 undervaluedScore: 81
-maintainers: ["yueqixia0912", "cesarasdf", "BenjaminLopezSalcedo"]
+maintainers: ["yueqixia0912", "cesarasdf", "Oscar-Blasco"]
 openGraphImageUrl: "https://opengraph.githubassets.com/f56173db8ba47306e7505bb2cca0d48c60ba626dc9abc604a907b312b6b89066/miw-upm/apaw-practice"
 postedAt: "2026-10-03T09:30:13.458Z"
 ---

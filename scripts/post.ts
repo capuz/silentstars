@@ -1,4 +1,4 @@
-import { readFileSync } from 'fs';
+import { appendFileSync, readFileSync } from 'fs';
 import { join } from 'path';
 import {
   type Project, type LatestData,
@@ -6,6 +6,7 @@ import {
   seededIndex, slugify,
 } from './post-shared.ts';
 import { publishProject } from './post-publish.ts';
+import { readQueue } from './bsky-queue.ts';
 
 const DRY_RUN = process.argv.includes('--dry-run') || process.env.DRY_RUN === 'true';
 
@@ -15,7 +16,7 @@ async function main(): Promise<void> {
   );
 
   const posted = loadPosted();
-  const active = selectTop20(data.projects, posted, 'bsky');
+  const active = selectTop20(data.projects, posted, 'bsky', readQueue());
 
   if (active.length === 0) throw new Error('No active projects available to post to Bluesky — all candidates already posted');
 
@@ -37,6 +38,14 @@ async function main(): Promise<void> {
     project = active[seededIndex(today, active.length)];
   }
 
+  // The nightly picks its project before the deploy, and the queue or a manual run may
+  // post it meanwhile. Manual runs don't set this: they can repost on purpose.
+  if (process.env.SKIP_IF_POSTED === 'true'
+    && posted.some(e => e.repo.toLowerCase() === project.repo.toLowerCase() && e.platforms.bsky)) {
+    console.log(`::warning::${project.repo} was posted while this run was deploying, nothing to post`);
+    return;
+  }
+
   const submitterLogin = process.env.SUBMITTER_LOGIN?.trim() || '';
   const bskyUrl = await publishProject(project, {
     baseUrl: (process.env.BASE_URL ?? 'https://silentstars.dev').replace(/\/$/, ''),
@@ -48,8 +57,8 @@ async function main(): Promise<void> {
 
   savePosted(recordPost(project.repo, 'bsky', bskyUrl, posted, { communityPick: Boolean(submitterLogin) }));
 
-  // Emitted so the GitHub Actions workflow can capture this value
   console.log(`BSKY_POST_URL=${bskyUrl}`);
+  if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT, 'posted=true\n');
 }
 
 main().catch(err => { console.error(err); process.exit(1); });

@@ -1,7 +1,9 @@
 ---
+import ScoreHelpPopovers from '../components/ScoreHelpPopovers.astro';
 import CardIcons from '../components/CardIcons.astro';
 import '../styles/theme.css';
 import MetricsFAQ from '../components/MetricsFAQ.astro';
+import { toJsonLd } from '../lib/structured-data.ts';
 
 interface Props {
   title: string;
@@ -13,8 +15,10 @@ interface Props {
   notFound?: boolean;
   /** Keep the page out of search results (it still gets a canonical). */
   noindex?: boolean;
+  /** schema.org nodes for this page (lib/structured-data.ts). */
+  jsonLd?: readonly object[];
 }
-const { title, description = 'Open source projects still shipping under the radar: 500 stars or fewer, ranked by activity relative to attention.', ogImage, showMetricsFAQ = false, notFound = false, noindex = false } = Astro.props;
+const { title, description = 'Open source projects still shipping under the radar: 500 stars or fewer, ranked by activity relative to attention.', ogImage, showMetricsFAQ = false, notFound = false, noindex = false, jsonLd } = Astro.props;
 const base   = import.meta.env.BASE_URL;
 const ogUrl  = ogImage ?? new URL(`${base}og.png`, Astro.site).href;
 const pageUrl = Astro.url.href;
@@ -26,6 +30,7 @@ const fullTitle = title === 'SilentStars' ? title : `${title} · SilentStars`;
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#edeae2" />
     <title>{fullTitle}</title>
     {notFound
       ? <meta name="robots" content="noindex" />
@@ -48,16 +53,24 @@ const fullTitle = title === 'SilentStars' ? title : `${title} · SilentStars`;
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700&family=Silkscreen:wght@400;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
-    <!-- Prefetch same-site pages on hover/pointerdown (Chromium; other browsers ignore it). -->
+    {/* Prefetch same-site pages on hover/pointerdown, and prerender project pages so
+         the card → page view transition starts instantly (Chromium; others ignore it).
+         GoatCounter's count.js waits for visibilityState 'visible', so a prerendered
+         page that is never opened is not counted. */}
     <script type="speculationrules" is:inline>
-      {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":"[target=_blank], [download]"}}]},"eagerness":"moderate"}]}
+      {"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":"[target=_blank], [download]"}}]},"eagerness":"moderate"}],
+       "prerender":[{"where":{"and":[{"href_matches":"/projects/:slug/"},{"not":{"selector_matches":"[target=_blank], [download]"}}]},"eagerness":"moderate"}]}
     </script>
     <!-- theme init — before paint to avoid flash -->
     <script is:inline>
       (function(){
-        var t = localStorage.getItem('ss-theme') || 'light';
+        // A saved choice wins; otherwise follow the system setting.
+        var t = null;
+        try { t = localStorage.getItem('ss-theme'); } catch (e) {}
+        if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
         document.documentElement.dataset.theme = t;
         document.querySelector('meta[name="color-scheme"]').content = t;
+        document.querySelector('meta[name="theme-color"]').content = t === 'dark' ? '#15140f' : '#edeae2';
       })();
     </script>
   </head>
@@ -103,16 +116,52 @@ const fullTitle = title === 'SilentStars' ? title : `${title} · SilentStars`;
             · <a href="https://github.com/capuz/silentstars/blob/main/LICENSE" target="_blank" rel="noopener">License</a>
             · <a href="https://github.com/capuz/silentstars/blob/main/NOTICE" target="_blank" rel="noopener">Notice</a>
           </div>
-          <a href="https://www.paypal.com/donate/?hosted_button_id=US7WTVC7ZDW6Q" target="_blank" rel="noopener" class="ss-donate">
-            <img src={`${base}badges/donate-paypal.svg`} alt="Donate with PayPal" width="96" height="20" loading="lazy" style="display:block;" />
+          <a href="https://ko-fi.com/silentstars" target="_blank" rel="noopener" class="ss-donate">
+            <img src={`${base}badges/support-kofi.svg`} alt="Support SilentStars on Ko-fi" width="91" height="20" loading="lazy" style="display:block;" />
           </a>
         </div>
       </footer>
 
     </div>
+    <ScoreHelpPopovers />
+    {/* Card → project page view transition. Names go only on the card that was
+         clicked (or, coming back, the first card of that project): the same project
+         can sit in several home sections, and duplicate view-transition-names would
+         cancel the whole transition. It sits at the end of <body>, not in <head>: there it
+         delayed first paint by ~300 ms (slow mobile, 4x CPU). Back navigations restore
+         from bfcache, where the pagereveal listener is already registered. */}
+    <script is:inline>
+      (function(){
+        var clicked = null;
+        var slugOf = function(url){ var m = new URL(url, location.href).pathname.match(/^\/projects\/([^/]+)\/$/); return m && m[1]; };
+        var tag = function(card){
+          if (!card) return function(){};
+          var parts = [[card.querySelector('.card-name'), card.dataset.vtName], [card.querySelector('.card-thumb img'), card.dataset.vtThumb]];
+          parts.forEach(function(p){ if (p[0]) p[0].style.viewTransitionName = p[1]; });
+          return function(){ parts.forEach(function(p){ if (p[0]) p[0].style.viewTransitionName = ''; }); };
+        };
+        document.addEventListener('click', function(e){ clicked = e.target.closest && e.target.closest('.card[data-vt-name]'); }, true);
+        addEventListener('pageswap', function(e){
+          if (!e.viewTransition || !clicked || !e.activation) return;
+          var to = slugOf(e.activation.entry.url);
+          var link = clicked.querySelector('.card-name');
+          if (to && link && slugOf(link.href) === to) tag(clicked);
+        });
+        addEventListener('pagereveal', function(e){
+          if (!e.viewTransition || !window.navigation || !navigation.activation || !navigation.activation.from) return;
+          var from = slugOf(navigation.activation.from.url);
+          if (!from) return;
+          var link = document.querySelector('.card[data-vt-name] .card-name[href$="/projects/' + from + '/"]');
+          var untag = tag(link && link.closest('.card'));
+          e.viewTransition.finished.finally(untag);
+        });
+      })();
+    </script>
     {notFound
       ? <script id="gc-script" data-goatcounter="https://capuz.goatcounter.com/count" data-goatcounter-settings='{"no_onload": true}' async src="//gc.zgo.at/count.js"></script>
       : <script data-goatcounter="https://capuz.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>}
+    {/* At the end of <body>: inline scripts in <head> delay first paint. */}
+    {jsonLd && <script type="application/ld+json" is:inline set:html={toJsonLd(...jsonLd)} />}
   </body>
 </html>
 
@@ -127,8 +176,11 @@ const fullTitle = title === 'SilentStars' ? title : `${title} · SilentStars`;
         void star.offsetWidth;
         star.style.animation = 'ss-coin-3d 0.8s ease-in-out';
       };
-      setTimeout(spin, 500);
-      setInterval(spin, 10000);
+      // Decorative: skip with reduced motion, and don't wake a background tab.
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        setTimeout(spin, 500);
+        setInterval(function(){ if (!document.hidden) spin(); }, 10000);
+      }
     }
 
     // radar sonar
@@ -160,7 +212,8 @@ const fullTitle = title === 'SilentStars' ? title : `${title} · SilentStars`;
         var t = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light';
         document.documentElement.dataset.theme = t;
         document.querySelector('meta[name="color-scheme"]').content = t;
-        localStorage.setItem('ss-theme', t);
+        document.querySelector('meta[name="theme-color"]').content = t === 'dark' ? '#15140f' : '#edeae2';
+        try { localStorage.setItem('ss-theme', t); } catch (e) {}
         syncBtn(t);
       });
     }

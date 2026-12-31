@@ -1,1 +1,205 @@
-[]
+[
+  {
+    "repo": "TitanniOpen/PenguinOps",
+    "issue": 233,
+    "submitter": "anderbytes",
+    "since": "2026-12-28",
+    "ackCommentId": 8153614964
+  },
+  {
+    "repo": "Daronely/jx-connect",
+    "issue": 238,
+    "submitter": "Daronely",
+    "since": "2026-12-28",
+    "ackCommentId": 8153615239
+  },
+  {
+    "repo": "QuoteMem/QuoteMem",
+    "issue": 243,
+    "submitter": "edsml-jz2321",
+    "since": "2026-12-28",
+    "ackCommentId": 8156535292
+  },
+  {
+    "repo": "kuma0128/az2aws",
+    "issue": 245,
+    "submitter": "kuma0128",
+    "since": "2026-12-29",
+    "ackCommentId": 8175659190
+  },
+  {
+    "repo": "gowthamkudupudi/texject",
+    "issue": 246,
+    "submitter": "GowthamKudupudi",
+    "since": "2026-12-29",
+    "ackCommentId": 8178990694
+  },
+  {
+    "repo": "TheGoldiestGoldy/Rusty",
+    "issue": 247,
+    "submitter": "TheGoldiestGoldy",
+    "since": "2026-12-29",
+    "ackCommentId": 8182472156
+  },
+  {
+    "repo": "shipkeepdev/shipkeep",
+    "issue": 248,
+    "submitter": "samuelmbabhazi",
+    "since": "2026-12-29",
+    "ackCommentId": 8184775422
+  },
+  {
+    "repo": "defai-digital/ax-engine-sglang",
+    "issue": 162,
+    "submitter": "Pzalms",
+    "since": "2026-12-29",
+    "ackCommentId": 8187454584
+  },
+  {
+    "repo": "AtsukiMC/WinHarbor",
+    "issue": 236,
+    "submitter": "AtsukiMC",
+    "since": "2026-12-29",
+    "ackCommentId": 8187457279
+  },
+  {
+    "repo": "hulutu1987/News-on-Air",
+    "issue": 242,
+    "submitter": "hulutu1987",
+    "since": "2026-12-29",
+    "ackCommentId": 8187459169
+  },
+  {
+    "repo": "seeeeeeong/tetherless",
+    "issue": 249,
+    "submitter": "seeeeeeong",
+    "since": "2026-12-29",
+    "ackCommentId": 8189035766
+  },
+  {
+    "repo": "alerthw/SandyPascal",
+    "issue": 250,
+    "submitter": "alerthw",
+    "since": "2026-12-29",
+    "ackCommentId": 8191026753
+  },
+  {
+    "repo": "MasihMoafi/Elpis",
+    "issue": 252,
+    "submitter": "MasihMoafi",
+    "since": "2026-12-29",
+    "ackCommentId": 8193392383
+  },
+  {
+    "repo": "lw-xiong/blood-anything",
+    "issue": 253,
+    "submitter": "lw-xiong",
+    "since": "2026-12-29",
+    "ackCommentId": 8194333411
+  },
+  {
+    "repo": "lw-xiong/Silica",
+    "issue": 254,
+    "submitter": "lw-xiong",
+    "since": "2026-12-29",
+    "ackCommentId": 8194518933
+  },
+  {
+    "repo": "lw-xiong/silica-android",
+    "issue": 255,
+    "submitter": "lw-xiong",
+    "since": "2026-12-29",
+    "ackCommentId": 8194522688
+  },
+  {
+    "repo": "lw-xiong/raphael-agent",
+    "issue": 256,
+    "submitter": "lw-xiong",
+    "since": "2026-12-29",
+    "ackCommentId": 8194523223
+  },
+  {
+    "repo": "lw-xiong/TingDongLe",
+    "issue": 257,
+    "submitter": "lw-xiong",
+    "since": "2026-12-29",
+    "ackCommentId": 8194526456
+  },
+  {
+    "repo": "lw-xiong/pycalc-pro",
+    "issue": 258,
+    "submitter": "lw-xiong",
+    "since": "2026-12-29",
+    "ackCommentId": 8194527686
+  },
+  {
+    "repo": "lw-xiong/ashvale-smp",
+    "issue": 260,
+    "submitter": "lw-xiong",
+    "since": "2026-12-29",
+    "ackCommentId": 8194531794
+  },
+  {
+    "repo": "luqman-v1/9router-go",
+    "issue": 261,
+    "submitter": "lw-xiong",
+    "since": "2026-12-29",
+    "ackCommentId": 8194533444
+  },
+  {
+    "repo": "lw-xiong/wenshu",
+    "issue": 259,
+    "submitter": "lw-xiong",
+    "since": "2026-12-29",
+    "ackCommentId": 8194535141
+  },
+  {
+    "repo": "MasihMoafi/rustidian",
+    "issue": 262,
+    "submitter": "MasihMoafi",
+    "since": "2026-12-29",
+    "ackCommentId": 8194640286
+  },
+  {
+    "repo": "its-zain-dev/TermuxFileManager",
+    "issue": 263,
+    "submitter": "its-zain-dev",
+    "since": "2026-12-29",
+    "ackCommentId": 8202567346
+  },
+  {
+    "repo": "Cirnouo/skindex-avatar-drawer",
+    "issue": 264,
+    "submitter": "Cirnouo",
+    "since": "2026-12-29",
+    "ackCommentId": 8202689890
+  },
+  {
+    "repo": "hlangdev/hbench",
+    "issue": 269,
+    "submitter": "buntatoes",
+    "since": "2026-12-30",
+    "ackCommentId": 8212063291
+  },
+  {
+    "repo": "esskslifetech/TECH",
+    "issue": 270,
+    "submitter": "esskslifetech",
+    "since": "2026-12-30",
+    "ackCommentId": 8218515909
+  },
+  {
+    "repo": "KirillTushin/target_encoding",
+    "issue": 272,
+    "submitter": "KirillTushin",
+    "since": "2026-12-30",
+    "ackCommentId": 8219146797
+  },
+  {
+    "repo": "zichen0116/commit-coast",
+    "issue": 240,
+    "submitter": "zichen0116",
+    "since": "2026-12-30",
+    "ackCommentId": 8221597207
+  }
+]

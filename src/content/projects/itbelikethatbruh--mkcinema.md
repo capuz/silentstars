@@ -7,31 +7,39 @@ url: "https://github.com/itbelikethatbruh/MKCinema"
 homepage: "https://mkcinema.app"
 language: "HTML"
 languages: ["HTML", "JavaScript"]
-languagePcts: [51, 34]
+languagePcts: [49, 36]
 topics: ["android-tv", "pwa", "streaming", "anime", "family", "fire-tv", "free", "home-cinema", "iptv", "live-tv"]
-stars: 68
-forks: 5
-openIssues: 0
-closedIssues: 5
-watchers: 1
-contributors: 2
+stars: 82
+forks: 6
+openIssues: 2
+closedIssues: 6
+watchers: 0
+contributors: 3
 recentReleases: 10
 createdAt: "2026-10-26T02:25:02Z"
-lastCommitAt: "2026-11-19T10:26:27Z"
-lastReleaseAt: "2026-11-08T03:00:10Z"
-status: "newborn"
+lastCommitAt: "2026-12-29T04:53:38Z"
+lastReleaseAt: "2026-12-12T02:21:25Z"
+status: "thriving"
 tags: ["hidden_gem", "funded", "release_machine"]
-healthScore: 99
-undervaluedScore: 43
-maintainers: ["claude", "itbelikethatbruh", "dependabot[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/eec09006940d79f5a23bb6001dc580c9547708fe8c2598f40b3dbda0c7be2d9d/itbelikethatbruh/MKCinema"
+healthScore: 93
+undervaluedScore: 39
+maintainers: ["itbelikethatbruh", "claude", "dependabot[bot]"]
+openGraphImageUrl: "https://repository-images.githubusercontent.com/1433815400/6de89e92-1acb-478c-a252-47b9b228ac3a"
 fundingLinks: ["KO_FI:https://ko-fi.com/mkcinema"]
-promoted: true
 postedAt: "2026-11-11T17:36:20.558Z"
 ---
 
-A free home cinema app for the whole family, on every screen you own.
+The all-in-one cinema player. MKV with Dolby, DTS and TrueHD in any browser, 4K HDR, Smart Play,<br>
+  AI captions, watch parties, live TV and your own files, free on every screen you own.
 
-MKCinema brings everything you watch into one place and turns the evening into an event. It finds something everyone likes, plays it with a player made for films, gives every person in the house their own seat, and connects every screen you own, from the TV in the living room to the phone in your pocket. Friends on other sofas can join with voice and cameras. Grandparents can get help from across town.
+## Plays what browsers can't
 
-You bring the sources: Stremio-compatible addons, your own Plex, Jellyfin or Emby server, live TV playlists, or the streaming services you already pay for. MKCinema is free forever, with no ads, no paywalls and no account needed.
+Most web players give up at the first MKV file and send you off to another app. MKCinema doesn't. Its player engine runs inside the browser and handles what browsers can't on their own:
+
+- **MKV, MP4 and TS files** play directly, repackaged on the fly with no server in between.
+- **Dolby Digital, Dolby Digital Plus, DTS and TrueHD sound** is converted as it plays, 5.1 included, so you never get a silent film.
+- **HEVC (H.265)** decodes in software on computers when the browser has no decoder, up to 1080p, and quietly picks a lighter copy if your machine struggles.
+- **Every audio and subtitle track** inside the file, including styled anime subtitles and picture-based (PGS) Blu-ray subtitles.
+- **iPhone and iPad** play MKV files in Safari, with nothing to install.
+
+For almost everything you watch, you won't need another app. For the odd file a device really can't decode, such as 4K HEVC on an older phone, MKCinema moves on to a copy that plays.

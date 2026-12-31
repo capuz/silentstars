@@ -13,6 +13,7 @@ import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { isExcludedOwner } from './discovery-filter.ts';
+import { readPages, keepPrevious } from './discovery-pages.ts';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
@@ -52,12 +53,13 @@ interface SearchResponse {
 // Search API
 // ──────────────────────────────────────────────────────────────────────────────
 
+/** One page of results, or null when the search failed after every retry. */
 async function searchRepos(
   token: string,
   query: string,
   page = 1,
   retries = 4
-): Promise<SearchItem[]> {
+): Promise<SearchItem[] | null> {
   const url = `https://api.github.com/search/repositories?q=${encodeURIComponent(query)}&sort=updated&order=desc&per_page=100&page=${page}`;
 
   for (let attempt = 0; attempt <= retries; attempt++) {
@@ -89,7 +91,7 @@ async function searchRepos(
     // 422 = unprocessable query, 503 = transient — don't retry 422
     if (res.status === 422) {
       console.warn(`  ⚠  Invalid query (422): ${query}`);
-      return [];
+      return null;
     }
 
     if (attempt < retries) {
@@ -98,7 +100,7 @@ async function searchRepos(
   }
 
   console.warn(`  ⚠  Giving up after ${retries + 1} attempts for query: ${query}`);
-  return [];
+  return null;
 }
 
 // ──────────────────────────────────────────────────────────────────────────────
@@ -144,8 +146,10 @@ async function main() {
   }
 
   const discoveredPath = resolve(ROOT, 'data/discovered.json');
+  let previousCount = 0;
   if (existsSync(discoveredPath)) {
     const prev: DiscoveredJson = JSON.parse(readFileSync(discoveredPath, 'utf8'));
+    previousCount = prev.candidates.length;
     prev.candidates.forEach(r => knownRepos.add(r.toLowerCase()));
   }
 
@@ -181,22 +185,25 @@ async function main() {
     console.log(`    → ${items.length} results, ${added} new (${label})`);
   };
 
+  const isFull = () => newCandidates.length >= config.maxCandidatesPerNight;
+  const runPass = (query: string, label: string) => readPages(
+    page => searchRepos(token, query, page),
+    (items, page) => addItems(items, `${label} p${page}`),
+    isFull,
+    () => new Promise(r => setTimeout(r, 2000)),
+  );
+
   console.log(`🔍  Pass 1 (fresh): stars ${min}..${max}, pushed after ${pushedAfter}`);
-  for (let page = 1; page <= 10 && newCandidates.length < config.maxCandidatesPerNight; page++) {
-    const items = await searchRepos(token, buildQuery(pushedAfter), page);
-    addItems(items, `fresh p${page}`);
-    if (items.length < 100) break;
-    await new Promise(r => setTimeout(r, 2000));
+  let ok = await runPass(buildQuery(pushedAfter), 'fresh');
+
+  if (!isFull()) {
+    console.log(`\n🔍  Pass 2 (deep): stars ${min}..${max}, pushed ${pushedAfterDeep}..${pushedAfter}`);
+    ok = await runPass(buildQuery(pushedAfterDeep, pushedAfter), 'deep') && ok;
   }
 
-  if (newCandidates.length < config.maxCandidatesPerNight) {
-    console.log(`\n🔍  Pass 2 (deep): stars ${min}..${max}, pushed ${pushedAfterDeep}..${pushedAfter}`);
-    for (let page = 1; page <= 10 && newCandidates.length < config.maxCandidatesPerNight; page++) {
-      const items = await searchRepos(token, buildQuery(pushedAfterDeep, pushedAfter), page);
-      addItems(items, `deep p${page}`);
-      if (items.length < 100) break;
-      await new Promise(r => setTimeout(r, 2000));
-    }
+  if (keepPrevious({ ok, found: newCandidates.length, previous: previousCount })) {
+    console.warn(`\n⚠  Search incomplete, ${newCandidates.length} candidates found: keeping the previous ${previousCount}`);
+    return;
   }
 
   // Write discovered.json — replaces previous (nightly refresh)

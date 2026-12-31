@@ -22,8 +22,11 @@ import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { slugify, resolveGithubPublicEmail } from './post-shared.ts';
 import { addEntry, fetchSignal, findEntry, hasExternalSignal, readStandby, removeEntry, writeStandby } from './standby.ts';
-import { parseIssueBody, looksLikeOffFormSubmission } from './issue-body.ts';
+import { looksLikeOffFormSubmission, normalizeRepo, parseIssueBody } from './issue-body.ts';
 import { enqueue, readQueue, writeQueue } from './bsky-queue.ts';
+import { cardDescription } from './post-pitch.ts';
+import { stripReadmeNoise } from './readme-clean.ts';
+import { listingRejection } from './submission-rules.ts';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, '..');
@@ -54,6 +57,7 @@ interface GitHubRepo {
   description: string | null;
   private: boolean;
   archived: boolean;
+  fork: boolean;
   stargazers_count: number;
   forks_count: number;
   pushed_at: string;
@@ -137,6 +141,19 @@ async function fetchRepo(repo: string): Promise<GitHubRepo | null> {
   if (status === 404) return null;
   if (!ok) throw new Error(`GitHub API /repos/${repo}: ${status}`);
   return data;
+}
+
+// Raw README text, '' when the repo has none (or the fetch fails: the check below
+// then rejects only if the description is missing too).
+async function fetchReadme(repo: string): Promise<string> {
+  const res = await fetch(`https://api.github.com/repos/${repo}/readme`, {
+    headers: {
+      Authorization: `Bearer ${process.env.GITHUB_TOKEN}`,
+      Accept: 'application/vnd.github.raw',
+      'X-GitHub-Api-Version': '2022-11-28',
+    },
+  });
+  return res.ok ? res.text() : '';
 }
 
 async function resolveEmail(templateEmail: string): Promise<string> {
@@ -252,7 +269,7 @@ async function handleRejected(repo: string, slug: string, projectName: string, r
   setOutput('submitter_email', '');
 
   await commentIssue(
-    `Hey @${ISSUE_AUTHOR}! 👋\n\nThanks for the submission. Unfortunately, **${projectName}** doesn't meet the current criteria:\n\n> ${reason}\n\nFor reference, SilentStars accepts projects that:\n- Are public and not archived\n- Have **${MAX_STARS} stars or fewer** — we focus on projects that haven't been found yet\n- Have had at least one commit in the **last 90 days**\n\nFeel free to resubmit if the situation changes!`,
+    `Hey @${ISSUE_AUTHOR}! 👋\n\nThanks for the submission. Unfortunately, **${projectName}** doesn't meet the current criteria:\n\n> ${reason}\n\nFor reference, SilentStars accepts projects that:\n- Are public, not archived and not a fork\n- Have **${MAX_STARS} stars or fewer** — we focus on projects that haven't been found yet\n- Have had at least one commit in the **last 90 days**\n- Say what they do, in the repo description or at the top of the README\n\nFeel free to resubmit if the situation changes!`,
   );
   if (repo) dropFromStandby(repo);
   await labelIssue(['rejected']);
@@ -379,17 +396,6 @@ async function main() {
 
   const { repo: rawRepo, email: templateEmail, subscribe } = parseIssueBody(issueBody);
 
-  // Normalize: accept full GitHub URLs (https://github.com/owner/repo) or bare owner/repo
-  const normalizeRepo = (raw: string): string | null => {
-    const trimmed = raw.trim().replace(/\/$/, '');
-    // Full URL: https://github.com/owner/repo or github.com/owner/repo
-    const urlMatch = trimmed.match(/(?:https?:\/\/)?github\.com\/([^/\s]+\/[^/\s]+)/i);
-    if (urlMatch) return urlMatch[1];
-    // Bare owner/repo
-    if (/^[\w.-]+\/[\w.-]+$/.test(trimmed)) return trimmed;
-    return null;
-  };
-
   const repo = normalizeRepo(rawRepo ?? '');
   if (!repo) {
     return handleRejected(
@@ -433,6 +439,9 @@ async function main() {
     );
   }
 
+  const unlistable = listingRejection(ghRepo);
+  if (unlistable) return handleRejected(repo, slug, ghRepo.name, unlistable);
+
   if (ghRepo.stargazers_count > MAX_STARS) {
     return handleRejected(repo, slug, ghRepo.name,
       `The repository has ${ghRepo.stargazers_count.toLocaleString()} stars. SilentStars focuses on projects with ${MAX_STARS} stars or fewer.`,
@@ -444,6 +453,18 @@ async function main() {
     return handleRejected(repo, slug, ghRepo.name,
       `The last commit was ${Math.round(daysSinceLastPush)} days ago. SilentStars requires at least one commit in the last 90 days.`,
     );
+  }
+
+  // collect.ts only builds a card when it can say what the project does: the GitHub
+  // description or, for a submission, the README's first prose line. Accepting a repo
+  // with neither left issue #132 "accepted" with no card.
+  if (!ghRepo.description?.trim() || ghRepo.description.trim().toLowerCase() === ghRepo.name.toLowerCase()) {
+    const readme = stripReadmeNoise(await fetchReadme(repo));
+    if (!cardDescription({ description: ghRepo.description ?? '', name: ghRepo.name, readme, promoted: true })) {
+      return handleRejected(repo, slug, ghRepo.name,
+        "The repository has no description and its README doesn't open with a sentence saying what it does. Add a short description to the repo (the About field on GitHub) and resubmit.",
+      );
+    }
   }
 
   // It only goes live once someone other than the owner has starred it, new

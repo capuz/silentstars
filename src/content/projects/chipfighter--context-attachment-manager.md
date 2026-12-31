@@ -1,45 +1,42 @@
 ---
 repo: "chipfighter/context-attachment-manager"
 name: "context-attachment-manager"
-description: "A local plugin for image-heavy chats in Codex, Claude Code and other AI agents: earlier images become short placeholders instead of going out with every message, the model fetches the original back by its ID (also after compaction), and the prompt cache keeps working."
+description: "Multimodal context management for Codex, Claude Code, Gemini in Antigravity App and custom AI agents. Recover images after compaction, track selected versions and open feedback across chats, and share images, audio, video, PDF pages and logs with approved agents on one computer. MCP + Node.js SDK."
 readmeQualityOk: true
 url: "https://github.com/chipfighter/context-attachment-manager"
 language: "TypeScript"
 languages: ["TypeScript"]
-languagePcts: [89]
-topics: ["codex", "codex-plugin", "context-management", "developer-tools", "mcp", "claude-code", "claude-code-plugin", "image-generation", "ai-agents", "multimodal"]
-stars: 806
-forks: 75
-openIssues: 1
-closedIssues: 11
+languagePcts: [95]
+topics: ["codex", "codex-plugin", "context-management", "mcp", "claude-code", "claude-code-plugin", "ai-agents", "multimodal", "codex-cli", "context-engineering"]
+stars: 1045
+forks: 97
+openIssues: 2
+closedIssues: 22
 watchers: 1
-contributors: 6
+contributors: 11
 recentReleases: 10
 createdAt: "2026-09-24T05:00:09Z"
-lastCommitAt: "2026-11-17T07:06:19Z"
-lastReleaseAt: "2026-10-21T13:07:33Z"
-status: "newborn"
+lastCommitAt: "2026-12-29T13:51:22Z"
+lastReleaseAt: "2026-12-29T14:31:20Z"
+status: "thriving"
 tags: ["solo_builder", "release_machine"]
-healthScore: 97
-undervaluedScore: 26
-maintainers: ["chipfighter", "inhm112", "Aaqibhafeezkhan"]
+healthScore: 96
+undervaluedScore: 25
+maintainers: ["chipfighter", "Mqhong", "PeachSu-34"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1384702527/6eb1460c-2d64-4c28-a917-848d562824d6"
-discussionCount: 0
-promoted: true
+discussionCount: 2
 postedAt: "2026-10-24T08:14:50.030Z"
 ---
 
-## What it does
+CAM manages multimodal context locally so your agent can reopen a draft and pick up the review.
 
-An agent normally sends every earlier image again with each message, so a long chat with many images gets slow and can stop going through. This plugin numbers each image (`IMG-001`, `IMG-002`, …) and sends earlier ones as short placeholders instead:
+## Quick start
 
-- **The model fetches what it needs**: when it has to look at an earlier image again, it gets the original back by its ID.
-- **It can tell images apart**: the model notes one line on what each image shows, plus your comments on it. These stay in the placeholders, also after the chat is compacted.
-- **The cache keeps working**: a placeholder is written once and then stays the same, so the earlier chat is still read from the model's prompt cache. See [the design](#design-keep-the-cache-working).
-- **Nothing is deleted**: your original images and chat history stay as they are.
+For [Codex](https://github.com/chipfighter/context-attachment-manager/blob/HEAD/INSTALL.md#codex) or [Claude Code](https://github.com/chipfighter/context-attachment-manager/blob/HEAD/INSTALL.md#claude-desktop), follow the [installation guide](https://github.com/chipfighter/context-attachment-manager/blob/HEAD/INSTALL.md) or send your agent this message.
 
-It is on by default; you do not need to open the panel. Typical uses: image and video creation, scanned documents, computer and browser use.
+> **Privacy**　CAM leaves originals untouched and backs up Codex settings before changing them. The local proxy can read request bodies and authentication headers. Model charges apply. [Desktop handoff](https://github.com/chipfighter/context-attachment-manager/blob/HEAD/INSTALL.md#visual-handoff) is on by default and can send descriptions, selections, your exact feedback and requested images to another provider.
 
-## Install
-
-Send this to your agent. It identifies its platform and installs the right setup:
+```text
+Install CAM using this guide.
+https://github.com/chipfighter/context-attachment-manager/blob/main/INSTALL.md
+```

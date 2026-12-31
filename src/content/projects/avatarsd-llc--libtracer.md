@@ -7,35 +7,33 @@ url: "https://github.com/avatarsd-llc/libtracer"
 homepage: "https://libtracer.avatarsd.com/"
 language: "C++"
 languages: ["C++"]
-languagePcts: [83]
+languagePcts: [81]
 stars: 5
-forks: 1
-openIssues: 164
-closedIssues: 911
+forks: 0
+openIssues: 257
+closedIssues: 1104
 watchers: 1
 contributors: 2
-recentReleases: 0
+recentReleases: 10
 createdAt: "2025-03-03T13:50:36Z"
-lastCommitAt: "2026-11-18T23:11:17Z"
-lastReleaseAt: "2026-08-12T17:17:57Z"
+lastCommitAt: "2026-12-30T10:58:23Z"
+lastReleaseAt: "2026-12-21T16:46:51Z"
 status: "thriving"
-tags: ["solo_builder", "hidden_gem", "under_pressure"]
+tags: ["solo_builder", "hidden_gem", "release_machine", "under_pressure"]
 healthScore: 96
-undervaluedScore: 84
+undervaluedScore: 88
 maintainers: ["AvatarSD"]
-openGraphImageUrl: "https://opengraph.githubassets.com/bc560daec1e9cdf31150f24eacd1f73a906abc27b1078525d52256086a61b4fb/avatarsd-llc/libtracer"
+openGraphImageUrl: "https://opengraph.githubassets.com/bab5e88e6e089821986f49fa4e02223741f3deca5796f4f0f8f2192790f623de/avatarsd-llc/libtracer"
 discussionCount: 0
 postedAt: "2026-08-14T05:19:31.863Z"
 ---
 
 # libtracer
 
-**A decentralized, zero-copy, graph-based pub/sub protocol — one wire format from a 16 KB Cortex‑M0 to a GPU, across vendors and transports.**
+**A decentralized, zero-copy, graph-based pub/sub protocol — one wire format from a 16 KB microcontroller to a GPU host, across vendors and transports.**
 
-A libtracer node is a graph of addressable **vertices**. The load‑bearing idea: **the same TLV bytes are the wire encoding, the in‑memory value, *and* the graph node** — so publishing moves **zero bytes** (a refcount bump), and any node can route, translate, or relay another node's state without understanding it. Big things connect to small things; small things connect to each other over whatever transport is available (UART, CAN, BLE, Wi‑Fi, WebSocket, UDP, QUIC) or through any node bridging to something incompatible.
+libtracer is the C++ reference implementation of **Tracer**, a protocol for distributed state and messaging. A node is a graph of addressable **vertices**, and the same TLV bytes are the wire encoding, the in‑memory value *and* the graph node, so publishing moves **zero bytes** (a refcount bump) and any node can route or relay another node's state without understanding it. It runs on Linux, on ESP‑IDF and on bare‑metal microcontrollers; a Rust and a TypeScript core speak the same bytes.
 
-This repo is not just a library — it **defines a protocol the community can implement, extend, and interoperate around**, including across competing products and proprietary ecosystems.
+**The top use case: a fast board‑to‑board link with the remote graph mounted.** Node A links to node B, and B's whole graph appears under a path on A (`/net/<module>/b/…`). A binds its own sink to B's source, and reads and writes B's vertices by path; every hop is one self‑routing frame. **[Two nodes, one value](https://libtracer.avatarsd.com/docs/examples/two-nodes-one-value.html)** walks it with a program CI builds and runs.
 
-> **📖 Full documentation:** **[libtracer.avatarsd.com](https://libtracer.avatarsd.com/)** — architecture, the normative spec, reproducible benchmarks, worked examples, and the [implementation capability matrix](https://libtracer.avatarsd.com/docs/capability-matrix.html).
-
----
+**Three cornerstones** hold everywhere in the library:

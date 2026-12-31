@@ -7,24 +7,24 @@ url: "https://github.com/integry/propr"
 homepage: "https://propr.dev"
 language: "TypeScript"
 languages: ["TypeScript"]
-languagePcts: [89]
+languagePcts: [91]
 topics: ["ai-agents", "antigravity", "claude", "code-review", "codex", "coding-agent", "devtools", "github-automation", "github-bot", "mistral"]
-stars: 35
-forks: 9
-openIssues: 38
-closedIssues: 1552
+stars: 64
+forks: 23
+openIssues: 22
+closedIssues: 1902
 watchers: 1
-contributors: 5
-recentReleases: 0
+contributors: 14
+recentReleases: 10
 createdAt: "2025-05-23T13:09:47Z"
-lastCommitAt: "2026-11-19T11:31:22Z"
-lastReleaseAt: "2026-08-13T00:09:34Z"
+lastCommitAt: "2026-12-29T22:41:10Z"
+lastReleaseAt: "2026-12-02T18:23:20Z"
 status: "thriving"
-tags: ["hidden_gem"]
+tags: ["hidden_gem", "release_machine"]
 healthScore: 99
-undervaluedScore: 63
-maintainers: ["propr-dev[bot]", "integry", "proprdev"]
-openGraphImageUrl: "https://opengraph.githubassets.com/47f5b68daaf390da3e32f01b97251e1d4fabc8b5669de5efafa392db2a3f9424/integry/propr"
+undervaluedScore: 62
+maintainers: ["integry", "proprdev", "dot"]
+openGraphImageUrl: "https://opengraph.githubassets.com/f9b943ffdfdeb0de7651138716ff61524ee171dedb9bf9fad7a7b504cca9e40e/integry/propr"
 discussionCount: 0
 postedAt: "2026-09-23T08:56:00.034Z"
 ---

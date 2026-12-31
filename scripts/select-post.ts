@@ -12,6 +12,7 @@
 
 import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
+import { readQueue } from './bsky-queue.ts';
 import { type PostedEntry, type Project, type LatestData, POSTED_PATH, seededIndex, selectTop20, slugify } from './post-shared.ts';
 
 const platform = process.argv[2] as 'bsky' | 'any' | undefined;
@@ -46,7 +47,7 @@ const allActive = data.projects
   .filter(p => ['thriving', 'newborn', 'revived', 'watched'].includes(p.status))
   .filter(p => !alreadyPosted.has(p.repo.toLowerCase()));
 
-const top20 = selectTop20(data.projects, posted, platform);
+const top20 = selectTop20(data.projects, posted, platform, readQueue());
 
 const projectSlug = process.env.PROJECT_SLUG ?? '';
 

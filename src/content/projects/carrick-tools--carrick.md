@@ -7,22 +7,22 @@ url: "https://github.com/carrick-tools/carrick"
 homepage: "https://carrick.tools"
 language: "Rust"
 languages: ["Rust", "TypeScript"]
-languagePcts: [72, 27]
+languagePcts: [68, 31]
 topics: ["ai-agents", "code-intelligence", "developer-tools", "github-actions", "llm", "mcp", "mcp-server", "microservices", "rust", "static-analysis"]
-stars: 7
-forks: 1
-openIssues: 1530
-closedIssues: 857
+stars: 6
+forks: 2
+openIssues: 1814
+closedIssues: 1011
 watchers: 1
 contributors: 3
-recentReleases: 0
+recentReleases: 10
 createdAt: "2025-04-03T10:08:36Z"
-lastCommitAt: "2026-11-19T11:25:12Z"
-lastReleaseAt: "2025-06-12T12:56:41Z"
+lastCommitAt: "2026-12-23T16:44:20Z"
+lastReleaseAt: "2026-12-22T10:19:13Z"
 status: "thriving"
-tags: ["solo_builder"]
-healthScore: 87
-undervaluedScore: 72
+tags: ["solo_builder", "release_machine"]
+healthScore: 84
+undervaluedScore: 84
 maintainers: ["daveymoores"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/959763391/dac13534-76f2-4ea8-a118-9b822f967248"
 postedAt: "2026-11-08T10:50:02.108Z"
@@ -40,9 +40,5 @@ Delivered via MCP for AI agents and LSP for IDEs, Carrick ensures models see exi
 
 ## Get started
 
-```bash
-npm install -g carrick
-carrick init
-```
-
-`carrick init` signs you in, connects your agent and downloads your index. The [quick start](https://docs.carrick.tools/quickstart) has the details (Node 24 or newer).
+1. Sign in at [app.carrick.tools](https://app.carrick.tools) with GitHub, install the Carrick GitHub App and pick your repos. Carrick builds the index in the cloud.
+2. Run this in the folder that holds your repos:

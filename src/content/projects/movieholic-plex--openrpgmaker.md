@@ -5,26 +5,26 @@ description: "OPRN Studio — make pixel-art JRPGs by describing them. AI-assist
 readmeQualityOk: true
 url: "https://github.com/MovieHolic-Plex/OpenRPGMaker"
 homepage: "https://openrpgmaker.com"
-language: "TypeScript"
-languages: ["TypeScript", "Python"]
-languagePcts: [59, 27]
+language: "Python"
+languages: ["Python", "TypeScript"]
+languagePcts: [61, 28]
 topics: ["ai", "ai-assistant", "electron", "game-development", "game-engine", "gamedev", "jrpg", "level-editor", "phaser", "pixel-art"]
-stars: 7
-forks: 1
-openIssues: 1
-closedIssues: 8
+stars: 12
+forks: 3
+openIssues: 53
+closedIssues: 9
 watchers: 0
 contributors: 7
 recentReleases: 10
 createdAt: "2026-06-22T19:14:44Z"
-lastCommitAt: "2026-11-19T05:11:00Z"
-lastReleaseAt: "2026-09-24T01:00:10Z"
+lastCommitAt: "2026-12-21T12:13:45Z"
+lastReleaseAt: "2026-12-21T12:27:27Z"
 status: "thriving"
 tags: ["solo_builder", "release_machine"]
-healthScore: 97
-undervaluedScore: 66
-maintainers: ["MovieHolic-Plex"]
-openGraphImageUrl: "https://opengraph.githubassets.com/ebdd4eaaef627462058b5080c5da892466606c49b73753639c8090fe4482ce46/MovieHolic-Plex/OpenRPGMaker"
+healthScore: 79
+undervaluedScore: 52
+maintainers: ["MovieHolic-Plex", "github-actions[bot]"]
+openGraphImageUrl: "https://opengraph.githubassets.com/1a8c9d23dee25cfdc3740ff21d01345701ede5617102294bcb071876ed3c68a6/MovieHolic-Plex/OpenRPGMaker"
 postedAt: "2026-10-30T10:31:15.033Z"
 ---
 

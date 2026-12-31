@@ -1,46 +1,39 @@
 ---
 repo: "JhuoW/OpenMathpix"
 name: "OpenMathpix"
-description: "An open-source alternative to Mathpix Snip Tool. Instantly extract LaTeX, math equations, and text from images and screenshots. | 开源 Mathpix 替代工具，支持公式截图转 LaTeX，请在Releases中下载最新版"
+description: "An open-source alternative to Mathpix Snip Tool. Instantly extract LaTeX, math equations, and text from images and screenshots. | 开源 Mathpix 替代工具，支持公式截图转 LaTeX，在Releases中下载最新版"
 readmeQualityOk: true
 url: "https://github.com/JhuoW/OpenMathpix"
 language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [77]
 topics: ["latex", "mathpix", "mathpix-ocr", "paddleocr", "paddleocr-vl", "paddlepaddle", "mathpix-alternative", "latex-ocr", "latex-ocr-document-ai", "math-ocr"]
-stars: 179
-forks: 27
-openIssues: 0
-closedIssues: 2
-watchers: 18
+stars: 254
+forks: 44
+openIssues: 1
+closedIssues: 4
+watchers: 27
 contributors: 1
-recentReleases: 5
+recentReleases: 8
 createdAt: "2026-03-23T12:59:26Z"
-lastCommitAt: "2026-11-14T13:35:43Z"
-lastReleaseAt: "2026-11-14T13:43:37Z"
+lastCommitAt: "2026-12-28T17:57:53Z"
+lastReleaseAt: "2026-12-28T18:22:06Z"
 status: "thriving"
 tags: ["solo_builder", "release_machine"]
-healthScore: 87
-undervaluedScore: 26
+healthScore: 83
+undervaluedScore: 31
 maintainers: ["JhuoW"]
-openGraphImageUrl: "https://opengraph.githubassets.com/87048f7d156a4412fcc35db4ba0701c241c21d5787878718c32aeb433dc1ce9b/JhuoW/OpenMathpix"
-promoted: true
+openGraphImageUrl: "https://opengraph.githubassets.com/41f90993d26c74e19120c1c646949db9049bf7ebaddd11a88c6438f75294d893/JhuoW/OpenMathpix"
 postedAt: "2026-11-05T14:14:14.691Z"
 ---
 
 Free and open source · Runs fully offline · Fast and accurate
 
+  🎉 <b>OpenMathpix has been downloaded more than <a href="https://tooomm.github.io/github-release-stats/?username=JhuoW&repository=OpenMathpix">1,000</a> times!</b> 🎉
+
 ## Features
 
-- **Snip from anything.** PDFs, slides, web pages, videos, scanned notes. Press `Ctrl+Shift+S`, drag
-  around a formula, and the LaTeX is already on your clipboard. You can also paste or drop an image.
-- **Private by design.** Recognition runs on your CPU. Your screenshots never leave your computer.
-- **Two local models.** A fast default for everyday formulas, and a larger one for long,
-  multi-line and matrix-heavy formulas. Each downloads once with one click and then works offline.
-- **Paste-ready output.** Copy as LaTeX, `$…$`, `$$…$$`, `\[…\]`, an `equation` environment, or
-  MathML for an editable Microsoft Word equation. Need a picture instead? **Copy Image** or **Save Image…** as PNG or SVG.
-- **Easy to correct.** Fix a symbol in the source and the preview updates as you type. Recent
-  results are kept in a searchable history.
-- **Stays out of your way.** Lives in the system tray and starts with Windows. Optionally copies in
-  the background and shows a small popup instead of opening the window.
-- English and 简体中文 interface, light and dark themes, and in-app updates.
+- 🚀 **New: we have released [screen2tex](https://huggingface.co/wei2hu0/screen2tex-student-104m),
+  a brand-new formula recognition model for screenshots that is more powerful and faster.** It is
+  already built into OpenMathpix as the default model. See the
+  [Technical Report](https://arxiv.org/abs/2612.32425) for model details.

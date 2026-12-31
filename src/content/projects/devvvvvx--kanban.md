@@ -9,8 +9,8 @@ language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [92]
 topics: ["focus-timer", "kanban", "macos", "mcp", "project-management", "sqlite", "todo"]
-stars: 1
-forks: 0
+stars: 2
+forks: 1
 openIssues: 0
 closedIssues: 0
 watchers: 0
@@ -21,11 +21,10 @@ lastCommitAt: "2026-10-31T19:53:35Z"
 lastReleaseAt: "2026-10-31T19:54:17Z"
 status: "quiet"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 73
-undervaluedScore: 26
+healthScore: 57
+undervaluedScore: 34
 maintainers: ["devvvvvX"]
-openGraphImageUrl: "https://opengraph.githubassets.com/55561190d8cf680eee50d5343730e35fe1cc6620f25a1a03f43f2c1a1242a74c/devvvvvX/kanban"
-promoted: true
+openGraphImageUrl: "https://opengraph.githubassets.com/9b1b21faf0e25ae8b529ac100023d00b0eea094fe83b66cc64082a19f8ed211f/devvvvvX/kanban"
 postedAt: "2026-10-31T19:08:55.490Z"
 ---
 

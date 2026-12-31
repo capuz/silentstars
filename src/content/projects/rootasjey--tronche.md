@@ -9,23 +9,22 @@ language: "TypeScript"
 languages: ["TypeScript", "Vue"]
 languagePcts: [62, 32]
 topics: ["avatars", "cloudflare-workers", "nuxt"]
-stars: 1
+stars: 2
 forks: 0
 openIssues: 0
 closedIssues: 0
 watchers: 0
 contributors: 2
-recentReleases: 0
+recentReleases: 1
 createdAt: "2026-07-01T01:49:35Z"
 lastCommitAt: "2026-10-26T10:25:06Z"
-lastReleaseAt: "2026-07-20T14:43:05Z"
+lastReleaseAt: "2026-10-26T10:25:34Z"
 status: "quiet"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 64
-undervaluedScore: 25
+healthScore: 48
+undervaluedScore: 28
 maintainers: ["rootasjey", "semantic-release-bot"]
-openGraphImageUrl: "https://opengraph.githubassets.com/e13e57736f0227b9549213bd316e9fb80a68229a46675517b3e37013c156c2a9/rootasjey/tronche"
-promoted: true
+openGraphImageUrl: "https://opengraph.githubassets.com/827800a49a61594be1c91653d517c8eb2640cbc896566d7b19586089451fbabd/rootasjey/tronche"
 postedAt: "2026-10-25T22:16:55.952Z"
 ---
 

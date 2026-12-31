@@ -9,45 +9,27 @@ language: "JavaScript"
 languages: ["JavaScript"]
 languagePcts: [98]
 topics: ["agent-governance", "ai-agents", "cli", "developer-tools", "multi-agent", "nodejs", "validation", "workflow", "agent-handoffs", "coding-agents"]
-stars: 6
+stars: 12
 forks: 0
-openIssues: 13
-closedIssues: 18
+openIssues: 20
+closedIssues: 19
 watchers: 0
 contributors: 3
-recentReleases: 5
+recentReleases: 4
 createdAt: "2026-09-30T06:35:51Z"
-lastCommitAt: "2026-11-17T02:39:51Z"
+lastCommitAt: "2026-12-28T09:58:03Z"
 lastReleaseAt: "2026-11-04T03:51:45Z"
-status: "newborn"
-tags: ["solo_builder", "needs_contributors", "hidden_gem", "funded", "release_machine"]
-healthScore: 90
-undervaluedScore: 59
+status: "thriving"
+tags: ["solo_builder", "needs_contributors", "hidden_gem", "funded"]
+healthScore: 87
+undervaluedScore: 52
 maintainers: ["suirindo", "claude"]
-openGraphImageUrl: "https://opengraph.githubassets.com/7938992b12863dd6c3b063f5fb3cf272c96c1469977451095f53cfe89975c7c8/suirindo/agent-role-contracts"
+openGraphImageUrl: "https://opengraph.githubassets.com/754045b7f86c1960b13bc80e7bfa2b94f59de79931c08f745faa059666959610/suirindo/agent-role-contracts"
 fundingLinks: ["GITHUB:https://github.com/netsujo-inc"]
 discussionCount: 1
-promoted: true
 postedAt: "2026-10-31T07:53:30.293Z"
 ---
 
 # Agent Role Contracts
 
-[日本語](https://github.com/suirindo/agent-role-contracts/blob/HEAD/README.ja.md)
-
-**Catch out-of-scope agent tasks, self-review, and stale handoffs before execution.**
-
-Choose a starting point: [run the demo](#quick-start--three-minutes), [use the checker in your own repository](https://github.com/suirindo/agent-role-contracts/tree/main/experiments/adoption), or [evaluate a real workflow](https://github.com/suirindo/agent-role-contracts/blob/HEAD/experiments/external-evaluation/README.md).
-
-The checker validates declarations. A PASS does not grant execution permission.
-
-## Quick Start — three minutes
-
-**Requirements:** Git and **Node.js 22.5 or newer**, with npm. Clone once, then run the demo:
-
-```sh
-git clone https://github.com/suirindo/agent-role-contracts.git
-npm --prefix agent-role-contracts run demo --silent
-```
-
-No `npm install`, API key, agent runtime or account is needed. Only cloning uses the network; the demo runs offline. The commands use Git and npm and do not require Bash, Docker or OS-specific tools.
+**Opt-in preview 1.1.0-rc.1 (npm `next`).** Stable 1.0.x has neither the recovery API nor its demo. Inspect a wrong target in a new, empty project: `npm install --ignore-scripts --save-exact @netsujo/agent-role-contracts@1.1.0-rc.1`, then `node node_modules/@netsujo/agent-role-contracts/examples/recovery/demo.mjs`. From the root of this source tree, run `node examples/recovery/demo.mjs`. [validateTaskRecovery](https://github.com/suirindo/agent-role-contracts/blob/HEAD/docs/TASK-RECOVERY.md) checks declarations offline. A valid record can still require compensation. It never authorizes execution. The stable 1.0.1 examples below remain pinned. An optional embedded [runtime gate](https://github.com/suirindo/agent-role-contracts/blob/HEAD/docs/RECOVERY-RUNTIME.md) is available as `@netsujo/agent-role-contracts/runtime/recovery`; it never sends anything itself. **Do not use the runtime gate from 1.1.0-rc.0:** after a power loss it can send twice.

@@ -9,25 +9,24 @@ language: "Python"
 languages: ["Python"]
 languagePcts: [96]
 topics: ["anc", "bluetooth", "bluez", "cmf", "earbuds", "flatpak", "gnome", "gtk4", "libadwaita", "linux"]
-stars: 40
-forks: 5
-openIssues: 3
-closedIssues: 2
+stars: 49
+forks: 7
+openIssues: 2
+closedIssues: 3
 watchers: 1
-contributors: 4
+contributors: 5
 recentReleases: 10
 createdAt: "2026-08-31T11:15:35Z"
-lastCommitAt: "2026-11-17T17:51:36Z"
-lastReleaseAt: "2026-11-10T19:20:07Z"
-status: "thriving"
+lastCommitAt: "2026-11-25T08:12:24Z"
+lastReleaseAt: "2026-11-24T08:26:17Z"
+status: "quiet"
 tags: ["needs_contributors", "hidden_gem", "funded", "release_machine"]
-healthScore: 82
-undervaluedScore: 41
+healthScore: 73
+undervaluedScore: 42
 maintainers: ["oneydef", "mendumohanpramodh-debug", "alevas"]
-openGraphImageUrl: "https://opengraph.githubassets.com/e32c0ab2274819e8592f790a76acbb91d07bb94de8220a33f86d9956c01c35b0/oneydef/EarA-linux"
+openGraphImageUrl: "https://opengraph.githubassets.com/109ac4da8d935f3ffca9d53a1c9813f21e175a8a462caa5d598905139b239d5f/oneydef/EarA-linux"
 fundingLinks: ["BUY_ME_A_COFFEE:https://buymeacoffee.com/r18fon7sj9"]
-discussionCount: 4
-promoted: true
+discussionCount: 5
 postedAt: "2026-10-29T12:34:03.259Z"
 ---
 

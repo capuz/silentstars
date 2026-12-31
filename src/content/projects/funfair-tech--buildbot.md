@@ -9,19 +9,19 @@ languages: ["C#"]
 languagePcts: [99]
 topics: ["discord-bot", "buildbot", "discord"]
 stars: 7
-forks: 1
+forks: 2
 openIssues: 4
-closedIssues: 26
+closedIssues: 31
 watchers: 5
-contributors: 11
+contributors: 12
 recentReleases: 0
 createdAt: "2017-08-08T10:07:18Z"
-lastCommitAt: "2026-11-18T16:08:33Z"
-lastReleaseAt: "2023-06-22T19:19:27Z"
+lastCommitAt: "2026-12-30T09:30:11Z"
+lastReleaseAt: "2023-12-22T07:30:44Z"
 status: "thriving"
-tags: ["hidden_gem", "legacy_hero"]
-healthScore: 96
-undervaluedScore: 71
+tags: ["solo_builder", "hidden_gem", "legacy_hero"]
+healthScore: 97
+undervaluedScore: 73
 maintainers: ["credfeto", "dnyw4l3n13"]
 openGraphImageUrl: "https://opengraph.githubassets.com/0ebf4a8cbf2101771af217b52971e1cda9115c0b2f6afca89c14793856c775c1/funfair-tech/BuildBot"
 postedAt: "2026-09-01T08:56:05.310Z"

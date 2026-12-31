@@ -7,25 +7,25 @@ url: "https://github.com/Kuestenlogik/Bowire"
 homepage: "https://bowire.io"
 language: "C#"
 languages: ["C#", "JavaScript"]
-languagePcts: [61, 29]
+languagePcts: [62, 29]
 topics: ["api-client", "api-testing", "api-workbench", "csharp", "developer-tools", "dotnet", "graphql", "grpc", "http-client", "mcp"]
-stars: 12
+stars: 16
 forks: 1
-openIssues: 54
-closedIssues: 598
+openIssues: 35
+closedIssues: 802
 watchers: 0
 contributors: 3
-recentReleases: 0
+recentReleases: 10
 createdAt: "2026-05-02T20:06:21Z"
-lastCommitAt: "2026-11-19T05:26:57Z"
-lastReleaseAt: "2026-05-04T21:44:30Z"
+lastCommitAt: "2026-12-30T05:27:03Z"
+lastReleaseAt: "2026-12-30T02:06:13Z"
 status: "thriving"
-tags: ["hidden_gem"]
-healthScore: 98
-undervaluedScore: 54
-maintainers: ["github-actions[bot]", "thomas-stegemann", "dependabot[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/57d80f89b40f312c1af3f45a1829f20a8a3d47f1d648c69004ef3adbf4bd1998/Kuestenlogik/Bowire"
-discussionCount: 15
+tags: ["hidden_gem", "release_machine", "community_hub"]
+healthScore: 99
+undervaluedScore: 63
+maintainers: ["thomas-stegemann", "github-actions[bot]", "dependabot[bot]"]
+openGraphImageUrl: "https://opengraph.githubassets.com/74fbe5dae17e1310900b5380b69c78bac1200af61daf4e1a9d877f207bd9354b/Kuestenlogik/Bowire"
+discussionCount: 27
 postedAt: "2026-07-17T06:06:24.975Z"
 ---
 

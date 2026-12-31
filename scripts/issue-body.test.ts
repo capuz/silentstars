@@ -1,6 +1,32 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { looksLikeOffFormSubmission } from './issue-body.ts';
+import { looksLikeOffFormSubmission, normalizeRepo } from './issue-body.ts';
+
+test('normalizeRepo accepts owner/repo and the GitHub URLs people paste', () => {
+  for (const raw of [
+    'owner/my.repo_1',
+    ' owner/my.repo_1/ ',
+    'github.com/owner/my.repo_1',
+    'https://github.com/owner/my.repo_1',
+    'https://www.github.com/owner/my.repo_1/',
+    'https://github.com/owner/my.repo_1.git',
+    'https://github.com/owner/my.repo_1/tree/main/docs',
+    'https://github.com/owner/my.repo_1?tab=readme-ov-file',
+    'https://github.com/owner/my.repo_1#readme',
+  ]) assert.equal(normalizeRepo(raw), 'owner/my.repo_1', raw);
+});
+
+test('normalizeRepo only ever returns characters GitHub allows in a repo name', () => {
+  for (const tail of ['?x=$(id)', '$(id)', '`id`', '";id;"', "'", '|id', '&id', '\\', '\nstatus=accepted']) {
+    for (const prefix of ['', 'https://github.com/']) {
+      const repo = normalizeRepo(`${prefix}owner/repo${tail}`);
+      assert.ok(repo === null || repo === 'owner/repo', `${prefix}${tail} → ${repo}`);
+    }
+  }
+  for (const raw of ['', 'just-a-name', '../users', 'https://github.com/owner', 'https://example.com/a/b']) {
+    assert.equal(normalizeRepo(raw), null, raw);
+  }
+});
 
 // Issue #36: written by hand, never picked up by process-submission.yml.
 const ISSUE_36 = `### GitHub repository
@@ -14,6 +40,12 @@ someone@example.com`;
 
 // Issue #79: a rename notice opened as a blank issue, no link.
 const ISSUE_79 = "Hi! I've renamed tracked repo from **artabramov/hidden** to **artabramov/hidden-s3**. Could you please fix it in silent stars? Thanks in advance!";
+
+// Issues #180 and #194: corrections to a listed card, one of them with submission wording.
+const ISSUE_180 = 'i noticed that the user vanya890 submitted my project to be listed on SilentStars but i was wondering if the card on the site could be adjusted to my github username (cixxwastaken) rather than "vanya890" as it is my project after all & i resubmitted it after it was taken down';
+const ISSUE_194 = `https://silentstars.dev/projects/cixxwastaken--larp-rtx/
+
+my project spontaneously gained the "funded" tag & now has a kofi link attached which i did not link, was wondering if this is normal?`;
 
 // Issue #119: the Submit project form, handled by the normal flow.
 const FORM = `### GitHub repo (owner/repo)
@@ -45,6 +77,8 @@ test('looksLikeOffFormSubmission leaves bug reports and corrections alone, even 
   assert.equal(looksLikeOffFormSubmission('Renamed repo', 'Moved github.com/a/old to github.com/a/new, please fix the card.'), false);
   assert.equal(looksLikeOffFormSubmission('Broken link', 'The README link to https://github.com/a/proj/blob/main/x.md 404s'), false);
   assert.equal(looksLikeOffFormSubmission('Renamed repo', ISSUE_79), false);
+  assert.equal(looksLikeOffFormSubmission('LarpRTX Card - Project Owner', ISSUE_180), false);
+  assert.equal(looksLikeOffFormSubmission('LarpRTX - Kofi linked + "funded" tag', ISSUE_194), false);
 });
 
 test('looksLikeOffFormSubmission leaves the forms alone', () => {

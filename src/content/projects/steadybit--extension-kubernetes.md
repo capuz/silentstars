@@ -14,16 +14,16 @@ forks: 6
 openIssues: 0
 closedIssues: 1
 watchers: 1
-contributors: 15
-recentReleases: 0
+contributors: 14
+recentReleases: 10
 createdAt: "2022-09-22T09:16:41Z"
-lastCommitAt: "2026-11-18T09:44:42Z"
-lastReleaseAt: "2023-08-09T09:31:07Z"
+lastCommitAt: "2026-12-30T10:43:24Z"
+lastReleaseAt: "2026-12-28T13:24:27Z"
 status: "thriving"
-tags: ["hidden_gem", "fork_magnet"]
-healthScore: 98
-undervaluedScore: 90
-maintainers: ["joshiste", "github-actions[bot]", "ReuDa"]
+tags: ["hidden_gem", "release_machine", "fork_magnet"]
+healthScore: 99
+undervaluedScore: 98
+maintainers: ["ReuDa", "joshiste", "github-actions[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/b29e492a2cc0a6ebd22dc41ed1168152e1c8bc841897668436cccd9fd2b92e2c/steadybit/extension-kubernetes"
 postedAt: "2026-10-20T08:55:27.629Z"
 ---
@@ -36,5 +36,5 @@ Learn about the capabilities of this extension in our [Reliability Hub](https://
 
 ## Configuration
 
-| Environment Variable                                             | Helm value                                                               | Meaning                                                                                                                                                            | required | default                                                              |
+| Environment variable                                             | Helm value                                                               | Meaning                                                                                                                                                            | required | default                                                              |
 |------------------------------------------------------------------|--------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------|----------------------------------------------------------------------|

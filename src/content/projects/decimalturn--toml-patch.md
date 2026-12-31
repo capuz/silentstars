@@ -9,22 +9,22 @@ language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [87]
 topics: ["comment-preserving", "toml", "toml-config", "toml-parser", "toml-parsing", "toml-edit", "toml-patch", "comments", "toml-format", "toml-formatter"]
-stars: 9
+stars: 11
 forks: 2
-openIssues: 5
-closedIssues: 17
+openIssues: 8
+closedIssues: 26
 watchers: 1
 contributors: 4
-recentReleases: 0
+recentReleases: 7
 createdAt: "2025-03-24T20:46:33Z"
-lastCommitAt: "2026-11-16T04:25:26Z"
-lastReleaseAt: "2026-01-18T04:55:37Z"
+lastCommitAt: "2026-12-28T16:06:01Z"
+lastReleaseAt: "2026-12-27T05:08:44Z"
 status: "thriving"
-tags: ["solo_builder", "hidden_gem", "funded"]
-healthScore: 93
-undervaluedScore: 77
-maintainers: ["DecimalTurn", "renovate[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/78e5df8ef57da27c517fd74437a5ef1f9ea2de36cb732ed681c62d8e581942ed/DecimalTurn/toml-patch"
+tags: ["solo_builder", "hidden_gem", "funded", "release_machine"]
+healthScore: 94
+undervaluedScore: 81
+maintainers: ["DecimalTurn"]
+openGraphImageUrl: "https://opengraph.githubassets.com/57901e3a3d79e0de1e78eeb1672ac726ac3c6af58e36bea2e309e3eca3f36eef/DecimalTurn/toml-patch"
 fundingLinks: ["GITHUB:https://github.com/DecimalTurn"]
 discussionCount: 2
 postedAt: "2026-08-07T05:19:39.636Z"
@@ -46,6 +46,6 @@ We hope that these improvements can be incorporated upstream one day if the orig
 - [Comment ownership](#comment-ownership)
 - [Date/time handling and Temporal](#datetime-handling--temporal)
 - [Formatting](#formatting)
-- [Changelog](https://github.com/DecimalTurn/toml-patch/blob/v3.3.3/CHANGELOG.md)
-- [Contributing](https://github.com/DecimalTurn/toml-patch/blob/v3.3.3/CONTRIBUTING.md)
-- [MIT License](https://github.com/DecimalTurn/toml-patch/blob/v3.3.3/LICENSE)
+- [Changelog](https://github.com/DecimalTurn/toml-patch/blob/v3.3.7/CHANGELOG.md)
+- [Contributing](https://github.com/DecimalTurn/toml-patch/blob/v3.3.7/CONTRIBUTING.md)
+- [MIT License](https://github.com/DecimalTurn/toml-patch/blob/v3.3.7/LICENSE)

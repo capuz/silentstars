@@ -15,13 +15,13 @@ openIssues: 3
 closedIssues: 0
 watchers: 1
 contributors: 3
-recentReleases: 4
+recentReleases: 3
 createdAt: "2023-02-01T22:29:03Z"
 lastCommitAt: "2026-11-14T23:06:30Z"
 lastReleaseAt: "2026-11-11T11:06:16Z"
-status: "thriving"
+status: "quiet"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 77
+healthScore: 60
 undervaluedScore: 78
 maintainers: ["Masyaka", "github-actions[bot]", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/bf6b6edc9031135d89607edc438486720cfada3317148464030c8b7170e2cc94/Masyaka/injecute"

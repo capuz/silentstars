@@ -17,14 +17,13 @@ watchers: 0
 contributors: 2
 recentReleases: 0
 createdAt: "2025-12-23T16:14:25Z"
-lastCommitAt: "2026-11-08T11:27:51Z"
+lastCommitAt: "2026-12-30T00:08:00Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 66
-undervaluedScore: 64
+healthScore: 78
+undervaluedScore: 69
 maintainers: ["anondotli"]
 openGraphImageUrl: "https://opengraph.githubassets.com/6e76f933dc206b97c1408b1e888f72f623b252e411ed042645434ef8f9d062de/anondotli/anon.li"
-promoted: true
 postedAt: "2026-11-07T09:38:25.611Z"
 ---
 
@@ -40,9 +39,3 @@ We built anon.li because we were tired of handing our sensitive files and real e
 - **Open-source web application (AGPL v3) - verify the implementation.** Audit the browser cryptography, access controls, REST API, MCP server, and application data model in this repository.
 
 ---
-
-## Products
-
-### Alias - Anonymous Email Forwarding
-Create unique aliases for every service. Reply from your aliases without ever exposing your real identity. Emails pass through our servers for forwarding instead of being stored in a hosted mailbox.
-* 10 random…

@@ -7,26 +7,25 @@ url: "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer"
 homepage: "https://akii.com/portfolio#search-optimizer"
 language: "Markdown"
 languages: ["Markdown"]
-languagePcts: [81]
+languagePcts: [80]
 topics: ["aeo", "ai-seo", "ai-visibility", "chatgpt-seo", "claude-code-plugin", "claude-plugin", "claude-seo", "geo", "llms-txt", "perplexity-seo"]
-stars: 80
-forks: 6
+stars: 88
+forks: 9
 openIssues: 0
 closedIssues: 4
 watchers: 1
 contributors: 2
-recentReleases: 0
+recentReleases: 5
 createdAt: "2026-05-20T07:55:35Z"
-lastCommitAt: "2026-11-13T09:10:32Z"
-lastReleaseAt: "2026-05-26T08:58:41Z"
-status: "thriving"
-tags: ["solo_builder", "hidden_gem"]
-healthScore: 84
-undervaluedScore: 18
+lastCommitAt: "2026-12-03T00:33:15Z"
+lastReleaseAt: "2026-12-02T06:20:48Z"
+status: "quiet"
+tags: ["solo_builder", "hidden_gem", "release_machine"]
+healthScore: 83
+undervaluedScore: 27
 maintainers: ["akii-technologies"]
-openGraphImageUrl: "https://opengraph.githubassets.com/94855d1c91bc68205f1f0157ebf5772bf46b336184f0487f381018594ba33260/akii-technologies-ltd/akii-seo-ai-search-optimizer"
+openGraphImageUrl: "https://opengraph.githubassets.com/1a5dc7423458075eb7ac5df35d21c371ece7475391bb25924fc9e2b9cf1e8820/akii-technologies-ltd/akii-seo-ai-search-optimizer"
 discussionCount: 0
-promoted: true
 postedAt: "2026-11-05T00:29:41.580Z"
 ---
 

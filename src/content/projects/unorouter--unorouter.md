@@ -9,22 +9,21 @@ language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [99]
 topics: ["ai-marketplace", "nextjs", "react", "storefront", "tailwind", "unorouter", "ai-api", "character-ai", "llm-gateway", "llm-router"]
-stars: 24
-forks: 12
+stars: 29
+forks: 14
 openIssues: 1
-closedIssues: 0
-watchers: 2
+closedIssues: 1
+watchers: 3
 contributors: 2
 recentReleases: 0
 createdAt: "2026-02-15T22:40:51Z"
-lastCommitAt: "2026-11-19T09:53:35Z"
+lastCommitAt: "2026-12-30T00:27:32Z"
 status: "thriving"
 tags: ["hidden_gem"]
-healthScore: 80
-undervaluedScore: 47
-maintainers: ["0-don", "renovate[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/6a3e49ef530b54db48e78f907df7b265d75e0392c2b16a732105bd8711424f9b/unorouter/unorouter"
-promoted: true
+healthScore: 90
+undervaluedScore: 55
+maintainers: ["0-don"]
+openGraphImageUrl: "https://opengraph.githubassets.com/68c8ac6542df8fa7ebcdd1404e17d0f9f57c109826d891977b6642beb2fe3cac/unorouter/unorouter"
 postedAt: "2026-11-13T18:45:06.666Z"
 ---
 

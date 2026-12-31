@@ -6,26 +6,25 @@ readmeQualityOk: true
 url: "https://github.com/shiqicao/gh-pull"
 language: "JavaScript"
 languages: ["JavaScript"]
-languagePcts: [92]
+languagePcts: [91]
 topics: ["gh-extension", "code-review", "code-reviews", "dashboard", "developer-tools", "github-cli", "github-cli-extension", "pr-dashboard", "pull-requests"]
-stars: 5
+stars: 9
 forks: 2
 openIssues: 0
 closedIssues: 2
 watchers: 0
-contributors: 1
+contributors: 2
 recentReleases: 10
 createdAt: "2026-10-09T03:33:14Z"
-lastCommitAt: "2026-11-19T05:23:59Z"
-lastReleaseAt: "2026-10-27T01:05:18Z"
-status: "newborn"
+lastCommitAt: "2026-12-23T20:18:57Z"
+lastReleaseAt: "2026-12-23T21:59:32Z"
+status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 99
-undervaluedScore: 71
+healthScore: 96
+undervaluedScore: 62
 maintainers: ["shiqicao"]
-openGraphImageUrl: "https://opengraph.githubassets.com/1bb52bb4765872defd4c1dd71d12121293783ac28f732b75a07d9aa4d121f98a/shiqicao/gh-pull"
+openGraphImageUrl: "https://opengraph.githubassets.com/e0100fbdd31b346d542655f91d2fe0d0ef6cc1b2d82136bdfa5b594d0c6bed34/shiqicao/gh-pull"
 discussionCount: 0
-promoted: true
 postedAt: "2026-10-26T03:11:03.556Z"
 ---
 
@@ -45,7 +44,7 @@ Search across repositories with GitHub qualifiers and autocomplete. Save your go
 
 ### See the stack. Know what comes next.
 
-Follow branch dependencies at a glance. Connected lanes keep parent and child PRs together—even when a stack branches.
+Follow solid rails within a group, or jump between groups using the ↑ and ↓ chips. If a base PR is missing, its chip explains why and links to GitHub.
 
 ### Find the failure. Jump to the job.
 

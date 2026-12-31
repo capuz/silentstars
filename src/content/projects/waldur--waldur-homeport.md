@@ -6,23 +6,23 @@ readmeQualityOk: true
 url: "https://github.com/waldur/waldur-homeport"
 language: "TypeScript"
 languages: ["TypeScript"]
-languagePcts: [95]
+languagePcts: [97]
 topics: ["self-service", "gui", "portal", "cloud", "react", "openstack", "dashboard", "waldur", "rancher"]
 stars: 32
-forks: 36
+forks: 37
 openIssues: 3
-closedIssues: 34
+closedIssues: 35
 watchers: 4
-contributors: 31
+contributors: 32
 recentReleases: 10
 createdAt: "2017-05-15T11:56:04Z"
-lastCommitAt: "2026-11-19T11:50:33Z"
-lastReleaseAt: "2026-10-22T15:04:26Z"
+lastCommitAt: "2026-12-30T10:49:09Z"
+lastReleaseAt: "2026-12-29T09:38:31Z"
 status: "thriving"
 tags: ["legacy_hero", "release_machine", "fork_magnet"]
 healthScore: 98
 undervaluedScore: 74
-maintainers: ["livenson", "DarinaKulyk", "AmbientLighter"]
+maintainers: ["livenson", "DarinaKulyk", "jaxhend"]
 openGraphImageUrl: "https://opengraph.githubassets.com/60913fb7427e1a0bcaac62785eacc4992d7e83e7062755278ab30f6ff0ee6d02/waldur/waldur-homeport"
 postedAt: "2026-11-03T11:22:36.120Z"
 ---

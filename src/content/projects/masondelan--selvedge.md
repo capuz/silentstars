@@ -7,26 +7,25 @@ url: "https://github.com/masondelan/selvedge"
 homepage: "https://selvedge.sh"
 language: "Python"
 languages: ["Python"]
-languagePcts: [98]
+languagePcts: [99]
 topics: ["agent-memory", "agent-trace", "ai-agent-reasoning", "ai-agents", "ai-code-provenance", "ai-codebase-memory", "ai-coding", "codebase-change-tracking", "decision-memory", "developer-tools"]
-stars: 25
-forks: 1
+stars: 33
+forks: 3
 openIssues: 3
-closedIssues: 10
+closedIssues: 13
 watchers: 0
-contributors: 4
-recentReleases: 0
+contributors: 5
+recentReleases: 7
 createdAt: "2026-04-22T03:34:11Z"
-lastCommitAt: "2026-11-01T05:13:11Z"
-lastReleaseAt: "2026-06-17T03:54:28Z"
-status: "quiet"
-tags: ["solo_builder", "hidden_gem"]
-healthScore: 86
-undervaluedScore: 46
-maintainers: ["masondelan", "dependabot[bot]", "cursoragent"]
-openGraphImageUrl: "https://opengraph.githubassets.com/ca5e410abf8bd2198953cf685a513c7a616d5740328b8d5f562a57af736ce82f/masondelan/selvedge"
-discussionCount: 4
-promoted: true
+lastCommitAt: "2026-12-30T02:57:42Z"
+lastReleaseAt: "2026-12-27T03:24:43Z"
+status: "thriving"
+tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine"]
+healthScore: 92
+undervaluedScore: 54
+maintainers: ["masondelan", "dependabot[bot]", "Daronely"]
+openGraphImageUrl: "https://opengraph.githubassets.com/5043a5be81da3a4e194af7d84d3d1d73d6daca685dfe355588aa4d69a0313a5f/masondelan/selvedge"
+discussionCount: 10
 postedAt: "2026-11-14T22:12:08.760Z"
 ---
 
@@ -45,14 +44,12 @@ over stdio, or use the CLI from an agent with shell access. Decisions stay in
 the same SQLite store in `.selvedge/` when you switch tools.
 No hosted account is required; core storage and retrieval make no LLM calls.
 
-[**Get started**](#quickstart) · [Documentation](https://selvedge.sh/start/what-is-selvedge/) · [Agent compatibility](https://selvedge.sh/reference/compatibility/)
+**See what survives a restart.** In the synthetic `selvedge demo --mcp` run,
+Selvedge saves a decision rejecting plaintext API-key storage in `users.api_key`,
+then retrieves the same reason from a fresh local MCP server process. Excerpt:
 
-```bash
-uv tool install --upgrade selvedge
-selvedge demo
+```text
+One decision. Two local MCP server processes.
+[…]
+PASS · rejected · confidence: exact
 ```
-
-Requires [uv](https://docs.astral.sh/uv/getting-started/installation/) and Python.
-Python 3.11–3.14 is recommended; Python 3.10 remains compatible but is end of life.
-The demo uses a temporary database. Follow the [quickstart](#quickstart)
-to connect your agent to a real project.

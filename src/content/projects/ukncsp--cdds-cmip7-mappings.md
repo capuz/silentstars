@@ -14,15 +14,15 @@ openIssues: 1835
 closedIssues: 58
 watchers: 3
 contributors: 16
-recentReleases: 0
+recentReleases: 10
 createdAt: "2025-05-02T11:33:42Z"
-lastCommitAt: "2026-11-19T10:54:53Z"
-lastReleaseAt: "2026-08-18T15:29:07Z"
+lastCommitAt: "2026-12-30T07:42:40Z"
+lastReleaseAt: "2026-12-09T10:36:50Z"
 status: "thriving"
-tags: ["solo_builder", "hidden_gem"]
+tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 79
-undervaluedScore: 74
-maintainers: []
+undervaluedScore: 82
+maintainers: ["matthew-mizielinski"]
 openGraphImageUrl: "https://opengraph.githubassets.com/5d1a714abaef456f3202163d906750b4b3ad5f73d829f62c12538b86becb0764/UKNCSP/CDDS-CMIP7-mappings"
 discussionCount: 0
 postedAt: "2026-06-28T07:04:35.686Z"

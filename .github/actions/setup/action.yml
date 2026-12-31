@@ -1,0 +1,25 @@
+name: Set up Node
+description: Node 24 with the project's dependencies and, when asked, the Claude Code CLI.
+
+inputs:
+  claude:
+    description: >-
+      'true' installs the Claude Code CLI, which translates non-English projects and
+      writes weak hook lines on the maintainer's subscription. Pass whether the secret
+      exists. Everything that uses it has a fallback, so a failed install only warns.
+    default: 'false'
+
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@v6
+      with:
+        node-version: '24'
+        cache: 'npm'
+
+    - shell: bash
+      run: npm ci
+
+    - if: inputs.claude == 'true'
+      shell: bash
+      run: npm install -g @anthropic-ai/claude-code || echo "::warning::Claude Code CLI not installed, using the fallbacks"

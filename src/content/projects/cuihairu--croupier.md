@@ -7,30 +7,30 @@ url: "https://github.com/cuihairu/croupier"
 homepage: "https://cuihairu.github.io/croupier/"
 language: "Go"
 languages: ["Go", "TypeScript"]
-languagePcts: [58, 28]
+languagePcts: [60, 27]
 topics: ["clickhouse", "game", "game-analytics", "game-backend", "game-telemetry", "golang", "jaeger", "liveops", "logging", "metrics"]
 stars: 10
-forks: 2
+forks: 1
 openIssues: 0
 closedIssues: 1
 watchers: 1
-contributors: 5
-recentReleases: 5
+contributors: 4
+recentReleases: 1
 createdAt: "2024-07-31T10:19:15Z"
-lastCommitAt: "2026-11-18T01:18:49Z"
-lastReleaseAt: "2026-06-02T03:06:10Z"
+lastCommitAt: "2026-12-30T10:01:24Z"
+lastReleaseAt: "2026-12-27T08:14:04Z"
 status: "thriving"
-tags: ["solo_builder", "hidden_gem", "release_machine"]
+tags: ["solo_builder", "hidden_gem"]
 healthScore: 99
-undervaluedScore: 86
+undervaluedScore: 80
 maintainers: ["cuihairu", "dependabot[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/de8fccbd8a97594fe5b99aed2ce2db2eb8c489fa2bf4a4f2c498216220936083/cuihairu/croupier"
+openGraphImageUrl: "https://opengraph.githubassets.com/f2a037ce2a5b8e67ceca9ae4aab92f7105de751c43c4155204fb36583114c692/cuihairu/croupier"
 discussionCount: 1
 postedAt: "2026-10-04T10:09:15.128Z"
 ---
 
 Croupier is a Server / Agent / SDK platform for game operations and control, intended by default for multiple games and multiple environments within a single game company. The architecture has converged on a unified session transport:
 
-- `Agent <-> Server`: TCP session by default; TLS is opt-in via `server.toAgentTLS` (server side) / `server` + `outboundTLS` (agent side), and the bundled development templates default to plaintext
+- `Agent <-> Server`: TCP session by default; TLS is opt-in — the agent dials with the `server` block's TLS fields (`insecure`/`serverName`/`insecureSkipVerify`) against the Server's `control.cert/key/ca`; Server→Agent dispatch rides that same encrypted session (`agentDispatch.toAgentTLS` is parsed but currently inert), and the bundled development templates default to plaintext
 - `SDK <-> Agent`: TCP session by default, TLS off by default and enabled on demand
 - Both links share the same session transport foundation and differ only in the first handshake message and business semantics

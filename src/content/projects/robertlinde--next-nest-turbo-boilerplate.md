@@ -22,7 +22,7 @@ tags: ["solo_builder"]
 healthScore: 64
 undervaluedScore: 38
 maintainers: ["renovate[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/076c30140c2ecb3439d7803ac6c22790acca6cdd5393dbfbdfe018d2a48fd1c6/robertlinde/next-nest-turbo-boilerplate"
+openGraphImageUrl: "https://opengraph.githubassets.com/525c4007a1df3ff59895129b18bf05b8dca1323a5e5e4d5f32079bd2ba76bfe3/robertlinde/next-nest-turbo-boilerplate"
 postedAt: "2026-07-18T05:53:42.749Z"
 ---
 

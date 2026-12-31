@@ -1,27 +1,27 @@
 ---
 repo: "yzerlaut/physion"
 name: "physion"
-description: "An integrated software for the cellular and circuit physiology of visual processing during behavior --- :movie_camera: :wrench: :minidisc: "
+description: "An integrated software for the cellular and circuit physiology of visual processing during behavior --- :movie_camera: :wrench: :minidisc:"
 readmeQualityOk: true
 url: "https://github.com/yzerlaut/physion"
 language: "Python"
 languages: ["Python", "Jupyter Notebook"]
-languagePcts: [66, 34]
+languagePcts: [68, 32]
 topics: ["electrophysiology", "imaging", "neuroscience", "vision"]
-stars: 6
+stars: 7
 forks: 12
-openIssues: 1
-closedIssues: 2
+openIssues: 0
+closedIssues: 3
 watchers: 3
 contributors: 7
 recentReleases: 0
 createdAt: "2022-10-18T08:41:57Z"
-lastCommitAt: "2026-11-16T16:34:42Z"
+lastCommitAt: "2026-12-29T14:57:11Z"
 status: "thriving"
-tags: ["solo_builder", "hidden_gem", "fork_magnet"]
-healthScore: 89
-undervaluedScore: 85
-maintainers: ["yzerlaut", "claude"]
+tags: ["hidden_gem", "fork_magnet"]
+healthScore: 98
+undervaluedScore: 88
+maintainers: ["yzerlaut", "LauraGonzalez2000", "claude"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/553456112/31a0f3db-e676-4770-af95-098239c21eea"
 postedAt: "2026-09-25T09:10:20.328Z"
 ---

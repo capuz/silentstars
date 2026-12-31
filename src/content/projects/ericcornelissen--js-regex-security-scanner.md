@@ -6,23 +6,23 @@ readmeQualityOk: true
 url: "https://github.com/ericcornelissen/js-regex-security-scanner"
 homepage: "https://hub.docker.com/r/ericornelissen/js-re-scan"
 language: "JavaScript"
-languages: ["JavaScript"]
-languagePcts: [72]
+languages: ["JavaScript", "Makefile"]
+languagePcts: [71, 20]
 topics: ["javascript", "redos", "sast", "regex", "security", "regular-expression", "scanner", "static-analysis"]
 stars: 8
 forks: 2
-openIssues: 3
-closedIssues: 55
+openIssues: 2
+closedIssues: 56
 watchers: 1
 contributors: 2
-recentReleases: 0
+recentReleases: 6
 createdAt: "2022-09-14T20:17:04Z"
-lastCommitAt: "2026-11-13T06:44:07Z"
-lastReleaseAt: "2026-03-29T16:38:45Z"
+lastCommitAt: "2026-12-30T08:24:00Z"
+lastReleaseAt: "2026-12-24T10:58:37Z"
 status: "thriving"
-tags: ["hidden_gem"]
-healthScore: 96
-undervaluedScore: 81
+tags: ["hidden_gem", "release_machine"]
+healthScore: 98
+undervaluedScore: 89
 maintainers: ["ericcornelissen", "renovate[bot]", "github-actions[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/fbc7c920c8fd2c0a06af40e39be1ed952cd69317e364d1edefaa92e76aaa6ea4/ericcornelissen/js-regex-security-scanner"
 postedAt: "2026-07-30T06:14:34.980Z"
@@ -62,3 +62,8 @@ docker run --rm -v $(pwd):/project:ro docker.io/ericornelissen/js-re-scan:latest
 To use [Podman] instead of [Docker] you can replace `docker` by `podman` in any
 example command. To use the [GitHub Container Registry] instead of [Docker] hub
 you can use `ghcr.io/ericcornelissen/js-re-scan` instead.
+
+### SARIF
+
+It is possible to get a report in SARIF format for programmatic consuption of
+the scan results. Simply use the `--sarif` options:

@@ -7,24 +7,24 @@ url: "https://github.com/gimhol/Little-Fighter-Wemake"
 homepage: "https://lf.gim.ink/"
 language: "TypeScript"
 languages: ["TypeScript"]
-languagePcts: [89]
+languagePcts: [88]
 topics: ["lf2", "classic", "classic-game", "indie-game", "indiegame", "littlefighter2", "old-school-game", "remake-games", "indie-game-dev"]
-stars: 3
-forks: 1
+stars: 4
+forks: 2
 openIssues: 0
 closedIssues: 2
 watchers: 2
 contributors: 2
-recentReleases: 4
+recentReleases: 10
 createdAt: "2025-06-25T04:40:13Z"
-lastCommitAt: "2026-11-18T12:51:11Z"
-lastReleaseAt: "2026-09-29T16:07:28Z"
+lastCommitAt: "2026-12-29T13:02:17Z"
+lastReleaseAt: "2026-12-24T14:39:38Z"
 status: "thriving"
-tags: ["solo_builder"]
+tags: ["solo_builder", "release_machine"]
 healthScore: 99
-undervaluedScore: 99
+undervaluedScore: 100
 maintainers: ["gimhol"]
-openGraphImageUrl: "https://opengraph.githubassets.com/b757ebcda95526235ac62cb10c7f8ba76c0dd489bc5a1d1603b875f7818b9116/gimhol/Little-Fighter-Wemake"
+openGraphImageUrl: "https://opengraph.githubassets.com/fd80ae4497048730d0bbe9bff59a99918b98d7de74b6e2f949433be29cfdfb3c/gimhol/Little-Fighter-Wemake"
 discussionCount: 3
 postedAt: "2026-07-03T12:28:26.382Z"
 ---

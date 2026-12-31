@@ -8,21 +8,22 @@ homepage: "https://envergo.beta.gouv.fr"
 language: "Python"
 languages: ["Python"]
 languagePcts: [77]
-stars: 8
+stars: 9
 forks: 10
 openIssues: 0
 closedIssues: 2
 watchers: 1
-contributors: 14
-recentReleases: 0
+contributors: 20
+recentReleases: 7
 createdAt: "2021-07-05T07:55:49Z"
-lastCommitAt: "2026-11-19T05:36:15Z"
+lastCommitAt: "2026-12-23T08:03:26Z"
+lastReleaseAt: "2026-12-17T05:30:26Z"
 status: "thriving"
-tags: ["hidden_gem", "legacy_hero", "fork_magnet"]
-healthScore: 99
-undervaluedScore: 94
-maintainers: ["thibault", "pyDez", "samueldurante"]
-openGraphImageUrl: "https://opengraph.githubassets.com/2ccc527dbdac2c90aaf552fa599679a349ce29b3814febe4edcfd48c895f7c21/MTES-MCT/envergo"
+tags: ["hidden_gem", "legacy_hero", "release_machine", "fork_magnet"]
+healthScore: 97
+undervaluedScore: 100
+maintainers: ["pyDez", "tut-tuuut", "samueldurante"]
+openGraphImageUrl: "https://opengraph.githubassets.com/4d2f40830fa37af89ccc107fe2b7615118d61052d7dd5e24e3f9295e25140e89/MTES-MCT/envergo"
 postedAt: "2026-08-13T05:22:15.856Z"
 ---
 

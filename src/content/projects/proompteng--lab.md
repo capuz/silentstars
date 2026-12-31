@@ -6,23 +6,23 @@ readmeQualityOk: true
 url: "https://github.com/proompteng/lab"
 language: "TypeScript"
 languages: ["TypeScript", "Python"]
-languagePcts: [53, 37]
+languagePcts: [57, 34]
 stars: 8
 forks: 1
-openIssues: 2
-closedIssues: 458
+openIssues: 0
+closedIssues: 460
 watchers: 1
 contributors: 4
-recentReleases: 0
+recentReleases: 1
 createdAt: "2024-03-23T00:07:38Z"
-lastCommitAt: "2026-11-19T11:42:31Z"
-lastReleaseAt: "2024-08-25T04:14:58Z"
+lastCommitAt: "2026-12-30T08:59:12Z"
+lastReleaseAt: "2026-10-04T23:16:36Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 100
-undervaluedScore: 76
+undervaluedScore: 79
 maintainers: ["gregkonush"]
-openGraphImageUrl: "https://opengraph.githubassets.com/406a03f7e6a2e67d9c13e623e4f0dee659b33d778da8f4ce2b2473c6ae3ecabf/proompteng/lab"
+openGraphImageUrl: "https://opengraph.githubassets.com/5ce22ebb960a7d296c080e343928719f48356c7454ca869873c14d21985b4625/proompteng/lab"
 postedAt: "2026-08-05T06:11:42.802Z"
 ---
 
@@ -43,7 +43,7 @@ The repository centers on:
 ### Apps
 
 - `apps/` mixes browser apps, desktop apps, runtime services, and a few templates/config-only directories
-- `apps/landing`: Next.js marketing site backed by the shared Convex project in `packages/backend`
+- `apps/landing`: Next.js site, Tengri desktop and workspace administration
 - `apps/app`: TanStack Start control-plane UI
 - `apps/cms`: Payload CMS for landing content
 - `apps/docs`: Fumadocs-based documentation app

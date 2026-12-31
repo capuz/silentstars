@@ -6,24 +6,25 @@ readmeQualityOk: true
 url: "https://github.com/2AMLogic/klayout-tools"
 homepage: "https://klayout-tools.org"
 language: "Python"
-languages: ["Python", "Shell"]
-languagePcts: [71, 25]
+languages: ["Python"]
+languagePcts: [81]
+topics: ["asap7", "eda", "gf180mcu", "ic-design", "klayout", "open-silicon", "sg13g2", "sky130"]
 stars: 7
 forks: 2
-openIssues: 323
-closedIssues: 3095
+openIssues: 73
+closedIssues: 6054
 watchers: 0
-contributors: 3
-recentReleases: 7
+contributors: 4
+recentReleases: 10
 createdAt: "2026-07-28T20:56:04Z"
-lastCommitAt: "2026-11-19T07:07:07Z"
-lastReleaseAt: "2026-11-15T20:16:17Z"
+lastCommitAt: "2026-12-30T10:24:02Z"
+lastReleaseAt: "2026-12-29T17:20:57Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 97
-undervaluedScore: 68
-maintainers: ["loom-fleet-dispatch[bot]", "rjwalters"]
-openGraphImageUrl: "https://opengraph.githubassets.com/70b1a75ad7a4ecca470e31424280bc4bd8cf1f3356ae95128fb2712506f21b4e/2AMLogic/klayout-tools"
+healthScore: 100
+undervaluedScore: 69
+maintainers: ["loom-fleet-dispatch[bot]"]
+openGraphImageUrl: "https://opengraph.githubassets.com/57a8c76a27cf281944b62be07f6541969aa3b329265f28eac170836c1b3e2ee7/2AMLogic/klayout-tools"
 postedAt: "2026-10-16T08:33:31.631Z"
 ---
 
@@ -31,7 +32,7 @@ postedAt: "2026-10-16T08:33:31.631Z"
 
 **Tools for AI agents to work with IC layout.**
 
-🌐 **[klayout-tools.org](https://klayout-tools.org)** — project site.
+🌐 **[klayout-tools.org](https://klayout-tools.org)** — 12-Stage Agent Tapeout X-Ray, client-side `.gds` inspector (zero upload), live WASM `ngspice` playground, and Silicon Signoff Bench.
 
 The [kicad-tools](https://github.com/rjwalters/kicad-tools) playbook, one
 layer down the stack: standalone Python tools that let AI agents (LLMs,

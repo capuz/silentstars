@@ -9,22 +9,21 @@ language: "Python"
 languages: ["Python"]
 languagePcts: [99]
 stars: 1
-forks: 1
+forks: 2
 openIssues: 1
 closedIssues: 0
 watchers: 0
 contributors: 1
-recentReleases: 9
+recentReleases: 6
 createdAt: "2026-08-12T00:09:12Z"
 lastCommitAt: "2026-11-06T11:40:50Z"
-lastReleaseAt: "2026-10-30T19:59:37Z"
-status: "thriving"
+lastReleaseAt: "2026-11-06T11:45:44Z"
+status: "quiet"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 61
-undervaluedScore: 73
+healthScore: 45
+undervaluedScore: 61
 maintainers: ["vladimir-mitev"]
 openGraphImageUrl: "https://opengraph.githubassets.com/3e1984821d6f59d077bd9b32f53a0e3811e7e8f620f2c8eabfa14ad129b32545/helena-bioinformatics/folklore-mcp"
-promoted: true
 postedAt: "2026-11-05T08:13:37.322Z"
 ---
 

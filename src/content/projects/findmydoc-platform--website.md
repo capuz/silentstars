@@ -7,23 +7,23 @@ url: "https://github.com/findmydoc-platform/website"
 homepage: "https://findmydoc.eu"
 language: "TypeScript"
 languages: ["TypeScript"]
-languagePcts: [98]
+languagePcts: [97]
 topics: ["payloadcms", "portal", "react", "typescript", "website"]
 stars: 7
 forks: 0
-openIssues: 41
-closedIssues: 810
+openIssues: 23
+closedIssues: 1082
 watchers: 0
 contributors: 4
-recentReleases: 0
+recentReleases: 10
 createdAt: "2025-02-14T21:56:07Z"
-lastCommitAt: "2026-11-16T10:59:38Z"
-lastReleaseAt: "2025-07-04T06:43:15Z"
+lastCommitAt: "2026-12-29T16:13:22Z"
+lastReleaseAt: "2026-12-29T17:29:51Z"
 status: "thriving"
-tags: ["solo_builder"]
-healthScore: 97
-undervaluedScore: 80
-maintainers: ["SebastianSchuetze", "dependabot[bot]"]
+tags: ["solo_builder", "release_machine"]
+healthScore: 99
+undervaluedScore: 89
+maintainers: ["SebastianSchuetze", "dependabot[bot]", "github-actions[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/ecde98f4b686273a5b7d5c24af698a391714147fa2f77d6e2b2a55d2d2f3f0dd/findmydoc-platform/website"
 discussionCount: 17
 postedAt: "2026-10-24T08:27:41.607Z"
@@ -38,13 +38,3 @@ The findmydoc portal is a PayloadCMS‑powered platform that helps international
 This repository is proprietary and source-available. The source code may be visible, but the project is not open source and no permission is given to use, copy, modify, publish, distribute, redistribute, sublicense, or create derivative works from any part of this repository.
 
 All rights are reserved by findmydoc. See [LICENSE.md](https://github.com/findmydoc-platform/website/blob/HEAD/LICENSE.md) for the full license terms and [CONTRIBUTING.md](https://github.com/findmydoc-platform/website/blob/HEAD/CONTRIBUTING.md) for contribution terms.
-
-## Quick Start
-
-1. git clone https://github.com/findmydoc-platform/website.git
-2. cp .env.example .env
-3. pnpm install
-4. start development:
-   a. `docker compose up` or
-   b. `docker compose run --rm postgres` & `pnpm run dev`
-5. Open http://localhost:3000

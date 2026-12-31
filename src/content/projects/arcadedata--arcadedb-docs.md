@@ -8,19 +8,19 @@ language: "Python"
 languages: ["Python", "HTML"]
 languagePcts: [78, 20]
 stars: 10
-forks: 30
-openIssues: 12
-closedIssues: 62
+forks: 31
+openIssues: 8
+closedIssues: 67
 watchers: 4
-contributors: 31
+contributors: 33
 recentReleases: 0
 createdAt: "2021-07-06T16:18:56Z"
-lastCommitAt: "2026-11-18T18:13:15Z"
+lastCommitAt: "2026-12-30T00:58:14Z"
 status: "thriving"
 tags: ["hidden_gem", "legacy_hero", "fork_magnet"]
-healthScore: 95
-undervaluedScore: 81
-maintainers: ["lvca", "github-actions[bot]", "robfrank"]
+healthScore: 97
+undervaluedScore: 82
+maintainers: ["lvca", "robfrank", "github-actions[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/0bd57e3249a1a14274e32854029a8859f16810fd6cc5fa64117dd5d82a24d6da/ArcadeData/arcadedb-docs"
 postedAt: "2026-09-07T08:39:00.385Z"
 ---

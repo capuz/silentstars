@@ -10,19 +10,19 @@ languages: ["C++"]
 languagePcts: [96]
 topics: ["amrex", "numerical-relativity"]
 stars: 18
-forks: 23
-openIssues: 33
-closedIssues: 79
+forks: 26
+openIssues: 31
+closedIssues: 81
 watchers: 5
 contributors: 32
 recentReleases: 0
 createdAt: "2022-10-04T13:44:45Z"
-lastCommitAt: "2026-11-19T10:45:27Z"
-status: "thriving"
+lastCommitAt: "2026-12-03T13:54:38Z"
+status: "quiet"
 tags: ["needs_contributors", "hidden_gem", "fork_magnet"]
-healthScore: 90
+healthScore: 80
 undervaluedScore: 75
-maintainers: ["AreefW", "AdamG412", "mirenradia"]
+maintainers: ["mirenradia", "AreefW", "AdamG412"]
 openGraphImageUrl: "https://opengraph.githubassets.com/91832de8000fd14ce2a4355f6aa369ff5103acbe9ec45205cca560340f3a9388/GRTLCollaboration/GRTeclyn"
 discussionCount: 0
 postedAt: "2026-10-15T08:37:55.895Z"
