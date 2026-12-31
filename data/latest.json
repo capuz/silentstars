@@ -30741,6 +30741,62 @@
       "helpWantedIssues": 2,
       "originalDescription": "食迹 DayBites · 支持图文、语音、多轮修正与确认入账的饮食记录 Agent。Next.js × FastAPI × SQLite",
       "descriptionLang": "zh"
+    },
+    {
+      "repo": "ThamaraiselvanS2005/prism",
+      "name": "prism",
+      "description": "Local accessibility and localization testing with Playwright and axe-core. Find clipped translations at 200% text size, trace keyboard focus and compare two reports offline.",
+      "readmeQualityOk": true,
+      "hasPage": true,
+      "url": "https://github.com/ThamaraiselvanS2005/prism",
+      "homepage": "https://thamaraiselvans2005.github.io/prism/",
+      "language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "languagePcts": [
+        91
+      ],
+      "topics": [
+        "accessibility",
+        "axe-core",
+        "internationalization",
+        "javascript",
+        "keyboard-navigation",
+        "localization",
+        "playwright",
+        "tamil",
+        "visual-testing",
+        "accessibility-testing"
+      ],
+      "stars": 1,
+      "forks": 20,
+      "openIssues": 8,
+      "closedIssues": 33,
+      "watchers": 0,
+      "contributors": 23,
+      "recentReleases": 2,
+      "createdAt": "2026-12-19T14:29:39Z",
+      "lastCommitAt": "2026-12-31T09:15:11Z",
+      "lastReleaseAt": "2026-12-19T19:34:10Z",
+      "status": "newborn",
+      "tags": [
+        "needs_contributors",
+        "hidden_gem",
+        "fork_magnet"
+      ],
+      "healthScore": 96,
+      "undervaluedScore": 89,
+      "maintainers": [
+        "ThamaraiselvanS2005",
+        "EvenFuzzball70",
+        "GodBoii"
+      ],
+      "isFork": false,
+      "promoted": true,
+      "openGraphImageUrl": "https://opengraph.githubassets.com/45cc339c197b1915693581710482585697d27f2c4651b6fca8df7a16210796e6/ThamaraiselvanS2005/prism",
+      "goodFirstIssues": 5,
+      "helpWantedIssues": 8
     }
   ]
 }

@@ -389,6 +389,59 @@
       ]
     },
     {
+      "repo": "ThamaraiselvanS2005/prism",
+      "slug": "thamaraiselvans2005--prism",
+      "lastCommitAt": "2026-12-31T09:15:11Z",
+      "signals": {
+        "outsidePRsMerged": 22,
+        "outsidePRsCapped": false,
+        "approxKloc": 14
+      },
+      "goodFirstIssueCount": 5,
+      "issues": [
+        {
+          "number": 94,
+          "title": "Catch dropped ICU medium dates in translated shipping labels",
+          "url": "https://github.com/ThamaraiselvanS2005/prism/issues/94",
+          "kind": "good first issue",
+          "createdAt": "2026-12-30T05:02:56Z",
+          "comments": 0
+        },
+        {
+          "number": 23,
+          "title": "Document what a screen reader announces after comparing translation files",
+          "url": "https://github.com/ThamaraiselvanS2005/prism/issues/23",
+          "kind": "good first issue",
+          "createdAt": "2026-12-24T16:14:10Z",
+          "comments": 0
+        },
+        {
+          "number": 3,
+          "title": "Tamil readers wanted · Does the checkout label describe the next step accurately?",
+          "url": "https://github.com/ThamaraiselvanS2005/prism/issues/3",
+          "kind": "good first issue",
+          "createdAt": "2026-12-19T20:01:54Z",
+          "comments": 1
+        },
+        {
+          "number": 82,
+          "title": "Distinguish a missing plural family from a missing locale-specific form",
+          "url": "https://github.com/ThamaraiselvanS2005/prism/issues/82",
+          "kind": "help wanted",
+          "createdAt": "2026-12-28T12:38:24Z",
+          "comments": 0
+        },
+        {
+          "number": 44,
+          "title": "Can a label lose ink at the left or right edge when its layout width fits?",
+          "url": "https://github.com/ThamaraiselvanS2005/prism/issues/44",
+          "kind": "help wanted",
+          "createdAt": "2026-12-26T15:04:08Z",
+          "comments": 2
+        }
+      ]
+    },
+    {
       "repo": "anubhab7105/Assembly",
       "slug": "anubhab7105--assembly",
       "lastCommitAt": "2026-12-31T06:59:05Z",
