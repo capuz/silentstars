@@ -4289,5 +4289,16 @@
       }
     },
     "communityPick": true
+  },
+  {
+    "repo": "SystoleOS/guix-systole",
+    "slug": "systoleos--guix-systole",
+    "postedAt": "2027-01-01T11:51:20.186Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n62533mped2m",
+        "postedAt": "2027-01-01T11:51:20.186Z"
+      }
+    }
   }
 ]
