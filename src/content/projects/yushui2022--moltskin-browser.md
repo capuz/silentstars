@@ -7,24 +7,24 @@ url: "https://github.com/yushui2022/Moltskin-Browser"
 homepage: "https://moltskin.org/zh/"
 language: "Python"
 languages: ["Python"]
-languagePcts: [74]
+languagePcts: [75]
 topics: ["ai-agent", "fingerprint-browser", "anti-detect-browser", "browser-automation", "claude-code", "mcp", "multi-profile", "mcp-server"]
-stars: 3072
-forks: 453
-openIssues: 20
-closedIssues: 200
-watchers: 9
-contributors: 25
+stars: 3294
+forks: 502
+openIssues: 15
+closedIssues: 216
+watchers: 11
+contributors: 26
 recentReleases: 10
 createdAt: "2026-10-25T15:39:06Z"
-lastCommitAt: "2026-12-31T08:48:22Z"
+lastCommitAt: "2027-01-01T11:29:24Z"
 lastReleaseAt: "2026-12-31T07:45:38Z"
 status: "thriving"
 tags: ["funded", "release_machine"]
-healthScore: 97
+healthScore: 99
 undervaluedScore: 23
-maintainers: ["yushui2022", "aydu7", "RealThanhNguyxn"]
-openGraphImageUrl: "https://opengraph.githubassets.com/459ffe05180358e4ac504b1f81bccabc2099f38ba2598c03456fe49e6c75577e/yushui2022/Moltskin-Browser"
+maintainers: ["yushui2022", "aydu7", "dorian1425"]
+openGraphImageUrl: "https://opengraph.githubassets.com/8cb50d38b6857e48108c7c8c47a8a603b754129c5a868a2b3f3ccaffe46fbc85/yushui2022/Moltskin-Browser"
 fundingLinks: ["CUSTOM:https://moltskin.org/en/sponsor/", "CUSTOM:https://moltskin.org/zh/sponsor/"]
 discussionCount: 4
 promoted: true

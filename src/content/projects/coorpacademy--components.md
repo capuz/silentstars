@@ -19,7 +19,7 @@ createdAt: "2015-11-27T14:48:12Z"
 lastCommitAt: "2026-12-11T08:10:43Z"
 lastReleaseAt: "2017-10-17T09:30:04Z"
 status: "watched"
-tags: ["solo_builder", "legacy_hero", "community_watch", "fork_magnet"]
+tags: ["solo_builder", "community_watch", "fork_magnet"]
 healthScore: 90
 undervaluedScore: 81
 maintainers: ["esa-coorp", "silouone"]

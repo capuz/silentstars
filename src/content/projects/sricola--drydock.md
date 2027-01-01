@@ -21,7 +21,7 @@ lastCommitAt: "2026-11-08T08:36:46Z"
 lastReleaseAt: "2026-11-08T08:39:55Z"
 status: "quiet"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 75
+healthScore: 74
 undervaluedScore: 42
 maintainers: ["sricola"]
 openGraphImageUrl: "https://opengraph.githubassets.com/b80dba01dc00f016434d5a8377773ab65262a019a8dca9fc778cde69cafe3569/sricola/drydock"

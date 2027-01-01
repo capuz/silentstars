@@ -1,15 +1,15 @@
 ---
 repo: "madebyzan/knovum"
 name: "knovum"
-description: "A local-first AI knowledge workspace that turns scattered notes, PDFs and recordings into connected knowledge, cited answers and finished work."
+description: "Local-first desktop AI workspace for spatial thinking and verifiable research — infinite canvas, revision-locked citations, offline media AI, and loopback MCP."
 readmeQualityOk: true
 url: "https://github.com/madebyzan/knovum"
 homepage: "https://knovum.app"
 language: "Rust"
 languages: ["Rust", "TypeScript"]
 languagePcts: [45, 34]
-topics: ["local-first", "tauri", "infinite-canvas", "pkm", "mcp", "note-taking", "notebooklm-alternative", "obsidian-alternative", "heptabase-alternative", "ai-knowledge-base"]
-stars: 268
+topics: ["local-first", "tauri", "mcp", "knowledge-management", "knowledge-graph", "desktop-app", "agent-client-protocol", "json-canvas", "whisper", "ai-workspace"]
+stars: 274
 forks: 20
 openIssues: 4
 closedIssues: 18
@@ -17,27 +17,32 @@ watchers: 2
 contributors: 3
 recentReleases: 10
 createdAt: "2026-09-09T08:37:54Z"
-lastCommitAt: "2026-12-31T03:22:32Z"
+lastCommitAt: "2027-01-01T11:36:56Z"
 lastReleaseAt: "2026-12-21T02:27:15Z"
 status: "thriving"
 tags: ["solo_builder", "release_machine"]
 healthScore: 95
 undervaluedScore: 32
-maintainers: ["madebyzan", "dependabot[bot]", "ahmedrowaihi"]
-openGraphImageUrl: "https://opengraph.githubassets.com/82bd31cb6965395b2c93c2845a6bc6e58b609cc01b93a1db92cace5bde917df5/madebyzan/knovum"
+maintainers: ["madebyzan"]
+openGraphImageUrl: "https://opengraph.githubassets.com/c027eefcda03294f64a14395192b7e0baaf8eebe5c0fddd4fd6ab969b23a3c77/madebyzan/knovum"
 discussionCount: 0
 promoted: true
 postedAt: "2026-12-08T13:56:01.458Z"
 ---
 
-A local-first AI workspace for research, learning, and creation.
+A local-first desktop AI workspace for visual thinking and verifiable research.
+    Map sources on an infinite canvas, jump to the exact PDF page or audio second,
+    and catch stale citations when files change on disk — no account required.
 
-## What is Knovum?
+  &nbsp;·&nbsp;
 
-Knovum is a **local-first desktop workspace for gathering, exploring, and creating with your own knowledge**.
+```bash
+# macOS (Homebrew)
+brew tap madebyzan/knovum && brew install --cask knovum
+```
 
-Bring your notes, saved webpages and videos, meeting recordings, PDFs, Office documents, images, and code into one visual space. Organize them on an infinite canvas, discover connections, search across your library, and ask questions with answers that link back to the source passage, page, or timestamp.
+## Why Knovum
 
-Turn the material you have collected into documents and media without losing the trail back to the sources behind them.
+Most knowledge work is split across tools that don't trust each other. Cloud AI notebooks summarize quickly, but lock your library behind an account and silently serve stale claims when source files change. Markdown vaults keep files local, but box thinking into linear text with no spatial canvas or native media tools. Cloud whiteboards give you room to think, but trap your notes inside proprietary SaaS boards.
 
-Your library lives on your machine. There is no Knovum account or Knovum cloud. Search, transcription, OCR, and other supported AI capabilities can run locally; when you choose a cloud model for an answer or generation task, Knovum sends only the context needed for that task to the provider you selected.
+Knovum brings **spatial thinking**, **revision-locked citations**, **on-device media tools**, and **open local-agent protocols** into one native desktop workspace that stays on your machine.

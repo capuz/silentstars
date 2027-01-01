@@ -15,10 +15,10 @@ watchers: 2
 contributors: 4
 recentReleases: 0
 createdAt: "2025-04-09T07:53:57Z"
-lastCommitAt: "2026-12-27T22:23:09Z"
+lastCommitAt: "2026-12-31T19:25:27Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "fork_magnet"]
-healthScore: 94
+healthScore: 97
 undervaluedScore: 90
 maintainers: ["Piranha91", "grogroningem-code"]
 openGraphImageUrl: "https://opengraph.githubassets.com/9e5c08be7fecd14a1baeaa5f6557e0b24bf8a29b3e39369aff316c6f43d6b277/Piranha91/NPC-Plugin-Chooser-2"

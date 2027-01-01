@@ -9,19 +9,19 @@ language: "Rust"
 languages: ["Rust"]
 languagePcts: [89]
 topics: ["3d-modeling", "cad", "cnc", "computer-aided-design", "cut-list", "furniture-design", "joinery", "local-first", "mcp", "open-source"]
-stars: 82
-forks: 12
-openIssues: 7
-closedIssues: 34
+stars: 85
+forks: 13
+openIssues: 8
+closedIssues: 35
 watchers: 1
 contributors: 16
-recentReleases: 7
+recentReleases: 8
 createdAt: "2026-11-21T13:18:58Z"
-lastCommitAt: "2026-12-30T14:28:38Z"
-lastReleaseAt: "2026-12-28T21:16:53Z"
+lastCommitAt: "2027-01-01T02:45:16Z"
+lastReleaseAt: "2027-01-01T01:12:48Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 94
+healthScore: 96
 undervaluedScore: 40
 maintainers: ["thalin6502"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1466563576/02dcf59e-1828-4dcf-a51f-0b4ebef64e50"

@@ -9,7 +9,7 @@ language: "Rust"
 languages: ["Rust"]
 languagePcts: [95]
 topics: ["ai-agents", "code-editor", "developer-tools", "ide", "mcp", "rust", "sql", "llm", "open-source", "ai-coding"]
-stars: 149
+stars: 151
 forks: 9
 openIssues: 1
 closedIssues: 5
@@ -17,8 +17,8 @@ watchers: 1
 contributors: 4
 recentReleases: 10
 createdAt: "2026-11-16T18:18:26Z"
-lastCommitAt: "2026-12-30T17:43:49Z"
-lastReleaseAt: "2026-12-30T16:44:43Z"
+lastCommitAt: "2026-12-31T22:18:34Z"
+lastReleaseAt: "2026-12-31T21:25:42Z"
 status: "newborn"
 tags: ["solo_builder", "funded", "release_machine"]
 healthScore: 94

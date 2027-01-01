@@ -8,7 +8,7 @@ language: "Python"
 languages: ["Python"]
 languagePcts: [75]
 topics: ["ai-assistant", "android", "computer-use", "jetpack-compose", "kotlin", "mcp", "python", "silero-tts", "voice-assistant", "whisper"]
-stars: 2
+stars: 4
 forks: 0
 openIssues: 0
 closedIssues: 0
@@ -21,9 +21,9 @@ lastReleaseAt: "2027-01-01T03:33:41Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 80
-undervaluedScore: 60
+undervaluedScore: 57
 maintainers: ["Jaraxit"]
-openGraphImageUrl: "https://opengraph.githubassets.com/254c3216fdcca3b09aaa802dce4712f0b410b972e05f017af68af0600a53b433/Jaraxit/project-agy"
+openGraphImageUrl: "https://opengraph.githubassets.com/7bd1337d77f3883bb16d73b637f80522beb9361e0dad7f72050d53f6738df134/Jaraxit/project-agy"
 discussionCount: 0
 promoted: true
 ---

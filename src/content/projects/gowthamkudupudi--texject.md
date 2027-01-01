@@ -25,6 +25,7 @@ undervaluedScore: 45
 maintainers: ["GowthamKudupudi", "Necktwi"]
 openGraphImageUrl: "https://opengraph.githubassets.com/10ac4054912d13b4161b3f9aeeff0b97fceba8174f22fabe4d7909c8a32a713e/GowthamKudupudi/Texject"
 promoted: true
+postedAt: "2027-01-01T01:55:04.853Z"
 ---
 
 Texject

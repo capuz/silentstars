@@ -17,11 +17,11 @@ watchers: 1
 contributors: 1
 recentReleases: 10
 createdAt: "2026-07-23T02:43:51Z"
-lastCommitAt: "2026-12-28T05:51:45Z"
-lastReleaseAt: "2026-12-28T04:59:44Z"
+lastCommitAt: "2026-12-31T12:55:57Z"
+lastReleaseAt: "2026-12-31T13:00:11Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine", "under_pressure"]
-healthScore: 78
+healthScore: 79
 undervaluedScore: 34
 maintainers: ["haoming-luo"]
 openGraphImageUrl: "https://opengraph.githubassets.com/3dd55488816d3aaddba5a24885aab278890c2ddf3a91b64082412b7a0eb8d38d/haoming-luo/agentfem"
@@ -40,7 +40,7 @@ checks in a separate directory.
 The solver and viewer run without WSL or a compiler. Use the same project
 on Linux and macOS. [Run on a workstation and bring back the results](https://github.com/haoming-luo/agentfem/blob/HEAD/docs/release_060.md).
 
-**[Inside 0.6.2 · From Material Points to GPU Solvers](https://github.com/haoming-luo/agentfem/blob/HEAD/docs/release_062.md)** · Add a custom
-equation, check each field and see how CPU and GPU work together in one model.
+**[Inside 0.6.3 · Engineering verification](https://github.com/haoming-luo/agentfem/blob/HEAD/docs/release_063.md)** · Inspect the
+model, change a load and check the result against an independent reference.
 
 [Install with an agent](#install-with-an-ai-agent) · [Manual setup](#install) · [First model](#run-your-first-model) · [Examples](#release-examples) · [Documentation](https://haoming-luo.github.io/agentfem/) · [中文快速入门](https://github.com/haoming-luo/agentfem/blob/HEAD/docs/get_started/zh.md)

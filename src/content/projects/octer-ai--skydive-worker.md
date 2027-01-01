@@ -7,7 +7,7 @@ url: "https://github.com/octer-ai/skydive_worker"
 homepage: "https://octer.ai"
 language: "Python"
 languages: ["Python", "HTML"]
-languagePcts: [64, 21]
+languagePcts: [63, 21]
 topics: ["agent-memory", "ai-agents", "chatgpt", "computer-use", "desktop-automation", "feishu", "macos", "octer", "openai", "openai-skydive"]
 stars: 9
 forks: 12
@@ -17,7 +17,7 @@ watchers: 1
 contributors: 10
 recentReleases: 1
 createdAt: "2026-12-16T07:35:54Z"
-lastCommitAt: "2026-12-30T22:54:56Z"
+lastCommitAt: "2026-12-31T19:03:51Z"
 lastReleaseAt: "2026-12-23T14:04:04Z"
 status: "newborn"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "fork_magnet"]

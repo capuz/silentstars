@@ -7,7 +7,7 @@ url: "https://github.com/QuoteMem/QuoteMem"
 homepage: "https://quotemem.github.io/QuoteMem/"
 language: "Python"
 languages: ["Python", "JavaScript"]
-languagePcts: [63, 36]
+languagePcts: [62, 36]
 topics: ["agent-memory", "ai-agents", "auditability", "deepseek-harness", "dsh-plugin", "forgetting", "llm", "llm-memory", "long-term-memory", "provenance"]
 stars: 90
 forks: 8
@@ -17,8 +17,8 @@ watchers: 1
 contributors: 2
 recentReleases: 10
 createdAt: "2026-11-19T14:36:51Z"
-lastCommitAt: "2026-12-31T02:46:14Z"
-lastReleaseAt: "2026-12-31T04:13:58Z"
+lastCommitAt: "2026-12-31T11:23:37Z"
+lastReleaseAt: "2026-12-31T12:47:19Z"
 status: "newborn"
 tags: ["hidden_gem", "release_machine"]
 healthScore: 97

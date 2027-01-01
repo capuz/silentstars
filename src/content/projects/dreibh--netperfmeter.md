@@ -19,7 +19,7 @@ recentReleases: 0
 createdAt: "2014-07-02T12:07:59Z"
 lastCommitAt: "2026-12-17T10:21:15Z"
 status: "quiet"
-tags: ["solo_builder", "hidden_gem", "legacy_hero"]
+tags: ["solo_builder", "hidden_gem"]
 healthScore: 94
 undervaluedScore: 75
 maintainers: ["dreibh"]

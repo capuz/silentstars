@@ -7,7 +7,7 @@ url: "https://github.com/NexusFox88/Hexagon"
 homepage: "https://hexagon.autos"
 language: "TypeScript"
 languages: ["TypeScript", "JavaScript"]
-languagePcts: [58, 23]
+languagePcts: [56, 24]
 topics: ["agent-infrastructure", "agent-sdk", "ai-agents", "python", "sandbox", "self-hosted", "typescript"]
 stars: 23
 forks: 0
@@ -15,10 +15,10 @@ openIssues: 1
 closedIssues: 0
 watchers: 2
 contributors: 1
-recentReleases: 6
+recentReleases: 10
 createdAt: "2026-11-20T04:17:47Z"
-lastCommitAt: "2026-12-31T11:04:02Z"
-lastReleaseAt: "2026-12-31T10:34:59Z"
+lastCommitAt: "2027-01-01T11:15:06Z"
+lastReleaseAt: "2027-01-01T04:10:59Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 67
@@ -32,9 +32,9 @@ Bring your Sandbox, Harness and LLM. Ship headless agents through Python, TypeSc
 
 Add a coding-agent task to the backend and UI you already operate. A user submits a project, leaves the page, and returns to the same task and its results. Hexagon handles the execution around the agent: Session state, cloud workspaces, scoped tool access, durable events and result delivery. Your application owns the user experience.
 
-**[Try a failed save in your browser](https://hexagon.autos/try/event-replay/#saved)** · Your app saw eight events and saved six. Can you get all twelve back without running the job twice? No account or model needed.
+**[Try a disconnect without hints](https://hexagon.autos/try/event-replay/#first-look)** · Can you recover a code review after going offline? The exercise runs in your browser without an account or model. [Prefer a walkthrough?](https://hexagon.autos/try/event-replay/)
 
-[Check your own reader offline](https://hexagon.autos/try/event-replay/Hexagon-Replay-Kit.zip) · [Compare Stop with closing a tab](https://hexagon.autos/try/stop-or-disconnect/) · [See how a worker recovered](https://hexagon.autos/try/worker-recovery/)
+[Test a failed save](https://hexagon.autos/try/event-replay/#saved) · [Check your own reader offline](https://hexagon.autos/try/event-replay/Hexagon-Replay-Kit.zip) · [Compare Stop with closing a tab](https://hexagon.autos/try/stop-or-disconnect/) · [See how a worker recovered](https://hexagon.autos/try/worker-recovery/)
 
 ## From a prompt to an operated fleet
 

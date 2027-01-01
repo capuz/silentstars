@@ -5,24 +5,24 @@ description: "HV (\"H Vigil\") — Security-hardened systems dialect of the H pr
 readmeQualityOk: true
 url: "https://github.com/hlangdev/hv-lang"
 homepage: "https://h-lang.dev/hv/"
-language: "C"
-languages: ["C", "Shell"]
-languagePcts: [52, 42]
+language: "Shell"
+languages: ["Shell", "C"]
+languagePcts: [47, 47]
 topics: ["capsicum", "landlock", "programming-language", "sandbox", "seccomp", "security", "h-lang", "ai", "freebsd", "linux"]
-stars: 2
-forks: 0
-openIssues: 0
-closedIssues: 0
+stars: 1
+forks: 1
+openIssues: 30
+closedIssues: 5
 watchers: 0
 contributors: 1
 recentReleases: 7
 createdAt: "2026-12-22T00:02:37Z"
-lastCommitAt: "2026-12-31T09:13:41Z"
+lastCommitAt: "2027-01-01T04:37:57Z"
 lastReleaseAt: "2026-12-29T03:18:22Z"
 status: "newborn"
-tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 80
-undervaluedScore: 57
+tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine", "under_pressure"]
+healthScore: 73
+undervaluedScore: 72
 maintainers: ["buntatoes"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1506350615/5365d841-11e4-449c-a0e7-f785566729cd"
 discussionCount: 1

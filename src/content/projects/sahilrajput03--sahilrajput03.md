@@ -18,8 +18,8 @@ recentReleases: 0
 createdAt: "2020-07-25T09:11:03Z"
 lastCommitAt: "2026-12-23T11:28:37Z"
 status: "thriving"
-tags: ["solo_builder", "legacy_hero", "fork_magnet"]
-healthScore: 85
+tags: ["solo_builder", "fork_magnet"]
+healthScore: 84
 undervaluedScore: 98
 maintainers: ["sahilrajput03"]
 openGraphImageUrl: "https://opengraph.githubassets.com/2fd26cdb4488f120a93436bd9272fbe56ca1fd90a777c066b45e01de98a39524/sahilrajput03/sahilrajput03"

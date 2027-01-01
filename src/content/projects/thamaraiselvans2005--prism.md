@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-31T09:15:11Z"
 lastReleaseAt: "2026-12-19T19:34:10Z"
 status: "newborn"
 tags: ["needs_contributors", "hidden_gem", "fork_magnet"]
-healthScore: 96
+healthScore: 95
 undervaluedScore: 89
 maintainers: ["ThamaraiselvanS2005", "EvenFuzzball70", "GodBoii"]
 openGraphImageUrl: "https://opengraph.githubassets.com/45cc339c197b1915693581710482585697d27f2c4651b6fca8df7a16210796e6/ThamaraiselvanS2005/prism"

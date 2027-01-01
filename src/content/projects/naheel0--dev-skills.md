@@ -9,18 +9,18 @@ language: "Python"
 languages: ["Python"]
 languagePcts: [98]
 topics: ["agent-skills", "ai-agents", "claude-code", "content-creation", "developer-tools", "devto", "opencode", "writing", "copilot", "ai-writing"]
-stars: 145
+stars: 151
 forks: 1
 openIssues: 0
 closedIssues: 0
 watchers: 5
 contributors: 1
-recentReleases: 4
+recentReleases: 5
 createdAt: "2026-11-18T16:38:12Z"
-lastCommitAt: "2026-12-30T18:39:51Z"
-lastReleaseAt: "2026-12-03T06:43:25Z"
+lastCommitAt: "2026-12-31T17:00:54Z"
+lastReleaseAt: "2026-12-31T17:01:07Z"
 status: "newborn"
-tags: ["solo_builder"]
+tags: ["solo_builder", "release_machine"]
 healthScore: 78
 undervaluedScore: 27
 maintainers: ["naheel0"]

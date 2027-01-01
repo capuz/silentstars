@@ -9,7 +9,7 @@ language: "Go"
 languages: ["Go", "TypeScript"]
 languagePcts: [50, 48]
 topics: ["discussion-board", "discussion-forum", "forum", "forum-software", "forums", "forum-application", "forum-site", "agentic-ai", "cms"]
-stars: 360
+stars: 361
 forks: 44
 openIssues: 83
 closedIssues: 207
@@ -20,7 +20,7 @@ createdAt: "2021-11-15T14:54:54Z"
 lastCommitAt: "2026-12-25T21:14:10Z"
 lastReleaseAt: "2026-11-14T21:30:45Z"
 status: "thriving"
-tags: ["solo_builder", "needs_contributors", "legacy_hero"]
+tags: ["solo_builder", "needs_contributors"]
 healthScore: 89
 undervaluedScore: 40
 maintainers: ["Southclaws", "renovate[bot]", "renatomotorline"]

@@ -23,7 +23,7 @@ lastCommitAt: "2026-12-29T17:23:33Z"
 lastReleaseAt: "2026-12-29T15:26:52Z"
 status: "thriving"
 tags: ["hidden_gem", "release_machine"]
-healthScore: 86
+healthScore: 85
 undervaluedScore: 61
 maintainers: ["noon05", "1atex"]
 openGraphImageUrl: "https://opengraph.githubassets.com/83a210ebe14dd912694f5a56ed4fa907a5c42ae37b06a685b13f1036574b3a9f/1atex/svoi"

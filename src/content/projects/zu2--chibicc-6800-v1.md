@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-30T20:33:39Z"
 lastReleaseAt: "2026-09-13T21:32:42Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 100
+healthScore: 99
 undervaluedScore: 75
 maintainers: ["zu2"]
 openGraphImageUrl: "https://opengraph.githubassets.com/7c47ccc3bb4a928caae75ed89e694b0cd9df4085333e770a4f86fe9312b2f443/zu2/chibicc-6800-v1"

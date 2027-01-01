@@ -21,12 +21,13 @@ lastCommitAt: "2026-12-28T19:06:14Z"
 lastReleaseAt: "2026-12-28T18:27:25Z"
 status: "thriving"
 tags: ["hidden_gem", "release_machine"]
-healthScore: 95
+healthScore: 94
 undervaluedScore: 84
 maintainers: ["kuma0128", "dependabot[bot]", "az2aws[bot]"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1091126745/0ace01d4-c68f-4c63-ac8f-839cc9638774"
 discussionCount: 2
 promoted: true
+postedAt: "2027-01-01T01:54:59.992Z"
 ---
 
 # az2aws

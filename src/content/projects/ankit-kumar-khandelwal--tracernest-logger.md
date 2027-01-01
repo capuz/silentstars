@@ -27,7 +27,6 @@ maintainers: ["ankit-kumar-khandelwal", "dependabot[bot]", "vishalnawal"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1461023285/e868f12a-9875-47d0-bda1-2a69315260b3"
 fundingLinks: ["GITHUB:https://github.com/ankit-kumar-khandelwal", "PATREON:https://patreon.com/AnkitKhandelwal"]
 discussionCount: 1
-promoted: true
 postedAt: "2026-12-02T09:38:36.429Z"
 ---
 

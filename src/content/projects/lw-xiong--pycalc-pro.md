@@ -9,7 +9,7 @@ languages: ["Python"]
 languagePcts: [100]
 topics: ["ai", "calculator", "llm-tools", "math", "math-engine", "physics", "python", "python-library", "unit-conversion", "exact-arithmetic"]
 stars: 12
-forks: 0
+forks: 1
 openIssues: 0
 closedIssues: 0
 watchers: 2
@@ -20,8 +20,8 @@ lastCommitAt: "2026-12-30T13:47:14Z"
 lastReleaseAt: "2026-12-30T13:48:40Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 74
-undervaluedScore: 50
+healthScore: 64
+undervaluedScore: 51
 maintainers: ["lw-xiong"]
 openGraphImageUrl: "https://opengraph.githubassets.com/1d3a0ee4d115d1af065241d7066fafdfb112c10a7875470348d0753742595135/lw-xiong/pycalc-pro"
 discussionCount: 2

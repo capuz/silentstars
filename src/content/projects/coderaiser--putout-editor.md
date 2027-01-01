@@ -19,8 +19,8 @@ createdAt: "2019-08-30T08:14:24Z"
 lastCommitAt: "2026-12-30T11:52:53Z"
 lastReleaseAt: "2026-11-12T22:35:25Z"
 status: "thriving"
-tags: ["solo_builder", "legacy_hero", "funded"]
-healthScore: 88
+tags: ["solo_builder", "funded"]
+healthScore: 87
 undervaluedScore: 71
 maintainers: ["coderaiser"]
 openGraphImageUrl: "https://opengraph.githubassets.com/11e147b6928a493f8fc63223ea90d72d1559e89931c00b4bb7414af769fded3c/coderaiser/putout-editor"

@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-31T08:13:24Z"
 lastReleaseAt: "2026-12-28T13:24:27Z"
 status: "thriving"
 tags: ["hidden_gem", "release_machine", "fork_magnet"]
-healthScore: 99
+healthScore: 98
 undervaluedScore: 98
 maintainers: ["ReuDa", "joshiste", "github-actions[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/b29e492a2cc0a6ebd22dc41ed1168152e1c8bc841897668436cccd9fd2b92e2c/steadybit/extension-kubernetes"

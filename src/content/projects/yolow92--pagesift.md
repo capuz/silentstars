@@ -24,7 +24,7 @@ tags: ["solo_builder", "release_machine"]
 healthScore: 82
 undervaluedScore: 30
 maintainers: ["YOLOW92"]
-openGraphImageUrl: "https://opengraph.githubassets.com/dbe64625f4fc192f1a1bede88a741401726d558d19ec25a353ba2ed01f3b4e81/YOLOW92/pagesift"
+openGraphImageUrl: "https://opengraph.githubassets.com/985b3d145a7f66c6635764e5164c6ca36510053d63aa46ab0a63976f76ef41cd/YOLOW92/pagesift"
 discussionCount: 1
 postedAt: "2026-10-31T02:07:17.829Z"
 ---

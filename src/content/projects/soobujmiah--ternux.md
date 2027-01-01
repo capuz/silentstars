@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-28T18:15:46Z"
 lastReleaseAt: "2026-12-28T18:16:06Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 89
+healthScore: 88
 undervaluedScore: 56
 maintainers: ["soobujmiah"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1332570864/2bdbb754-fc2d-4962-b9f0-040c6910494e"

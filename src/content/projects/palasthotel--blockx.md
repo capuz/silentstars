@@ -15,14 +15,14 @@ openIssues: 1
 closedIssues: 30
 watchers: 10
 contributors: 4
-recentReleases: 2
+recentReleases: 1
 createdAt: "2020-10-08T15:42:19Z"
 lastCommitAt: "2026-12-31T07:53:38Z"
 lastReleaseAt: "2026-10-15T07:58:49Z"
 status: "thriving"
-tags: ["hidden_gem", "legacy_hero", "community_watch"]
+tags: ["hidden_gem", "community_watch"]
 healthScore: 94
-undervaluedScore: 80
+undervaluedScore: 77
 maintainers: ["JanaME", "dependabot[bot]", "palasthotel-release-bot[bot]"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/302388213/9325b644-8df1-4611-9412-4835c5b8e771"
 postedAt: "2026-10-14T09:04:45.239Z"

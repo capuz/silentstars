@@ -10,15 +10,15 @@ languages: ["Python", "TypeScript"]
 languagePcts: [69, 27]
 topics: ["a2a", "agent-framework", "agent2agent", "ai-agent", "ai-agents", "autonomous-agents", "langgraph", "llm-agent", "mcp", "multi-agent-systems"]
 stars: 20
-forks: 12
-openIssues: 8
+forks: 13
+openIssues: 10
 closedIssues: 1426
 watchers: 0
 contributors: 5
 recentReleases: 10
 createdAt: "2026-04-17T16:45:59Z"
-lastCommitAt: "2026-12-31T09:43:05Z"
-lastReleaseAt: "2026-12-30T20:52:17Z"
+lastCommitAt: "2027-01-01T03:52:05Z"
+lastReleaseAt: "2027-01-01T03:54:10Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine", "fork_magnet"]
 healthScore: 100

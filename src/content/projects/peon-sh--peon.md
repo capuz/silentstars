@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-30T06:57:10Z"
 lastReleaseAt: "2026-12-15T07:10:36Z"
 status: "thriving"
 tags: ["release_machine"]
-healthScore: 97
+healthScore: 96
 undervaluedScore: 40
 maintainers: ["arpit-advant", "parth-advant019", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/288bc1b27bf8015b068df5780f639360beb629c5d2d830a59f7ec7c3950a6062/Peon-sh/Peon"

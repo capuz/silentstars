@@ -18,8 +18,8 @@ recentReleases: 10
 createdAt: "2020-02-11T14:50:20Z"
 lastCommitAt: "2026-12-18T10:32:06Z"
 lastReleaseAt: "2026-12-15T13:34:44Z"
-status: "thriving"
-tags: ["needs_contributors", "hidden_gem", "legacy_hero", "release_machine"]
+status: "quiet"
+tags: ["needs_contributors", "hidden_gem", "release_machine"]
 healthScore: 88
 undervaluedScore: 83
 maintainers: ["Gerrit91", "simcod", "GeertJohan"]

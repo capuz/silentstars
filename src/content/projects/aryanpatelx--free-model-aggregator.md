@@ -10,20 +10,20 @@ languages: ["JavaScript", "TypeScript"]
 languagePcts: [76, 24]
 topics: ["nodejs", "ollama", "openrouter", "ai-tools", "anthropic-proxy", "claude-code", "cline", "cursor", "failover", "free-llm"]
 stars: 34
-forks: 37
+forks: 38
 openIssues: 1
 closedIssues: 58
 watchers: 2
 contributors: 34
 recentReleases: 5
 createdAt: "2026-11-14T08:21:55Z"
-lastCommitAt: "2026-12-31T06:29:44Z"
+lastCommitAt: "2027-01-01T05:48:28Z"
 lastReleaseAt: "2026-12-27T11:56:39Z"
 status: "newborn"
 tags: ["needs_contributors", "hidden_gem", "release_machine", "fork_magnet"]
-healthScore: 99
+healthScore: 98
 undervaluedScore: 60
-maintainers: ["AryanPatelx", "jinshanshan1237", "piyushkumarr16"]
+maintainers: ["AryanPatelx", "github-actions[bot]", "jinshanshan1237"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1457540595/fe91ffc8-904b-44c3-ad5b-fa294565914f"
 discussionCount: 2
 promoted: true

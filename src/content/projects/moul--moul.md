@@ -10,18 +10,18 @@ languages: ["Nix", "Makefile"]
 languagePcts: [68, 26]
 topics: ["public-profile", "cool"]
 stars: 5
-forks: 4
+forks: 5
 openIssues: 2
 closedIssues: 1
 watchers: 1
 contributors: 5
 recentReleases: 0
 createdAt: "2020-07-08T18:03:31Z"
-lastCommitAt: "2026-12-31T10:43:59Z"
+lastCommitAt: "2027-01-01T11:43:55Z"
 status: "thriving"
-tags: ["solo_builder", "needs_contributors", "legacy_hero", "funded"]
-healthScore: 79
-undervaluedScore: 85
+tags: ["solo_builder", "needs_contributors", "legacy_hero", "funded", "fork_magnet"]
+healthScore: 78
+undervaluedScore: 89
 maintainers: ["actions-user"]
 openGraphImageUrl: "https://opengraph.githubassets.com/80704c056f6542850df87d942dd9725e4b0587fe72af13ecda3d75773d2486c2/moul/moul"
 fundingLinks: ["GITHUB:https://github.com/moul", "PATREON:https://patreon.com/moul", "OPEN_COLLECTIVE:https://opencollective.com/moul", "CUSTOM:https://manfred.life/donate"]

@@ -9,21 +9,21 @@ language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [73]
 topics: ["ai", "mcp", "mikrotik", "mikrotik-mcp", "claude", "mikrotik-router", "mikrotik-routeros", "openai", "claude-code", "codex"]
-stars: 55
+stars: 56
 forks: 12
-openIssues: 0
+openIssues: 1
 closedIssues: 73
 watchers: 1
 contributors: 7
 recentReleases: 10
 createdAt: "2026-06-19T12:54:59Z"
-lastCommitAt: "2026-12-31T11:19:10Z"
+lastCommitAt: "2027-01-01T10:37:08Z"
 lastReleaseAt: "2026-12-31T10:14:02Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 100
-undervaluedScore: 48
-maintainers: ["ali-master", "rexyzy"]
+undervaluedScore: 47
+maintainers: ["ali-master"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1274373874/5f3496db-5a56-426b-9ab7-b4242ccf9bdf"
 discussionCount: 0
 promoted: true
@@ -38,15 +38,6 @@ RouterOS management, diagnostics and evidence for your AI assistant.</p>
 
 ## Get connected
 
-### Install the plugin
+### Before you install
 
-Install [Bun](https://bun.sh) and make sure your client can find `bun` on its `PATH`. The plugin runs `@usex/mikrotik-mcp@latest` with `bun x` and starts the local dashboard automatically.
-
-**Codex**
-
-```sh
-codex plugin marketplace add mikrotik-mcp/mikrotik-mcp
-codex plugin add mikrotik-mcp@mikrotik-mcp
-```
-
-**Claude Code**
+The plugin runs Bun locally and opens a dashboard on `127.0.0.1`. Bun may download packages and the server checks GitHub for updates. Live operations use SSH by default. To try the firewall simulator without a router login, use a sanitized export.

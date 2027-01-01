@@ -7,7 +7,7 @@ url: "https://github.com/macalbert/envilder"
 homepage: "https://envilder.com"
 language: "TypeScript"
 languages: ["TypeScript"]
-languagePcts: [56]
+languagePcts: [57]
 topics: ["automation", "dotenv", "secrets", "ci-cd", "aws-ssm", "azure-keyvault", "configuration", "developer-tools", "github-actions", "secret-management"]
 stars: 139
 forks: 5
@@ -17,11 +17,11 @@ watchers: 3
 contributors: 3
 recentReleases: 10
 createdAt: "2024-09-19T10:58:20Z"
-lastCommitAt: "2026-12-31T02:30:25Z"
-lastReleaseAt: "2026-12-21T23:09:49Z"
+lastCommitAt: "2026-12-31T18:57:15Z"
+lastReleaseAt: "2026-12-31T18:24:04Z"
 status: "thriving"
 tags: ["funded", "release_machine"]
-healthScore: 91
+healthScore: 90
 undervaluedScore: 47
 maintainers: ["macalbert", "dependabot[bot]"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/859829892/effa0a16-43d4-499c-a962-6ba9bd31f793"

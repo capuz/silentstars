@@ -19,7 +19,7 @@ createdAt: "2021-07-05T07:55:49Z"
 lastCommitAt: "2026-12-23T08:03:26Z"
 lastReleaseAt: "2026-12-17T05:30:26Z"
 status: "thriving"
-tags: ["hidden_gem", "legacy_hero", "release_machine", "fork_magnet"]
+tags: ["hidden_gem", "release_machine", "fork_magnet"]
 healthScore: 96
 undervaluedScore: 100
 maintainers: ["pyDez", "tut-tuuut", "samueldurante"]

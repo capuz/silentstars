@@ -17,13 +17,13 @@ watchers: 21
 contributors: 4
 recentReleases: 2
 createdAt: "2026-12-13T20:41:24Z"
-lastCommitAt: "2026-12-31T09:36:29Z"
+lastCommitAt: "2027-01-01T11:16:35Z"
 lastReleaseAt: "2026-12-16T22:48:06Z"
 status: "newborn"
-tags: ["solo_builder", "needs_contributors"]
-healthScore: 73
+tags: ["needs_contributors"]
+healthScore: 75
 undervaluedScore: 23
-maintainers: ["GoyalSidhant", "rajharsh81070"]
+maintainers: ["rajharsh81070", "GoyalSidhant"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1495477223/8cfd25e0-9622-4e06-894c-6095b6201ffd"
 discussionCount: 0
 promoted: true

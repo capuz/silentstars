@@ -10,15 +10,15 @@ languages: ["Go"]
 languagePcts: [100]
 topics: ["backlog", "nulab-backlog", "backlog-client", "backlog-api"]
 stars: 5
-forks: 2
-openIssues: 12
-closedIssues: 464
+forks: 3
+openIssues: 13
+closedIssues: 465
 watchers: 0
 contributors: 5
 recentReleases: 10
 createdAt: "2020-03-24T13:03:28Z"
-lastCommitAt: "2026-12-31T07:10:22Z"
-lastReleaseAt: "2026-12-29T04:00:34Z"
+lastCommitAt: "2027-01-01T00:00:13Z"
+lastReleaseAt: "2027-01-01T03:01:47Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "legacy_hero", "release_machine"]
 healthScore: 99

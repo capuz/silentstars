@@ -17,13 +17,13 @@ watchers: 0
 contributors: 3
 recentReleases: 10
 createdAt: "2026-05-21T09:00:22Z"
-lastCommitAt: "2026-12-24T10:21:56Z"
+lastCommitAt: "2027-01-01T04:52:45Z"
 lastReleaseAt: "2026-12-22T09:33:16Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine", "fork_magnet"]
-healthScore: 97
+healthScore: 99
 undervaluedScore: 78
-maintainers: ["kaferi"]
+maintainers: ["kaferi", "babar-raza"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1245479016/951cc047-39ac-4e79-891e-3843dcf07e27"
 postedAt: "2026-11-18T12:17:25.281Z"
 ---
@@ -36,8 +36,8 @@ validates PDF documents: split/merge/extract pages, extract and search text, fil
 AcroForms, draw text/vector graphics/tables, embed and subset fonts, apply digital signatures
 (PKCS#7, PAdES, timestamps), validate and convert PDF/A, author accessible Tagged PDF, and
 render pages to images with a built-in rasterizer that has no third-party package dependencies of
-its own, convert to and from Markdown, HTML, and SVG, and query documents through a set of AI
-copilots over any OpenAI-compatible endpoint.
+its own, convert PDF to Markdown, HTML, and SVG and build PDF content from Markdown and SVG, and
+query documents through a set of AI copilots over any OpenAI-compatible endpoint.
 
 The API shape mirrors Aspose.PDF for .NET where natural, so concepts transfer directly for
 developers coming from that library, and spec references throughout follow ISO 32000-1 (PDF 1.7)

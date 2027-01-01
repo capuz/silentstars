@@ -19,7 +19,7 @@ lastCommitAt: "2026-11-20T05:39:51Z"
 lastReleaseAt: "2026-11-18T16:04:51Z"
 status: "quiet"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 64
+healthScore: 63
 undervaluedScore: 37
 maintainers: ["lw-xiong"]
 openGraphImageUrl: "https://opengraph.githubassets.com/527395953d55982123c41797d0b367e9a148aa4fa428d251e181e1e45faa1b86/lw-xiong/wenshu"

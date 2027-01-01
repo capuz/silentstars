@@ -19,7 +19,7 @@ createdAt: "2020-08-31T11:18:26Z"
 lastCommitAt: "2026-12-08T09:55:59Z"
 lastReleaseAt: "2026-11-06T19:53:45Z"
 status: "archived"
-tags: ["solo_builder", "hidden_gem", "legacy_hero"]
+tags: ["solo_builder", "hidden_gem"]
 healthScore: 86
 undervaluedScore: 80
 maintainers: ["dependabot[bot]", "mfvanek"]

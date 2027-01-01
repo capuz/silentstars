@@ -17,13 +17,13 @@ watchers: 0
 contributors: 3
 recentReleases: 4
 createdAt: "2026-09-30T06:35:51Z"
-lastCommitAt: "2026-12-28T09:58:03Z"
+lastCommitAt: "2027-01-01T05:18:42Z"
 lastReleaseAt: "2026-11-04T03:51:45Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "funded"]
-healthScore: 87
+healthScore: 88
 undervaluedScore: 51
-maintainers: ["suirindo", "claude"]
+maintainers: ["suirindo", "claude", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/a2675e295bc7e3ad6ab026bbd469a185ad3ea5681e60b9a2122179ffa4aee2cb/suirindo/agent-role-contracts"
 fundingLinks: ["GITHUB:https://github.com/netsujo-inc"]
 discussionCount: 1

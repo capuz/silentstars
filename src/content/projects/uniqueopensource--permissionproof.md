@@ -7,24 +7,24 @@ url: "https://github.com/uniqueopensource/permissionproof"
 homepage: "https://uniqueoss.com/docs/permissionproof"
 language: "JavaScript"
 languages: ["JavaScript"]
-languagePcts: [84]
+languagePcts: [83]
 topics: ["access-control", "authorization", "developer-tools", "firebase", "github-actions", "rbac", "typescript", "vscode-extension", "cli", "good-first-issue"]
 stars: 1
 forks: 7
 openIssues: 15
-closedIssues: 9
+closedIssues: 11
 watchers: 0
-contributors: 8
+contributors: 9
 recentReleases: 3
 createdAt: "2026-12-02T07:46:36Z"
-lastCommitAt: "2026-12-31T10:57:52Z"
+lastCommitAt: "2027-01-01T02:30:54Z"
 lastReleaseAt: "2026-12-03T07:50:38Z"
 status: "newborn"
 tags: ["needs_contributors", "hidden_gem", "fork_magnet"]
-healthScore: 78
-undervaluedScore: 84
-maintainers: ["KPhanindraReddy", "jamalstingray", "claude"]
-openGraphImageUrl: "https://opengraph.githubassets.com/1baf13fc059a95c29b6ff5b01194ef2a1395bb90c519691b1691df3bb97f3c2d/uniqueopensource/permissionproof"
+healthScore: 80
+undervaluedScore: 85
+maintainers: ["KPhanindraReddy", "claude", "jamalstingray"]
+openGraphImageUrl: "https://opengraph.githubassets.com/49eb8a7dcad46c2841a9f923a2666d581d478d53fef46fd324b811da832dda0c/uniqueopensource/permissionproof"
 discussionCount: 0
 promoted: true
 postedAt: "2026-12-14T10:04:48.326Z"

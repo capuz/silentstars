@@ -7,22 +7,23 @@ url: "https://github.com/hlangdev/hbench"
 homepage: "https://langbench.org/"
 language: "Python"
 topics: ["alien", "benchmark", "benchmarking", "benchmarks", "blood-lang", "c", "cpp", "fire-lang", "h", "hv"]
-stars: 5
-forks: 4
-openIssues: 0
+stars: 8
+forks: 6
+openIssues: 1
 closedIssues: 1
 watchers: 0
 contributors: 2
-recentReleases: 8
+recentReleases: 9
 createdAt: "2026-12-06T08:57:10Z"
-lastCommitAt: "2026-12-31T05:16:12Z"
-lastReleaseAt: "2026-12-31T04:16:11Z"
+lastCommitAt: "2027-01-01T07:18:26Z"
+lastReleaseAt: "2026-12-31T21:13:50Z"
 status: "newborn"
-tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 89
-undervaluedScore: 82
+tags: ["solo_builder", "hidden_gem", "release_machine", "fork_magnet"]
+healthScore: 74
+undervaluedScore: 68
 maintainers: ["buntatoes", "taserob"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1485570645/7f5560ad-7844-43d6-b14f-46c249b92fe7"
+discussionCount: 1
 promoted: true
 ---
 

@@ -22,7 +22,7 @@ createdAt: "2026-03-07T09:33:56Z"
 lastCommitAt: "2026-12-30T10:04:06Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 93
+healthScore: 92
 undervaluedScore: 56
 maintainers: ["gqy20", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/7c3e5c7359378f15409d9d69c222462b72901aca4485af5074ff21a1d43cbabe/gqy20/TrumanWorld"

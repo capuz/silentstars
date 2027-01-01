@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-21T05:13:40Z"
 lastReleaseAt: "2026-12-21T05:14:56Z"
 status: "newborn"
 tags: ["hidden_gem", "release_machine"]
-healthScore: 86
+healthScore: 85
 undervaluedScore: 65
 maintainers: ["Daronely", "codex"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1494834452/8962fe71-9f40-487a-9735-111ee9aa9ee7"

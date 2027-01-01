@@ -14,13 +14,13 @@ watchers: 0
 contributors: 1
 recentReleases: 0
 createdAt: "2026-06-18T18:21:12Z"
-lastCommitAt: "2026-07-04T23:05:48Z"
+lastCommitAt: "2026-06-18T18:21:12Z"
 lastReleaseAt: "2026-07-03T14:53:34Z"
 status: "at_risk"
 tags: ["needs_contributors"]
 healthScore: 38
-undervaluedScore: 11
-maintainers: ["jerlendds"]
+undervaluedScore: 12
+maintainers: []
 openGraphImageUrl: "https://opengraph.githubassets.com/0a603ac6151044f8d9db93ec39555fe9858cdf06d5abe7833c8ddac1a14cdbd8/omoika-institute/omoika"
 postedAt: "2026-08-30T00:57:49.523Z"
 ---

@@ -20,7 +20,7 @@ lastCommitAt: "2026-12-28T13:09:57Z"
 lastReleaseAt: "2026-12-28T13:10:44Z"
 status: "thriving"
 tags: ["hidden_gem", "release_machine", "fork_magnet"]
-healthScore: 98
+healthScore: 97
 undervaluedScore: 97
 maintainers: ["m00nyONE", "notagarami", "D3afsquad"]
 openGraphImageUrl: "https://opengraph.githubassets.com/3f2bc49e1601fd8e1ccaabb909424f13f467d85d55ad82068d34c4855873cace/m00nyONE/LibCustomIcons"

@@ -1,7 +1,7 @@
 ---
 repo: "jenssenc/skylark-os"
 name: "skylark-os"
-description: "云雀 OS (Skylark OS) — an open-source, multi-tenant, agent-native enterprise business operating system for coordinating autonomous business Cores"
+description: "Skylark OS (云雀 OS) — an open-source, multi-tenant, agent-native enterprise business operating system for coordinating autonomous business Cores"
 originalDescription: "云雀 OS (Skylark OS) — 面向自主业务 Core 协同的开源多租户 Agent 原生企业业务操作系统"
 descriptionLang: "zh"
 readmeQualityOk: true
@@ -30,16 +30,16 @@ discussionCount: 3
 postedAt: "2026-11-30T12:50:21.420Z"
 ---
 
-# 云雀 OS (Skylark OS)
+# 云雀 OS（Skylark OS）
 
 **An open-source, multi-tenant, agent-native enterprise business operating system for coordinating autonomous business Cores**
 
 **Simplified Chinese** · [English](https://github.com/jenssenc/skylark-os/blob/HEAD/README.en.md)
 
-[Core Positioning](#为什么是云雀-os) · [Live Agent Workflow](#实机-agent-工作流) · [System Architecture](#系统架构) · [Core Engineering Invariants](#核心工程不变量) · [Quick Start](#快速启动) · [Developing and Integrating New Cores](#开发与接入新-core)
+[Core Positioning](#为什么是云雀-os) · [Live Agent Workflow](#实机-agent-工作流) · [System Architecture](#系统架构) · [Engineering Invariants](#核心工程不变量) · [Quick Start](#快速启动) · [Developing Business Cores](#开发与接入新-core)
 
 ---
 
-## Why 云雀 OS?
+## Why Skylark OS（云雀 OS）?
 
-> **Foundation models solve general reasoning; 云雀 OS solves how intelligence can safely, controllably, and verifiably bear real enterprise business consequences.**
+> **Foundation models solve general reasoning; Skylark OS solves how intelligence can safely, controllably, and verifiably bear real enterprise business consequences.**

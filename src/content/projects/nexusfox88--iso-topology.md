@@ -1,36 +1,36 @@
 ---
 repo: "NexusFox88/iso-topology"
 name: "iso-topology"
-description: "Draw AWS architecture and network diagrams in plan and 2.5D isometric views from one editable project. Make changes with Claude Code or Studio and review the diff in Git. Local CLI and MCP server."
+description: "Draw and edit architecture diagrams with your coding agent or Studio. Trace connections in a flat view, present the same project in 2.5D, and review changes in Git."
 readmeQualityOk: true
 url: "https://github.com/NexusFox88/iso-topology"
 homepage: "https://iso-topology.beauty/"
 language: "Go"
 languages: ["Go", "JavaScript"]
-languagePcts: [60, 21]
+languagePcts: [61, 20]
 topics: ["d2", "dsl", "go", "isometric", "svg", "topology", "yaml", "ai-agents", "architecture-diagram", "diagram-as-code"]
 stars: 335
 forks: 4
-openIssues: 10
-closedIssues: 5
+openIssues: 9
+closedIssues: 6
 watchers: 3
 contributors: 2
 recentReleases: 10
 createdAt: "2026-06-09T14:00:17Z"
-lastCommitAt: "2026-12-31T11:26:32Z"
-lastReleaseAt: "2026-12-31T11:09:14Z"
+lastCommitAt: "2027-01-01T02:57:05Z"
+lastReleaseAt: "2026-12-31T15:27:07Z"
 status: "thriving"
 tags: ["solo_builder", "release_machine"]
-healthScore: 86
+healthScore: 87
 undervaluedScore: 28
-maintainers: ["NexusFox88"]
-openGraphImageUrl: "https://opengraph.githubassets.com/114cfe094d261c92799c02c933bf1ae49d6b5b9871810814e8d0a03b078be1be/NexusFox88/iso-topology"
+maintainers: ["NexusFox88", "claude"]
+openGraphImageUrl: "https://opengraph.githubassets.com/dc10aec994bf575b14b1188964e658e6e691a89e12af899bd7680ee716b49eb0/NexusFox88/iso-topology"
 discussionCount: 0
 promoted: true
 postedAt: "2026-12-07T10:46:05.858Z"
 ---
 
-Draw architecture diagrams in VS Code or Cursor. Let your coding agent edit the same project, trace connections in plan view, review the changes in Git and present the result in 2.5D.
+iso-topology is an open-source architecture diagramming tool. Ask your coding agent to draw a system, then fine-tune it in Studio. Trace connections in a flat view, present the same project in a 2.5D isometric view, and review changes in Git.
 
 ## From a first sketch to a design review
 

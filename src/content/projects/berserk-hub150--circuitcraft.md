@@ -7,7 +7,7 @@ url: "https://github.com/Berserk-hub150/CircuitCraft"
 language: "Rust"
 languages: ["Rust"]
 languagePcts: [98]
-stars: 81
+stars: 82
 forks: 0
 openIssues: 30
 closedIssues: 0
@@ -22,7 +22,7 @@ tags: ["solo_builder", "needs_contributors", "hidden_gem"]
 healthScore: 51
 undervaluedScore: 15
 maintainers: ["Berserk-hub150"]
-openGraphImageUrl: "https://opengraph.githubassets.com/7d9c336cf8755b08b0fa9cb1305c07d00c61221c8d357b15222fe74fc3b29026/Berserk-hub150/CircuitCraft"
+openGraphImageUrl: "https://opengraph.githubassets.com/bb25844aab819414224bda97e6c009ba94d01077889a9aade7cd7fad0481ecb2/Berserk-hub150/CircuitCraft"
 promoted: true
 postedAt: "2026-12-28T01:05:50.144Z"
 ---

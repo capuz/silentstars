@@ -7,9 +7,9 @@ url: "https://github.com/Daronely/GUOI"
 homepage: "https://jx3.ir"
 language: "TypeScript"
 languages: ["TypeScript"]
-languagePcts: [56]
+languagePcts: [53]
 topics: ["codex", "editor", "git", "local-ai", "persian", "persian-tts", "pixel-art", "plugins", "react", "rust"]
-stars: 2
+stars: 3
 forks: 0
 openIssues: 0
 closedIssues: 0
@@ -17,27 +17,31 @@ watchers: 0
 contributors: 1
 recentReleases: 10
 createdAt: "2026-12-30T19:08:27Z"
-lastCommitAt: "2026-12-31T14:44:00Z"
-lastReleaseAt: "2026-12-31T11:36:37Z"
+lastCommitAt: "2027-01-01T11:36:57Z"
+lastReleaseAt: "2027-01-01T11:13:00Z"
 status: "newborn"
 tags: ["hidden_gem", "release_machine"]
 healthScore: 80
-undervaluedScore: 56
+undervaluedScore: 63
 maintainers: ["Daronely"]
-openGraphImageUrl: "https://opengraph.githubassets.com/39f1d6f042a60e32dcb673388780bafc3f95f207d8002e82a879b6c452e532c0/Daronely/GUOI"
+openGraphImageUrl: "https://opengraph.githubassets.com/575dab297a6bf2dbe76dde9448ef527b18051c0ff3b30c485815336e067388e3/Daronely/GUOI"
 promoted: true
 ---
 
-Open a folder, edit code and inspect Git changes on Windows. When you need a break, plant a flower, meet Miso or hear a Persian paragraph read aloud on your computer.
+**GUOI** puts a small world around your work. Write your first Markdown page in Project Hub and watch it change as you type. Save it and a flower grows in that project's garden.
+
+| Where to go | Try this |
+| --- | --- |
+| [Editor](#editor) | Open a folder, preview a page or type in the terminal. |
+| [Project Hub](#project-hub) | Open two files, compare a change with HEAD or save a snapshot in Git. |
+| [Labs](#labs) | Save Persian narration, chat with a model or compare two replies. |
+| [VM](#virtual-machines) | Boot FreeDOS from a floppy image and restore a clean disk. |
+| [My character](#make-it-yours) | Design a companion, then chat locally or connect a provider. |
+
+[What changed](https://github.com/Daronely/GUOI/blob/HEAD/CHANGELOG.md) · [Report a problem](https://github.com/Daronely/GUOI/issues) · [Make a plugin](https://github.com/Daronely/GUOI/blob/HEAD/plugins/README.md)
 
 ## Start here
 
-**Windows 10 or 11** · x64 · WebView2 · Git for Windows
+**Windows 10 or 11** · x64 · WebView2 · Git for Windows for Git workflows
 
 Run the [latest installer](https://github.com/Daronely/GUOI/releases/latest) for your Windows account. GUOI verifies signed in-app updates. The installer does not carry a Microsoft Authenticode publisher signature.
-
-1. Open **Project Hub**. Select **Open project** to choose a trusted folder, or **New project** to initialize a fresh Git repository under a parent folder.
-2. Press **Ctrl+N** inside the project. Name your file `hello.md` and select **Create**.
-3. Type a line and press **Ctrl+S**. Open **Changes** to see what Git sees. A new untracked file has the status `??`.
-
-**Upgrading from 0.2.1 or earlier?** Save your work, close GUOI and run the [latest Windows installer](https://github.com/Daronely/GUOI/releases/latest) once. Version 0.3.1 uses a new update signing key. Earlier clients will reject its signature. Future signed updates use the new key automatically.

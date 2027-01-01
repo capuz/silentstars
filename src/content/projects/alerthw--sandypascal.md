@@ -6,35 +6,37 @@ readmeQualityOk: true
 url: "https://github.com/alerthw/SandyPascal"
 language: "HLSL"
 languages: ["HLSL", "Rust"]
-languagePcts: [72, 26]
+languagePcts: [62, 36]
 stars: 20
 forks: 4
-openIssues: 12
+openIssues: 13
 closedIssues: 7
 watchers: 1
 contributors: 2
 recentReleases: 10
 createdAt: "2026-12-18T09:46:00Z"
-lastCommitAt: "2026-12-30T20:39:48Z"
-lastReleaseAt: "2026-12-30T15:32:07Z"
+lastCommitAt: "2027-01-01T10:42:20Z"
+lastReleaseAt: "2027-01-01T10:42:28Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine", "under_pressure"]
 healthScore: 77
-undervaluedScore: 45
+undervaluedScore: 44
 maintainers: ["alerthw", "web-flow"]
 openGraphImageUrl: "https://opengraph.githubassets.com/8dae7447c20eb316d80a6793f0ec73c6f1166546cd3c129efab780bba0c14598/alerthw/SandyPascal"
 promoted: true
 ---
 
-# SandyPascal Studio
+# SandyPascal Studio 2.0.1
 
-**A Windows x64 D3D12 compatibility runtime and desktop launcher for legacy CPUs (AVX1 / SSE4.2) and GPUs (Pascal, Polaris, Arc, RTX)**
+[Русский](https://github.com/alerthw/SandyPascal/blob/HEAD/README.ru.md) · [Credits](https://github.com/alerthw/SandyPascal/blob/HEAD/ATTRIBUTION.md) · [Change log](https://github.com/alerthw/SandyPascal/blob/HEAD/CHANGELOG.md)
 
-Windows x64 &nbsp; · &nbsp; v1.1.4 Beta &nbsp; · &nbsp; English / Русский
+Windows x64 compatibility runtime and launcher for D3D12 (built on PascalVice 0.9.22 / VODKA 0.9.1 / meshemu 1.5.1). Supply your own compatible installation. The package contains no game files.
 
-### [Download Portable ZIP (v1.1.4)](https://github.com/alerthw/SandyPascal/releases/download/v1.1.4/SandyPascal-v1.1.4-win64.zip)
+> **Upgrading from v1.1.x?** Run **Tools -> Offline Shader Precompilation (`Balanced`)** once after updating. The launcher shows a one-time notice until preparation finishes.
 
-[Release notes](https://github.com/alerthw/SandyPascal/releases/tag/v1.1.4) &nbsp; · &nbsp; [Русская инструкция](https://github.com/alerthw/SandyPascal/blob/HEAD/README.ru.md) &nbsp; · &nbsp; [Discord](https://discord.gg/47FNPnnfDa)
+## Get started
 
-> **Free and open-source, GPL-3.0-or-later** ([LICENSE](https://github.com/alerthw/SandyPascal/blob/HEAD/LICENSE)). Full upstream credits are listed in [ATTRIBUTION.md](https://github.com/alerthw/SandyPascal/blob/HEAD/ATTRIBUTION.md).  
-> **No game files, copyrighted assets, cryptographic keys, or proprietary GPU runtime DLLs are distributed in this repository or its releases.** Users must provide their own legally obtained local title files.
+1. Extract the entire archive to a writable folder. Keep the previous build until you have verified the update.
+2. Run **SandyPascal.exe**. Check your local installation, language, GPU and graphics profile.
+3. Check the cache location in **Tools**. Select a drive before preparing shaders if you want a separate copy.
+4. Run **Balanced** offline preparation, then choose **Play**.

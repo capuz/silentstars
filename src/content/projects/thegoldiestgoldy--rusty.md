@@ -17,16 +17,17 @@ watchers: 0
 contributors: 7
 recentReleases: 0
 createdAt: "2026-11-17T18:49:58Z"
-lastCommitAt: "2026-12-31T01:17:27Z"
+lastCommitAt: "2027-01-01T10:26:24Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "funded"]
 healthScore: 100
 undervaluedScore: 55
-maintainers: ["TheGoldiestGoldy", "claude", "dependabot[bot]"]
+maintainers: ["TheGoldiestGoldy"]
 openGraphImageUrl: "https://opengraph.githubassets.com/ca0c3c1226fc3434c346da3b8f5eb3c3c0306c13070f3e32dafec1626f8efcc9/TheGoldiestGoldy/Rusty"
 fundingLinks: ["GITHUB:https://github.com/TheGoldiestGoldy", "KO_FI:https://ko-fi.com/rustydaw", "THANKS_DEV:https://thanks.dev/u/gh/TheGoldiestGoldy", "CUSTOM:https://ko-fi.com/rustydaw"]
 discussionCount: 0
 promoted: true
+postedAt: "2027-01-01T01:55:09.766Z"
 ---
 
 # Rusty

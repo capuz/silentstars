@@ -18,7 +18,7 @@ createdAt: "2021-09-03T18:45:03Z"
 lastCommitAt: "2026-12-27T16:05:08Z"
 lastReleaseAt: "2026-12-27T15:46:55Z"
 status: "thriving"
-tags: ["solo_builder", "hidden_gem", "legacy_hero", "release_machine"]
+tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 78
 undervaluedScore: 89
 maintainers: ["davidgrier", "github-actions[bot]"]

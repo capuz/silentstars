@@ -9,7 +9,7 @@ url: "https://github.com/NikiTea/vpn-builder"
 homepage: "https://nikitea.github.io/vpn-builder/"
 language: "TypeScript"
 languages: ["TypeScript", "JavaScript"]
-languagePcts: [69, 26]
+languagePcts: [68, 26]
 topics: ["bpb-worker-panel", "cloudflare", "cloudflare-pages", "electron", "gcore", "linux", "macos", "proxy", "sing-box", "socks5"]
 stars: 3
 forks: 0
@@ -19,11 +19,11 @@ watchers: 0
 contributors: 1
 recentReleases: 10
 createdAt: "2026-12-14T21:11:52Z"
-lastCommitAt: "2026-12-31T09:05:47Z"
-lastReleaseAt: "2026-12-31T08:52:25Z"
+lastCommitAt: "2026-12-31T18:30:27Z"
+lastReleaseAt: "2026-12-31T18:39:43Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 70
+healthScore: 69
 undervaluedScore: 63
 maintainers: ["NikiTea"]
 openGraphImageUrl: "https://opengraph.githubassets.com/6940c957c6a673ffe0756ed9ba3c16ef1c6c00891c5a9e79fadb0647fa22cfbf/NikiTea/vpn-builder"
@@ -34,12 +34,12 @@ postedAt: "2026-12-22T12:58:32.676Z"
 
 # VPN Builder
 
-**Create your own VPN in 4 simple steps with a free, open-source app.** No programming, VPS rental, or paid subscription to a commercial VPN. Follow the instructions on Windows, macOS, or Linux, then connect a compatible client on your phone by QR code.
+**Create your own VPN in 4 simple steps with a free, open-source app.** No programming, no VPS rental, and no paid subscription to a commercial VPN. Follow the instructions on Windows, macOS or Linux, then connect a compatible client on your phone by QR code.
 
 **Before setup:** you need your own Cloudflare and Gcore accounts.
-[Download release 1.5.2](https://github.com/NikiTea/vpn-builder/releases/tag/v1.5.2) · [Official site](https://nikitea.github.io/vpn-builder/) · [Verify SHA-256](https://nikitea.github.io/vpn-builder/verify/) · [English](https://github.com/NikiTea/vpn-builder/blob/HEAD/README.en.md)
+[Download release 1.5.3](https://github.com/NikiTea/vpn-builder/releases/tag/v1.5.3) · [Official website](https://nikitea.github.io/vpn-builder/) · [Verify SHA-256](https://nikitea.github.io/vpn-builder/verify/) · [English](https://github.com/NikiTea/vpn-builder/blob/HEAD/README.en.md)
 
-VPN Builder (MIT) uses sing-box. The wizard helps you set up your own Cloudflare Pages (BPB) and Gcore CDN. By default, the system proxy covers apps that use it. The optional TUN mode requires privileges and depends on routes, exclusions, and OS support. The app does not provide a ready-made VPN service or free unlimited traffic.
+VPN Builder (MIT) uses sing-box. The wizard helps you set up your own Cloudflare Pages (BPB) and Gcore CDN. By default, the system proxy covers applications that use it. The optional TUN mode requires permissions and depends on routes, exclusions and OS support. The app does not provide a ready-made VPN service or free unlimited traffic.
 
 ---
 

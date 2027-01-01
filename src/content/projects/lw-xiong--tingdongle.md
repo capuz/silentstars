@@ -20,7 +20,7 @@ lastCommitAt: "2026-12-28T16:10:03Z"
 lastReleaseAt: "2026-10-20T09:33:03Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 61
+healthScore: 60
 undervaluedScore: 22
 maintainers: ["lw-xiong"]
 openGraphImageUrl: "https://opengraph.githubassets.com/0a36ed21ce3a7af77e9b3e74e38419cf22cf089d7a92b1a32c5c4bef63cfa473/lw-xiong/TingDongLe"

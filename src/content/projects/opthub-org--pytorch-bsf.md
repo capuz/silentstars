@@ -20,7 +20,7 @@ createdAt: "2021-06-28T12:03:04Z"
 lastCommitAt: "2026-12-16T01:33:08Z"
 lastReleaseAt: "2026-12-01T03:47:13Z"
 status: "quiet"
-tags: ["solo_builder", "hidden_gem", "legacy_hero", "release_machine"]
+tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 92
 undervaluedScore: 87
 maintainers: ["NaokiHamada", "dependabot[bot]"]

@@ -10,20 +10,20 @@ languages: ["Python"]
 languagePcts: [88]
 topics: ["asr", "dictation", "gnome", "ibus", "linux", "offline", "parakeet", "privacy", "python", "speech-to-text"]
 stars: 40
-forks: 8
+forks: 9
 openIssues: 0
 closedIssues: 11
 watchers: 0
-contributors: 5
+contributors: 7
 recentReleases: 10
 createdAt: "2026-03-08T18:29:10Z"
-lastCommitAt: "2026-12-26T09:33:09Z"
-lastReleaseAt: "2026-12-26T09:51:57Z"
+lastCommitAt: "2027-01-01T07:17:44Z"
+lastReleaseAt: "2027-01-01T07:26:38Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 96
+healthScore: 99
 undervaluedScore: 59
-maintainers: ["Hugo0"]
+maintainers: ["Hugo0", "vkislichenko", "jperla"]
 openGraphImageUrl: "https://opengraph.githubassets.com/bb625dc691b8afd0d035c7a8813f00e80994db4007f284418de18aa47d14c015/Hugo0/voiceio"
 discussionCount: 1
 postedAt: "2026-11-15T08:37:20.001Z"
@@ -33,7 +33,7 @@ postedAt: "2026-11-15T08:37:20.001Z"
 
 ### Talk. It types. It learns you.
 
-**Voice dictation for Linux and macOS that types into any app, runs on your own computer, and learns your voice.**
+**Voice dictation for Linux and macOS that types into any app, runs on your own computer, and learns your words.**
 
 ```bash
 curl -fsSL https://voiceio.dev/install.sh | sh
@@ -45,4 +45,4 @@ curl -fsSL https://voiceio.dev/install.sh | sh
 - 🤖 **Made for coding agents.** Talk to Claude Code and Codex instead of typing prompts. Teach it your project's names. Agents can talk back with `voiceio say`.
 - 🔒 **Yours.** Your voice is decoded on your computer. No account, no upload, no word limit. Works offline.
 - ✂️ **As polished as you like.** `voiceio polish` goes from your exact words, through no ums, to "at 3, no wait, 4" typed as "at 4". `voiceio style on` drops the full stop from a one-line chat message.
-- 🧠 **Learns you.** Turn on learning and it trains its speech model on your own voice while you are away. When the new one is at least as good, one command switches.
+- 🧠 **Learns you.** Names, products, your stack: put a word on the list, or fix it once, and it comes out right from then on. Want more?

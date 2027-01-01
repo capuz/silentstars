@@ -11,17 +11,17 @@ languagePcts: [90]
 topics: ["observability", "typescript", "ai-agents", "cli", "debugging", "devtools", "evidence", "jsonl", "langchain", "langgraph"]
 stars: 229
 forks: 68
-openIssues: 14
-closedIssues: 186
+openIssues: 13
+closedIssues: 187
 watchers: 23
-contributors: 26
+contributors: 27
 recentReleases: 10
 createdAt: "2026-05-02T06:07:29Z"
-lastCommitAt: "2026-12-29T22:48:22Z"
+lastCommitAt: "2027-01-01T02:06:30Z"
 lastReleaseAt: "2026-11-18T01:37:00Z"
 status: "thriving"
 tags: ["needs_contributors", "release_machine"]
-healthScore: 97
+healthScore: 98
 undervaluedScore: 39
 maintainers: ["rajudandigam", "github-actions[bot]", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/594a33e1b0d3a8f98d87305ca593460bf8ddbbb3a65e6a2b1bf8533e56bb414e/rajudandigam/agent-inspect"

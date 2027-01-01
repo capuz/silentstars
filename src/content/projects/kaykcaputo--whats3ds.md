@@ -10,7 +10,7 @@ languagePcts: [58, 38]
 topics: ["3ds", "3ds-homebrew", "arm", "c", "devkitarm", "devkitpro", "embedded", "embedded-software", "embedded-systems", "golang"]
 stars: 39
 forks: 4
-openIssues: 2
+openIssues: 3
 closedIssues: 16
 watchers: 0
 contributors: 2
@@ -20,7 +20,7 @@ lastCommitAt: "2026-12-30T20:28:06Z"
 lastReleaseAt: "2026-12-30T15:01:19Z"
 status: "newborn"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine"]
-healthScore: 97
+healthScore: 96
 undervaluedScore: 44
 maintainers: ["KaykCaputo", "Yoshitin"]
 openGraphImageUrl: "https://opengraph.githubassets.com/dbc289dc3b294c97198ac9549e761a17287c4c45691d9de34f9c4826caf1cd9a/KaykCaputo/Whats3DS"

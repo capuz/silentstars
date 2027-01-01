@@ -5,24 +5,24 @@ description: "TypeScript and Rust monorepo: Claude Code and Pi coding-agent plug
 readmeQualityOk: true
 url: "https://github.com/Aquaticats/Monochromatic"
 language: "Rust"
-languages: ["Rust", "HTML", "TypeScript"]
-languagePcts: [36, 30, 25]
+languages: ["Rust", "TypeScript"]
+languagePcts: [53, 34]
 topics: ["ai-agents", "claude-code", "developer-tools", "linter", "mcp", "mise", "monorepo", "oxlint", "pnpm", "wayland"]
 stars: 8
 forks: 6
-openIssues: 665
-closedIssues: 6667
+openIssues: 669
+closedIssues: 6668
 watchers: 1
 contributors: 5
 recentReleases: 10
 createdAt: "2023-10-26T09:53:10Z"
-lastCommitAt: "2026-12-31T11:26:42Z"
-lastReleaseAt: "2026-12-31T08:20:01Z"
+lastCommitAt: "2027-01-01T11:42:13Z"
+lastReleaseAt: "2026-12-31T21:30:46Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine", "fork_magnet"]
 healthScore: 98
 undervaluedScore: 92
-maintainers: ["Aquaticat", "claude"]
+maintainers: ["Aquaticat"]
 openGraphImageUrl: "https://opengraph.githubassets.com/d3177089a21305806e50022ce4b6d101b7965af28c4323585b08b3eb72df8c58/Aquaticats/Monochromatic"
 discussionCount: 0
 postedAt: "2026-11-05T11:34:14.162Z"

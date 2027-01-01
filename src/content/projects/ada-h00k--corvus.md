@@ -9,18 +9,18 @@ languages: ["C++"]
 languagePcts: [78]
 stars: 7
 forks: 3
-openIssues: 0
+openIssues: 1
 closedIssues: 4
 watchers: 1
 contributors: 5
 recentReleases: 10
 createdAt: "2026-10-10T13:26:39Z"
-lastCommitAt: "2026-12-31T10:37:45Z"
-lastReleaseAt: "2026-12-31T11:24:37Z"
+lastCommitAt: "2027-01-01T10:54:40Z"
+lastReleaseAt: "2027-01-01T11:39:40Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 100
-undervaluedScore: 67
+healthScore: 96
+undervaluedScore: 63
 maintainers: ["ada-h00k", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/c77f661047d03927cbe46f43a707352b9039ac38f5206f4ec60291b515990ee0/ada-h00k/Corvus"
 postedAt: "2026-12-16T14:56:31.410Z"

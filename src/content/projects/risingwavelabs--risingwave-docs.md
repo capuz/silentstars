@@ -10,13 +10,13 @@ languages: ["MDX"]
 languagePcts: [100]
 stars: 6
 forks: 20
-openIssues: 176
-closedIssues: 543
+openIssues: 174
+closedIssues: 545
 watchers: 7
 contributors: 58
 recentReleases: 0
 createdAt: "2024-10-21T02:01:43Z"
-lastCommitAt: "2026-12-31T03:43:23Z"
+lastCommitAt: "2026-12-31T19:39:37Z"
 status: "thriving"
 tags: ["needs_contributors", "fork_magnet"]
 healthScore: 92

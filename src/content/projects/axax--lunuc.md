@@ -19,8 +19,8 @@ recentReleases: 0
 createdAt: "2017-04-04T20:13:45Z"
 lastCommitAt: "2026-12-31T11:13:17Z"
 status: "thriving"
-tags: ["solo_builder", "hidden_gem", "legacy_hero"]
-healthScore: 90
+tags: ["solo_builder", "hidden_gem"]
+healthScore: 89
 undervaluedScore: 75
 maintainers: ["axax"]
 openGraphImageUrl: "https://opengraph.githubassets.com/4d26062bc650bf9e8e70ff96dafba8e0ddbaafc41fc343865c92346a3b32f6e8/axax/lunuc"

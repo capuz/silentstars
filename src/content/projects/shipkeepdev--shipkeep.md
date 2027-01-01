@@ -11,13 +11,13 @@ languagePcts: [73, 20]
 topics: ["angular", "deployment", "devops", "docker", "golang", "nestjs", "paas", "self-hosted", "wireguard", "caddy"]
 stars: 14
 forks: 26
-openIssues: 84
-closedIssues: 223
+openIssues: 75
+closedIssues: 232
 watchers: 2
-contributors: 21
+contributors: 22
 recentReleases: 10
 createdAt: "2026-11-03T09:53:09Z"
-lastCommitAt: "2026-12-31T10:14:33Z"
+lastCommitAt: "2026-12-31T15:21:27Z"
 lastReleaseAt: "2026-12-28T15:36:19Z"
 status: "newborn"
 tags: ["needs_contributors", "hidden_gem", "funded", "release_machine", "fork_magnet"]

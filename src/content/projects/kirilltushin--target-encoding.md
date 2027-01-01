@@ -20,7 +20,7 @@ createdAt: "2019-04-01T14:28:57Z"
 lastCommitAt: "2026-12-30T04:45:41Z"
 lastReleaseAt: "2026-12-22T07:00:54Z"
 status: "thriving"
-tags: ["solo_builder", "hidden_gem", "legacy_hero"]
+tags: ["solo_builder", "hidden_gem"]
 healthScore: 78
 undervaluedScore: 58
 maintainers: ["KirillTushin"]

@@ -9,7 +9,7 @@ language: "TypeScript"
 languages: ["TypeScript", "JavaScript"]
 languagePcts: [77, 23]
 topics: ["bigint", "bun", "timezone", "typescript", "zero-dependency", "circuit-breaker", "cloudflare-workers", "decimal", "edge-runtime", "exact-arithmetic"]
-stars: 19
+stars: 20
 forks: 1
 openIssues: 0
 closedIssues: 0
@@ -22,9 +22,9 @@ lastReleaseAt: "2026-12-30T15:13:27Z"
 status: "thriving"
 tags: ["hidden_gem", "release_machine"]
 healthScore: 86
-undervaluedScore: 69
+undervaluedScore: 68
 maintainers: ["PhanHoangQuocTu", "dependabot[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/e5c7faf3bb046227553dd07ef2a96ceabac4725011a421fe9b80234364452663/PhanHoangQuocTu/precisekit"
+openGraphImageUrl: "https://opengraph.githubassets.com/287e5f45293ec41e1fa86aeee782eca36c287a1ff53b57df1d3894c024717197/PhanHoangQuocTu/precisekit"
 discussionCount: 1
 postedAt: "2026-12-22T10:49:28.014Z"
 ---

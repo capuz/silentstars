@@ -4,6 +4,7 @@ name: "vibegit"
 description: "Git checkpoints for AI coding agents. Save uncommitted changes and new files, restore one file or rewind locally. Optional self-hosted Git server with MCP."
 readmeQualityOk: true
 url: "https://github.com/Jedi-ming/vibegit"
+homepage: "https://jedi-ming.github.io/vibegit/"
 language: "JavaScript"
 languages: ["JavaScript"]
 languagePcts: [99]
@@ -16,23 +17,23 @@ watchers: 0
 contributors: 2
 recentReleases: 1
 createdAt: "2026-12-25T14:24:46Z"
-lastCommitAt: "2027-01-01T07:18:45Z"
+lastCommitAt: "2027-01-01T09:03:03Z"
 lastReleaseAt: "2026-12-25T14:28:39Z"
 status: "newborn"
 tags: ["solo_builder", "needs_contributors", "hidden_gem"]
 healthScore: 92
-undervaluedScore: 30
+undervaluedScore: 38
 maintainers: ["Jedi-ming", "OussamaBouali88"]
-openGraphImageUrl: "https://opengraph.githubassets.com/9c50b38f7edb9c7396539adba9643241de3569cc116b1edb0dd2c362ed72ac6d/Jedi-ming/vibegit"
+openGraphImageUrl: "https://opengraph.githubassets.com/860e2d876f3da97538ede51b0e0820e18c80f16e2ef06025ea3e86de94f07196/Jedi-ming/vibegit"
 discussionCount: 1
 promoted: true
 ---
 
 # VibeGit
 
-**Save your uncommitted work before an AI coding agent edits it.** Restore a file with Git or rewind the whole workspace with VibeGit.
+**Save your uncommitted work before an AI coding agent edits it.** Restore selected edits or a file with Git, or rewind the whole workspace with VibeGit.
 
-AI 改代码前，先给未提交的工作区存一份快照。改坏了，可以单独取回一个文件，也可以回到检查点。
+AI 改代码前，先给未提交的工作区存一份快照。改坏了，可以只还原一段代码、取回一个文件，或回到检查点。
 
 ## Try the demo
 

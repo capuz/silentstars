@@ -18,7 +18,7 @@ recentReleases: 0
 createdAt: "2021-09-08T13:47:07Z"
 lastCommitAt: "2026-12-19T11:55:23Z"
 status: "thriving"
-tags: ["hidden_gem", "legacy_hero", "fork_magnet"]
+tags: ["hidden_gem", "fork_magnet"]
 healthScore: 85
 undervaluedScore: 81
 maintainers: ["yueqixia0912", "cesarasdf", "Oscar-Blasco"]

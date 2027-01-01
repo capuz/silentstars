@@ -9,19 +9,19 @@ languages: ["Shell", "Python"]
 languagePcts: [77, 20]
 stars: 11
 forks: 10
-openIssues: 29
-closedIssues: 78
+openIssues: 28
+closedIssues: 79
 watchers: 0
 contributors: 16
 recentReleases: 10
 createdAt: "2026-07-13T11:55:02Z"
-lastCommitAt: "2026-12-31T09:27:39Z"
+lastCommitAt: "2026-12-31T16:14:42Z"
 lastReleaseAt: "2026-12-30T20:57:01Z"
 status: "thriving"
 tags: ["hidden_gem", "release_machine", "fork_magnet"]
 healthScore: 93
-undervaluedScore: 66
-maintainers: ["stefanwb", "sbp-bvanb-bot", "sbp-facial-good-petite"]
+undervaluedScore: 67
+maintainers: ["sbp-bvanb-bot", "stefanwb", "dtump"]
 openGraphImageUrl: "https://opengraph.githubassets.com/35e18a387f671e33355d165f3d7575cea55d794470783ed89ce03bcdbd4edff9/schubergphilis/claude-docker"
 postedAt: "2026-10-12T11:21:10.066Z"
 ---

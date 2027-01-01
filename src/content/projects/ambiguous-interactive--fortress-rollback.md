@@ -10,13 +10,13 @@ languages: ["Rust", "Python"]
 languagePcts: [72, 20]
 stars: 5
 forks: 1
-openIssues: 98
-closedIssues: 375
+openIssues: 101
+closedIssues: 378
 watchers: 0
 contributors: 15
 recentReleases: 5
 createdAt: "2025-12-06T03:59:42Z"
-lastCommitAt: "2026-12-31T07:06:23Z"
+lastCommitAt: "2026-12-31T22:47:32Z"
 lastReleaseAt: "2026-12-27T09:43:20Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
