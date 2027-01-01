@@ -30850,6 +30850,60 @@
       "openGraphImageUrl": "https://opengraph.githubassets.com/39f1d6f042a60e32dcb673388780bafc3f95f207d8002e82a879b6c452e532c0/Daronely/GUOI",
       "goodFirstIssues": 0,
       "helpWantedIssues": 0
+    },
+    {
+      "repo": "Jaraxit/project-agy",
+      "name": "project-agy",
+      "description": "Modular Windows AI ecosystem: Nevada/AgyQuickTask voice & silent assistant (TinyASR), visual AgyDive screen agent, AgyScout read-only monitor, AgyHub panel, AgyConsole live matrix, AgyPhone Android bridge, 52-tool MCP server, GUI/CLI installer & CPU-only AGYstorm.",
+      "readmeQualityOk": true,
+      "hasPage": true,
+      "url": "https://github.com/Jaraxit/project-agy",
+      "language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "languagePcts": [
+        75
+      ],
+      "topics": [
+        "ai-assistant",
+        "android",
+        "computer-use",
+        "jetpack-compose",
+        "kotlin",
+        "mcp",
+        "python",
+        "silero-tts",
+        "voice-assistant",
+        "whisper"
+      ],
+      "stars": 2,
+      "forks": 0,
+      "openIssues": 0,
+      "closedIssues": 0,
+      "watchers": 0,
+      "contributors": 1,
+      "recentReleases": 10,
+      "createdAt": "2026-12-26T03:21:26Z",
+      "lastCommitAt": "2027-01-01T03:31:06Z",
+      "lastReleaseAt": "2027-01-01T03:33:41Z",
+      "status": "newborn",
+      "tags": [
+        "solo_builder",
+        "hidden_gem",
+        "release_machine"
+      ],
+      "healthScore": 80,
+      "undervaluedScore": 60,
+      "maintainers": [
+        "Jaraxit"
+      ],
+      "isFork": false,
+      "promoted": true,
+      "openGraphImageUrl": "https://opengraph.githubassets.com/254c3216fdcca3b09aaa802dce4712f0b410b972e05f017af68af0600a53b433/Jaraxit/project-agy",
+      "discussionCount": 0,
+      "goodFirstIssues": 0,
+      "helpWantedIssues": 0
     }
   ]
 }
