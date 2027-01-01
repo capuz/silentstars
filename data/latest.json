@@ -30904,6 +30904,61 @@
       "discussionCount": 0,
       "goodFirstIssues": 0,
       "helpWantedIssues": 0
+    },
+    {
+      "repo": "Jedi-ming/vibegit",
+      "name": "vibegit",
+      "description": "Git checkpoints for AI coding agents. Save uncommitted changes and new files, restore one file or rewind locally. Optional self-hosted Git server with MCP.",
+      "readmeQualityOk": true,
+      "hasPage": true,
+      "url": "https://github.com/Jedi-ming/vibegit",
+      "language": "JavaScript",
+      "languages": [
+        "JavaScript"
+      ],
+      "languagePcts": [
+        99
+      ],
+      "topics": [
+        "ai-agents",
+        "ai-coding",
+        "checkpoints",
+        "code-hosting",
+        "developer-tools",
+        "git",
+        "git-notes",
+        "mcp",
+        "mcp-server",
+        "merge-queue"
+      ],
+      "stars": 4,
+      "forks": 1,
+      "openIssues": 1,
+      "closedIssues": 2,
+      "watchers": 0,
+      "contributors": 2,
+      "recentReleases": 1,
+      "createdAt": "2026-12-25T14:24:46Z",
+      "lastCommitAt": "2027-01-01T07:18:45Z",
+      "lastReleaseAt": "2026-12-25T14:28:39Z",
+      "status": "newborn",
+      "tags": [
+        "solo_builder",
+        "needs_contributors",
+        "hidden_gem"
+      ],
+      "healthScore": 92,
+      "undervaluedScore": 30,
+      "maintainers": [
+        "Jedi-ming",
+        "OussamaBouali88"
+      ],
+      "isFork": false,
+      "promoted": true,
+      "openGraphImageUrl": "https://opengraph.githubassets.com/9c50b38f7edb9c7396539adba9643241de3569cc116b1edb0dd2c362ed72ac6d/Jedi-ming/vibegit",
+      "discussionCount": 1,
+      "goodFirstIssues": 0,
+      "helpWantedIssues": 1
     }
   ]
 }

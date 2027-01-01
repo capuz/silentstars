@@ -1375,6 +1375,27 @@
       ]
     },
     {
+      "repo": "Jedi-ming/vibegit",
+      "slug": "jedi-ming--vibegit",
+      "lastCommitAt": "2027-01-01T07:18:45Z",
+      "signals": {
+        "outsidePRsMerged": 1,
+        "outsidePRsCapped": false,
+        "approxKloc": 16
+      },
+      "goodFirstIssueCount": 0,
+      "issues": [
+        {
+          "number": 3,
+          "title": "Optional container-isolated CI runner profile",
+          "url": "https://github.com/Jedi-ming/vibegit/issues/3",
+          "kind": "help wanted",
+          "createdAt": "2026-12-25T14:33:14Z",
+          "comments": 0
+        }
+      ]
+    },
+    {
       "repo": "KaykCaputo/Whats3DS",
       "slug": "kaykcaputo--whats3ds",
       "lastCommitAt": "2026-12-30T20:28:06Z",
