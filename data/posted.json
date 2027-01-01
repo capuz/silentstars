@@ -4253,5 +4253,41 @@
         "postedAt": "2026-12-31T11:36:00.327Z"
       }
     }
+  },
+  {
+    "repo": "kuma0128/az2aws",
+    "slug": "kuma0128--az2aws",
+    "postedAt": "2027-01-01T01:54:59.992Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5z3qr2lcr2g",
+        "postedAt": "2027-01-01T01:54:59.992Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "GowthamKudupudi/Texject",
+    "slug": "gowthamkudupudi--texject",
+    "postedAt": "2027-01-01T01:55:04.853Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5z3qvkj2z2f",
+        "postedAt": "2027-01-01T01:55:04.853Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "TheGoldiestGoldy/Rusty",
+    "slug": "thegoldiestgoldy--rusty",
+    "postedAt": "2027-01-01T01:55:09.766Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n5z3r27kd32y",
+        "postedAt": "2027-01-01T01:55:09.766Z"
+      }
+    },
+    "communityPick": true
   }
 ]

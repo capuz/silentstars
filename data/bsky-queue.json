@@ -1,26 +1,5 @@
 [
   {
-    "repo": "kuma0128/az2aws",
-    "issue": 245,
-    "submitter": "kuma0128",
-    "since": "2026-12-29",
-    "ackCommentId": 8175659190
-  },
-  {
-    "repo": "gowthamkudupudi/texject",
-    "issue": 246,
-    "submitter": "GowthamKudupudi",
-    "since": "2026-12-29",
-    "ackCommentId": 8178990694
-  },
-  {
-    "repo": "TheGoldiestGoldy/Rusty",
-    "issue": 247,
-    "submitter": "TheGoldiestGoldy",
-    "since": "2026-12-29",
-    "ackCommentId": 8182472156
-  },
-  {
     "repo": "shipkeepdev/shipkeep",
     "issue": 248,
     "submitter": "samuelmbabhazi",
