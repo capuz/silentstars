@@ -162,12 +162,6 @@
     "until": "2027-03-29"
   },
   {
-    "repo": "qbattersby/heritage",
-    "issue": 251,
-    "since": "2026-12-29",
-    "until": "2027-03-29"
-  },
-  {
     "repo": "benweb3/reviewflow-annotator",
     "issue": 267,
     "since": "2026-12-30",
