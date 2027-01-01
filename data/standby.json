@@ -184,5 +184,11 @@
     "issue": 277,
     "since": "2026-12-31",
     "until": "2027-03-31"
+  },
+  {
+    "repo": "whatmryang/AibotOps-Community",
+    "issue": 279,
+    "since": "2027-01-01",
+    "until": "2027-04-01"
   }
 ]
