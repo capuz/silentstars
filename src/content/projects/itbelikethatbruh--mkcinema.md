@@ -11,7 +11,7 @@ languagePcts: [49, 36]
 topics: ["android-tv", "pwa", "streaming", "anime", "family", "fire-tv", "free", "home-cinema", "iptv", "live-tv"]
 stars: 82
 forks: 6
-openIssues: 2
+openIssues: 3
 closedIssues: 6
 watchers: 0
 contributors: 3
@@ -21,8 +21,8 @@ lastCommitAt: "2026-12-29T04:53:38Z"
 lastReleaseAt: "2026-12-12T02:21:25Z"
 status: "thriving"
 tags: ["hidden_gem", "funded", "release_machine"]
-healthScore: 93
-undervaluedScore: 39
+healthScore: 91
+undervaluedScore: 38
 maintainers: ["itbelikethatbruh", "claude", "dependabot[bot]"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1433815400/6de89e92-1acb-478c-a252-47b9b228ac3a"
 fundingLinks: ["KO_FI:https://ko-fi.com/mkcinema"]

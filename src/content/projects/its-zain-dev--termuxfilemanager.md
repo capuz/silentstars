@@ -9,7 +9,7 @@ language: "Kotlin"
 languages: ["Kotlin"]
 languagePcts: [79]
 topics: ["ai-coding-assistant", "android", "android-file-manager", "java", "termux", "termux-tools"]
-stars: 6
+stars: 5
 forks: 0
 openIssues: 0
 closedIssues: 0
@@ -22,9 +22,9 @@ lastReleaseAt: "2026-12-29T21:09:22Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 86
-undervaluedScore: 58
+undervaluedScore: 60
 maintainers: ["its-zain-dev", "new22000111-ux", "uuhh0909"]
-openGraphImageUrl: "https://opengraph.githubassets.com/7c89339de2899dd9b21d322bf9e867337ab9df172dca053e433e335fbe464558/its-zain-dev/TermuxFileManager"
+openGraphImageUrl: "https://opengraph.githubassets.com/4522ed41cd17942987ebd38b1c446710e97a286a74b8673f060225bf8f9036fb/its-zain-dev/TermuxFileManager"
 promoted: true
 ---
 

@@ -7,9 +7,9 @@ url: "https://github.com/Daronely/GUOI"
 homepage: "https://jx3.ir"
 language: "TypeScript"
 languages: ["TypeScript"]
-languagePcts: [53]
+languagePcts: [51]
 topics: ["codex", "editor", "git", "local-ai", "persian", "persian-tts", "pixel-art", "plugins", "react", "rust"]
-stars: 3
+stars: 4
 forks: 0
 openIssues: 0
 closedIssues: 0
@@ -17,14 +17,14 @@ watchers: 0
 contributors: 1
 recentReleases: 10
 createdAt: "2026-12-30T19:08:27Z"
-lastCommitAt: "2027-01-01T11:36:57Z"
-lastReleaseAt: "2027-01-01T11:13:00Z"
+lastCommitAt: "2027-01-01T21:46:47Z"
+lastReleaseAt: "2027-01-01T21:41:06Z"
 status: "newborn"
 tags: ["hidden_gem", "release_machine"]
 healthScore: 80
-undervaluedScore: 63
+undervaluedScore: 61
 maintainers: ["Daronely"]
-openGraphImageUrl: "https://opengraph.githubassets.com/575dab297a6bf2dbe76dde9448ef527b18051c0ff3b30c485815336e067388e3/Daronely/GUOI"
+openGraphImageUrl: "https://opengraph.githubassets.com/efbf0ca277741fd87fe8a0d6437a441a604c418b3b6727d8bf3bbe2148e28ffb/Daronely/GUOI"
 promoted: true
 ---
 
@@ -32,6 +32,7 @@ promoted: true
 
 | Where to go | Try this |
 | --- | --- |
+| [Notes and Widgets](#notes-and-widgets) | Pin a live checklist or desk clock beside another app. |
 | [Editor](#editor) | Open a folder, preview a page or type in the terminal. |
 | [Project Hub](#project-hub) | Open two files, compare a change with HEAD or save a snapshot in Git. |
 | [Labs](#labs) | Save Persian narration, chat with a model or compare two replies. |
@@ -43,5 +44,3 @@ promoted: true
 ## Start here
 
 **Windows 10 or 11** · x64 · WebView2 · Git for Windows for Git workflows
-
-Run the [latest installer](https://github.com/Daronely/GUOI/releases/latest) for your Windows account. GUOI verifies signed in-app updates. The installer does not carry a Microsoft Authenticode publisher signature.

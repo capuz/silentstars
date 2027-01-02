@@ -21,7 +21,7 @@ status: "quiet"
 tags: ["hidden_gem", "funded", "fork_magnet"]
 healthScore: 71
 undervaluedScore: 52
-maintainers: ["ddbrown30", "SalieriC", "Arnok136"]
+maintainers: ["ddbrown30", "SalieriC"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/456961923/1c3e0b1c-0a77-4479-b0fd-5e19dd1f0945"
 fundingLinks: ["KO_FI:https://ko-fi.com/SalieriC"]
 postedAt: "2026-06-25T02:12:49.344Z"

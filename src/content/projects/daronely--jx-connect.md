@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-27T10:53:40Z"
 lastReleaseAt: "2026-12-26T16:52:30Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 78
+healthScore: 77
 undervaluedScore: 65
 maintainers: ["Daronely"]
 openGraphImageUrl: "https://opengraph.githubassets.com/f8a1ac3c698bc959a2258ac0cba1ab70ad33e044635eb135bbb30bf747a582aa/Daronely/jx-connect"

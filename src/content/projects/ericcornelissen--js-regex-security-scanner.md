@@ -15,10 +15,10 @@ openIssues: 2
 closedIssues: 56
 watchers: 1
 contributors: 2
-recentReleases: 6
+recentReleases: 7
 createdAt: "2022-09-14T20:17:04Z"
-lastCommitAt: "2026-12-30T08:24:00Z"
-lastReleaseAt: "2026-12-24T10:58:37Z"
+lastCommitAt: "2027-01-01T20:55:45Z"
+lastReleaseAt: "2027-01-01T17:52:33Z"
 status: "thriving"
 tags: ["hidden_gem", "release_machine"]
 healthScore: 98
@@ -65,5 +65,5 @@ you can use `ghcr.io/ericcornelissen/js-re-scan` instead.
 
 ### SARIF
 
-It is possible to get a report in SARIF format for programmatic consuption of
+It is possible to get a report in SARIF format for programmatic consumption of
 the scan results. Simply use the `--sarif` options:

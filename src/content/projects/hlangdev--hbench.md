@@ -5,23 +5,23 @@ description: "Benchmark repo for various languages to compare against each other
 readmeQualityOk: true
 url: "https://github.com/hlangdev/hbench"
 homepage: "https://langbench.org/"
-language: "Python"
-topics: ["alien", "benchmark", "benchmarking", "benchmarks", "blood-lang", "c", "cpp", "fire-lang", "h", "hv"]
+language: "Astro"
+topics: ["benchmark", "benchmarking", "benchmarks", "blood-lang", "c", "cpp", "fire-lang", "h", "hv", "php"]
 stars: 8
-forks: 6
-openIssues: 1
-closedIssues: 1
+forks: 7
+openIssues: 0
+closedIssues: 2
 watchers: 0
-contributors: 2
-recentReleases: 9
+contributors: 5
+recentReleases: 10
 createdAt: "2026-12-06T08:57:10Z"
-lastCommitAt: "2027-01-01T07:18:26Z"
-lastReleaseAt: "2026-12-31T21:13:50Z"
+lastCommitAt: "2027-01-02T02:33:11Z"
+lastReleaseAt: "2027-01-01T22:40:07Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine", "fork_magnet"]
-healthScore: 74
-undervaluedScore: 68
-maintainers: ["buntatoes", "taserob"]
+healthScore: 89
+undervaluedScore: 78
+maintainers: ["buntatoes", "hiraditya", "octalide"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1485570645/7f5560ad-7844-43d6-b14f-46c249b92fe7"
 discussionCount: 1
 promoted: true

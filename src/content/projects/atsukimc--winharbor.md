@@ -10,22 +10,23 @@ languages: ["Python"]
 languagePcts: [88]
 topics: ["compatibility-layer", "desktop", "gaming", "gtk4", "linux", "proton", "python", "windows", "windows-applications", "wine"]
 stars: 1
-forks: 25
-openIssues: 24
-closedIssues: 37
+forks: 26
+openIssues: 17
+closedIssues: 44
 watchers: 0
-contributors: 24
+contributors: 27
 recentReleases: 10
 createdAt: "2026-12-21T09:40:32Z"
-lastCommitAt: "2027-01-01T05:25:10Z"
-lastReleaseAt: "2027-01-01T05:15:18Z"
+lastCommitAt: "2027-01-01T13:14:56Z"
+lastReleaseAt: "2027-01-01T13:27:10Z"
 status: "newborn"
 tags: ["needs_contributors", "hidden_gem", "release_machine", "fork_magnet"]
-healthScore: 90
-undervaluedScore: 88
-maintainers: ["AtsukiMC", "Shubham-Mohite7", "9jaDevo"]
-openGraphImageUrl: "https://opengraph.githubassets.com/2a76365afb87a81a7e07a26d23c1bf229fd5f43f20aa7cb81c518039c2310da8/AtsukiMC/WinHarbor"
+healthScore: 92
+undervaluedScore: 91
+maintainers: ["AtsukiMC", "Shubham-Mohite7", "lw-liuwang"]
+openGraphImageUrl: "https://opengraph.githubassets.com/31da3467fffd7a17cea39578096edd658469c1f8d612cf0466702cbfb615d64d/AtsukiMC/WinHarbor"
 promoted: true
+postedAt: "2027-01-02T01:59:11.393Z"
 ---
 
 # WinHarbor

@@ -14,15 +14,15 @@ openIssues: 5
 closedIssues: 13
 watchers: 1
 contributors: 5
-recentReleases: 4
+recentReleases: 7
 createdAt: "2024-07-21T19:12:13Z"
-lastCommitAt: "2026-12-30T08:57:51Z"
-lastReleaseAt: "2026-12-07T20:08:31Z"
+lastCommitAt: "2027-01-01T22:11:58Z"
+lastReleaseAt: "2027-01-01T22:13:22Z"
 status: "thriving"
-tags: ["solo_builder", "needs_contributors", "hidden_gem", "fork_magnet"]
+tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine", "fork_magnet"]
 healthScore: 92
 undervaluedScore: 92
-maintainers: ["renovate[bot]", "dependabot[bot]", "vil02"]
+maintainers: ["renovate[bot]", "vil02", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/c7c9020596040409ba9fd3258ca4b869ef548891e91c185209041eb169054206/vil02/puzzle_generator"
 postedAt: "2026-07-24T06:15:55.032Z"
 ---

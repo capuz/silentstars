@@ -3381,8 +3381,8 @@
     }
   },
   {
-    "repo": "hlangdev/h-lang",
-    "slug": "hlangdev--h-lang",
+    "repo": "hlangdev/H",
+    "slug": "hlangdev--h",
     "postedAt": "2026-12-11T02:38:24.581Z",
     "platforms": {
       "bsky": {
@@ -3392,7 +3392,8 @@
     },
     "communityPick": true,
     "previousSlugs": [
-      "buntatoes--h-lang"
+      "buntatoes--h-lang",
+      "hlangdev--h-lang"
     ]
   },
   {
@@ -3961,8 +3962,8 @@
     "communityPick": true
   },
   {
-    "repo": "hlangdev/hv-lang",
-    "slug": "hlangdev--hv-lang",
+    "repo": "hlangdev/HV",
+    "slug": "hlangdev--hv",
     "postedAt": "2026-12-25T04:07:27.453Z",
     "platforms": {
       "bsky": {
@@ -3970,7 +3971,10 @@
         "postedAt": "2026-12-25T04:07:27.453Z"
       }
     },
-    "communityPick": true
+    "communityPick": true,
+    "previousSlugs": [
+      "hlangdev--hv-lang"
+    ]
   },
   {
     "repo": "uncoverthestack/databricks-bundle-inspector",

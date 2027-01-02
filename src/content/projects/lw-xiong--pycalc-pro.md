@@ -20,7 +20,7 @@ lastCommitAt: "2026-12-30T13:47:14Z"
 lastReleaseAt: "2026-12-30T13:48:40Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 64
+healthScore: 63
 undervaluedScore: 51
 maintainers: ["lw-xiong"]
 openGraphImageUrl: "https://opengraph.githubassets.com/1d3a0ee4d115d1af065241d7066fafdfb112c10a7875470348d0753742595135/lw-xiong/pycalc-pro"

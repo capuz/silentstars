@@ -7,22 +7,22 @@ url: "https://github.com/alerthw/SandyPascal"
 language: "HLSL"
 languages: ["HLSL", "Rust"]
 languagePcts: [62, 36]
-stars: 20
+stars: 21
 forks: 4
-openIssues: 13
+openIssues: 15
 closedIssues: 7
 watchers: 1
 contributors: 2
 recentReleases: 10
 createdAt: "2026-12-18T09:46:00Z"
-lastCommitAt: "2027-01-01T10:42:20Z"
-lastReleaseAt: "2027-01-01T10:42:28Z"
+lastCommitAt: "2027-01-01T20:13:04Z"
+lastReleaseAt: "2027-01-01T20:15:27Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine", "under_pressure"]
-healthScore: 77
-undervaluedScore: 44
+healthScore: 76
+undervaluedScore: 43
 maintainers: ["alerthw", "web-flow"]
-openGraphImageUrl: "https://opengraph.githubassets.com/8dae7447c20eb316d80a6793f0ec73c6f1166546cd3c129efab780bba0c14598/alerthw/SandyPascal"
+openGraphImageUrl: "https://opengraph.githubassets.com/29ec5dd87e3592caad86d7d0a19275f546d27b2638131f2de80cf50394cfa5cf/alerthw/SandyPascal"
 promoted: true
 ---
 

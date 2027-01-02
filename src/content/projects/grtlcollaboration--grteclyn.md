@@ -11,18 +11,18 @@ languagePcts: [96]
 topics: ["amrex", "numerical-relativity"]
 stars: 18
 forks: 26
-openIssues: 31
-closedIssues: 81
+openIssues: 30
+closedIssues: 82
 watchers: 5
-contributors: 32
+contributors: 33
 recentReleases: 0
 createdAt: "2022-10-04T13:44:45Z"
-lastCommitAt: "2026-12-03T13:54:38Z"
-status: "quiet"
+lastCommitAt: "2027-01-01T17:15:01Z"
+status: "thriving"
 tags: ["needs_contributors", "hidden_gem", "fork_magnet"]
-healthScore: 79
+healthScore: 89
 undervaluedScore: 75
-maintainers: ["mirenradia", "AreefW", "AdamG412"]
+maintainers: ["mirenradia", "AreefW", "KAClough"]
 openGraphImageUrl: "https://opengraph.githubassets.com/91832de8000fd14ce2a4355f6aa369ff5103acbe9ec45205cca560340f3a9388/GRTLCollaboration/GRTeclyn"
 discussionCount: 0
 postedAt: "2026-10-15T08:37:55.895Z"

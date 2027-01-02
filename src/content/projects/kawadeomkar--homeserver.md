@@ -15,12 +15,12 @@ watchers: 1
 contributors: 2
 recentReleases: 0
 createdAt: "2023-03-22T06:54:52Z"
-lastCommitAt: "2027-01-01T11:27:28Z"
+lastCommitAt: "2027-01-01T20:52:18Z"
 status: "thriving"
 tags: ["solo_builder"]
-healthScore: 89
+healthScore: 88
 undervaluedScore: 74
-maintainers: ["kawadeomkar", "dependabot[bot]"]
+maintainers: ["kawadeomkar"]
 openGraphImageUrl: "https://opengraph.githubassets.com/6b27d6203ab5ab3f6a2e513fe812d8134eb6eec945e5cfa47737326aa9fc22ba/kawadeomkar/homeserver"
 postedAt: "2026-12-31T11:36:00.327Z"
 ---

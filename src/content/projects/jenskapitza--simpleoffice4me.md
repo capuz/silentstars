@@ -15,10 +15,10 @@ watchers: 1
 contributors: 2
 recentReleases: 10
 createdAt: "2021-05-17T22:00:40Z"
-lastCommitAt: "2026-12-31T03:37:54Z"
+lastCommitAt: "2027-01-01T18:56:04Z"
 lastReleaseAt: "2026-12-31T03:03:35Z"
 status: "thriving"
-tags: ["solo_builder", "hidden_gem", "funded", "release_machine", "under_pressure"]
+tags: ["solo_builder", "hidden_gem", "legacy_hero", "funded", "release_machine", "under_pressure"]
 healthScore: 94
 undervaluedScore: 83
 maintainers: ["JensKapitza"]

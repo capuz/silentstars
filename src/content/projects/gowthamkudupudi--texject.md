@@ -7,7 +7,7 @@ url: "https://github.com/GowthamKudupudi/Texject"
 homepage: "https://texject.ferryfair.com"
 language: "C++"
 languages: ["C++"]
-languagePcts: [95]
+languagePcts: [94]
 topics: ["fast", "json-parser", "lite", "thread-safe"]
 stars: 7
 forks: 2
@@ -17,10 +17,10 @@ watchers: 0
 contributors: 2
 recentReleases: 0
 createdAt: "2026-09-12T21:14:54Z"
-lastCommitAt: "2026-12-21T15:22:44Z"
+lastCommitAt: "2027-01-02T05:25:38Z"
 status: "thriving"
 tags: ["hidden_gem"]
-healthScore: 64
+healthScore: 68
 undervaluedScore: 45
 maintainers: ["GowthamKudupudi", "Necktwi"]
 openGraphImageUrl: "https://opengraph.githubassets.com/10ac4054912d13b4161b3f9aeeff0b97fceba8174f22fabe4d7909c8a32a713e/GowthamKudupudi/Texject"

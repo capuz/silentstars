@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-27T15:43:06Z"
 lastReleaseAt: "2026-12-09T14:33:35Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 58
+healthScore: 57
 undervaluedScore: 21
 maintainers: ["MrGovindDubey"]
 openGraphImageUrl: "https://opengraph.githubassets.com/c479e70a46f4f206bc98c4ecf66fbc2bfed991dd7557ab52c2acc2d5d20f0103/PQBlocks/cbom-scanner"

@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-29T13:42:13Z"
 lastReleaseAt: "2026-12-28T14:18:57Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 89
+healthScore: 88
 undervaluedScore: 32
 maintainers: ["zichen0116"]
 openGraphImageUrl: "https://opengraph.githubassets.com/2f4b4d3ba4dd2ebbeb2fadc29503187f28b8d9cf867331c0c7f5ce6ec0e383b9/zichen0116/commit-coast"

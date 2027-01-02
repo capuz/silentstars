@@ -7,9 +7,9 @@ url: "https://github.com/lw-xiong/blood-anything"
 homepage: "https://lw-xiong.github.io/blood-anything/"
 language: "Python"
 languages: ["Python"]
-languagePcts: [98]
+languagePcts: [99]
 topics: ["agent-skills", "anomalyco", "blood", "blood-lang", "cli", "code-migration", "porting", "python", "adapter", "ai-agents"]
-stars: 25
+stars: 30
 forks: 3
 openIssues: 0
 closedIssues: 2
@@ -17,13 +17,13 @@ watchers: 0
 contributors: 4
 recentReleases: 10
 createdAt: "2026-12-28T16:26:06Z"
-lastCommitAt: "2027-01-01T10:43:41Z"
-lastReleaseAt: "2026-12-30T10:06:43Z"
+lastCommitAt: "2027-01-02T06:55:41Z"
+lastReleaseAt: "2027-01-01T13:32:20Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 100
-undervaluedScore: 53
-maintainers: ["lw-xiong", "eddyflores100-lang"]
+undervaluedScore: 51
+maintainers: ["lw-xiong"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1515393719/48c83326-d9dc-4b67-9b3b-cfe90fe1b78d"
 discussionCount: 0
 promoted: true

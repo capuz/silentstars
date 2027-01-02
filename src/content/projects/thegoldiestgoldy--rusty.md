@@ -7,7 +7,7 @@ url: "https://github.com/TheGoldiestGoldy/Rusty"
 homepage: "https://thegoldiestgoldy.github.io/Rusty/"
 language: "Rust"
 languages: ["Rust"]
-languagePcts: [94]
+languagePcts: [95]
 topics: ["audio", "clap", "daw", "linux", "music-production", "rust", "vst3", "free-software", "linux-app", "music"]
 stars: 10
 forks: 1
@@ -17,7 +17,7 @@ watchers: 0
 contributors: 7
 recentReleases: 0
 createdAt: "2026-11-17T18:49:58Z"
-lastCommitAt: "2027-01-01T10:26:24Z"
+lastCommitAt: "2027-01-02T10:24:59Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "funded"]
 healthScore: 100

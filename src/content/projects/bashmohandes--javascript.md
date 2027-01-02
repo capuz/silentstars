@@ -20,7 +20,7 @@ lastCommitAt: "2026-12-06T15:55:02Z"
 lastReleaseAt: "2026-09-12T04:56:28Z"
 status: "quiet"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 88
+healthScore: 87
 undervaluedScore: 66
 maintainers: ["bashmohandes", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/24e4d4c04f5d31bbbe1c55fa957c682eebf958495afe7ab90547920d11bdacb2/bashmohandes/Javascript"

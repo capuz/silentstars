@@ -9,8 +9,8 @@ language: "Rust"
 languages: ["Rust", "Python"]
 languagePcts: [70, 28]
 topics: ["egui", "markdown", "note-taking", "rust", "knowledge-base", "markdown-editor", "personal-knowledge-management", "desktop-app", "linux", "local-first"]
-stars: 77
-forks: 10
+stars: 82
+forks: 11
 openIssues: 5
 closedIssues: 32
 watchers: 1
@@ -21,10 +21,10 @@ lastCommitAt: "2026-12-31T18:06:10Z"
 lastReleaseAt: "2026-12-31T15:32:29Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 97
+healthScore: 96
 undervaluedScore: 41
 maintainers: ["MasihMoafi"]
-openGraphImageUrl: "https://opengraph.githubassets.com/9b4c8a09b6d7e10074353c32b8c36a6d21a7e915ec7bdb2e9f8e22526a57d826/MasihMoafi/rustidian"
+openGraphImageUrl: "https://opengraph.githubassets.com/ca847a3a5fd2ec88d6ef34731e568f9e006cd93de6b0052ad6159921b9ee4f5a/MasihMoafi/rustidian"
 discussionCount: 4
 promoted: true
 ---

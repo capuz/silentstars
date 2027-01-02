@@ -9,7 +9,7 @@ language: "Rust"
 languages: ["Rust"]
 languagePcts: [62]
 topics: ["mcp-server", "rust", "spec-driven-development", "svelte", "change-impact-analysis", "test-traceability", "traceability-matrix", "local-web-ui", "cli", "cli-tool"]
-stars: 8
+stars: 9
 forks: 1
 openIssues: 1
 closedIssues: 1
@@ -21,10 +21,10 @@ lastCommitAt: "2026-12-28T12:42:41Z"
 lastReleaseAt: "2026-12-28T12:36:33Z"
 status: "newborn"
 tags: ["hidden_gem", "release_machine"]
-healthScore: 88
-undervaluedScore: 58
+healthScore: 87
+undervaluedScore: 56
 maintainers: ["kpavlov", "github-actions[bot]", "renovate[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/6b43ad60e5e46b786ff7d3582523988c308e456e65ae2f80572e1e36104d3155/kpavlov/spec17"
+openGraphImageUrl: "https://opengraph.githubassets.com/31ffdec34cec5ecc687eed7a9f968f54b88a9736f85e37d027fd49ef308dd6ff/kpavlov/spec17"
 discussionCount: 0
 promoted: true
 postedAt: "2026-12-27T00:48:52.501Z"

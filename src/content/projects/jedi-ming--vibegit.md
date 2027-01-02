@@ -21,7 +21,7 @@ lastCommitAt: "2027-01-01T09:03:03Z"
 lastReleaseAt: "2026-12-25T14:28:39Z"
 status: "newborn"
 tags: ["solo_builder", "needs_contributors", "hidden_gem"]
-healthScore: 92
+healthScore: 91
 undervaluedScore: 38
 maintainers: ["Jedi-ming", "OussamaBouali88"]
 openGraphImageUrl: "https://opengraph.githubassets.com/860e2d876f3da97538ede51b0e0820e18c80f16e2ef06025ea3e86de94f07196/Jedi-ming/vibegit"

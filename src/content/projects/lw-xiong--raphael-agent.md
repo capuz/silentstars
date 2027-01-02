@@ -17,7 +17,7 @@ lastCommitAt: "2026-12-28T17:42:34Z"
 lastReleaseAt: "2026-12-15T11:52:14Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 88
+healthScore: 87
 undervaluedScore: 53
 maintainers: ["lw-xiong", "krishnadi"]
 openGraphImageUrl: "https://opengraph.githubassets.com/0a36ed21ce3a7af77e9b3e74e38419cf22cf089d7a92b1a32c5c4bef63cfa473/lw-xiong/raphael-agent"

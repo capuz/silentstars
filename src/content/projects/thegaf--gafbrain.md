@@ -18,9 +18,9 @@ recentReleases: 0
 createdAt: "2026-07-05T23:20:39Z"
 lastCommitAt: "2026-12-18T22:18:04Z"
 lastReleaseAt: "2026-07-08T00:19:03Z"
-status: "thriving"
+status: "quiet"
 tags: ["solo_builder"]
-healthScore: 68
+healthScore: 67
 undervaluedScore: 18
 maintainers: ["TheGaf"]
 openGraphImageUrl: "https://opengraph.githubassets.com/21a669f998acf6be3febd3eb628a5e0635b6f46a676acd90415d697b130e0477/TheGaf/GafBrain"

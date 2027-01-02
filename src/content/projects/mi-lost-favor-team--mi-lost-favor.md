@@ -20,7 +20,7 @@ lastCommitAt: "2026-12-25T12:54:46Z"
 lastReleaseAt: "2026-12-24T08:44:22Z"
 status: "thriving"
 tags: ["hidden_gem", "release_machine", "fork_magnet"]
-healthScore: 91
+healthScore: 90
 undervaluedScore: 82
 maintainers: ["Kisuny", "saeta-hmm", "WhitePhant0m"]
 openGraphImageUrl: "https://opengraph.githubassets.com/689f179d80384ee4a57010acec82ab038fcba25687f5ec5585e6cc3601a505b6/MI-Lost-Favor-Team/MI-Lost-Favor"

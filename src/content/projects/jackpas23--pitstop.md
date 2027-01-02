@@ -19,7 +19,7 @@ recentReleases: 10
 createdAt: "2026-12-17T18:06:16Z"
 lastCommitAt: "2026-12-19T02:53:26Z"
 lastReleaseAt: "2026-12-19T02:09:46Z"
-status: "newborn"
+status: "quiet"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
 healthScore: 83
 undervaluedScore: 63

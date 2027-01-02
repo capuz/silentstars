@@ -20,7 +20,7 @@ createdAt: "2026-12-19T23:21:26Z"
 lastCommitAt: "2026-12-28T18:29:43Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 77
+healthScore: 76
 undervaluedScore: 23
 maintainers: ["S1e1K"]
 openGraphImageUrl: "https://opengraph.githubassets.com/1c3e604badc41a730f269968e98123b5d6ab9f5f916adb391c74490da6ccac1d/S1e1K/colophon"

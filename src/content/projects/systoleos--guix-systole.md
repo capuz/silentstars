@@ -15,13 +15,14 @@ watchers: 0
 contributors: 5
 recentReleases: 0
 createdAt: "2025-02-03T19:26:13Z"
-lastCommitAt: "2027-01-01T11:41:33Z"
+lastCommitAt: "2027-01-01T19:16:15Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 98
 undervaluedScore: 79
 maintainers: ["RafaelPalomar"]
 openGraphImageUrl: "https://opengraph.githubassets.com/d9b44ed58d3eac4f895bfddef7db39ef442a8636eda5b619303335b091ba3cc8/SystoleOS/guix-systole"
+postedAt: "2027-01-01T11:51:20.186Z"
 ---
 
 # Systole OS GNU Guix Channel for Medical Image Computing

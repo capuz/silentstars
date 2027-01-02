@@ -9,7 +9,7 @@ languages: ["TypeScript"]
 languagePcts: [82]
 stars: 5
 forks: 3
-openIssues: 292
+openIssues: 293
 closedIssues: 513
 watchers: 2
 contributors: 6

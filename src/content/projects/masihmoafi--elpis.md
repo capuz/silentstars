@@ -9,22 +9,22 @@ language: "Rust"
 languages: ["Rust", "TypeScript"]
 languagePcts: [79, 20]
 topics: ["ai-agents", "mcp", "rag", "rust", "tui", "agentic-coding", "cli", "codex", "token-optimization", "coding-assistant"]
-stars: 58
+stars: 59
 forks: 3
 openIssues: 4
 closedIssues: 9
 watchers: 3
 contributors: 5
-recentReleases: 7
+recentReleases: 6
 createdAt: "2025-08-04T09:50:32Z"
 lastCommitAt: "2026-12-31T18:12:28Z"
 lastReleaseAt: "2026-12-28T07:49:42Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine"]
 healthScore: 91
-undervaluedScore: 57
+undervaluedScore: 56
 maintainers: ["MasihMoafi", "github-actions[bot]"]
-openGraphImageUrl: "https://opengraph.githubassets.com/bf8554ffb251795d54af807cfe0a678d954fe023a45f5ec19a35cffc657629db/MasihMoafi/Elpis"
+openGraphImageUrl: "https://opengraph.githubassets.com/97e49d16d0c847a6344c7594a25ffdb8dbf9e119479a5a1ec24216cd78ca299a/MasihMoafi/Elpis"
 promoted: true
 ---
 

@@ -10,13 +10,13 @@ languagePcts: [74, 22]
 topics: ["compiler", "simulation", "simulator", "systemverilog", "verilog", "eda", "hdl", "llvm", "verification"]
 stars: 8
 forks: 2
-openIssues: 536
-closedIssues: 582
+openIssues: 549
+closedIssues: 586
 watchers: 1
 contributors: 4
 recentReleases: 0
 createdAt: "2025-04-22T05:42:03Z"
-lastCommitAt: "2027-01-01T11:30:02Z"
+lastCommitAt: "2027-01-02T08:39:47Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 90

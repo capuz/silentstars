@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-22T10:56:33Z"
 lastReleaseAt: "2026-12-22T10:54:58Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 86
+healthScore: 85
 undervaluedScore: 47
 maintainers: ["lukyrys"]
 openGraphImageUrl: "https://opengraph.githubassets.com/0db243df459641e957948a3151eff5029e20b3a37e77860ea1c6516cca2546e3/nks-hub/textida"

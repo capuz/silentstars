@@ -10,20 +10,20 @@ languages: ["TypeScript"]
 languagePcts: [88]
 topics: ["android", "competitive-programming", "nextjs", "postgresql", "prisma", "typescript", "competitive-coding", "contest-tracker", "good-first-issue", "help-wanted"]
 stars: 3
-forks: 15
-openIssues: 21
-closedIssues: 15
+forks: 16
+openIssues: 15
+closedIssues: 21
 watchers: 0
-contributors: 10
+contributors: 16
 recentReleases: 0
 createdAt: "2026-10-25T10:53:03Z"
-lastCommitAt: "2027-01-01T10:00:55Z"
+lastCommitAt: "2027-01-02T06:44:22Z"
 status: "thriving"
 tags: ["needs_contributors", "hidden_gem", "fork_magnet"]
-healthScore: 77
-undervaluedScore: 70
-maintainers: ["itsjayeshk", "kushagraks-io", "kritagyagour19"]
-openGraphImageUrl: "https://opengraph.githubassets.com/42cea3275124fa189b99d158611dcd6e7f42e2756066a7e795dddaebdee2bfa8/itsjayeshk/ContestX"
+healthScore: 85
+undervaluedScore: 73
+maintainers: ["itsjayeshk", "kushagraks-io", "kunaldevnani34-max"]
+openGraphImageUrl: "https://opengraph.githubassets.com/9cf9221538fee099a081641afd7f7a364d64959d1e2ac4554c17b9be01ff6ba6/itsjayeshk/ContestX"
 promoted: true
 postedAt: "2026-12-30T01:52:44.799Z"
 ---

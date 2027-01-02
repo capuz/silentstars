@@ -1,45 +1,45 @@
 ---
 repo: "Jaraxit/project-agy"
 name: "project-agy"
-description: "Modular Windows AI ecosystem: Nevada/AgyQuickTask voice & silent assistant (TinyASR), visual AgyDive screen agent, AgyScout read-only monitor, AgyHub panel, AgyConsole live matrix, AgyPhone Android bridge, 52-tool MCP server, GUI/CLI installer & CPU-only AGYstorm."
+description: "Windows extension for Google Antigravity CLI (agy.exe): desktop automation, voice commands, live agent activity, and an Android companion."
 readmeQualityOk: true
 url: "https://github.com/Jaraxit/project-agy"
 language: "Python"
 languages: ["Python"]
 languagePcts: [75]
 topics: ["ai-assistant", "android", "computer-use", "jetpack-compose", "kotlin", "mcp", "python", "silero-tts", "voice-assistant", "whisper"]
-stars: 4
-forks: 0
+stars: 7
+forks: 1
 openIssues: 0
 closedIssues: 0
 watchers: 0
-contributors: 1
+contributors: 2
 recentReleases: 10
 createdAt: "2026-12-26T03:21:26Z"
-lastCommitAt: "2027-01-01T03:31:06Z"
+lastCommitAt: "2027-01-01T22:01:40Z"
 lastReleaseAt: "2027-01-01T03:33:41Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 80
-undervaluedScore: 57
-maintainers: ["Jaraxit"]
-openGraphImageUrl: "https://opengraph.githubassets.com/7bd1337d77f3883bb16d73b637f80522beb9361e0dad7f72050d53f6738df134/Jaraxit/project-agy"
+healthScore: 90
+undervaluedScore: 55
+maintainers: ["Jaraxit", "wilsonccccc"]
+openGraphImageUrl: "https://opengraph.githubassets.com/16a32d14d39addd55d39730f5022ddc0a1b17ad8f3d678520bbf74813cbe7958/Jaraxit/project-agy"
 discussionCount: 0
 promoted: true
 ---
 
-# Project AGY / AGYstorm
+# Project AGY
 
-**Modular Windows AI Ecosystem — Voice & Silent Assistant, Visual Screen Agent, Android Bridge, Live Diff Console, and Optional Read-Only Monitor**
+**Extend Google Antigravity with desktop control, voice commands and an Android companion.**
 
 **English | [Русский](https://github.com/Jaraxit/project-agy/blob/HEAD/README.ru.md)**
 
-[Quick Start](#quick-install) · [For Everyday Users](#for-everyday-users) · [Modularity](#modularity) · [Auto-Update](#auto-update) · [Benchmarks](#benchmarks) · [For Engineers](#for-engineers--developers) · **[Русская версия](https://github.com/Jaraxit/project-agy/blob/HEAD/README.ru.md)**
+[What Project AGY adds to Antigravity](#what-project-agy-adds-to-antigravity) · [Compare modules](#compare-modules) · [Quick Start](#quick-install) · [Modularity](#modularity) · [Auto-Update](#auto-update) · [Benchmarks](#benchmarks) · [For Engineers](#for-engineers--developers) · **[Русская версия](https://github.com/Jaraxit/project-agy/blob/HEAD/README.ru.md)**
 
----
+## What Project AGY adds to Antigravity
 
-> **Important**
->
-> **Privacy & Opt-In (`AgyScout`):** **`AgyScout` is OFF by default** (`agyScout: false`), left **unchecked** in the installer, and can be **completely disabled** at any time. Its optional periodic screen screenshots are **also OFF by default** (`scoutScreenshotsEnabled: false`) and can be toggled independently. Delegation requires approval by default. An optional [idle setting](https://github.com/Jaraxit/project-agy/blob/HEAD/agy/SCOUT.md) preauthorizes Antigravity for new long tasks after five minutes without input. Keyboard or mouse activity interrupts the run.
+**Project AGY** connects Antigravity CLI (`agy.exe`) to your desktop and phone. Antigravity handles the task. You choose which tools the agent can use and how you want to interact with it.
 
----
+For example, after changing a settings screen, ask Antigravity to check the running app:
+
+> Open Settings, switch to dark mode, then reopen Settings. Check that the theme was saved and the labels are still readable. Send me the result on my phone.

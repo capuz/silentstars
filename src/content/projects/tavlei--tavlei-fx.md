@@ -21,7 +21,7 @@ lastCommitAt: "2026-12-30T19:54:26Z"
 lastReleaseAt: "2026-12-29T04:46:34Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem", "release_machine", "under_pressure"]
-healthScore: 77
+healthScore: 76
 undervaluedScore: 60
 maintainers: ["sashaboriskin", "denmalbas007"]
 openGraphImageUrl: "https://opengraph.githubassets.com/4c093bbfa9f2af0a2c14d7c03cfafbfed1d1c858e88e8999e7114c7ff01b1156/tavlei/tavlei-fx"

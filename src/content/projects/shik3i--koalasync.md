@@ -9,9 +9,9 @@ language: "JavaScript"
 languages: ["JavaScript", "HTML"]
 languagePcts: [69, 24]
 topics: ["chrome-extension", "video-sync", "privacy-first", "socket-io", "video-synchronization", "watch-party", "websocket", "emby", "firefox-addon", "jellyfin"]
-stars: 107
+stars: 108
 forks: 9
-openIssues: 5
+openIssues: 6
 closedIssues: 13
 watchers: 1
 contributors: 5
@@ -21,8 +21,8 @@ lastCommitAt: "2027-01-01T09:26:31Z"
 lastReleaseAt: "2026-12-31T19:59:36Z"
 status: "thriving"
 tags: ["funded", "release_machine"]
-healthScore: 93
-undervaluedScore: 42
+healthScore: 92
+undervaluedScore: 41
 maintainers: ["Shik3i", "actions-user", "claude"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1216603421/316ca25b-4775-4f7f-8723-72ad5569e655"
 fundingLinks: ["KO_FI:https://ko-fi.com/koaladev"]

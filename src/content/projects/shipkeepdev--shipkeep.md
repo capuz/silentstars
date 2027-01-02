@@ -6,28 +6,29 @@ readmeQualityOk: true
 url: "https://github.com/shipkeepdev/shipkeep"
 homepage: "https://shipkeep.dev"
 language: "TypeScript"
-languages: ["TypeScript", "Go"]
-languagePcts: [73, 20]
+languages: ["TypeScript"]
+languagePcts: [73]
 topics: ["angular", "deployment", "devops", "docker", "golang", "nestjs", "paas", "self-hosted", "wireguard", "caddy"]
 stars: 14
-forks: 26
+forks: 28
 openIssues: 75
-closedIssues: 232
+closedIssues: 242
 watchers: 2
-contributors: 22
+contributors: 26
 recentReleases: 10
 createdAt: "2026-11-03T09:53:09Z"
-lastCommitAt: "2026-12-31T15:21:27Z"
+lastCommitAt: "2027-01-02T09:48:35Z"
 lastReleaseAt: "2026-12-28T15:36:19Z"
-status: "newborn"
+status: "thriving"
 tags: ["needs_contributors", "hidden_gem", "funded", "release_machine", "fork_magnet"]
-healthScore: 94
+healthScore: 95
 undervaluedScore: 67
 maintainers: ["samuelmbabhazi", "Memedunth", "j-w-i"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1444096955/c88fa01f-d3ee-4b20-a1a7-cd047ef50a9c"
 fundingLinks: ["GITHUB:https://github.com/samuelmbabhazi"]
 discussionCount: 2
 promoted: true
+postedAt: "2027-01-02T01:59:01.373Z"
 ---
 
 &nbsp;&nbsp;&nbsp;&nbsp;

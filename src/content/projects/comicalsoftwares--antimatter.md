@@ -11,18 +11,18 @@ languagePcts: [86]
 topics: ["editor", "ide", "lightweight", "lightweight-app", "optimized", "python", "code-edit", "code-editing", "code-editor", "code-editors"]
 stars: 15
 forks: 4
-openIssues: 0
+openIssues: 1
 closedIssues: 1
 watchers: 3
 contributors: 4
 recentReleases: 8
 createdAt: "2026-03-29T20:26:23Z"
-lastCommitAt: "2026-12-30T22:58:56Z"
+lastCommitAt: "2027-01-01T17:05:47Z"
 lastReleaseAt: "2026-12-11T21:57:25Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 98
-undervaluedScore: 68
+healthScore: 89
+undervaluedScore: 62
 maintainers: ["ComicalSoftwares", "Samiyyan", "ianilychh-b"]
 openGraphImageUrl: "https://opengraph.githubassets.com/29d4c8e9523fe31c7489052465a677abe7d51b9d0506c2c74f9785dcfe41be2e/ComicalSoftwares/Antimatter"
 promoted: true
@@ -44,6 +44,6 @@ A modern, fast, and responsive Python/Markdown IDE built using **Python and PyQt
 >
 > Antimatter is currently in **BETA**. While absolutely usable as a daily driver, don't uninstall your main IDE just yet!
 > 
-> Antimatter is not meant for high-tier enterprise-grade workflow, it may be missing a lot of features corporate engineers and developers heavily rely on for their workflow.
+> Antimatter is not meant for enterprise-grade workflow, it might be missing a lot of features corporate engineers and developers heavily rely on for their work.
 > 
-> You can still fully switch over now, but just don't expect perfection... yet!
+> You can still fully switch over now, but don't expect perfection... yet!

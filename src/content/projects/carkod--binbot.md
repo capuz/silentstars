@@ -9,16 +9,16 @@ languages: ["Python", "TypeScript"]
 languagePcts: [71, 26]
 stars: 5
 forks: 8
-openIssues: 15
-closedIssues: 310
+openIssues: 12
+closedIssues: 312
 watchers: 3
 contributors: 2
 recentReleases: 0
 createdAt: "2019-10-31T18:44:44Z"
-lastCommitAt: "2026-12-30T16:02:02Z"
+lastCommitAt: "2027-01-02T04:53:15Z"
 lastReleaseAt: "2025-02-07T00:01:32Z"
 status: "thriving"
-tags: ["solo_builder", "under_pressure", "fork_magnet"]
+tags: ["solo_builder", "legacy_hero", "under_pressure", "fork_magnet"]
 healthScore: 98
 undervaluedScore: 91
 maintainers: ["carkod", "dependabot[bot]"]

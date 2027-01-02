@@ -15,13 +15,13 @@ watchers: 0
 contributors: 16
 recentReleases: 10
 createdAt: "2026-07-13T11:55:02Z"
-lastCommitAt: "2026-12-31T16:14:42Z"
-lastReleaseAt: "2026-12-30T20:57:01Z"
+lastCommitAt: "2027-01-01T16:38:17Z"
+lastReleaseAt: "2027-01-01T16:06:56Z"
 status: "thriving"
 tags: ["hidden_gem", "release_machine", "fork_magnet"]
 healthScore: 93
 undervaluedScore: 67
-maintainers: ["sbp-bvanb-bot", "stefanwb", "dtump"]
+maintainers: ["sbp-bvanb-bot", "stefanwb", "sbp-bvanb"]
 openGraphImageUrl: "https://opengraph.githubassets.com/35e18a387f671e33355d165f3d7575cea55d794470783ed89ce03bcdbd4edff9/schubergphilis/claude-docker"
 postedAt: "2026-10-12T11:21:10.066Z"
 ---

@@ -19,7 +19,7 @@ lastCommitAt: "2026-12-27T17:56:58Z"
 lastReleaseAt: "2026-12-27T17:57:02Z"
 status: "thriving"
 tags: ["needs_contributors", "hidden_gem", "release_machine", "fork_magnet"]
-healthScore: 95
+healthScore: 94
 undervaluedScore: 77
 maintainers: ["semantic-release-bot", "adams813", "Dimank92"]
 openGraphImageUrl: "https://opengraph.githubassets.com/2cd5170266e260f48ce937f9b2ec0642413b4d8faef7b3990bf9d09e91c9c4e4/benelabs/crucible"

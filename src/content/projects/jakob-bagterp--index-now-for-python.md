@@ -17,11 +17,11 @@ watchers: 1
 contributors: 3
 recentReleases: 6
 createdAt: "2025-05-04T10:01:09Z"
-lastCommitAt: "2027-01-01T02:55:09Z"
+lastCommitAt: "2027-01-02T10:11:03Z"
 lastReleaseAt: "2026-12-13T18:13:26Z"
 status: "thriving"
-tags: ["hidden_gem", "funded", "release_machine"]
-healthScore: 97
+tags: ["solo_builder", "hidden_gem", "funded", "release_machine"]
+healthScore: 98
 undervaluedScore: 88
 maintainers: ["jakob-bagterp", "dependabot[bot]"]
 openGraphImageUrl: "https://opengraph.githubassets.com/c35cbb94b993dbf8f5b53ef6a70155b23ac28bc5c11c5afb8f42418f4cef0888/jakob-bagterp/index-now-for-python"

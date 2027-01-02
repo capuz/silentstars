@@ -10,18 +10,18 @@ languages: ["TypeScript"]
 languagePcts: [97]
 topics: ["neopets", "nextjs", "reactjs"]
 stars: 24
-forks: 6
+forks: 5
 openIssues: 0
 closedIssues: 12
 watchers: 1
 contributors: 6
 recentReleases: 0
 createdAt: "2023-02-27T23:11:14Z"
-lastCommitAt: "2026-12-31T20:21:17Z"
+lastCommitAt: "2027-01-01T23:34:00Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
 healthScore: 99
-undervaluedScore: 68
+undervaluedScore: 67
 maintainers: ["lucca180", "t-moedano"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/607410224/e73030f0-bca4-4e15-b4ba-2688fd0ceef9"
 postedAt: "2026-08-09T04:51:00.476Z"

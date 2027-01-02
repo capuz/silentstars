@@ -11,18 +11,18 @@ languagePcts: [93]
 topics: ["ai-agent", "personal-computing", "plan9", "rust", "terminal", "unix"]
 stars: 16
 forks: 0
-openIssues: 0
+openIssues: 22
 closedIssues: 130
 watchers: 0
 contributors: 3
 recentReleases: 10
 createdAt: "2025-10-23T11:28:28Z"
-lastCommitAt: "2027-01-01T08:50:31Z"
+lastCommitAt: "2027-01-02T10:07:11Z"
 lastReleaseAt: "2026-11-23T10:22:48Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem", "release_machine"]
-healthScore: 100
-undervaluedScore: 78
+healthScore: 97
+undervaluedScore: 76
 maintainers: ["realmorrisliu"]
 openGraphImageUrl: "https://opengraph.githubassets.com/366c3319cba3bc358e7e8d5e319cb48f3c85ec5cf33b87786adfbb3b0b21f8df/thinksmart-systems/alan"
 postedAt: "2026-12-23T10:57:23.847Z"

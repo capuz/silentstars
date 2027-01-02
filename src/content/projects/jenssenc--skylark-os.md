@@ -22,7 +22,7 @@ lastCommitAt: "2026-12-31T07:31:08Z"
 lastReleaseAt: "2026-11-27T16:22:22Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine"]
-healthScore: 75
+healthScore: 74
 undervaluedScore: 37
 maintainers: []
 openGraphImageUrl: "https://opengraph.githubassets.com/79f6429e19dd897330e7e8fd9973cc100fd513937fdec6a42a9f58f51b4c6cb1/jenssenc/skylark-os"

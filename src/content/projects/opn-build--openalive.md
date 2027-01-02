@@ -7,8 +7,8 @@ url: "https://github.com/opn-build/OpenAlive"
 homepage: "https://opn-build.github.io/"
 language: "C++"
 languages: ["C++"]
-languagePcts: [78]
-topics: ["anti-idle", "desktop-app", "golang", "keep-awake", "mouse-simulation", "system-tray", "windows", "keypress", "open-source"]
+languagePcts: [80]
+topics: ["anti-idle", "desktop-app", "keep-awake", "mouse-simulation", "system-tray", "windows", "keypress", "open-source", "cpp"]
 stars: 3
 forks: 0
 openIssues: 1
@@ -17,12 +17,12 @@ watchers: 0
 contributors: 2
 recentReleases: 2
 createdAt: "2026-05-30T02:07:49Z"
-lastCommitAt: "2026-12-31T00:03:12Z"
+lastCommitAt: "2027-01-01T22:57:08Z"
 lastReleaseAt: "2026-12-23T00:31:42Z"
 status: "thriving"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 47
-undervaluedScore: 43
+healthScore: 48
+undervaluedScore: 44
 maintainers: ["opn-build"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1253973587/b9b71b37-48f0-43f4-bc50-9e74c2723c86"
 postedAt: "2026-06-25T22:59:39.704Z"
@@ -31,6 +31,8 @@ postedAt: "2026-06-25T22:59:39.704Z"
 # OpenAlive
 
 > Keeps your PC active while you work.
+
+An opn.build project.
 
 **[Website](https://opn-build.github.io/) · [Download](https://github.com/opn-build/OpenAlive/releases) · [License](https://github.com/opn-build/OpenAlive/blob/HEAD/LICENSE)**
 

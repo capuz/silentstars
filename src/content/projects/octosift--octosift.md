@@ -23,7 +23,7 @@ tags: ["solo_builder"]
 healthScore: 61
 undervaluedScore: 22
 maintainers: ["lordexa"]
-openGraphImageUrl: "https://opengraph.githubassets.com/ecc6d993a705aaa0c72cbfee9c3e79749abdd437f902d33050f4764d40b220f1/Octosift/OctoSift"
+openGraphImageUrl: "https://opengraph.githubassets.com/9f135583f47427b439d971e59d776ef727635593f91de065ccd094c4b213b3e9/Octosift/OctoSift"
 promoted: true
 postedAt: "2026-12-20T15:06:48.413Z"
 ---

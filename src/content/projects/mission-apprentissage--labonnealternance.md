@@ -8,7 +8,7 @@ homepage: "https://labonnealternance.apprentissage.beta.gouv.fr/"
 language: "TypeScript"
 languages: ["TypeScript"]
 languagePcts: [85]
-stars: 11
+stars: 12
 forks: 6
 openIssues: 475
 closedIssues: 1951
@@ -19,11 +19,11 @@ createdAt: "2022-10-05T13:20:00Z"
 lastCommitAt: "2026-12-24T13:47:08Z"
 lastReleaseAt: "2026-12-24T13:51:35Z"
 status: "thriving"
-tags: ["hidden_gem", "release_machine", "fork_magnet"]
+tags: ["hidden_gem", "release_machine"]
 healthScore: 92
-undervaluedScore: 85
+undervaluedScore: 83
 maintainers: ["kevbarns", "alanlr", "0x68776e64"]
-openGraphImageUrl: "https://opengraph.githubassets.com/4b94b77cb77a58538d52bb60fa6d6f3ad22c3bad55dcb2324b9ccf578d592fe7/mission-apprentissage/labonnealternance"
+openGraphImageUrl: "https://opengraph.githubassets.com/a654b04d815b42aaad2e3b68e258912423ab1c043da7e9c1ac49e5f12b09c45d/mission-apprentissage/labonnealternance"
 postedAt: "2026-10-29T10:27:48.379Z"
 ---
 

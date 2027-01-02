@@ -11,7 +11,7 @@ languagePcts: [70, 21]
 topics: ["ai-assistant", "ai-companion", "chatbot", "coding-agent", "home-assistant", "llm", "local-llm", "mcp", "mcp-server", "nodejs"]
 stars: 9
 forks: 3
-openIssues: 5
+openIssues: 8
 closedIssues: 10
 watchers: 1
 contributors: 5
@@ -21,8 +21,8 @@ lastCommitAt: "2026-12-31T01:04:35Z"
 lastReleaseAt: "2026-12-31T01:06:15Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine"]
-healthScore: 93
-undervaluedScore: 61
+healthScore: 90
+undervaluedScore: 60
 maintainers: ["farena-ai", "Daronely"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1436546177/8a88876e-93f4-4e38-aca3-ae53988c402f"
 discussionCount: 2

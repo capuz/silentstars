@@ -8,22 +8,22 @@ homepage: "https://fluxer.gg/at8ZSuGC"
 language: "HLSL"
 languages: ["HLSL", "Rust"]
 languagePcts: [73, 25]
-stars: 19
+stars: 21
 forks: 1
 openIssues: 0
 closedIssues: 0
-watchers: 1
+watchers: 0
 contributors: 269
 recentReleases: 10
 createdAt: "2026-12-11T10:00:50Z"
-lastCommitAt: "2026-12-29T14:31:32Z"
-lastReleaseAt: "2026-12-28T19:02:12Z"
+lastCommitAt: "2027-01-02T06:12:02Z"
+lastReleaseAt: "2027-01-02T06:39:44Z"
 status: "newborn"
 tags: ["hidden_gem", "release_machine"]
-healthScore: 78
+healthScore: 79
 undervaluedScore: 48
 maintainers: ["cixxwastaken", "vanya890", "Yahiake"]
-openGraphImageUrl: "https://opengraph.githubassets.com/52b1b0eddca291c8be29d0cbb8b4453b99ff18d15b682ee59488869e14354e76/cixxwastaken/larp-rtx"
+openGraphImageUrl: "https://opengraph.githubassets.com/691f859b9574b831bfe1bfdad5742a947423c9818d2457426a31b0d8ac66457d/cixxwastaken/larp-rtx"
 discussionCount: 5
 promoted: true
 postedAt: "2026-12-16T01:15:25.487Z"

@@ -19,7 +19,7 @@ createdAt: "2026-12-18T06:54:43Z"
 lastCommitAt: "2026-12-29T18:06:04Z"
 status: "newborn"
 tags: ["solo_builder", "hidden_gem"]
-healthScore: 88
+healthScore: 87
 undervaluedScore: 35
 maintainers: ["lw-xiong", "codspeed[bot]", "ImgBotApp"]
 openGraphImageUrl: "https://repository-images.githubusercontent.com/1501665699/eb42da08-d29d-4162-ae4c-42fb050b145b"

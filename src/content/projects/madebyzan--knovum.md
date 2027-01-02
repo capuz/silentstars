@@ -9,7 +9,7 @@ language: "Rust"
 languages: ["Rust", "TypeScript"]
 languagePcts: [45, 34]
 topics: ["local-first", "tauri", "mcp", "knowledge-management", "knowledge-graph", "desktop-app", "agent-client-protocol", "json-canvas", "whisper", "ai-workspace"]
-stars: 274
+stars: 277
 forks: 20
 openIssues: 4
 closedIssues: 18
@@ -17,14 +17,14 @@ watchers: 2
 contributors: 3
 recentReleases: 10
 createdAt: "2026-09-09T08:37:54Z"
-lastCommitAt: "2027-01-01T11:36:56Z"
+lastCommitAt: "2027-01-02T10:39:11Z"
 lastReleaseAt: "2026-12-21T02:27:15Z"
 status: "thriving"
 tags: ["solo_builder", "release_machine"]
 healthScore: 95
 undervaluedScore: 32
 maintainers: ["madebyzan"]
-openGraphImageUrl: "https://opengraph.githubassets.com/c027eefcda03294f64a14395192b7e0baaf8eebe5c0fddd4fd6ab969b23a3c77/madebyzan/knovum"
+openGraphImageUrl: "https://opengraph.githubassets.com/b57ff8c63802818717deee9161cdd308050bd4a03befb4a28e5cc03d6f90a509/madebyzan/knovum"
 discussionCount: 0
 promoted: true
 postedAt: "2026-12-08T13:56:01.458Z"

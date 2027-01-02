@@ -6,18 +6,18 @@ readmeQualityOk: true
 url: "https://github.com/Aquaticats/Monochromatic"
 language: "Rust"
 languages: ["Rust", "TypeScript"]
-languagePcts: [53, 34]
+languagePcts: [53, 33]
 topics: ["ai-agents", "claude-code", "developer-tools", "linter", "mcp", "mise", "monorepo", "oxlint", "pnpm", "wayland"]
 stars: 8
 forks: 6
-openIssues: 669
-closedIssues: 6668
+openIssues: 671
+closedIssues: 6669
 watchers: 1
 contributors: 5
 recentReleases: 10
 createdAt: "2023-10-26T09:53:10Z"
-lastCommitAt: "2027-01-01T11:42:13Z"
-lastReleaseAt: "2026-12-31T21:30:46Z"
+lastCommitAt: "2027-01-02T10:37:16Z"
+lastReleaseAt: "2027-01-02T08:17:28Z"
 status: "thriving"
 tags: ["solo_builder", "needs_contributors", "hidden_gem", "release_machine", "fork_magnet"]
 healthScore: 98
