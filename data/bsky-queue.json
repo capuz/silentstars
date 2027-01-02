@@ -206,5 +206,12 @@
     "since": "2027-01-01",
     "ackCommentId": 8282391722,
     "issueClosed": true
+  },
+  {
+    "repo": "gowthamkudupudi/markdown-table-formulas",
+    "issue": 285,
+    "submitter": "GowthamKudupudi",
+    "since": "2027-01-02",
+    "ackCommentId": 8301916575
   }
 ]

@@ -374,5 +374,9 @@
   {
     "repo": "qbattersby/heritage",
     "until": "2027-01-31"
+  },
+  {
+    "repo": "gowthamkudupudi/markdown-table-formulas",
+    "until": "2027-02-01"
   }
 ]
