@@ -99,8 +99,10 @@ Accepted submissions go live on the site right away, but their Bluesky posts go 
 **queue** in `data/bsky-queue.json` (`scripts/bsky-queue.ts`): at most 3 community picks
 per UTC day, oldest first. On a quiet day the queue is empty and the post goes out a few
 minutes after the deploy. Past the cap, or when a deploy times out, the issue is labelled
-`bsky-queued` with its place in line, and `bsky-queue.yml` (3 times a day) posts it,
-edits the issue comment with the link, emails the submitter and closes the issue.
+`bsky-queued` with its place in line and closes as soon as the card is online. `bsky-queue.yml`
+(3 times a day) posts what is waiting, leaves the link in a new issue comment and emails the
+submitter. It also closes any issue still open whose card is online, except one that was closed
+before and someone reopened.
 
 ---
 
@@ -221,7 +223,7 @@ inclusion, not `status`).
 | `ci.yml` | Pull requests | `npm test` and `astro check`, read-only |
 | `process-submission.yml` | Issue opened | Validates a community submission, adds it to `data/promoted.json` and the Bluesky queue, publishes its card, notifies the submitter |
 | `post-manual.yml` | Manual (`workflow_dispatch`) | Re-post a specific project or the daily pick to Bluesky, with a dry-run option |
-| `bsky-queue.yml` | 3 times a day | Posts queued submissions up to the daily cap, closes their issue and emails the submitter |
+| `bsky-queue.yml` | 3 times a day | Posts queued submissions up to the daily cap, emails the submitter and closes issues whose card is online |
 | `retry-nightly.yml` | On completion of `collect.yml` or `process-submission.yml` | Reruns it if GitHub never assigned a hosted runner |
 | `post-weekly.yml` | Mondays 13:17 UTC | Posts the latest closed `/weekly/` edition to Bluesky as a thread |
 | `standby-recheck.yml` | Daily | Drops expired standby submissions and reprocesses those that gained outside signal |

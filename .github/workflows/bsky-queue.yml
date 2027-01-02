@@ -1,10 +1,11 @@
 name: Bluesky queue
 
 # Posts the accepted submissions waiting in data/bsky-queue.json, up to the
-# daily cap (scripts/bsky-queue.ts), then closes each one's issue with the post
-# link and emails the submitter. A quiet day leaves nothing here: submissions
-# post right after they deploy. This catches the rest — busy days, and posts
-# skipped because a deploy timed out.
+# daily cap (scripts/bsky-queue.ts), then leaves each post link in its issue and
+# emails the submitter. A quiet day leaves nothing here: submissions post right
+# after they deploy. This catches the rest — busy days, and posts skipped because
+# a deploy timed out. After posting, it closes the issues still open whose card
+# is online, even if their post has to wait.
 
 on:
   schedule:

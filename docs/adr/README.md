@@ -3,6 +3,27 @@
 The decisions behind SilentStars and why they were taken. This file is the source of truth:
 any copy in a code-indexing tool comes from here.
 
+## Submission issues close when the card is online (2027-01-01)
+
+**Context.** An issue closed only when its Bluesky post went out. Submissions grew from about
+1.8 to 4.5 accepted a day against 3 posts a day, so 29 issues sat open with their card already
+online and nothing left to do in them.
+
+**Decision.** The issue closes once the card answers on the site, and the post stays queued.
+- The notify job closes it, and so does the queue drain after posting, for any queued entry
+  whose issue is still open. The drain looks issues up by number, not by label, so it also
+  covers the ones left in `needs-review`.
+- `issueClosed` in the queue entry records it, so an issue someone reopens is not closed again.
+  `state_reason: reopened` can't tell: the bot itself reopens standby issues.
+- On a closed issue the post link goes in a new comment, because an edit notifies nobody.
+- An issue whose comment could not be written stays open and is retried.
+
+**Rejected.** Closing at validation: two minutes faster, but a card that fails to build would be
+left in a closed issue.
+
+**Accepted.** The notify job can't write the mark (read-only on contents). If it is the one that
+closed the issue and someone reopens it before the next drain, the drain closes it once more.
+
 ## Modular pipeline (2026-12-30)
 
 **Context.** Every accepted submission ran the whole nightly pipeline: 32 of the 40 full
@@ -21,7 +42,8 @@ in a row cancelled each other.
 - The `pages` and `bsky-post` concurrency groups use `queue: max`, so waiting runs line up
   instead of being cancelled. Every job has a time limit, since a hung one holds the line.
 - One announcer per message (`scripts/submission-notices.ts`): the queue drain sends the final
-  comment, closes the issue and sends the only email. The notify job only writes "queued".
+  comment and sends the only email. The notify job only writes "queued". Who closes the issue
+  changed on 2027-01-01, see below.
 
 **Rejected.** `if:` flags on each step (a new mode means touching every step) and one workflow
 per trigger (more repeated YAML).

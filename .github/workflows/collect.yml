@@ -213,7 +213,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     environment: BSKY_IDENTIFIER
-    # issues: the queue drain closes the issues of submissions it posts.
+    # issues: the queue drain comments on and closes submission issues.
     permissions:
       contents: write
       issues: write

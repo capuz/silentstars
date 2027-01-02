@@ -4,7 +4,7 @@ import { mkdtempSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import {
-  enqueue, dequeue, position, communityPostsToday, takeDue, queuedComment, postedComment,
+  enqueue, dequeue, position, communityPostsToday, takeDue, queuedComment, postedComment, postOutComment,
   readQueue, writeQueue, DAILY_COMMUNITY_CAP, type QueueEntry, postedElsewhere } from './bsky-queue.ts';
 import type { PostedEntry } from './post-shared.ts';
 
@@ -73,26 +73,47 @@ test('takeDue skips a repo that already has a Bluesky post', () => {
   assert.deepEqual(takeDue(q, [posted('A/1', '2026-11-01T00:00:00Z')], NOW).map(e => e.repo), ['a/2']);
 });
 
-test('queuedComment explains the queue, with the count ahead and no manual promise', () => {
-  const body = queuedComment({ author: 'alice', name: 'Proj', cardUrl: 'https://silentstars.dev/projects/a--b/', ahead: 2 });
-  assert.match(body, /@alice/);
-  assert.match(body, /\*\*Proj\*\* has been accepted/);
-  assert.match(body, /\[View your card\]\(https:\/\/silentstars\.dev\/projects\/a--b\/\)/);
-  assert.match(body, /queued/);
-  assert.match(body, /there are \*\*2\*\* ahead of it/);
-  assert.match(body, /up to 3 community picks go out per day/);
-  assert.doesNotMatch(body, /manually/i);
-  assert.match(queuedComment({ author: 'a', name: 'P', cardUrl: 'u', ahead: 1 }), /there is \*\*1\*\* ahead of it/);
-  assert.match(queuedComment({ author: 'a', name: 'P', cardUrl: 'u', ahead: 0 }), /it's next in line/);
+const AHEAD: Array<[number, string]> = [
+  [0, 'and yours is next'],
+  [1, "and there's **1** ahead of yours"],
+  [2, 'and there are **2** ahead of yours'],
+];
+
+test('queuedComment with the card online says the issue closes now', () => {
+  for (const [ahead, line] of AHEAD) {
+    assert.equal(queuedComment({ author: 'alice', name: 'Proj', cardUrl: 'https://c/', ahead, live: true }), `Hey @alice, **Proj** is in! 🎉
+
+Your card is already up: [take a look](https://c/)
+
+Next up is your Bluesky post. We only share a few projects a day so each one gets some attention, ${line}. I'll drop the link here when it's out.
+
+I'm closing this issue since there's nothing left for you to do. Thanks for sharing what you're building ⭐`);
+  }
 });
 
-test('queuedComment only claims the card is live when it is', () => {
-  const parts = { author: 'a', name: 'P', cardUrl: 'u', ahead: 0 };
-  assert.match(queuedComment({ ...parts, live: true }), /your card is now live/);
-  const pending = queuedComment({ ...parts, live: false });
-  assert.doesNotMatch(pending, /now live/);
-  assert.match(pending, /goes live with the next site update/);
-  assert.match(pending, /queued/);
+test('queuedComment without the card online promises to close the issue later', () => {
+  for (const [ahead, line] of AHEAD) {
+    assert.equal(queuedComment({ author: 'alice', name: 'Proj', cardUrl: 'https://c/', ahead, live: false }), `Hey @alice, **Proj** is in! 🎉
+
+Your card goes up with the next site update, and it'll be [right here](https://c/). I'll close this issue once it's live.
+
+After that comes your Bluesky post. We only share a few projects a day so each one gets some attention, ${line}. I'll drop the link here when it's out.
+
+Nothing left for you to do. Thanks for sharing what you're building ⭐`);
+  }
+});
+
+test('postOutComment is the new comment with the link', () => {
+  assert.equal(postOutComment({ author: 'alice', name: 'Proj', bskyUrl: 'https://b/' }), `Hey @alice, your post is out! 🦋
+
+[See it on Bluesky](https://b/). If you're on there, a reply or repost helps more people find **Proj**.
+
+Good luck with it ⭐`);
+});
+
+test('enqueue drops the issueClosed mark: a resubmission has its own issue to close', () => {
+  const q: QueueEntry[] = [{ ...entry('a/one', 1), issueClosed: true }];
+  assert.equal(enqueue(q, 'a/one', 9, 'alice', NOW)[0]!.issueClosed, undefined);
 });
 
 test('postedComment links the card and the Bluesky post', () => {

@@ -3,11 +3,14 @@
  *
  * Takes the oldest entries that fit under today's cap (bsky-queue.ts), posts
  * each one as a 🙌 Community pick, records it in posted.json and drops it from
- * the queue. Then it closes the loop on the submission issue: the bot's comment
- * gets the post link, `bsky-queued` becomes `accepted`, the issue closes and
- * the submitter gets the acceptance email. An entry whose project isn't in
- * latest.json yet, whose card page wasn't built, or whose card isn't deployed,
- * stays queued for the next run.
+ * the queue. Then it tells the submitter (announcePosted): the link in the issue,
+ * `bsky-queued` becomes `accepted`, and the acceptance email. An entry whose
+ * project isn't in latest.json yet, whose card page wasn't built, or whose card
+ * isn't deployed, stays queued for the next run.
+ *
+ * After posting, it closes the issues of the entries still waiting whose card is
+ * online (announceQueued), looked up by number, whatever their labels. issueClosed in
+ * the entry records it, so an issue someone reopens stays open.
  *
  * Runs from bsky-queue.yml (a few times a day) and from collect.yml right after
  * a submission is deployed. It is the only one that says a post is out
@@ -23,101 +26,189 @@
 
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import {
-  type LatestData, loadPosted, savePosted, recordPost, slugify, resolveGithubPublicEmail,
+  type LatestData, type PostedEntry, type Project,
+  loadPosted, savePosted, recordPost, slugify, resolveGithubPublicEmail,
 } from './post-shared.ts';
 import { publishProject } from './post-publish.ts';
-import { readQueue, writeQueue, dequeue, takeDue, postedElsewhere, type QueueEntry } from './bsky-queue.ts';
-import { announcePosted, githubIssueApi } from './submission-notices.ts';
+import { readQueue, writeQueue, dequeue, position, takeDue, postedElsewhere, type QueueEntry } from './bsky-queue.ts';
+import { announcePosted, announceQueued, githubIssueApi, isCardLive, type IssueApi } from './submission-notices.ts';
 import { parseIssueBody } from './issue-body.ts';
 import { acceptedHtml } from './email/templates.ts';
 import { sendEmail } from './email/sender.ts';
 
-const DRY_RUN  = process.argv.includes('--dry-run') || process.env.DRY_RUN === 'true';
-const BASE_URL = (process.env.BASE_URL ?? 'https://silentstars.dev').replace(/\/$/, '');
-const TOKEN    = process.env.GITHUB_TOKEN ?? '';
 const same = (a: string, b: string) => a.toLowerCase() === b.toLowerCase();
 
-const api = githubIssueApi(process.env.REPO_OWNER ?? '', process.env.REPO_NAME ?? '', TOKEN);
-
-// The email isn't kept in the public queue file: it comes from the issue, as in
-// process-submission.ts (template field first, then the public GitHub email).
-async function sendAcceptanceEmail(entry: QueueEntry, name: string, bskyUrl: string) {
-  const apiKey = process.env.RESEND_API_KEY;
-  const from   = process.env.NOTIFY_FROM_EMAIL;
-  if (!apiKey || !from) return;
-  const issue = await api('GET', `/issues/${entry.issue}`).catch(err => {
-    console.warn(`  ⚠ #${entry.issue}: ${(err as Error).message}, trying the public GitHub email`);
-    return {};
-  }) as { body?: string | null };
-  const templateEmail = parseIssueBody(issue.body ?? '').email;
-  const to = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(templateEmail)
-    ? templateEmail
-    : await resolveGithubPublicEmail(entry.submitter, TOKEN);
-  if (!to) return;
-  await sendEmail({
-    apiKey, from, to,
-    subject: `${name} is now on SilentStars ⭐`,
-    html: acceptedHtml({ projectName: name, projectSlug: slugify(entry.repo), baseUrl: BASE_URL, bskyPostUrl: bskyUrl }),
-  });
-  console.log(`  ✉ acceptance email sent for #${entry.issue}`);
+export interface DrainDeps {
+  projects: Project[];
+  queue: QueueEntry[];
+  posted: PostedEntry[];
+  baseUrl: string;
+  dryRun: boolean;
+  hasPage: (repo: string) => boolean;
+  cardLive: (repo: string) => Promise<boolean>;
+  /** Resolves to the post URL, or null in a dry run. */
+  publish: (project: Project, entry: QueueEntry) => Promise<string | null>;
+  email: (entry: QueueEntry, name: string, bskyUrl: string) => Promise<unknown>;
+  api: IssueApi;
+  saveQueue: (queue: QueueEntry[]) => void;
+  savePosted: (posted: PostedEntry[]) => void;
+  sleep: (ms: number) => Promise<unknown>;
+  now: () => number;
 }
 
-/** Final comment, labels, close and email. A failed step is reported, not retried. */
-async function followUp(entry: QueueEntry, name: string, bskyUrl: string) {
-  const failed = await announcePosted({
-    entry, name, baseUrl: BASE_URL, bskyUrl, api, email: () => sendAcceptanceEmail(entry, name, bskyUrl),
-  });
-  if (failed.length) console.log(`::warning::#${entry.issue} (${entry.repo}) is posted, but its follow-up needs a hand: ${failed.join(', ')}`);
+/** GitHub asks for at least a second between writes: the first run has 29 issues to close. */
+const WRITE_PAUSE_MS = 1_000;
+/** The workflow step gets 10 minutes: stop starting issues before that, the rest wait for the next run. */
+const CLEANUP_DEADLINE_MS = 7 * 60_000;
+
+function pausedWrites(api: IssueApi, sleep: DrainDeps['sleep']): IssueApi {
+  let wrote = false;
+  return async (method, path, body) => {
+    if (method !== 'GET') {
+      if (wrote) await sleep(WRITE_PAUSE_MS);
+      wrote = true;
+    }
+    return api(method, path, body);
+  };
 }
 
-async function main() {
-  const data: LatestData = JSON.parse(readFileSync(join(process.cwd(), 'data', 'latest.json'), 'utf8'));
-  let queue  = readQueue();
-  let posted = loadPosted();
+/** Posts what is due, then closes the issues of whatever is still waiting with its card online. */
+export async function drainQueue(d: DrainDeps): Promise<void> {
+  const deadline = d.now() + CLEANUP_DEADLINE_MS;
+  let { queue, posted } = d;
+  const project = (repo: string) => d.projects.find(p => same(p.repo, repo));
+  const nameOf = (repo: string) => project(repo)?.name ?? repo.split('/')[1]!;
+  const saveQueue = (next: QueueEntry[]) => { queue = next; d.saveQueue(queue); };
+
+  /** A failed step is reported, not retried. */
+  const followUp = async (entry: QueueEntry, bskyUrl: string) => {
+    const name = nameOf(entry.repo);
+    const failed = await announcePosted({
+      entry, name, baseUrl: d.baseUrl, bskyUrl, api: d.api, email: () => d.email(entry, name, bskyUrl),
+    });
+    if (failed.length) console.log(`::warning::#${entry.issue} (${entry.repo}) is posted, but its follow-up needs a hand: ${failed.join(', ')}`);
+  };
+
+  // Only a dry run leaves these in the queue: a real one would have finished with them.
+  const handled = new Set<QueueEntry>();
 
   for (const { entry, bskyUrl } of postedElsewhere(queue, posted)) {
-    console.log(`✓ ${entry.repo} was already posted: closing issue #${entry.issue}`);
-    if (DRY_RUN) continue;
-    queue = dequeue(queue, entry.repo);
-    writeQueue(queue);
-    const name = data.projects.find(p => same(p.repo, entry.repo))?.name ?? entry.repo.split('/')[1]!;
-    await followUp(entry, name, bskyUrl);
+    console.log(`✓ ${entry.repo} was already posted: finishing issue #${entry.issue}`);
+    handled.add(entry);
+    if (d.dryRun) continue;
+    saveQueue(dequeue(queue, entry.repo));
+    await followUp(entry, bskyUrl);
   }
 
-  const due  = takeDue(queue, posted, new Date());
-  console.log(`📬 ${queue.length} queued · ${due.length} due today${DRY_RUN ? ' (dry run)' : ''}`);
+  const due = takeDue(queue, posted, new Date(d.now()));
+  console.log(`📬 ${queue.length} queued · ${due.length} due today${d.dryRun ? ' (dry run)' : ''}`);
 
   for (const entry of due) {
-    const project = data.projects.find(p => same(p.repo, entry.repo));
-    if (!project) { console.log(`  … ${entry.repo}: not in latest.json yet, stays queued`); continue; }
+    const p = project(entry.repo);
+    if (!p) { console.log(`  … ${entry.repo}: not in latest.json yet, stays queued`); continue; }
     // latest.json lists every collected repo, card or not: without the page the pitch
     // has no README to work from and the OG image doesn't exist (issue #132).
-    if (!existsSync(join(process.cwd(), 'src', 'content', 'projects', `${slugify(entry.repo)}.md`))) {
+    if (!d.hasPage(entry.repo)) {
       console.log(`  … ${entry.repo}: card page not built yet, stays queued`);
       continue;
     }
     console.log(`\n▶ ${entry.repo} (issue #${entry.issue}, queued since ${entry.since})`);
     let bskyUrl: string | null;
     try {
-      bskyUrl = await publishProject(project, {
-        baseUrl: BASE_URL, dryRun: DRY_RUN, submitterLogin: entry.submitter, githubToken: TOKEN || undefined,
-      });
+      bskyUrl = await d.publish(p, entry);
     } catch (err) {
       console.warn(`  ⚠ ${entry.repo}: not posted, stays queued — ${(err as Error).message}`);
       continue;
     }
+    handled.add(entry);
     if (!bskyUrl) continue; // dry run
 
     // Saved after every post: a failure further down must not lose it or repost it.
-    posted = recordPost(project.repo, 'bsky', bskyUrl, posted, { communityPick: true });
-    queue  = dequeue(queue, entry.repo);
-    savePosted(posted);
-    writeQueue(queue);
+    posted = recordPost(p.repo, 'bsky', bskyUrl, posted, { communityPick: true });
+    d.savePosted(posted);
+    saveQueue(dequeue(queue, entry.repo));
     console.log(`BSKY_POST_URL=${bskyUrl}`);
 
-    await followUp(entry, project.name, bskyUrl);
+    await followUp(entry, bskyUrl);
+  }
+
+  const api = pausedWrites(d.api, d.sleep);
+  const waiting = queue.filter(e => !e.issueClosed && !handled.has(e));
+  for (const [i, entry] of waiting.entries()) {
+    if (d.now() >= deadline) {
+      console.log(`::warning::out of time, ${waiting.length - i} issues left for the next run`);
+      break;
+    }
+    const mark = () => saveQueue(queue.map(e => e === entry ? { ...e, issueClosed: true as const } : e));
+    try {
+      const { state } = await api('GET', `/issues/${entry.issue}`) as { state: string };
+      if (state === 'closed') {
+        if (!d.dryRun) mark();
+        continue;
+      }
+      if (!await d.cardLive(entry.repo)) { console.log(`  … #${entry.issue} ${entry.repo}: card not online, stays open`); continue; }
+      if (d.dryRun) { console.log(`[DRY RUN] would close #${entry.issue} (${entry.repo})`); continue; }
+      const { closed, failed } = await announceQueued({
+        entry, name: nameOf(entry.repo), baseUrl: d.baseUrl, posted, ahead: position(queue, entry.repo),
+        cardBuilt: true, cardLive: true, api,
+      });
+      if (closed) {
+        mark();
+        console.log(`✓ closed #${entry.issue} (${entry.repo}), its post stays queued`);
+      }
+      if (failed.length) console.log(`::warning::#${entry.issue} (${entry.repo}): ${failed.join(', ')}`);
+    } catch (err) {
+      console.log(`::warning::#${entry.issue} (${entry.repo}) skipped: ${(err as Error).message}`);
+    }
   }
 }
 
-main().catch(err => { console.error(err); process.exit(1); });
+async function main() {
+  const dryRun  = process.argv.includes('--dry-run') || process.env.DRY_RUN === 'true';
+  const baseUrl = (process.env.BASE_URL ?? 'https://silentstars.dev').replace(/\/$/, '');
+  const token   = process.env.GITHUB_TOKEN ?? '';
+  const api     = githubIssueApi(process.env.REPO_OWNER ?? '', process.env.REPO_NAME ?? '', token);
+
+  // The email isn't kept in the public queue file: it comes from the issue, as in
+  // process-submission.ts (template field first, then the public GitHub email).
+  const email = async (entry: QueueEntry, name: string, bskyUrl: string) => {
+    const apiKey = process.env.RESEND_API_KEY;
+    const from   = process.env.NOTIFY_FROM_EMAIL;
+    if (!apiKey || !from) return;
+    const issue = await api('GET', `/issues/${entry.issue}`).catch(err => {
+      console.warn(`  ⚠ #${entry.issue}: ${(err as Error).message}, trying the public GitHub email`);
+      return {};
+    }) as { body?: string | null };
+    const templateEmail = parseIssueBody(issue.body ?? '').email;
+    const to = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(templateEmail)
+      ? templateEmail
+      : await resolveGithubPublicEmail(entry.submitter, token);
+    if (!to) return;
+    await sendEmail({
+      apiKey, from, to,
+      subject: `${name} is now on SilentStars ⭐`,
+      html: acceptedHtml({ projectName: name, projectSlug: slugify(entry.repo), baseUrl, bskyPostUrl: bskyUrl }),
+    });
+    console.log(`  ✉ acceptance email sent for #${entry.issue}`);
+  };
+
+  const data: LatestData = JSON.parse(readFileSync(join(process.cwd(), 'data', 'latest.json'), 'utf8'));
+  await drainQueue({
+    projects: data.projects, queue: readQueue(), posted: loadPosted(), baseUrl, dryRun, api, email,
+    hasPage: repo => existsSync(join(process.cwd(), 'src', 'content', 'projects', `${slugify(repo)}.md`)),
+    cardLive: repo => isCardLive(baseUrl, repo),
+    publish: (project, entry) => publishProject(project, {
+      baseUrl, dryRun, submitterLogin: entry.submitter, githubToken: token || undefined,
+    }),
+    saveQueue: q => writeQueue(q),
+    savePosted: p => savePosted(p),
+    sleep: ms => new Promise(r => setTimeout(r, ms)),
+    now: Date.now,
+  });
+}
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  main().catch(err => { console.error(err); process.exit(1); });
+}
