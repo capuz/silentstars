@@ -4340,5 +4340,16 @@
       }
     },
     "communityPick": true
+  },
+  {
+    "repo": "bitflight-devops/mcp-json-yaml-toml",
+    "slug": "bitflight-devops--mcp-json-yaml-toml",
+    "postedAt": "2027-01-02T10:51:00.273Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n64k64w6nu26",
+        "postedAt": "2027-01-02T10:51:00.273Z"
+      }
+    }
   }
 ]
