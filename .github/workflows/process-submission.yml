@@ -121,8 +121,9 @@ jobs:
     secrets: inherit
 
   # ─────────────────────────────────────────────────────────────
-  # Job 3: Tell the submitter their post is queued. Once it's out, the queue
-  # drain has already updated the comment, closed the issue and sent the email.
+  # Job 3: Tell the submitter their post is queued, and close the issue if the
+  # card is online. Once the post is out, the queue drain has already updated
+  # the comment, closed the issue and sent the email.
   # ─────────────────────────────────────────────────────────────
   notify:
     name: Notify submitter
