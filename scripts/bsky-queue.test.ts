@@ -5,7 +5,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import {
   enqueue, dequeue, position, communityPostsToday, takeDue, queuedComment, postedComment, postOutComment,
-  readQueue, writeQueue, DAILY_COMMUNITY_CAP, type QueueEntry, postedElsewhere } from './bsky-queue.ts';
+  readQueue, writeQueue, COMMUNITY_SLOTS_UTC, DAILY_COMMUNITY_CAP, type QueueEntry, postedElsewhere } from './bsky-queue.ts';
 import type { PostedEntry } from './post-shared.ts';
 
 const NOW = new Date('2026-11-12T15:00:00Z');
@@ -52,25 +52,89 @@ test('communityPostsToday counts only community picks posted on the current UTC 
   assert.equal(communityPostsToday(list, NOW), 2);
 });
 
-test('takeDue returns the oldest entries that fit under the daily cap', () => {
-  assert.equal(DAILY_COMMUNITY_CAP, 3);
-  const q = [entry('a/1', 1), entry('b/2', 2), entry('c/3', 3), entry('d/4', 4), entry('e/5', 5)];
-  assert.deepEqual(takeDue(q, [], NOW).map(e => e.repo), ['a/1', 'b/2', 'c/3']);
-  const twoToday = [posted('x/1', '2026-11-12T01:00:00Z', true), posted('x/2', '2026-11-12T02:00:00Z', true)];
-  assert.deepEqual(takeDue(q, twoToday, NOW).map(e => e.repo), ['a/1']);
-  const full = [...twoToday, posted('x/3', '2026-11-12T03:00:00Z', true)];
-  assert.deepEqual(takeDue(q, full, NOW), []);
+const at = (time: string) => new Date(`2026-11-12T${time}Z`);
+/** n queued entries, each from a different author. */
+const line = (n: number) => Array.from({ length: n }, (_, i) => entry(`q${i}/r`, i + 1));
+/** Community picks posted today at these times, each from a different author. */
+const picks = (...times: string[]) => times.map((time, i) => posted(`p${i}/r`, `2026-11-12T${time}Z`, true));
+const due = (q: QueueEntry[], list: PostedEntry[], now: Date, opts?: Parameters<typeof takeDue>[3]) =>
+  takeDue(q, list, now, opts)?.repo;
+
+test('five community slots a day, so six posts with the daily pick', () => {
+  assert.deepEqual(COMMUNITY_SLOTS_UTC, [0, 3, 6, 9, 21]);
+  assert.equal(DAILY_COMMUNITY_CAP, 5);
 });
 
-test('takeDue: a new UTC day resets the count', () => {
-  const q = [entry('a/1', 1)];
-  const yesterday = [1, 2, 3].map(i => posted(`x/${i}`, `2026-11-11T2${i}:00:00Z`, true));
-  assert.deepEqual(takeDue(q, yesterday, NOW).map(e => e.repo), ['a/1']);
+test('takeDue waits an hour after the last post of any kind', () => {
+  const community = picks('11:00:00');
+  assert.equal(due(line(1), community, at('11:59:59')), undefined);
+  assert.equal(due(line(1), community, at('12:00:00')), 'q0/r');
+  const dailyPick = [posted('d/r', '2026-11-12T11:00:00Z')];
+  assert.equal(due(line(1), dailyPick, at('11:59:00')), undefined);
+  assert.equal(due(line(1), dailyPick, at('12:00:00')), 'q0/r');
+  const weekly = { otherPosts: ['2026-11-12T11:00:00Z'] };
+  assert.equal(due(line(1), [], at('11:59:00'), weekly), undefined);
+  assert.equal(due(line(1), [], at('12:00:00'), weekly), 'q0/r');
+});
+
+test('takeDue: a line that fits in what is left of the day posts right away, whatever the hour', () => {
+  assert.equal(due(line(5), [], at('00:10:00')), 'q0/r');
+  // Two posted, three places left: three authors fit, four don't.
+  assert.equal(due(line(3), picks('00:05:00', '01:10:00'), at('02:30:00')), 'q0/r');
+  assert.equal(due(line(4), picks('00:05:00', '01:10:00'), at('02:30:00')), undefined);
+});
+
+test('takeDue: what fits is counted in authors, not entries', () => {
+  const sameAuthor = Array.from({ length: 9 }, (_, i) => entry(`a/${i}`, i + 1));
+  assert.equal(due(sameAuthor, [], at('15:00:00')), 'a/0');
+  assert.equal(due(sameAuthor, picks('00:05:00', '01:10:00'), at('02:30:00')), 'a/0');
+});
+
+test('takeDue: a long line goes out one per slot', () => {
+  const q = line(20);
+  assert.equal(due(q, [], at('00:00:00')), 'q0/r');
+  assert.equal(due(q, picks('00:10:00'), at('02:59:00')), undefined);
+  assert.equal(due(q, picks('00:10:00'), at('03:00:00')), 'q0/r');
+  const four = picks('00:10:00', '03:10:00', '06:10:00', '09:10:00');
+  assert.equal(due(q, four, at('20:59:00')), undefined);
+  assert.equal(due(q, four, at('21:00:00')), 'q0/r');
+});
+
+test('takeDue: a late run catches up on missed slots, one at a time and an hour apart', () => {
+  const q = line(20);
+  assert.equal(due(q, picks('00:10:00'), at('10:00:00')), 'q0/r');
+  assert.equal(due(q, picks('00:10:00', '10:00:00'), at('10:30:00')), undefined);
+  assert.equal(due(q, picks('00:10:00', '10:00:00'), at('11:00:00')), 'q0/r');
+  assert.equal(due(q, picks('00:10:00', '10:00:00', '11:00:00', '12:00:00'), at('13:00:00')), undefined);
+});
+
+test('takeDue: nothing more once the five places are used', () => {
+  const five = picks('00:10:00', '03:10:00', '06:10:00', '09:10:00', '21:10:00');
+  assert.equal(due(line(1), five, at('23:30:00')), undefined);
+});
+
+test('takeDue: the daily pick uses no place', () => {
+  const list = [...picks('00:10:00', '03:10:00', '06:10:00', '09:10:00'), posted('d/r', '2026-11-12T11:40:00Z')];
+  assert.equal(due(line(1), list, at('12:40:00')), 'q0/r');
+  assert.equal(due(line(20), list, at('21:00:00')), 'q0/r');
+});
+
+test('takeDue: a new UTC day starts from zero, but still an hour after the last post', () => {
+  const yesterday = [0, 3, 6, 9].map(h => posted(`y${h}/r`, `2026-11-11T0${h}:10:00Z`, true));
+  yesterday.push(posted('q0/other', '2026-11-11T23:30:00Z', true));
+  assert.equal(due(line(20), yesterday, at('00:29:00')), undefined);
+  assert.equal(due(line(20), yesterday, at('00:30:00')), 'q0/r');
 });
 
 test('takeDue skips a repo that already has a Bluesky post', () => {
   const q = [entry('a/1', 1), entry('a/2', 2)];
-  assert.deepEqual(takeDue(q, [posted('A/1', '2026-11-01T00:00:00Z')], NOW).map(e => e.repo), ['a/2']);
+  assert.equal(due(q, [posted('A/1', '2026-11-01T00:00:00Z')], NOW), 'a/2');
+});
+
+test('takeDue passes over the entries this run could not post', () => {
+  const q = line(3);
+  assert.equal(due(q, [], NOW, { skip: new Set([q[0]!, q[1]!]) }), 'q2/r');
+  assert.equal(due(q, [], NOW, { skip: new Set(q) }), undefined);
 });
 
 const AHEAD: Array<[number, string]> = [
@@ -142,22 +206,25 @@ test('recordPost marks community picks so the daily cap can count them', async (
 });
 
 test('takeDue: one post per owner a day, the rest keep their place for later days', () => {
-  const q = [entry('a/1', 1), entry('A/2', 2), entry('a/3', 3), entry('b/4', 4)];
-  assert.deepEqual(takeDue(q, [], NOW).map(e => e.repo), ['a/1', 'b/4']);
-  const aPostedToday = [posted('a/1', '2026-11-12T01:00:00Z', true)];
-  assert.deepEqual(takeDue(q.slice(1), aPostedToday, NOW).map(e => e.repo), ['b/4']);
-  const aPostedYesterday = [posted('a/1', '2026-11-11T23:00:00Z', true)];
-  assert.deepEqual(takeDue(q.slice(1), aPostedYesterday, NOW).map(e => e.repo), ['A/2', 'b/4']);
+  const q = [entry('A/2', 2), entry('a/3', 3), entry('b/4', 4)];
+  assert.equal(due(q, [posted('a/1', '2026-11-12T01:00:00Z', true)], NOW), 'b/4');
+  assert.equal(due(q, [posted('a/1', '2026-11-12T01:00:00Z')], NOW), 'b/4'); // as the daily pick
+  assert.equal(due(q, [posted('a/1', '2026-11-11T13:00:00Z', true)], NOW), 'A/2');
 });
 
 test('takeDue: one post per submitter a day, even across different owners', () => {
-  const q = [entry('a/1', 1, '2026-11-12', 'fan'), entry('b/2', 2, '2026-11-12', 'FAN'), entry('c/3', 3)];
-  assert.deepEqual(takeDue(q, [], NOW).map(e => e.repo), ['a/1', 'c/3']);
+  const q = [entry('b/2', 2, '2026-11-12', 'FAN'), entry('c/3', 3)];
+  const today = { ...posted('a/1', '2026-11-12T01:00:00Z', true), submitter: 'fan' };
+  assert.equal(due(q, [today], NOW), 'c/3');
+  assert.equal(due([entry('fan/own', 5, '2026-11-12', 'fan')], [today], NOW), undefined);
 });
 
-test("takeDue: an owner whose project got today's daily pick waits until tomorrow", () => {
-  const q = [entry('a/9', 1), entry('b/2', 2)];
-  assert.deepEqual(takeDue(q, [posted('a/1', '2026-11-12T10:00:00Z')], NOW).map(e => e.repo), ['b/2']);
+test('recordPost keeps who submitted it', async () => {
+  const { recordPost } = await import('./post-shared.ts');
+  const out = recordPost('a/one', 'bsky', 'https://b/1', [], { communityPick: true, submitter: 'fan' });
+  assert.equal(out[0]!.submitter, 'fan');
+  assert.equal(recordPost('a/one', 'bsky', 'https://b/2', out, { submitter: 'other' })[0]!.submitter, 'other');
+  assert.ok(!('submitter' in recordPost('a/two', 'bsky', 'https://b/3', [])[0]!));
 });
 
 test('postedElsewhere finds queued entries whose post went out some other way', () => {

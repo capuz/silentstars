@@ -3,11 +3,12 @@
  *
  * An accepted submission goes live on the site right away and its issue closes
  * then, but its Bluesky post goes through data/bsky-queue.json: at most
- * DAILY_COMMUNITY_CAP community picks go out per UTC day, oldest first. On a
- * quiet day the queue is empty and the post goes out within minutes. On a busy
- * day (or when a deploy times out) the rest wait, and bsky-queue.yml drains the
- * queue a few times a day: it posts, leaves the link in the issue, emails the
- * submitter and closes any issue left open with its card online. Same idea as
+ * DAILY_COMMUNITY_CAP community picks go out per UTC day, oldest first, one per
+ * run and at least an hour apart. On a quiet day the post goes out within minutes
+ * (or once that hour is over). On a busy day the rest wait for their slots, and
+ * bsky-queue.yml drains the queue every half hour: it posts, leaves the link in
+ * the issue, emails the submitter and closes any issue left open with its card
+ * online. Same idea as
  * standby.ts: a queue in the repo, drained by a scheduled workflow, with
  * nothing left for a human to do.
  */
@@ -19,7 +20,13 @@ import type { PostedEntry } from './post-shared.ts';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 export const QUEUE_PATH = resolve(ROOT, 'data', 'bsky-queue.json');
-export const DAILY_COMMUNITY_CAP = 3;
+/**
+ * Hours (UTC) from which each community post of the day may go out when the line is
+ * long. They stay out of 12-21 UTC, where our posts got less interaction (docs/adr).
+ */
+export const COMMUNITY_SLOTS_UTC = [0, 3, 6, 9, 21];
+export const DAILY_COMMUNITY_CAP = COMMUNITY_SLOTS_UTC.length;
+const MIN_GAP_MS = 60 * 60_000;
 
 export interface QueueEntry {
   repo: string;
@@ -70,33 +77,46 @@ export function communityPostsToday(posted: PostedEntry[], now: Date): number {
 }
 
 const owner = (repo: string) => repo.split('/')[0]!.toLowerCase();
+/** Everyone a project counts as: its repo owner and whoever submitted it. */
+const authors = (e: { repo: string; submitter?: string }) =>
+  e.submitter ? [owner(e.repo), e.submitter.toLowerCase()] : [owner(e.repo)];
 
 /**
- * Oldest entries that still fit under today's cap, skipping repos already posted
- * and taking at most one per author a day: an owner or submitter who already got
- * a Bluesky post today (community or daily pick) waits until tomorrow, keeping
- * their place in line. Seven issues from one person in a day once took five of
- * six community slots across two days, three of them in the same minute.
+ * The entry to post now, if any: the oldest one whose author has no post today
+ * (community or daily pick). The others keep their place in line.
+ *
+ * Never within MIN_GAP_MS of the last post of any kind. If everyone who can post
+ * today fits in what is left of the cap, it goes out now. Otherwise posts wait for
+ * their slots: one goes out only while today has fewer community posts than slots
+ * already started, so a late run catches up by itself, one post at a time.
  */
 export function takeDue(
-  entries: QueueEntry[], posted: PostedEntry[], now: Date, cap = DAILY_COMMUNITY_CAP,
-): QueueEntry[] {
-  const room = Math.max(cap - communityPostsToday(posted, now), 0);
-  const alreadyPosted = (repo: string) => posted.some(p => same(p.repo, repo) && p.platforms.bsky);
+  entries: QueueEntry[], posted: PostedEntry[], now: Date,
+  { skip, otherPosts = [] }: {
+    /** Entries this run already tried and could not post. */
+    skip?: ReadonlySet<QueueEntry>;
+    /** When posts missing from posted.json went out: the weekly threads. */
+    otherPosts?: string[];
+  } = {},
+): QueueEntry | undefined {
+  const onBsky = posted.filter(p => p.platforms.bsky);
+  const times = [...onBsky.map(p => p.platforms.bsky!.postedAt), ...otherPosts].map(t => Date.parse(t));
+  if (times.some(t => now.getTime() - t < MIN_GAP_MS)) return undefined;
+
   const today = day(now);
-  // PostedEntry has no submitter, so today's earlier posts block by repo owner only.
-  const owners = new Set(posted.filter(p => p.platforms.bsky?.postedAt.slice(0, 10) === today).map(p => owner(p.repo)));
-  const submitters = new Set<string>();
-  const due: QueueEntry[] = [];
+  const busy = new Set(onBsky.filter(p => p.platforms.bsky!.postedAt.slice(0, 10) === today).flatMap(authors));
+  const canPost: QueueEntry[] = [];
   for (const e of entries) {
-    if (due.length >= room) break;
-    const o = owner(e.repo), s = e.submitter.toLowerCase();
-    if (alreadyPosted(e.repo) || owners.has(o) || submitters.has(s)) continue;
-    due.push(e);
-    owners.add(o);
-    submitters.add(s);
+    if (skip?.has(e) || onBsky.some(p => same(p.repo, e.repo)) || authors(e).some(a => busy.has(a))) continue;
+    canPost.push(e);
+    for (const a of authors(e)) busy.add(a);
   }
-  return due;
+
+  const done = communityPostsToday(posted, now);
+  const room = DAILY_COMMUNITY_CAP - done;
+  if (room <= 0) return undefined;
+  const started = COMMUNITY_SLOTS_UTC.filter(h => h <= now.getUTCHours()).length;
+  return canPost.length <= room || done < started ? canPost[0] : undefined;
 }
 
 /**

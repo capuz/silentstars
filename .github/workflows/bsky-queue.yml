@@ -1,16 +1,16 @@
 name: Bluesky queue
 
-# Posts the accepted submissions waiting in data/bsky-queue.json, up to the
-# daily cap (scripts/bsky-queue.ts), then leaves each post link in its issue and
-# emails the submitter. A quiet day leaves nothing here: submissions post right
-# after they deploy. This catches the rest — busy days, and posts skipped because
-# a deploy timed out. After posting, it closes the issues still open whose card
-# is online, even if their post has to wait.
+# Posts the accepted submissions waiting in data/bsky-queue.json, at most one per
+# run and five a day (scripts/bsky-queue.ts decides when), then leaves the post
+# link in the issue and emails the submitter. On a quiet day submissions post right
+# after they deploy; this catches the rest. After posting, it closes the issues
+# still open whose card is online, even if their post has to wait.
 
 on:
   schedule:
-    # Off the top of the hour: hosted runners are most congested at :00.
-    - cron: '17 9,15,21 * * *'
+    # Most runs find nothing to do. GitHub delays and drops scheduled runs, so the
+    # script works out what is due instead of trusting the hour it runs at.
+    - cron: '17,47 * * * *'
   workflow_dispatch:
     inputs:
       dry_run:
@@ -35,7 +35,7 @@ jobs:
       queue: max
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: main
 
