@@ -222,5 +222,12 @@
     "since": "2027-01-02",
     "ackCommentId": 8302641020,
     "issueClosed": true
+  },
+  {
+    "repo": "Abhiraj-Tulsyan/eighth-rank",
+    "issue": 288,
+    "submitter": "Abhiraj-Tulsyan",
+    "since": "2027-01-02",
+    "ackCommentId": 8307628523
   }
 ]
