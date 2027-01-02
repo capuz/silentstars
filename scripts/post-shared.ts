@@ -11,6 +11,8 @@ export interface PostedEntry {
   previousSlugs?: string[];
   /** Posted from an accepted submission; counts toward the daily cap in bsky-queue.ts. */
   communityPick?: true;
+  /** GitHub login of who submitted it: one post per author a day (bsky-queue.ts). */
+  submitter?: string;
 }
 
 export interface Project {
@@ -112,18 +114,21 @@ export function selectTop20(
 }
 
 export function recordPost(
-  repo: string, platform: string, url: string, entries: PostedEntry[], opts: { communityPick?: boolean } = {},
+  repo: string, platform: string, url: string, entries: PostedEntry[], opts: { communityPick?: boolean; submitter?: string } = {},
 ): PostedEntry[] {
   const slug = slugify(repo);
   const now  = new Date().toISOString();
-  const flag = opts.communityPick ? { communityPick: true as const } : {};
+  const extra = {
+    ...(opts.communityPick ? { communityPick: true as const } : {}),
+    ...(opts.submitter ? { submitter: opts.submitter } : {}),
+  };
   const existing = entries.find(e => e.repo.toLowerCase() === repo.toLowerCase());
   if (existing) {
     existing.platforms[platform] = { url, postedAt: now };
-    Object.assign(existing, flag);
+    Object.assign(existing, extra);
     return entries;
   }
-  return [...entries, { repo, slug, postedAt: now, platforms: { [platform]: { url, postedAt: now } }, ...flag }];
+  return [...entries, { repo, slug, postedAt: now, platforms: { [platform]: { url, postedAt: now } }, ...extra }];
 }
 
 export const LANG_HASHTAG: Record<string, string> = {

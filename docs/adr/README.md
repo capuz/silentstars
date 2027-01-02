@@ -3,6 +3,35 @@
 The decisions behind SilentStars and why they were taken. This file is the source of truth:
 any copy in a code-indexing tool comes from here.
 
+## Bluesky: six posts a day, in slots (2027-01-02)
+
+**Context.** About 4.5 submissions a day were accepted against 3 community posts, so the wait
+kept growing. All three used to go out in the same minute.
+
+**Decision.** Five community picks per UTC day plus the daily pick. Replaces the cap of 3.
+- One post per run, at least an hour after the last post of any kind, the daily pick and the
+  weekly thread included.
+- If everyone who can post today fits in what is left of the cap, the next one goes out now.
+  Otherwise each waits for its slot, from 00, 03, 06, 09 and 21 UTC. What counts is how many
+  slots have started, not the hour of the run, so a late run catches up one post at a time.
+- Still one post per author a day. `posted.json` now keeps the submitter, so an author is matched
+  by repo owner or submitter.
+
+**Why those slots.** In 348 of our posts, the ones from 12 to 21 UTC got less interaction (likes +
+reposts + quotes + replies) than the rest: -1.4 per post overall, -1.7 for community picks, -1.2
+for the daily pick. That compares posts of the same month and type, weighting each group by
+n1·n2/(n1+n2). The plain average shows only -0.2, because nearly all posts at those hours are from
+October on, when the account already got more interaction. This is an observation, not an
+experiment: something else may explain the difference.
+
+**Review.** Two weeks after this ships: if the average interaction per post falls below 6.5 (7.7
+over the 30 days before), go down to 4 or 5 posts a day in total.
+
+**Accepted.**
+- The daily pick and the weekly thread don't wait for the hour: holding them could lose them.
+- A late run can still post between 12 and 21 UTC.
+- Each run posts one at most, so with few runs a day fewer posts go out.
+
 ## Submission issues close when the card is online (2027-01-01)
 
 **Context.** An issue closed only when its Bluesky post went out. Submissions grew from about
@@ -73,6 +102,8 @@ makes a cache unnecessary.
 
 ## Bluesky queue: one post per author a day (2026-12-27)
 
+**The cap of 3 was replaced on 2027-01-02, see above. One post per author a day still holds.**
+
 **Context.** One submitter's seven issues took five of six community slots over two days,
 three of them in the same minute, with no better engagement than average.
 
@@ -82,7 +113,8 @@ submitter was already picked in the same pass. Nothing is rejected. A monthly ca
 considered and not adopted.
 
 **Accepted.**
-- `posted.json` stores no submitter, so earlier posts of the day are matched by repo owner only.
+- `posted.json` stores no submitter, so earlier posts of the day are matched by repo owner only
+  (until 2027-01-02).
 - The "N ahead" in the queued comment can be optimistic when one author has several in line.
 
 ## README cleaning (2026-12-27)

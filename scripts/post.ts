@@ -55,7 +55,9 @@ async function main(): Promise<void> {
   });
   if (!bskyUrl) return;
 
-  savePosted(recordPost(project.repo, 'bsky', bskyUrl, posted, { communityPick: Boolean(submitterLogin) }));
+  savePosted(recordPost(project.repo, 'bsky', bskyUrl, posted, {
+    communityPick: Boolean(submitterLogin), submitter: submitterLogin,
+  }));
 
   console.log(`BSKY_POST_URL=${bskyUrl}`);
   if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT, 'posted=true\n');

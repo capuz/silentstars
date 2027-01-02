@@ -1,9 +1,9 @@
 /**
  * bsky-queue-drain.ts — posts the community picks waiting in data/bsky-queue.json
  *
- * Takes the oldest entries that fit under today's cap (bsky-queue.ts), posts
- * each one as a 🙌 Community pick, records it in posted.json and drops it from
- * the queue. Then it tells the submitter (announcePosted): the link in the issue,
+ * Takes the entry that is due, if any (takeDue in bsky-queue.ts), posts it as a
+ * 🙌 Community pick, records it in posted.json and drops it from the queue. One
+ * post per run: if that entry isn't ready or fails, the next one gets its turn. Then it tells the submitter (announcePosted): the link in the issue,
  * `bsky-queued` becomes `accepted`, and the acceptance email. An entry whose
  * project isn't in latest.json yet, whose card page wasn't built, or whose card
  * isn't deployed, stays queued for the next run.
@@ -12,7 +12,7 @@
  * online (announceQueued), looked up by number, whatever their labels. issueClosed in
  * the entry records it, so an issue someone reopens stays open.
  *
- * Runs from bsky-queue.yml (a few times a day) and from collect.yml right after
+ * Runs from bsky-queue.yml (every half hour) and from collect.yml right after
  * a submission is deployed. It is the only one that says a post is out
  * (submission-notices.ts), so overlapping runs can't notify twice.
  *
@@ -44,6 +44,8 @@ export interface DrainDeps {
   projects: Project[];
   queue: QueueEntry[];
   posted: PostedEntry[];
+  /** When the weekly threads went out: they are not in posted.json. */
+  otherPosts: string[];
   baseUrl: string;
   dryRun: boolean;
   hasPage: (repo: string) => boolean;
@@ -74,7 +76,7 @@ function pausedWrites(api: IssueApi, sleep: DrainDeps['sleep']): IssueApi {
   };
 }
 
-/** Posts what is due, then closes the issues of whatever is still waiting with its card online. */
+/** Posts the entry that is due, then closes the issues of whatever is still waiting with its card online. */
 export async function drainQueue(d: DrainDeps): Promise<void> {
   const deadline = d.now() + CLEANUP_DEADLINE_MS;
   let { queue, posted } = d;
@@ -102,10 +104,14 @@ export async function drainQueue(d: DrainDeps): Promise<void> {
     await followUp(entry, bskyUrl);
   }
 
-  const due = takeDue(queue, posted, new Date(d.now()));
-  console.log(`📬 ${queue.length} queued · ${due.length} due today${d.dryRun ? ' (dry run)' : ''}`);
+  console.log(`📬 ${queue.length} queued${d.dryRun ? ' (dry run)' : ''}`);
 
-  for (const entry of due) {
+  // One post per run. An entry that isn't ready or fails stays queued and the next one gets its turn.
+  const skip = new Set<QueueEntry>();
+  for (;;) {
+    const entry = takeDue(queue, posted, new Date(d.now()), { skip, otherPosts: d.otherPosts });
+    if (!entry) { console.log('Nothing to post now'); break; }
+    skip.add(entry);
     const p = project(entry.repo);
     if (!p) { console.log(`  … ${entry.repo}: not in latest.json yet, stays queued`); continue; }
     // latest.json lists every collected repo, card or not: without the page the pitch
@@ -123,15 +129,16 @@ export async function drainQueue(d: DrainDeps): Promise<void> {
       continue;
     }
     handled.add(entry);
-    if (!bskyUrl) continue; // dry run
+    if (!bskyUrl) break; // dry run
 
-    // Saved after every post: a failure further down must not lose it or repost it.
-    posted = recordPost(p.repo, 'bsky', bskyUrl, posted, { communityPick: true });
+    // Saved right away: a failure further down must not lose it or repost it.
+    posted = recordPost(p.repo, 'bsky', bskyUrl, posted, { communityPick: true, submitter: entry.submitter });
     d.savePosted(posted);
     saveQueue(dequeue(queue, entry.repo));
     console.log(`BSKY_POST_URL=${bskyUrl}`);
 
     await followUp(entry, bskyUrl);
+    break;
   }
 
   const api = pausedWrites(d.api, d.sleep);
@@ -195,7 +202,10 @@ async function main() {
   };
 
   const data: LatestData = JSON.parse(readFileSync(join(process.cwd(), 'data', 'latest.json'), 'utf8'));
+  const weeklyPath = join(process.cwd(), 'data', 'posted-weekly.json');
+  const weekly: Record<string, { postedAt: string }> = existsSync(weeklyPath) ? JSON.parse(readFileSync(weeklyPath, 'utf8')) : {};
   await drainQueue({
+    otherPosts: Object.values(weekly).map(w => w.postedAt),
     projects: data.projects, queue: readQueue(), posted: loadPosted(), baseUrl, dryRun, api, email,
     hasPage: repo => existsSync(join(process.cwd(), 'src', 'content', 'projects', `${slugify(repo)}.md`)),
     cardLive: repo => isCardLive(baseUrl, repo),
