@@ -31233,6 +31233,59 @@
       "openGraphImageUrl": "https://opengraph.githubassets.com/8dfbc25511538ba63491b6a5e2ea5f48efba7a7b413f04fe2749179c7c43a033/GowthamKudupudi/markdown-table-formulas",
       "goodFirstIssues": 0,
       "helpWantedIssues": 0
+    },
+    {
+      "repo": "younghoonNa/MC2SleepNet",
+      "name": "MC2SleepNet",
+      "description": "Automatic sleep stage classification (sleep staging) from single-channel EEG: weights trained on 13,092 nights of eight NSRR cohorts, browser demo, benchmark",
+      "readmeQualityOk": true,
+      "hasPage": true,
+      "url": "https://github.com/younghoonNa/MC2SleepNet",
+      "homepage": "https://huggingface.co/spaces/younghoonNa0223/MC2SleepNet",
+      "language": "Python",
+      "languages": [
+        "Python"
+      ],
+      "languagePcts": [
+        100
+      ],
+      "topics": [
+        "deep-learning",
+        "eeg",
+        "polysomnography",
+        "shhs",
+        "sleep-staging",
+        "edf",
+        "hypnogram",
+        "onnxruntime",
+        "pretrained-models",
+        "sleep-scoring"
+      ],
+      "stars": 11,
+      "forks": 2,
+      "openIssues": 2,
+      "closedIssues": 0,
+      "watchers": 1,
+      "contributors": 3,
+      "recentReleases": 3,
+      "createdAt": "2024-01-11T13:16:30Z",
+      "lastCommitAt": "2026-12-31T11:23:59Z",
+      "lastReleaseAt": "2026-12-27T07:17:42Z",
+      "status": "thriving",
+      "tags": [
+        "solo_builder",
+        "hidden_gem"
+      ],
+      "healthScore": 78,
+      "undervaluedScore": 44,
+      "maintainers": [
+        "younghoonNa"
+      ],
+      "isFork": false,
+      "promoted": true,
+      "openGraphImageUrl": "https://opengraph.githubassets.com/250576afe0390e197089e95bdfda586361868674b9eb1db9a7ffa351c15bfa99/younghoonNa/MC2SleepNet",
+      "goodFirstIssues": 0,
+      "helpWantedIssues": 0
     }
   ]
 }
