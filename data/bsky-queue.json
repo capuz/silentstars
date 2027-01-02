@@ -228,6 +228,7 @@
     "issue": 288,
     "submitter": "Abhiraj-Tulsyan",
     "since": "2027-01-02",
-    "ackCommentId": 8307628523
+    "ackCommentId": 8307628523,
+    "issueClosed": true
   }
 ]
