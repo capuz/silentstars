@@ -4300,5 +4300,41 @@
         "postedAt": "2027-01-01T11:51:20.186Z"
       }
     }
+  },
+  {
+    "repo": "shipkeepdev/shipkeep",
+    "slug": "shipkeepdev--shipkeep",
+    "postedAt": "2027-01-02T01:59:01.373Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n63mgunxof2m",
+        "postedAt": "2027-01-02T01:59:01.373Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "defai-digital/ax-engine-sglang",
+    "slug": "defai-digital--ax-engine-sglang",
+    "postedAt": "2027-01-02T01:59:06.547Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n63mgzmhyc26",
+        "postedAt": "2027-01-02T01:59:06.547Z"
+      }
+    },
+    "communityPick": true
+  },
+  {
+    "repo": "AtsukiMC/WinHarbor",
+    "slug": "atsukimc--winharbor",
+    "postedAt": "2027-01-02T01:59:11.393Z",
+    "platforms": {
+      "bsky": {
+        "url": "https://bsky.app/profile/did:plc:xjtfxopnyb3cdbngayn34prj/post/3n63mh6bs642l",
+        "postedAt": "2027-01-02T01:59:11.393Z"
+      }
+    },
+    "communityPick": true
   }
 ]
