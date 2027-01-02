@@ -4,181 +4,207 @@
     "issue": 242,
     "submitter": "hulutu1987",
     "since": "2026-12-29",
-    "ackCommentId": 8187459169
+    "ackCommentId": 8187459169,
+    "issueClosed": true
   },
   {
     "repo": "seeeeeeong/tetherless",
     "issue": 249,
     "submitter": "seeeeeeong",
     "since": "2026-12-29",
-    "ackCommentId": 8189035766
+    "ackCommentId": 8189035766,
+    "issueClosed": true
   },
   {
     "repo": "alerthw/SandyPascal",
     "issue": 250,
     "submitter": "alerthw",
     "since": "2026-12-29",
-    "ackCommentId": 8191026753
+    "ackCommentId": 8191026753,
+    "issueClosed": true
   },
   {
     "repo": "MasihMoafi/Elpis",
     "issue": 252,
     "submitter": "MasihMoafi",
     "since": "2026-12-29",
-    "ackCommentId": 8193392383
+    "ackCommentId": 8193392383,
+    "issueClosed": true
   },
   {
     "repo": "lw-xiong/blood-anything",
     "issue": 253,
     "submitter": "lw-xiong",
     "since": "2026-12-29",
-    "ackCommentId": 8194333411
+    "ackCommentId": 8194333411,
+    "issueClosed": true
   },
   {
     "repo": "lw-xiong/Silica",
     "issue": 254,
     "submitter": "lw-xiong",
     "since": "2026-12-29",
-    "ackCommentId": 8194518933
+    "ackCommentId": 8194518933,
+    "issueClosed": true
   },
   {
     "repo": "lw-xiong/silica-android",
     "issue": 255,
     "submitter": "lw-xiong",
     "since": "2026-12-29",
-    "ackCommentId": 8194522688
+    "ackCommentId": 8194522688,
+    "issueClosed": true
   },
   {
     "repo": "lw-xiong/raphael-agent",
     "issue": 256,
     "submitter": "lw-xiong",
     "since": "2026-12-29",
-    "ackCommentId": 8194523223
+    "ackCommentId": 8194523223,
+    "issueClosed": true
   },
   {
     "repo": "lw-xiong/TingDongLe",
     "issue": 257,
     "submitter": "lw-xiong",
     "since": "2026-12-29",
-    "ackCommentId": 8194526456
+    "ackCommentId": 8194526456,
+    "issueClosed": true
   },
   {
     "repo": "lw-xiong/pycalc-pro",
     "issue": 258,
     "submitter": "lw-xiong",
     "since": "2026-12-29",
-    "ackCommentId": 8194527686
+    "ackCommentId": 8194527686,
+    "issueClosed": true
   },
   {
     "repo": "lw-xiong/ashvale-smp",
     "issue": 260,
     "submitter": "lw-xiong",
     "since": "2026-12-29",
-    "ackCommentId": 8194531794
+    "ackCommentId": 8194531794,
+    "issueClosed": true
   },
   {
     "repo": "luqman-v1/9router-go",
     "issue": 261,
     "submitter": "lw-xiong",
     "since": "2026-12-29",
-    "ackCommentId": 8194533444
+    "ackCommentId": 8194533444,
+    "issueClosed": true
   },
   {
     "repo": "lw-xiong/wenshu",
     "issue": 259,
     "submitter": "lw-xiong",
     "since": "2026-12-29",
-    "ackCommentId": 8194535141
+    "ackCommentId": 8194535141,
+    "issueClosed": true
   },
   {
     "repo": "MasihMoafi/rustidian",
     "issue": 262,
     "submitter": "MasihMoafi",
     "since": "2026-12-29",
-    "ackCommentId": 8194640286
+    "ackCommentId": 8194640286,
+    "issueClosed": true
   },
   {
     "repo": "its-zain-dev/TermuxFileManager",
     "issue": 263,
     "submitter": "its-zain-dev",
     "since": "2026-12-29",
-    "ackCommentId": 8202567346
+    "ackCommentId": 8202567346,
+    "issueClosed": true
   },
   {
     "repo": "Cirnouo/skindex-avatar-drawer",
     "issue": 264,
     "submitter": "Cirnouo",
     "since": "2026-12-29",
-    "ackCommentId": 8202689890
+    "ackCommentId": 8202689890,
+    "issueClosed": true
   },
   {
     "repo": "hlangdev/hbench",
     "issue": 269,
     "submitter": "buntatoes",
     "since": "2026-12-30",
-    "ackCommentId": 8212063291
+    "ackCommentId": 8212063291,
+    "issueClosed": true
   },
   {
     "repo": "esskslifetech/TECH",
     "issue": 270,
     "submitter": "esskslifetech",
     "since": "2026-12-30",
-    "ackCommentId": 8218515909
+    "ackCommentId": 8218515909,
+    "issueClosed": true
   },
   {
     "repo": "KirillTushin/target_encoding",
     "issue": 272,
     "submitter": "KirillTushin",
     "since": "2026-12-30",
-    "ackCommentId": 8219146797
+    "ackCommentId": 8219146797,
+    "issueClosed": true
   },
   {
     "repo": "zichen0116/commit-coast",
     "issue": 240,
     "submitter": "zichen0116",
     "since": "2026-12-30",
-    "ackCommentId": 8221597207
+    "ackCommentId": 8221597207,
+    "issueClosed": true
   },
   {
     "repo": "PQBlocks/cbom-scanner",
     "issue": 276,
     "submitter": "PostQuantumBlocks",
     "since": "2026-12-31",
-    "ackCommentId": 8252283746
+    "ackCommentId": 8252283746,
+    "issueClosed": true
   },
   {
     "repo": "ThamaraiselvanS2005/prism",
     "issue": 214,
     "submitter": "ThamaraiselvanS2005",
     "since": "2026-12-31",
-    "ackCommentId": 8255025466
+    "ackCommentId": 8255025466,
+    "issueClosed": true
   },
   {
     "repo": "Daronely/GUOI",
     "issue": 278,
     "submitter": "Daronely",
     "since": "2026-12-31",
-    "ackCommentId": 8257181849
+    "ackCommentId": 8257181849,
+    "issueClosed": true
   },
   {
     "repo": "Jaraxit/project-agy",
     "issue": 280,
     "submitter": "Jaraxit",
     "since": "2027-01-01",
-    "ackCommentId": 8274930854
+    "ackCommentId": 8274930854,
+    "issueClosed": true
   },
   {
     "repo": "Jedi-ming/vibegit",
     "issue": 281,
     "submitter": "Jedi-ming",
     "since": "2027-01-01",
-    "ackCommentId": 8275791909
+    "ackCommentId": 8275791909,
+    "issueClosed": true
   },
   {
     "repo": "qbattersby/heritage",
     "issue": 251,
     "submitter": "qbattersby",
     "since": "2027-01-01",
-    "ackCommentId": 8282391722
+    "ackCommentId": 8282391722,
+    "issueClosed": true
   }
 ]
