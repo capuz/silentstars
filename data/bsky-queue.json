@@ -220,6 +220,7 @@
     "issue": 286,
     "submitter": "younghoonNa",
     "since": "2027-01-02",
-    "ackCommentId": 8302641020
+    "ackCommentId": 8302641020,
+    "issueClosed": true
   }
 ]
