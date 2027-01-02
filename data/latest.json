@@ -31141,6 +31141,72 @@
       "discussionCount": 0,
       "goodFirstIssues": 0,
       "helpWantedIssues": 0
+    },
+    {
+      "repo": "Abhiraj-Tulsyan/eighth-rank",
+      "name": "eighth-rank",
+      "description": "8th Rank — Free, open-source chess trainer for students and teachers. Learn with Stockfish, solve puzzles and teach live chess lessons.",
+      "readmeQualityOk": true,
+      "hasPage": true,
+      "url": "https://github.com/Abhiraj-Tulsyan/eighth-rank",
+      "homepage": "https://8thrank.app",
+      "language": "TypeScript",
+      "languages": [
+        "TypeScript",
+        "Rust"
+      ],
+      "languagePcts": [
+        66,
+        27
+      ],
+      "topics": [
+        "blindfold-chess",
+        "board-vision",
+        "chess",
+        "chess-analysis",
+        "chess-endgames",
+        "chess-engine",
+        "chess-openings",
+        "chess-puzzles",
+        "chess-trainer",
+        "chess-training"
+      ],
+      "stars": 22,
+      "forks": 4,
+      "openIssues": 24,
+      "closedIssues": 135,
+      "watchers": 0,
+      "contributors": 3,
+      "recentReleases": 2,
+      "createdAt": "2026-12-10T12:47:24Z",
+      "lastCommitAt": "2026-12-31T11:41:49Z",
+      "lastReleaseAt": "2026-12-31T13:31:45Z",
+      "status": "newborn",
+      "tags": [
+        "solo_builder",
+        "hidden_gem",
+        "funded"
+      ],
+      "healthScore": 94,
+      "undervaluedScore": 51,
+      "maintainers": [
+        "Abhiraj-Tulsyan"
+      ],
+      "isFork": false,
+      "promoted": true,
+      "openGraphImageUrl": "https://opengraph.githubassets.com/49f6cd9a38c2a56cceee1e32b603e8afbf7873973cd871b8d03a32c8145064d1/Abhiraj-Tulsyan/eighth-rank",
+      "fundingLinks": [
+        {
+          "platform": "GITHUB",
+          "url": "https://github.com/Abhiraj-Tulsyan"
+        },
+        {
+          "platform": "BUY_ME_A_COFFEE",
+          "url": "https://buymeacoffee.com/abhiraj_tulsyan"
+        }
+      ],
+      "goodFirstIssues": 0,
+      "helpWantedIssues": 0
     }
   ]
 }
