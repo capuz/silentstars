@@ -31193,6 +31193,46 @@
       "openGraphImageUrl": "https://opengraph.githubassets.com/624c86e1351c6e48c95a99f871292d340b134db23b1adbaf1266f206feeac014/qbattersby/heritage",
       "goodFirstIssues": 0,
       "helpWantedIssues": 0
+    },
+    {
+      "repo": "GowthamKudupudi/markdown-table-formulas",
+      "name": "markdown-table-formulas",
+      "description": "Spread-sheet style tables in Markdown for Emacs",
+      "readmeQualityOk": true,
+      "hasPage": true,
+      "url": "https://github.com/GowthamKudupudi/markdown-table-formulas",
+      "language": "Emacs Lisp",
+      "languages": [
+        "Emacs Lisp"
+      ],
+      "languagePcts": [
+        100
+      ],
+      "topics": [],
+      "stars": 6,
+      "forks": 0,
+      "openIssues": 0,
+      "closedIssues": 0,
+      "watchers": 0,
+      "contributors": 1,
+      "recentReleases": 0,
+      "createdAt": "2026-12-26T04:00:13Z",
+      "lastCommitAt": "2027-01-02T05:35:08Z",
+      "status": "newborn",
+      "tags": [
+        "solo_builder",
+        "hidden_gem"
+      ],
+      "healthScore": 79,
+      "undervaluedScore": 27,
+      "maintainers": [
+        "GowthamKudupudi"
+      ],
+      "isFork": false,
+      "promoted": true,
+      "openGraphImageUrl": "https://opengraph.githubassets.com/8dfbc25511538ba63491b6a5e2ea5f48efba7a7b413f04fe2749179c7c43a033/GowthamKudupudi/markdown-table-formulas",
+      "goodFirstIssues": 0,
+      "helpWantedIssues": 0
     }
   ]
 }
