@@ -212,6 +212,7 @@
     "issue": 285,
     "submitter": "GowthamKudupudi",
     "since": "2027-01-02",
-    "ackCommentId": 8301916575
+    "ackCommentId": 8301916575,
+    "issueClosed": true
   }
 ]
